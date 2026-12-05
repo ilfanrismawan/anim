@@ -1,0 +1,379 @@
+{
+  "passed": true,
+  "errors": [],
+  "blender_version": "5.2.3 LTS",
+  "reopened": true,
+  "asset_objects": 97,
+  "mesh_objects": 26,
+  "curve_objects": 12,
+  "nonmanifold_base_meshes": [],
+  "controls": {
+    "powered": 1,
+    "phase": 3.1415927410125732,
+    "receiver_visual_gain": 1,
+    "heat_level": 0.17800000309944153,
+    "show_field": 1,
+    "show_ac": 1,
+    "show_dc": 1,
+    "show_heat": 1
+  },
+  "deterministic_scrub": true,
+  "power_gating": true,
+  "receiver_gain_zero_test": true,
+  "heat_persists_then_cools_after_off": true,
+  "closed_field_contours": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "invalid_drivers": [],
+  "framing": [],
+  "source_hashes_before": {
+    "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend": "369b104c4928f5a8d0ce9862bf9b106c3d533fcd2197c97ccb1091c1a3340202",
+    "D:\\Anim\\Assets\\WirelessChargingRX\\wireless_charging_rx_v001.blend": "266c0fce111454e5cf8a59b1de49b29f19c05bbe7b89e113bb9ef01bc9bba80c",
+    "D:\\Anim\\Assets\\WirelessChargingPower\\wireless_charging_power_v001.blend": "084b425a37dba4a46440c232d02a71a86ea312feac4a2c06aa0dbc57d5f6fd2a",
+    "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend": "bcd282a0054cbfcdf7ad4ebbae91273aebd740cc6e82104383a843a52e88c605",
+    "D:\\Anim\\Assets\\WirelessChargingMagnet\\wireless_charging_magnet_v001.blend": "6a96d0a5aefbbfea7f2ddf52de66be70521314f8693793def556d03ca55dbfd3",
+    "D:\\Anim\\Assets\\01_existing_iphone_prepared.blend": "3693f9d25d5cc8e917ca65045866374dbce5a795e324b56ebd4cdde2e62834e7",
+    "D:\\Anim\\Assets\\iphone14-battery\\iphone14-battery.blend": "4192d5c193bc500c20bb62648930993ac71247feeb787693388f86b0c37bd073"
+  },
+  "source_hashes_after": {
+    "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend": "369b104c4928f5a8d0ce9862bf9b106c3d533fcd2197c97ccb1091c1a3340202",
+    "D:\\Anim\\Assets\\WirelessChargingRX\\wireless_charging_rx_v001.blend": "266c0fce111454e5cf8a59b1de49b29f19c05bbe7b89e113bb9ef01bc9bba80c",
+    "D:\\Anim\\Assets\\WirelessChargingPower\\wireless_charging_power_v001.blend": "084b425a37dba4a46440c232d02a71a86ea312feac4a2c06aa0dbc57d5f6fd2a",
+    "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend": "bcd282a0054cbfcdf7ad4ebbae91273aebd740cc6e82104383a843a52e88c605",
+    "D:\\Anim\\Assets\\WirelessChargingMagnet\\wireless_charging_magnet_v001.blend": "6a96d0a5aefbbfea7f2ddf52de66be70521314f8693793def556d03ca55dbfd3",
+    "D:\\Anim\\Assets\\01_existing_iphone_prepared.blend": "3693f9d25d5cc8e917ca65045866374dbce5a795e324b56ebd4cdde2e62834e7",
+    "D:\\Anim\\Assets\\iphone14-battery\\iphone14-battery.blend": "4192d5c193bc500c20bb62648930993ac71247feeb787693388f86b0c37bd073"
+  },
+  "sources_unchanged": true,
+  "linked_previous_assets": {
+    "PREVIEW_LinkedTX": true,
+    "PREVIEW_LinkedRX": true,
+    "PREVIEW_LinkedPOWER": true
+  },
+  "libraries": [
+    {
+      "path": "//..\\WirelessChargingPower\\wireless_charging_power_v001.blend",
+      "exists": true
+    },
+    {
+      "path": "//..\\WirelessChargingRX\\wireless_charging_rx_v001.blend",
+      "exists": true
+    },
+    {
+      "path": "//..\\WirelessChargingTX\\wireless_charging_tx_v001.blend",
+      "exists": true
+    }
+  ],
+  "previews": [
+    {
+      "path": "D:\\Anim\\Assets\\WirelessChargingFX\\previews\\fx_field.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 729346
+    },
+    {
+      "path": "D:\\Anim\\Assets\\WirelessChargingFX\\previews\\fx_flow.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 697529
+    },
+    {
+      "path": "D:\\Anim\\Assets\\WirelessChargingFX\\previews\\fx_heat.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 700220
+    },
+    {
+      "path": "D:\\Anim\\Assets\\WirelessChargingFX\\previews\\fx_overview.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 732168
+    }
+  ],
+  "motion": {
+    "source_frames": 60,
+    "source_fps": 30,
+    "sampled_frames": 30,
+    "preview_fps": 15,
+    "preview_seconds": 2,
+    "resolution": [
+      360,
+      360
+    ],
+    "frames_directory": "D:\\Anim\\Assets\\WirelessChargingFX\\previews\\motion_frames_v002",
+    "video_path": "D:/Anim/Assets/WirelessChargingFX/previews/fx_motion_demo.mp4",
+    "codec": "H.264 yuv420p",
+    "decode_verified": true,
+    "decode_frames": 30,
+    "decode_seconds": 2,
+    "audio": false
+  },
+  "samples": {
+    "1": {
+      "frame": 1,
+      "powered": 0,
+      "phase": 0,
+      "heat": 0,
+      "field_alpha": 0,
+      "field_scale": [
+        0,
+        0,
+        0
+      ],
+      "field_reverse": 0,
+      "ac_position": [
+        -0.0029999995604157448,
+        0.04050000011920929,
+        0.010500000789761543
+      ],
+      "ac_reverse": 0,
+      "ac_return_reverse": 3.1415927410125732,
+      "dc_position": [
+        0.0994499921798706,
+        0.0026000000070780516,
+        0.0010724999010562897
+      ],
+      "dc_scale": [
+        0,
+        0,
+        0
+      ]
+    },
+    "7": {
+      "frame": 7,
+      "powered": 1,
+      "phase": 1.5707963705062866,
+      "heat": 0.06700000166893005,
+      "field_alpha": 0,
+      "field_scale": [
+        0,
+        0,
+        0
+      ],
+      "field_reverse": 3.1415927410125732,
+      "ac_position": [
+        0.002400000346824527,
+        0.035280000418424606,
+        0.009240000508725643
+      ],
+      "ac_reverse": 3.1415927410125732,
+      "ac_return_reverse": 0,
+      "dc_position": [
+        0.10742124170064926,
+        0.0026000000070780516,
+        0.0010724999010562897
+      ],
+      "dc_scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "13": {
+      "frame": 13,
+      "powered": 1,
+      "phase": 3.1415927410125732,
+      "heat": 0.17800000309944153,
+      "field_alpha": 0.7000000476837158,
+      "field_scale": [
+        1,
+        1,
+        1
+      ],
+      "field_reverse": 3.1415927410125732,
+      "ac_position": [
+        -0.003000000026077032,
+        0.04050000011920929,
+        0.010500000789761543
+      ],
+      "ac_reverse": 3.1415927410125732,
+      "ac_return_reverse": 0,
+      "dc_position": [
+        0.11539249122142792,
+        0.0026000000070780516,
+        0.0010724999010562897
+      ],
+      "dc_scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "25": {
+      "frame": 25,
+      "powered": 1,
+      "phase": 6.2831854820251465,
+      "heat": 0.4000000059604645,
+      "field_alpha": 0.7000000476837158,
+      "field_scale": [
+        1,
+        1,
+        1
+      ],
+      "field_reverse": 0,
+      "ac_position": [
+        -0.00299999862909317,
+        0.04050000011920929,
+        0.010499999858438969
+      ],
+      "ac_reverse": 0,
+      "ac_return_reverse": 3.1415927410125732,
+      "dc_position": [
+        0.13133499026298523,
+        0.0026000000070780516,
+        0.0010724999010562897
+      ],
+      "dc_scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "37": {
+      "frame": 37,
+      "powered": 1,
+      "phase": 9.42477798461914,
+      "heat": 0.530434787273407,
+      "field_alpha": 0.7000000476837158,
+      "field_scale": [
+        1,
+        1,
+        1
+      ],
+      "field_reverse": 3.1415927410125732,
+      "ac_position": [
+        -0.0029999997932463884,
+        0.04050000011920929,
+        0.010500000789761543
+      ],
+      "ac_reverse": 3.1415927410125732,
+      "ac_return_reverse": 0,
+      "dc_position": [
+        0.10172749310731888,
+        0.0026000000070780516,
+        0.0010724999010562897
+      ],
+      "dc_scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "49": {
+      "frame": 49,
+      "powered": 0,
+      "phase": 12.566370964050293,
+      "heat": 0.6108332872390747,
+      "field_alpha": 0,
+      "field_scale": [
+        0,
+        0,
+        0
+      ],
+      "field_reverse": 0,
+      "ac_position": [
+        -0.0029999976977705956,
+        0.04050000011920929,
+        0.010499999858438969
+      ],
+      "ac_reverse": 0,
+      "ac_return_reverse": 3.1415927410125732,
+      "dc_position": [
+        0.11766999214887619,
+        0.0026000000070780516,
+        0.0010724999010562897
+      ],
+      "dc_scale": [
+        0,
+        0,
+        0
+      ]
+    },
+    "59": {
+      "frame": 59,
+      "powered": 0,
+      "phase": 15.18436336517334,
+      "heat": 0.21916666626930237,
+      "field_alpha": 0,
+      "field_scale": [
+        0,
+        0,
+        0
+      ],
+      "field_reverse": 3.1415927410125732,
+      "ac_position": [
+        -0.00029999433900229633,
+        0.0378899946808815,
+        0.009869999252259731
+      ],
+      "ac_reverse": 3.1415927410125732,
+      "ac_return_reverse": 0,
+      "dc_position": [
+        0.13095541298389435,
+        0.0026000000070780516,
+        0.0010724999010562897
+      ],
+      "dc_scale": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "visual_review": {
+    "performed": true,
+    "stills": [
+      "field",
+      "flow",
+      "heat",
+      "overview"
+    ],
+    "motion_frame_indices": [
+      0,
+      6,
+      12,
+      24,
+      29
+    ],
+    "method": "Representative PNG review and deterministic driver tests; full MP4 decode verified",
+    "result": "accepted_for_asset_diagnostic"
+  },
+  "scope": "FX rig and 2-second diagnostic demo only; not final 67.3-second animation or a field/thermal solver. No UI_CHARGE created.",
+  "layer_mode_tests": {
+    "field": {
+      "field": 0.7000000476837158,
+      "ac": 0,
+      "dc": 0,
+      "heat": 0
+    },
+    "flow": {
+      "field": 0,
+      "ac": 1,
+      "dc": 1,
+      "heat": 0
+    },
+    "heat": {
+      "field": 0,
+      "ac": 0,
+      "dc": 0,
+      "heat": 0.030260000377893448
+    }
+  },
+  "layer_modes_pass": true,
+  "ac_pair_opposed": true
+}

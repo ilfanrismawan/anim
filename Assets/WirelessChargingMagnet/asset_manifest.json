@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "project": "iPhone Wireless Charging",
+  "assets": [
+    {
+      "id": "MAGNET",
+      "path": "D:\\Anim\\Assets\\WirelessChargingMagnet\\wireless_charging_magnet_v001.blend",
+      "phase": "6 — fifth new asset only",
+      "status": "validated_asset_and_previews",
+      "collection": "WC_MAGNET",
+      "dependencies": [
+        "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend",
+        "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend"
+      ],
+      "anchors": [
+        "ANCHOR_MAGNET_Center",
+        "ANCHOR_MAGNET_Front",
+        "ANCHOR_MAGNET_Back",
+        "ANCHOR_MAGNET_AxisX",
+        "ANCHOR_MAGNET_AxisY"
+      ],
+      "source_sha256": "6a96d0a5aefbbfea7f2ddf52de66be70521314f8693793def556d03ca55dbfd3"
+    }
+  ]
+}

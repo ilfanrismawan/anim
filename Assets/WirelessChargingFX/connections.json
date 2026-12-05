@@ -1,0 +1,34 @@
+[
+  {
+    "id": "AC0",
+    "rx_anchor": "ANCHOR_RX_AC_A",
+    "power_anchor": "ANCHOR_POWER_AC_A",
+    "start": [
+      -0.057999998331069946,
+      0.04699999839067459,
+      0.01754000410437584
+    ],
+    "end": [
+      0.030549999326467514,
+      -0.0026000000070780516,
+      0.0010724999010562897
+    ],
+    "scope": "Local receiver circuit only; no current trace crosses TX/RX gap"
+  },
+  {
+    "id": "AC1",
+    "rx_anchor": "ANCHOR_RX_AC_B",
+    "power_anchor": "ANCHOR_POWER_AC_B",
+    "start": [
+      -0.052000001072883606,
+      0.04699999839067459,
+      0.01754000410437584
+    ],
+    "end": [
+      0.030549999326467514,
+      0.0026000000070780516,
+      0.0010724999010562897
+    ],
+    "scope": "Local receiver circuit only; no current trace crosses TX/RX gap"
+  }
+]

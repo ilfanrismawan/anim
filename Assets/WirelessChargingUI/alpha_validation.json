@@ -1,0 +1,307 @@
+{
+  "passed": true,
+  "overlays": [
+    {
+      "file": "battery_charging.png",
+      "mode": "RGBA",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        63,
+        159,
+        475,
+        353
+      ],
+      "pass_": true
+    },
+    {
+      "file": "battery_idle.png",
+      "mode": "RGBA",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        63,
+        159,
+        475,
+        353
+      ],
+      "pass_": true
+    },
+    {
+      "file": "charging_status.png",
+      "mode": "RGBA",
+      "size": [
+        1440,
+        360
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        119,
+        67,
+        1321,
+        293
+      ],
+      "pass_": true
+    },
+    {
+      "file": "SC01_label.png",
+      "mode": "RGBA",
+      "size": [
+        1080,
+        320
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        109,
+        49,
+        891,
+        271
+      ],
+      "pass_": true
+    },
+    {
+      "file": "SC02_label.png",
+      "mode": "RGBA",
+      "size": [
+        1080,
+        320
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        109,
+        49,
+        891,
+        271
+      ],
+      "pass_": true
+    },
+    {
+      "file": "SC03_label.png",
+      "mode": "RGBA",
+      "size": [
+        1080,
+        320
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        109,
+        49,
+        891,
+        271
+      ],
+      "pass_": true
+    },
+    {
+      "file": "SC04_label.png",
+      "mode": "RGBA",
+      "size": [
+        1080,
+        320
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        109,
+        49,
+        891,
+        271
+      ],
+      "pass_": true
+    },
+    {
+      "file": "SC05_label.png",
+      "mode": "RGBA",
+      "size": [
+        1080,
+        320
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        109,
+        49,
+        891,
+        271
+      ],
+      "pass_": true
+    },
+    {
+      "file": "SC06_label.png",
+      "mode": "RGBA",
+      "size": [
+        1080,
+        320
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        109,
+        49,
+        891,
+        271
+      ],
+      "pass_": true
+    },
+    {
+      "file": "SC07_label.png",
+      "mode": "RGBA",
+      "size": [
+        1080,
+        320
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        109,
+        49,
+        891,
+        271
+      ],
+      "pass_": true
+    },
+    {
+      "file": "SC08_label.png",
+      "mode": "RGBA",
+      "size": [
+        1080,
+        320
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        109,
+        49,
+        891,
+        271
+      ],
+      "pass_": true
+    },
+    {
+      "file": "SC09_label.png",
+      "mode": "RGBA",
+      "size": [
+        1080,
+        320
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visible_bbox": [
+        109,
+        49,
+        891,
+        271
+      ],
+      "pass_": true
+    }
+  ],
+  "icon_states_differ": true,
+  "notes": "Checks full image decode, RGBA, real alpha values, corner transparency and icon state difference. No claim of subtitle timing."
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": "iPhone Wireless Charging",
+  "assets": [
+    {
+      "id": "FX",
+      "path": "D:\\Anim\\Assets\\WirelessChargingFX\\wireless_charging_fx_v001.blend",
+      "phase": "6 — sixth asset group; FX rig and motion test",
+      "status": "validated_asset_and_motion_preview",
+      "collection": "WC_FX",
+      "dependencies": [
+        "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend",
+        "D:\\Anim\\Assets\\WirelessChargingRX\\wireless_charging_rx_v001.blend",
+        "D:\\Anim\\Assets\\WirelessChargingPower\\wireless_charging_power_v001.blend"
+      ],
+      "anchors": [
+        "ANCHOR_FX_TX",
+        "ANCHOR_FX_RX",
+        "ANCHOR_FX_POWER",
+        "ANCHOR_FX_DC_Pos",
+        "ANCHOR_FX_DC_Neg"
+      ],
+      "controls": [
+        "powered",
+        "phase",
+        "receiver_visual_gain",
+        "heat_level",
+        "show_field",
+        "show_ac",
+        "show_dc",
+        "show_heat"
+      ],
+      "source_sha256": "092a61897cf9f6d192b8b6da97bf2d2785895995ea045db3a612644b94c6a66d"
+    }
+  ]
+}

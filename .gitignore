@@ -1,0 +1,7 @@
+# Ignore everything by default; only track 3D Blender assets, AGENTS.md, and skills
+/*
+!.gitignore
+!AGENTS.md
+!SKILL.md
+!Assets/
+!.agents/

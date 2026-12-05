@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "project": "iPhone Wireless Charging",
+  "assets": [
+    {
+      "id": "RX",
+      "path": "D:\\Anim\\Assets\\WirelessChargingRX\\wireless_charging_rx_v001.blend",
+      "phase": "6 — third new asset only",
+      "status": "validated_asset_and_previews",
+      "collection": "WC_RX",
+      "dependencies": [
+        "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend",
+        "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend",
+        "D:\\Anim\\Assets\\01_existing_iphone_prepared.blend"
+      ],
+      "anchors": [
+        "ANCHOR_RXCenter",
+        "ANCHOR_RXActiveFace",
+        "ANCHOR_RXPhoneSide",
+        "ANCHOR_RX_AC_A",
+        "ANCHOR_RX_AC_B",
+        "ANCHOR_RXPowerInput"
+      ],
+      "source_sha256": "266c0fce111454e5cf8a59b1de49b29f19c05bbe7b89e113bb9ef01bc9bba80c"
+    }
+  ]
+}

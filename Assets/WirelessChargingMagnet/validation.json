@@ -1,0 +1,132 @@
+{
+  "passed": true,
+  "errors": [],
+  "blender_version": "5.2.3 LTS",
+  "reopened": true,
+  "asset_objects": 23,
+  "mesh_objects": 17,
+  "base_mesh_vertices": 2112,
+  "base_mesh_polygons": 2080,
+  "nonmanifold_base_meshes": [],
+  "degenerate_faces": [],
+  "segment_count": 16,
+  "segment_surface_overlap": [],
+  "all_objects_parented": true,
+  "anchors": {
+    "ANCHOR_MAGNET_Center": [
+      0,
+      0,
+      0
+    ],
+    "ANCHOR_MAGNET_Front": [
+      0,
+      0,
+      0.0017500000540167093
+    ],
+    "ANCHOR_MAGNET_Back": [
+      0,
+      0,
+      -0.0003000000142492354
+    ],
+    "ANCHOR_MAGNET_AxisX": [
+      0.03909999877214432,
+      0,
+      0
+    ],
+    "ANCHOR_MAGNET_AxisY": [
+      0,
+      0.03909999877214432,
+      0
+    ]
+  },
+  "framing": {
+    "hero": [],
+    "top": [],
+    "context": []
+  },
+  "source_context_framing": {
+    "PREVIEW_LinkedPad": [],
+    "PREVIEW_LinkedTX": []
+  },
+  "coaxial_xy": true,
+  "source_hashes_before": {
+    "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend": "bcd282a0054cbfcdf7ad4ebbae91273aebd740cc6e82104383a843a52e88c605",
+    "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend": "369b104c4928f5a8d0ce9862bf9b106c3d533fcd2197c97ccb1091c1a3340202",
+    "D:\\Anim\\Assets\\WirelessChargingRX\\wireless_charging_rx_v001.blend": "266c0fce111454e5cf8a59b1de49b29f19c05bbe7b89e113bb9ef01bc9bba80c",
+    "D:\\Anim\\Assets\\WirelessChargingPower\\wireless_charging_power_v001.blend": "084b425a37dba4a46440c232d02a71a86ea312feac4a2c06aa0dbc57d5f6fd2a",
+    "D:\\Anim\\Assets\\01_existing_iphone_prepared.blend": "3693f9d25d5cc8e917ca65045866374dbce5a795e324b56ebd4cdde2e62834e7",
+    "D:\\Anim\\Assets\\iphone14-battery\\iphone14-battery.blend": "4192d5c193bc500c20bb62648930993ac71247feeb787693388f86b0c37bd073"
+  },
+  "source_hashes_after": {
+    "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend": "bcd282a0054cbfcdf7ad4ebbae91273aebd740cc6e82104383a843a52e88c605",
+    "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend": "369b104c4928f5a8d0ce9862bf9b106c3d533fcd2197c97ccb1091c1a3340202",
+    "D:\\Anim\\Assets\\WirelessChargingRX\\wireless_charging_rx_v001.blend": "266c0fce111454e5cf8a59b1de49b29f19c05bbe7b89e113bb9ef01bc9bba80c",
+    "D:\\Anim\\Assets\\WirelessChargingPower\\wireless_charging_power_v001.blend": "084b425a37dba4a46440c232d02a71a86ea312feac4a2c06aa0dbc57d5f6fd2a",
+    "D:\\Anim\\Assets\\01_existing_iphone_prepared.blend": "3693f9d25d5cc8e917ca65045866374dbce5a795e324b56ebd4cdde2e62834e7",
+    "D:\\Anim\\Assets\\iphone14-battery\\iphone14-battery.blend": "4192d5c193bc500c20bb62648930993ac71247feeb787693388f86b0c37bd073"
+  },
+  "sources_unchanged": true,
+  "linked_previous_assets": {
+    "PREVIEW_LinkedPad": true,
+    "PREVIEW_LinkedTX": true
+  },
+  "libraries": [
+    {
+      "path": "//..\\WirelessChargingPad\\wireless_charging_pad_v001.blend",
+      "exists": true
+    },
+    {
+      "path": "//..\\WirelessChargingTX\\wireless_charging_tx_v001.blend",
+      "exists": true
+    }
+  ],
+  "previews": [
+    {
+      "path": "D:\\Anim\\Assets\\WirelessChargingMagnet\\previews\\magnet_hero.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 692321
+    },
+    {
+      "path": "D:\\Anim\\Assets\\WirelessChargingMagnet\\previews\\magnet_top.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 707716
+    },
+    {
+      "path": "D:\\Anim\\Assets\\WirelessChargingMagnet\\previews\\magnet_context.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 701517
+    }
+  ],
+  "visual_review": {
+    "performed": true,
+    "views": [
+      "hero",
+      "top",
+      "context"
+    ],
+    "result": "accepted_for_asset_preview",
+    "note": "Generic segmented alignment ring, no pole/force claims. Pad and TX reused via library link."
+  },
+  "design_only": {
+    "segment_count": 16,
+    "segment_inner_radius_m": 0.0327,
+    "segment_outer_radius_m": 0.0385,
+    "segment_height_m": 0.0014,
+    "angular_gap_degrees": 2
+  },
+  "integration_status": "Exploded illustration only; not validated inside solid pad housing. No measured Apple geometry, pole assignment, force or electrical simulation.",
+  "not_created": [
+    "dynamic field effects",
+    "UI_CHARGE",
+    "animation"
+  ]
+}

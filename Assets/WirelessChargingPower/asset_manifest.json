@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "project": "iPhone Wireless Charging",
+  "assets": [
+    {
+      "id": "POWER",
+      "path": "D:\\Anim\\Assets\\WirelessChargingPower\\wireless_charging_power_v001.blend",
+      "phase": "6 — fourth new asset only",
+      "status": "validated_asset_and_previews",
+      "collection": "WC_POWER",
+      "dependencies": [
+        "D:\\Anim\\Assets\\WirelessChargingRX\\wireless_charging_rx_v001.blend",
+        "D:\\Anim\\Assets\\iphone14-battery\\iphone14-battery.blend"
+      ],
+      "anchors": [
+        "ANCHOR_POWER_AC_A",
+        "ANCHOR_POWER_AC_B",
+        "ANCHOR_POWER_Rectified",
+        "ANCHOR_POWER_Filtered",
+        "ANCHOR_POWER_BAT_Pos",
+        "ANCHOR_POWER_BAT_Neg",
+        "ANCHOR_POWER_Center"
+      ],
+      "source_sha256": "084b425a37dba4a46440c232d02a71a86ea312feac4a2c06aa0dbc57d5f6fd2a"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "errors": [],
+  "blender_version": "5.2.3 LTS",
+  "reopened": true,
+  "asset_objects": 26,
+  "mesh_objects": 17,
+  "curve_objects": 3,
+  "base_mesh_vertices": 640,
+  "base_mesh_polygons": 608,
+  "nonmanifold_base_meshes": [],
+  "degenerate_faces": [],
+  "all_objects_local": true,
+  "all_objects_parented": true,
+  "anchors": {
+    "ANCHOR_TXCenter": [
+      0,
+      0,
+      0
+    ],
+    "ANCHOR_TXFace": [
+      0,
+      0,
+      0.00171999994199723
+    ],
+    "ANCHOR_TXTerminalA": [
+      -0.004000000189989805,
+      -0.03400000184774399,
+      0.0015999999595806003
+    ],
+    "ANCHOR_TXTerminalB": [
+      0.006000000052154064,
+      -0.03400000184774399,
+      0.0015999999595806003
+    ],
+    "ANCHOR_TXDriverInput": [
+      0,
+      -0.03700000047683716,
+      0.0012499999720603228
+    ]
+  },
+  "framing_evaluated_vertices": {
+    "hero": [],
+    "top": [],
+    "context": []
+  },
+  "pad_context_framing": [],
+  "source_hashes_before": {
+    "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend": "bcd282a0054cbfcdf7ad4ebbae91273aebd740cc6e82104383a843a52e88c605",
+    "D:\\Anim\\Assets\\01_existing_iphone_prepared.blend": "3693f9d25d5cc8e917ca65045866374dbce5a795e324b56ebd4cdde2e62834e7",
+    "D:\\Anim\\Assets\\iphone-14-max-blend\\source\\iPhone 14 Max.blend": "1146a817f817fed9775fc75a2de2b36a2a16e6cb55a97fe9c7421f064e693247"
+  },
+  "source_hashes_after": {
+    "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend": "bcd282a0054cbfcdf7ad4ebbae91273aebd740cc6e82104383a843a52e88c605",
+    "D:\\Anim\\Assets\\01_existing_iphone_prepared.blend": "3693f9d25d5cc8e917ca65045866374dbce5a795e324b56ebd4cdde2e62834e7",
+    "D:\\Anim\\Assets\\iphone-14-max-blend\\source\\iPhone 14 Max.blend": "1146a817f817fed9775fc75a2de2b36a2a16e6cb55a97fe9c7421f064e693247"
+  },
+  "sources_unchanged": true,
+  "existing_pad_library_link": true,
+  "libraries": [
+    {
+      "path": "//..\\WirelessChargingPad\\wireless_charging_pad_v001.blend",
+      "exists": true
+    }
+  ],
+  "previews": [
+    {
+      "path": "D:\\Anim\\Assets\\WirelessChargingTX\\previews\\tx_hero.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 877014
+    },
+    {
+      "path": "D:\\Anim\\Assets\\WirelessChargingTX\\previews\\tx_top.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 1007480
+    },
+    {
+      "path": "D:\\Anim\\Assets\\WirelessChargingTX\\previews\\tx_context.png",
+      "dimensions": [
+        800,
+        800
+      ],
+      "bytes": 703730
+    }
+  ],
+  "design_values_not_measurements": {
+    "turns": 17,
+    "radial_pitch_m": 0.0011764705882352942,
+    "wire_diameter_m": 0.00084,
+    "radial_clearance_m": 0.0003364705882352942
+  },
+  "integration_status": "Exploded view only; existing solid pad housing has no internal cavity. No internal-fit validation claimed.",
+  "not_created": [
+    "RX",
+    "POWER receiver rectifier",
+    "MAGNET",
+    "field effects",
+    "animation"
+  ],
+  "visual_review": {
+    "performed": true,
+    "views": [
+      "hero",
+      "top",
+      "context"
+    ],
+    "result": "accepted_for_asset_preview",
+    "note": "Exploded context deliberately separates TX from intact linked pad; no assembled-fit claim."
+  },
+  "winding_backing_surface_intersections": {
+    "TX_ContinuousSpiral": 0,
+    "TX_InnerInsulatedReturn": 0,
+    "TX_OuterReturn": 0
+  }
+}

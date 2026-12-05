@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "project": "iPhone Wireless Charging",
+  "assets": [
+    {
+      "id": "TX",
+      "path": "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend",
+      "phase": "6 — second new asset only",
+      "status": "validated_asset_and_previews",
+      "collection": "WC_TX",
+      "dependencies": [
+        "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend"
+      ],
+      "anchors": [
+        "ANCHOR_TXCenter",
+        "ANCHOR_TXFace",
+        "ANCHOR_TXTerminalA",
+        "ANCHOR_TXTerminalB",
+        "ANCHOR_TXDriverInput"
+      ],
+      "source_sha256": "369b104c4928f5a8d0ce9862bf9b106c3d533fcd2197c97ccb1091c1a3340202"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "project": "iPhone Wireless Charging",
+  "assets": [
+    {
+      "id": "PAD",
+      "path": "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend",
+      "phase": "6 — first missing asset only",
+      "status": "validated_asset_and_previews",
+      "collection": "WC_Pad",
+      "dependencies": [],
+      "anchors": [
+        "ANCHOR_PadSurface",
+        "ANCHOR_TXCenter",
+        "ANCHOR_CableExit",
+        "ANCHOR_PadBottom",
+        "ANCHOR_ConnectorTip"
+      ],
+      "source_sha256": "bcd282a0054cbfcdf7ad4ebbae91273aebd740cc6e82104383a843a52e88c605"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "source": "D:\\Anim\\Assets\\01_existing_iphone_prepared.blend",
+  "collection": "iPhone 14 Max",
+  "body_world_width_source_units": 2.0149893760681152,
+  "instance_uniform_scale": 0.03870988151421562,
+  "illustration_width_m": 0.078,
+  "normal_reference": "Prepared phone manifest: +Z is screen outward; backside faces -Z. Instance retains source orientation.",
+  "caveat": "Dimensions are illustration normalization, not validation of SKU or source geometry accuracy."
+}

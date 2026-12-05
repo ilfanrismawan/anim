@@ -1,0 +1,93 @@
+{
+  "labels": [
+    {
+      "id": "SC01",
+      "title": "Tanpa kabel ke iPhone?",
+      "subtitle": "Baterai tetap terisi.",
+      "conceptual": false,
+      "png": "D:\\Anim\\Assets\\WirelessChargingUI\\overlays\\SC01_label.png",
+      "timing_verified": false
+    },
+    {
+      "id": "SC02",
+      "title": "Charger tetap terhubung listrik",
+      "subtitle": "Sambungan tanpa kabel ada di sisi ponsel.",
+      "conceptual": false,
+      "png": "D:\\Anim\\Assets\\WirelessChargingUI\\overlays\\SC02_label.png",
+      "timing_verified": false
+    },
+    {
+      "id": "SC03",
+      "title": "Kumparan pemancar",
+      "subtitle": "Arus bolak-balik → medan magnet berubah",
+      "conceptual": true,
+      "png": "D:\\Anim\\Assets\\WirelessChargingUI\\overlays\\SC03_label.png",
+      "timing_verified": false
+    },
+    {
+      "id": "SC04",
+      "title": "Kumparan penerima",
+      "subtitle": "Medan berubah → tegangan induksi",
+      "conceptual": true,
+      "png": "D:\\Anim\\Assets\\WirelessChargingUI\\overlays\\SC04_label.png",
+      "timing_verified": false
+    },
+    {
+      "id": "SC05",
+      "title": "AC → penyearah → DC",
+      "subtitle": "Daya diatur sebelum masuk ke baterai.",
+      "conceptual": true,
+      "png": "D:\\Anim\\Assets\\WirelessChargingUI\\overlays\\SC05_label.png",
+      "timing_verified": false
+    },
+    {
+      "id": "SC06",
+      "title": "Energi disimpan secara kimia",
+      "subtitle": "Bukan elektron yang melompat dari charger.",
+      "conceptual": true,
+      "png": "D:\\Anim\\Assets\\WirelessChargingUI\\overlays\\SC06_label.png",
+      "timing_verified": false
+    },
+    {
+      "id": "SC07",
+      "title": "Magnet menjaga posisi",
+      "subtitle": "Energi tetap berasal dari listrik charger.",
+      "conceptual": true,
+      "png": "D:\\Anim\\Assets\\WirelessChargingUI\\overlays\\SC07_label.png",
+      "timing_verified": false
+    },
+    {
+      "id": "SC08",
+      "title": "Sebagian energi menjadi panas",
+      "subtitle": "Posisi dan jarak memengaruhi transfer.",
+      "conceptual": true,
+      "png": "D:\\Anim\\Assets\\WirelessChargingUI\\overlays\\SC08_label.png",
+      "timing_verified": false
+    },
+    {
+      "id": "SC09",
+      "title": "Energi lewat medan magnet",
+      "subtitle": "Lalu disimpan di baterai iPhone.",
+      "conceptual": false,
+      "png": "D:\\Anim\\Assets\\WirelessChargingUI\\overlays\\SC09_label.png",
+      "timing_verified": false
+    }
+  ],
+  "placement": {
+    "canvas": [
+      1080,
+      320
+    ],
+    "visible_panel": [
+      110,
+      50,
+      780,
+      220
+    ],
+    "vertical_mockup_label_origin_bottom_left": [
+      0,
+      320
+    ],
+    "note": "PNG is not a subtitle file; place after VO alignment."
+  }
+}

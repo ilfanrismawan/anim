@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "project": "iPhone Wireless Charging",
+  "assets": [
+    {
+      "id": "UI_CHARGE",
+      "path": "D:\\Anim\\Assets\\WirelessChargingUI\\wireless_charging_ui_v001.blend",
+      "phase": "6 — seventh asset group, UI only",
+      "status": "validated_asset_and_RGBA_exports",
+      "collection": "UI_CHARGE",
+      "dependencies": [],
+      "anchors": [
+        "ANCHOR_UI_LabelOrigin",
+        "ANCHOR_UI_Icon",
+        "ANCHOR_UI_Status"
+      ],
+      "controls": [
+        "show_icon",
+        "show_status",
+        "show_label",
+        "charging_active",
+        "scene_index"
+      ],
+      "source_sha256": "c612f1f43ebd2582e143aab718af9d93a49ba0536ca46f505833209786d53a9c"
+    }
+  ]
+}
