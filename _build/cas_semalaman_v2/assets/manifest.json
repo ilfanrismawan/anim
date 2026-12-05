@@ -1,0 +1,191 @@
+[
+  {
+    "asset": "bedroom",
+    "source_scene": "NEW_N001",
+    "objects": 49,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "phone",
+    "source_scene": "NEW_N002",
+    "objects": 24,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "clock",
+    "source_scene": "NEW_N005",
+    "objects": 15,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "plug",
+    "source_scene": "NEW_N006",
+    "objects": 36,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "myth",
+    "source_scene": "NEW_N007",
+    "objects": 28,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "unplug",
+    "source_scene": "NEW_N011",
+    "objects": 36,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "circuit",
+    "source_scene": "NEW_N015",
+    "objects": 54,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "shock",
+    "source_scene": "NEW_N019",
+    "objects": 30,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "switch",
+    "source_scene": "NEW_N021",
+    "objects": 22,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "myth_cross",
+    "source_scene": "NEW_N022",
+    "objects": 30,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "exploded",
+    "source_scene": "NEW_N024",
+    "objects": 29,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "battery",
+    "source_scene": "NEW_N029",
+    "objects": 26,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "schedule",
+    "source_scene": "NEW_N034",
+    "objects": 20,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "calendar",
+    "source_scene": "NEW_N037",
+    "objects": 20,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "phone80",
+    "source_scene": "NEW_N039",
+    "objects": 24,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "pause",
+    "source_scene": "NEW_N040",
+    "objects": 23,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "schedule_finish",
+    "source_scene": "NEW_N042",
+    "objects": 20,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "clock_morning",
+    "source_scene": "NEW_N043",
+    "objects": 15,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "schedule_compare",
+    "source_scene": "NEW_N045",
+    "objects": 22,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "cells",
+    "source_scene": "NEW_N048",
+    "objects": 58,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "thermal",
+    "source_scene": "NEW_N051",
+    "objects": 28,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "thermometer",
+    "source_scene": "NEW_N053",
+    "objects": 21,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "plug_hot",
+    "source_scene": "NEW_N057",
+    "objects": 40,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "cells_hot",
+    "source_scene": "NEW_N058",
+    "objects": 67,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "triad",
+    "source_scene": "NEW_N066",
+    "objects": 15,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "usage",
+    "source_scene": "NEW_N068",
+    "objects": 23,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  },
+  {
+    "asset": "outro",
+    "source_scene": "NEW_N074",
+    "objects": 24,
+    "created_for": "Cas semalaman",
+    "source": "procedural original geometry"
+  }
+]

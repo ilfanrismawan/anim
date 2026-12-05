@@ -1,7 +1,40 @@
-# Ignore everything by default; only track 3D Blender assets, AGENTS.md, and skills
-/*
+# Ignore everything by default, traverse directories
+*
+!*/
+
+# Keep root docs, gitignore, main Assets/, and .agents/ skills
 !.gitignore
-!AGENTS.md
-!SKILL.md
-!Assets/
-!.agents/
+!/AGENTS.md
+!/SKILL.md
+!/Assets/**
+!/.agents/**
+
+# Keep 3D Blender & model files in project subfolders
+!*.blend
+!*.obj
+!*.mtl
+!*.fbx
+!*.glb
+!*.gltf
+!*.stl
+!*.dae
+!*.ply
+!*.usd
+!*.usdz
+!*.abc
+
+# Keep asset/model/texture subfolders in project directories
+!**/assets/**
+!**/models/**
+!**/textures/**
+
+# Exclude Blender backups, shots, previews, and rendered PNGs
+*.blend1
+**/shots/
+**/shots/**
+*shot*.blend
+*SHOT*.blend
+**/previews/
+**/previews/**
+*preview*
+*.png
