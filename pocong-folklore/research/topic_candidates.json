@@ -1,0 +1,27 @@
+{
+  "audience": "Penonton umum TikTok/Reels (Indonesia), bahasa sederhana setara anak sekitar 7 tahun; seram tapi edukatif, sopan, dan tanpa gore",
+  "niche": "horror-folklore (hantu lokal & cerita rakyat seram Nusantara dijelaskan sains, sejarah, dan antropologi)",
+  "active_episode": "pocong",
+  "topics": [
+    {
+      "id": "pocong",
+      "title": "Kenapa Pocong Digambarkan Melompat? Asal-Usul Wedon & Mitos Tali Kafan",
+      "niche": "horror-folklore-history",
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 5,
+        "visualizability": 4,
+        "learning_value": 4,
+        "differentiation": 4,
+        "feasibility": 4
+      },
+      "research_status": "verified",
+      "sources": [
+        "https://historia.id/kultur/articles/usai-reformasi-pocong-mendominasi-v3XyE",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETZp0DIy9F_aRzbP_sQoLSKKsr6MoT6q_j6aatSlavi9f5Bi2wgE6YcJ3YOr40J7HwzbAa-DRphSRkfKAQhXTP-A5I9IinhtjGt16gZIny9TjfgcILMQ5dh1BLgU9gtpv-VzX2D_DnO8OuNSpAA1z98bLf5mnvUts8",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3KfBNrHntcczYkRms7G7b06rGhLD6msgK89f26QEWUA1wzvOC05NWtoA54g0qTsDPnaHw5C51wX-7_7DuU_zVavpV-DA1MDDx8UYdKFAPylFyfg1tS5c-r3ElD8A1NDyXkQ=="
+      ],
+      "mechanism": "Sinkretisme tradisi tali kafan Islam (yang sunnah dilepas sebagai adab, bukan pemicu hantu) dengan roh wedon Jawa yang dulu melayang lalu berubah melompat akibat keterbatasan kostum aktor film horor dan populer pasca-1998."
+    }
+  ]
+}

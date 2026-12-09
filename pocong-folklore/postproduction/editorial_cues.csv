@@ -1,0 +1,20 @@
+﻿shot_id,in_seconds,out_seconds,transition_in,transition_sfx,scene_sfx,bgm_notes,manual_review
+SHOT_01,0.0,4.617,hard cut,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_02,4.617,9.033,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_03,9.033,10.567,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_04,10.567,14.45,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_05,14.45,18.1,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_06,18.1,22.967,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_07,22.967,27.117,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_08,27.117,31.533,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_09,31.533,35.683,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_10,35.683,40.517,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_11,40.517,44.683,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_12,44.683,48.667,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_13,48.667,53.033,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_14,53.033,57.533,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_15,57.533,62.517,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_16,62.517,66.483,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_17,66.483,70.933,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_18,70.933,75.467,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_19,75.467,80.7,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES

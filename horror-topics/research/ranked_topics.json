@@ -1,0 +1,97 @@
+{
+  "rubric_weights": {
+    "curiosity": 0.23,
+    "familiarity": 0.17,
+    "visualizability": 0.22,
+    "learning_value": 0.2,
+    "differentiation": 0.1,
+    "feasibility": 0.08
+  },
+  "ranked_topics": [
+    {
+      "id": "ketindihan",
+      "title": "Ketindihan: kenapa badan tidak bisa gerak saat bangun tidur?",
+      "score_out_of_5": 4.82,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "rumah-kreek",
+      "title": "Kenapa rumah tua bunyi 'kreek' tengah malam?",
+      "score_out_of_5": 4.59,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "orb-foto",
+      "title": "Bola cahaya 'hantu' di foto malam itu apa?",
+      "score_out_of_5": 4.53,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "bulu-kuduk",
+      "title": "Bulu kuduk berdiri saat takut, kenapa?",
+      "score_out_of_5": 4.49,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "bayangan-sudut-mata",
+      "title": "Bayangan hitam di sudut mata: hantu atau mata kita?",
+      "score_out_of_5": 4.4,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "semut-zombie",
+      "title": "Jamur yang mengendalikan semut jadi 'zombie'",
+      "score_out_of_5": 4.4,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "cermin-gelap",
+      "title": "Kenapa wajah di cermin berubah seram kalau ditatap lama di ruang redup?",
+      "score_out_of_5": 4.33,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "pipa-ketuk",
+      "title": "Siapa yang mengetuk pipa di malam hari?",
+      "score_out_of_5": 4.22,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "wajah-colokan",
+      "title": "Kenapa kita melihat wajah seram di dinding & colokan?",
+      "score_out_of_5": 4.15,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "infrasound",
+      "title": "Suara yang tidak terdengar tapi bikin merinding",
+      "score_out_of_5": 3.91,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "api-kuburan",
+      "title": "Api biru melayang di rawa & kuburan",
+      "score_out_of_5": 3.88,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "uncanny-valley",
+      "title": "Kenapa boneka & robot mirip manusia terasa menyeramkan?",
+      "score_out_of_5": 3.7,
+      "research_status": "research_required",
+      "production_ready": false
+    }
+  ],
+  "warning": "Editorial scores do not verify factual claims or source authenticity."
+}

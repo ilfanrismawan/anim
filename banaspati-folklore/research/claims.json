@@ -1,0 +1,129 @@
+{
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Dalam cerita rakyat Jawa dan Nusantara, Banaspati dikenal sebagai sosok hantu berwujud bola api atau nyala api yang melayang di malam hari di area sepi seperti hutan, rawa, atau kuburan; kata 'banaspati' berakar dari bahasa Sanskerta 'vanaspati' yang berarti penguasa hutan.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Y6v72r5hWEfyTtflaElXCSg34flYPSOeb4DGEPcXAG0hyaFocmxqMIcQhm84f2rqxU7hG3xszSOSRW922byZPTe6MYbrwz3jYJABcrIeA6rSwiiW05D5XeJbhTM=",
+          "publisher": "Wikipedia Bahasa Indonesia",
+          "title": "Banaspati"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP-nFQpVbJub3UC1UFce3xuoJtHDN1Tm6JGBaOuIk0GFRQ4WU3pk7ZL3Yf72gp9zLGBY5VY56YxR60R_1UEyG0pYwf9TsjvGhtNyAkvb1cfzUICbYmF73qki8ntg00k0-E-N5pZ0swFXj5VjKKPQvnk1_faXWhPWSjl0piJf3qXXLQ2OktKC-WDxB0pyyFpAUDGEuzvXiRfmOGqvxEHYusuyUwwgg=",
+          "publisher": "Kompas.com",
+          "title": "Mengenal Banaspati dalam Mitologi Jawa dan Penjelasan Sains di Baliknya"
+        }
+      ],
+      "shot_ids": ["SHOT_01", "SHOT_02", "SHOT_04"],
+      "visualization_type": "reconstruction",
+      "caveat": "Banaspati adalah cerita rakyat lisan dengan banyak versi daerah; visualisasi 3D merekonstruksi suasana cerita rakyat, bukan dokumentasi makhluk nyata."
+    },
+    {
+      "id": "c02",
+      "claim": "Di rawa, tanah gambut, atau kuburan yang lembap, sisa daun dan bahan organik yang membusuk di dalam lumpur tanpa udara diuraikan oleh bakteri hingga menghasilkan gelembung gas metana.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1073/pnas.2521255122",
+          "publisher": "Proceedings of the National Academy of Sciences (PNAS)",
+          "title": "Unveiling ignis fatuus: Microlightning between microbubbles"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzK89Ylr8x5_iuqKnqcrbZ0lOv2pIDDXJy0lHh4pJTrRBjV6bn_VPKxTaP8tKnBz2x3fhO82WHpOVrurfISnmWheUpixHBf0m1z4UidOEibpRXMh6ILvMoGjOxeRiIt0jIpGD-0g==",
+          "publisher": "Wikipedia",
+          "title": "Will-o'-the-wisp"
+        }
+      ],
+      "shot_ids": ["SHOT_06", "SHOT_07", "SHOT_08"],
+      "visualization_type": "conceptual",
+      "caveat": "Bakteri dan molekul gas metana diperbesar secara skematis agar terlihat di animasi 3D."
+    },
+    {
+      "id": "c03",
+      "claim": "Gas metana sebenarnya sangat sulit menyala sendiri di udara rawa yang dingin dan basah tanpa pemantik panas; teori lama tentang gas fosfin menyala sendiri banyak dikritik karena fosfin cepat rusak di lingkungan lembap dan beroksigen.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1073/pnas.2521255122",
+          "publisher": "Proceedings of the National Academy of Sciences (PNAS)",
+          "title": "Unveiling ignis fatuus: Microlightning between microbubbles"
+        }
+      ],
+      "shot_ids": ["SHOT_05", "SHOT_09"],
+      "visualization_type": "illustrative",
+      "caveat": "Tanda gagal menyala atau jeda visual dipakai sebagai metafora edukasi untuk menjelaskan tingginya energi aktivasi metana."
+    },
+    {
+      "id": "c04",
+      "claim": "Riset di jurnal PNAS (2025) oleh tim Richard Zare di Stanford menunjukkan bahwa gelembung-gelembung mikro berisi metana yang naik di air dapat membentuk muatan listrik berlawanan di permukaannya dan memicu percikan listrik sangat kecil (microlightning) saat berdekatan, yang cukup untuk menyulut pendaran api dingin metana tanpa korek api.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1073/pnas.2521255122",
+          "publisher": "Proceedings of the National Academy of Sciences (PNAS)",
+          "title": "Unveiling ignis fatuus: Microlightning between microbubbles"
+        }
+      ],
+      "shot_ids": ["SHOT_10", "SHOT_11", "SHOT_12"],
+      "visualization_type": "illustrative",
+      "caveat": "Warna muatan listrik (+/-) dan kilatan listrik mikro digambarkan sebagai visualisasi skematis; di alam nyatanya ukurannya sangat mikroskopis dan berlangsung kurang dari satu milidetik."
+    },
+    {
+      "id": "c05",
+      "claim": "Nyala api dingin dari pembakaran lambat gas rawa tampak redup kebiruan lalu mudah bergoyang mengikuti angin malam; namun tidak semua cahaya misterius di malam hari berasal dari gas rawa, karena bisa juga berupa kunang-kunang, jamur bercahaya, atau pantulan lampu.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://doi.org/10.1073/pnas.2521255122",
+          "publisher": "Proceedings of the National Academy of Sciences (PNAS)",
+          "title": "Unveiling ignis fatuus: Microlightning between microbubbles"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzK89Ylr8x5_iuqKnqcrbZ0lOv2pIDDXJy0lHh4pJTrRBjV6bn_VPKxTaP8tKnBz2x3fhO82WHpOVrurfISnmWheUpixHBf0m1z4UidOEibpRXMh6ILvMoGjOxeRiIt0jIpGD-0g==",
+          "publisher": "Wikipedia",
+          "title": "Will-o'-the-wisp"
+        }
+      ],
+      "shot_ids": ["SHOT_13", "SHOT_14", "SHOT_17"],
+      "visualization_type": "conceptual",
+      "caveat": "Mekanisme microlightning dibuktikan di laboratorium (2025) sebagai penjelasan kuat will-o'-the-wisp, tetapi penampakan cahaya malam di alam terbuka bisa memiliki beberapa penyebab berbeda."
+    },
+    {
+      "id": "c06",
+      "claim": "Dalam gelap gulita tanpa patokan benda di sekitar (efek autokinesis), titik cahaya kecil mudah terlihat oleh mata seolah melayang, menari, atau mengejar karena otak kehilangan acuan jarak dan tidak menyaring gerakan halus bola mata.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrMbx9bVEPQA3gzLI89X9a7xM8Mg198rLg8MjAuZaR4IQTyPIIkdjPjsspLQuEmvXrTTQv1gLHXhRD1viAccqeAjnnNpnzjmDmaXYdkV9MhsPD8os8IkfO4iH1AdXftbfztJgEsXU=",
+          "publisher": "Wikipedia",
+          "title": "Autokinetic effect"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcM80Ew5AtvHI2qcsWAQ2bsosy4boPZoljydsxoaaf6fxdjrWkb4CR9W51mBr6QjS_npa4rFQdlfy0PWNjTigDqoDOShxfGJGdS8Rjer8G_xD9mP8FRIF5k5tXzsd0S_kc6Ph5IhwOfg==",
+          "publisher": "NIH / PubMed",
+          "title": "Autokinetic effect and visual reference in darkness"
+        }
+      ],
+      "shot_ids": ["SHOT_15", "SHOT_16"],
+      "visualization_type": "conceptual",
+      "caveat": "Efek autokinesis paling kuat pada titik cahaya kecil di gelap pekat; angin malam juga ikut menggerakkan gas yang berpendar."
+    },
+    {
+      "id": "c07",
+      "claim": "Di masyarakat tradisional, kisah hantu api seperti Banaspati menjadi cara menjelaskan fenomena malam yang belum dipahami sains sekaligus pengingat agar warga tidak sembarangan masuk ke rawa atau hutan gelap di malam hari.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP-nFQpVbJub3UC1UFce3xuoJtHDN1Tm6JGBaOuIk0GFRQ4WU3pk7ZL3Yf72gp9zLGBY5VY56YxR60R_1UEyG0pYwf9TsjvGhtNyAkvb1cfzUICbYmF73qki8ntg00k0-E-N5pZ0swFXj5VjKKPQvnk1_faXWhPWSjl0piJf3qXXLQ2OktKC-WDxB0pyyFpAUDGEuzvXiRfmOGqvxEHYusuyUwwgg=",
+          "publisher": "Kompas.com",
+          "title": "Mengenal Banaspati dalam Mitologi Jawa dan Penjelasan Sains di Baliknya"
+        }
+      ],
+      "shot_ids": ["SHOT_18"],
+      "visualization_type": "reconstruction",
+      "caveat": "Fungsi sosial sebagai peringatan bahaya rawa/malam hari merupakan interpretasi budaya/antropologi, bukan bukti bahwa cerita rakyat dibuat secara terencana."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "round": "foto-bertiga_2026-12-08",
+  "claims": [
+    {
+      "id": "fb-c01",
+      "topic_id": "foto-bertiga",
+      "status": "qualified",
+      "claim": "Ada takhayul (dikenal di Jepang) bahwa orang yang berada di tengah saat difoto bertiga akan meninggal duluan atau sial.",
+      "sources": [
+        {"id": "s01", "url": "https://allabout-japan.com/en/article/3814/", "publisher": "All About Japan (2016)", "title": "10 Scary Superstitions & Taboos in Japan", "accessed": "2026-12-08", "inspected": "full text dibaca 2026-12-08 (web-fetch)"},
+        {"id": "s02", "url": "https://culturacolectiva.com/en/history/the-morbid-superstitions-that-grip-the-most-logical-nation/", "publisher": "Cultura Colectiva (2016)", "title": "The Morbid Superstitions That Grip The Most Logical Nation In The World", "accessed": "2026-12-08", "inspected": "full text dibaca 2026-12-08 (web-fetch); tidak memberi asal-usul"}
+      ],
+      "visualization_type": "illustrative",
+      "notes": "Narasikan sebagai mitos ('cenah'), bukan fakta."
+    },
+    {
+      "id": "fb-c02",
+      "topic_id": "foto-bertiga",
+      "status": "qualified",
+      "claim": "Asal-usul mitos ini tidak pasti: ada yang menyebut Jepang, ada yang menyebut Vietnam.",
+      "sources": [
+        {"id": "s01", "url": "https://allabout-japan.com/en/article/3814/", "publisher": "All About Japan (2016)", "title": "10 Scary Superstitions & Taboos in Japan", "accessed": "2026-12-08", "inspected": "full text dibaca; menyebut awal fotografi di Jepang"},
+        {"id": "s03", "url": "https://mojok.co/pojokan/mitos-foto-bertiga/amp/", "publisher": "Mojok (Aprilia Kumala, 26 Feb 2018)", "title": "Mitos Foto Bertiga dan Implementasinya dalam Misi Balas Dendam Mantan Kekasih", "accessed": "2026-12-08", "inspected": "full text dibaca; artikel satir, menyebut Vietnam & masa kolonial Prancis tanpa bukti"}
+      ],
+      "visualization_type": "illustrative",
+      "notes": "VO cukup 'aya nu nyebut ti Vietnam, aya nu nyebut ti Jepang'. Jangan memilih salah satu sebagai fakta."
+    },
+    {
+      "id": "fb-c03",
+      "topic_id": "foto-bertiga",
+      "status": "qualified",
+      "claim": "Salah satu penjelasan versi Jepang: di awal fotografi, orang yang paling dihormati (biasanya paling tua) ditempatkan di tengah, sehingga dialah yang cenderung meninggal duluan.",
+      "sources": [
+        {"id": "s01", "url": "https://allabout-japan.com/en/article/3814/", "publisher": "All About Japan (2016)", "title": "10 Scary Superstitions & Taboos in Japan", "accessed": "2026-12-08", "inspected": "full text dibaca; kutipan: 'the most respected person tended to be placed in the middle'"}
+      ],
+      "visualization_type": "reconstruction",
+      "notes": "Hanya 1 sumber populer, tanpa sumber sejarah primer. Wajib dinarasikan sebagai 'salah satu penjelasan / cenah'. Penjelasan lain di sumber yang sama (kamera hanya fokus ke tengah, foto mencuri jiwa) sengaja tidak dipakai."
+    },
+    {
+      "id": "fb-c04",
+      "topic_id": "foto-bertiga",
+      "status": "qualified",
+      "claim": "Mitos foto bertiga sudah lama beredar dan dipercaya di Indonesia sebagai mitos 'impor'.",
+      "sources": [
+        {"id": "s03", "url": "https://mojok.co/pojokan/mitos-foto-bertiga/amp/", "publisher": "Mojok (2018)", "title": "Mitos Foto Bertiga dan Implementasinya dalam Misi Balas Dendam Mantan Kekasih", "accessed": "2026-12-08", "inspected": "full text dibaca"},
+        {"id": "s04", "url": "https://www.hipwee.com/opini/ini-dia-mitos-yang-masih-dipercaya-manusia/", "publisher": "Hipwee", "title": "Ini Dia Mitos yang Masih Dipercaya Manusia", "accessed": "2026-12-08", "inspected": "ringkasan hasil pencarian saja"}
+      ],
+      "visualization_type": "illustrative",
+      "notes": "Dasar familiarity; tidak dibacakan sebagai klaim."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "audio": "vo_ketindihan.mp3",
+ "title": "Sosok Ketindihan",
+ "note": "Teks verbatim rekaman VO (rekonstruksi dari Whisper + naskah v1 Sunda, 2 Des 2026). Kata bertanda di LISTEN_CHECK wajib didengar ulang pemilik channel.",
+ "shots": [
+  ["SHOT_01", "Maneh hudang tengah malam. Awak gak bisa gerak."],
+  ["SHOT_02", "Terus di pojok kamar, aya nu nangtung. Ningalian maneh."],
+  ["SHOT_03", "Hayang ngajorowok, suara gak kaluar. Dada berasa berat, kayak aya nu neken."],
+  ["SHOT_04", "Naha nya, pas ketindihan sok aya sosok? Gak kabeh ngalamin, tapi banyak pisan nu ngerasa."],
+  ["SHOT_05", "Sama ieu nu paling aneh. Kata hiji peneliti, banyak nu ngerasa itu bukan jelema. Walaupun kelihatannya manusia, biasanya manusia nu nggak dikenal."],
+  ["SHOT_06", "Ngaku weh: maneh pernah kan, belum liat nanaon, tapi udah yakin aya nu ngeliatin di pojok? Rasa aya nu hadir datang heula, sosokna nanti."],
+  ["SHOT_07", "Di Turki disebutnya Karabasan, di Italia Pandafeche, di urang mah eureup-eureup. Beda nagara, tapi ceritanya mirip pisan. Kenapa bisa sarua?"],
+  ["SHOT_08", "Al-qiththatu naa-imatun tahtas-sariir."],
+  ["SHOT_09", "Sebab nu bikin sarua: otak maneh sendiri."],
+  ["SHOT_10", "Pas ketindihan, otak udah hudang setengah, tapi setengahnya lagi masih mimpi. Otot masih dikunci lemes."],
+  ["SHOT_11", "Para peneliti nyangka, bagian otak yang tugasnya jaga bahaya ikut hurung. Siaga pol! Tapi awak gak bisa kabur."],
+  ["SHOT_12", "Otak nu keur ngimpi nyari jawaban: bahayanya di mana? Terus ngegambar sendiri diri… INNAMAA SYUDUDUU!!"],
+  ["SHOT_13", "Dada berat juga sarua. Para peneliti nyangka, soalnya otot lagi dikonci, napas berasa berat, padahal otot napas mah tetep jalan."],
+  ["SHOT_14", "Kabar bagusnya: sosok eta gak bisa nyabak maneh. Gak bahaya, biasanya ilang sorangan, beberapa detik sampe ke beberapa menit. Mun sering banget sampe sieun molor, cerita ke dokter."],
+  ["SHOT_15", "Jadi, lain sosokna nu datang ka maneh. Maneh nu nyieun sosokna!"]
+ ]
+}

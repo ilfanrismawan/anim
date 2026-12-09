@@ -1,0 +1,55 @@
+{
+  "topic": "Banaspati: Bola Api Terbang di Rawa & Kuburan",
+  "sources": [
+    {
+      "id": "src-pnas-2025",
+      "title": "Unveiling ignis fatuus: Microlightning between microbubbles",
+      "authors": "Yu Xia, Yifan Meng, Jianbo Shi, Richard N. Zare",
+      "publisher": "Proceedings of the National Academy of Sciences (PNAS)",
+      "year": 2025,
+      "url": "https://doi.org/10.1073/pnas.2521255122",
+      "access_date": "2026-11-25",
+      "notes": "Peer-reviewed study showing oppositely charged methane-containing microbubbles at water interfaces generate microlightning sparks that trigger cool-flame methane oxidation and blue-violet luminescence."
+    },
+    {
+      "id": "src-wiki-banaspati",
+      "title": "Banaspati",
+      "publisher": "Wikipedia Bahasa Indonesia",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Y6v72r5hWEfyTtflaElXCSg34flYPSOeb4DGEPcXAG0hyaFocmxqMIcQhm84f2rqxU7hG3xszSOSRW922byZPTe6MYbrwz3jYJABcrIeA6rSwiiW05D5XeJbhTM=",
+      "access_date": "2026-11-25",
+      "notes": "Indonesian folklore overview of Banaspati as a fire-element spirit/fireball in Javanese/Sundanese/Balinese tradition and Sanskrit etymology vanaspati."
+    },
+    {
+      "id": "src-kompas-banaspati",
+      "title": "Mengenal Banaspati dalam Mitologi Jawa dan Penjelasan Sains di Baliknya",
+      "publisher": "Kompas.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGP-nFQpVbJub3UC1UFce3xuoJtHDN1Tm6JGBaOuIk0GFRQ4WU3pk7ZL3Yf72gp9zLGBY5VY56YxR60R_1UEyG0pYwf9TsjvGhtNyAkvb1cfzUICbYmF73qki8ntg00k0-E-N5pZ0swFXj5VjKKPQvnk1_faXWhPWSjl0piJf3qXXLQ2OktKC-WDxB0pyyFpAUDGEuzvXiRfmOGqvxEHYusuyUwwgg=",
+      "access_date": "2026-11-25",
+      "notes": "Indonesian cultural context linking Banaspati sightings to flying fireballs and natural gas/optical explanations."
+    },
+    {
+      "id": "src-wiki-wisp",
+      "title": "Will-o'-the-wisp (Ignis fatuus)",
+      "publisher": "Wikipedia",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzK89Ylr8x5_iuqKnqcrbZ0lOv2pIDDXJy0lHh4pJTrRBjV6bn_VPKxTaP8tKnBz2x3fhO82WHpOVrurfISnmWheUpixHBf0m1z4UidOEibpRXMh6ILvMoGjOxeRiIt0jIpGD-0g==",
+      "access_date": "2026-11-25",
+      "notes": "Overview of historical wetland ghost-light sightings, organic decay, methane, bioluminescence (fungi/fireflies), and competing explanations."
+    },
+    {
+      "id": "src-wiki-autokinesis",
+      "title": "Autokinetic effect",
+      "publisher": "Wikipedia",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrMbx9bVEPQA3gzLI89X9a7xM8Mg198rLg8MjAuZaR4IQTyPIIkdjPjsspLQuEmvXrTTQv1gLHXhRD1viAccqeAjnnNpnzjmDmaXYdkV9MhsPD8os8IkfO4iH1AdXftbfztJgEsXU=",
+      "access_date": "2026-11-25",
+      "notes": "Optical illusion first noted by Alexander von Humboldt (1799) where a small light in darkness appears to drift or move due to missing spatial frame of reference and eye micro-movements."
+    },
+    {
+      "id": "src-nih-autokinesis",
+      "title": "Autokinetic effect / visual perception in darkness",
+      "publisher": "National Institutes of Health (NIH / PubMed)",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcM80Ew5AtvHI2qcsWAQ2bsosy4boPZoljydsxoaaf6fxdjrWkb4CR9W51mBr6QjS_npa4rFQdlfy0PWNjTigDqoDOShxfGJGdS8Rjer8G_xD9mP8FRIF5k5tXzsd0S_kc6Ph5IhwOfg==",
+      "access_date": "2026-11-25",
+      "notes": "Mechanism of apparent motion when visual background reference is absent in darkness."
+    }
+  ]
+}

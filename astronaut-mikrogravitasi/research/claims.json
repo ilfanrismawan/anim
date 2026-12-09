@@ -1,0 +1,114 @@
+{
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Gravitasi Bumi masih menarik stasiun antariksa di orbit rendah.",
+      "tier": "verified",
+      "visual_metaphor": "Tidak memakai garis gravitasi literal; gerak relatif terhadap Bumi menyampaikan orbit.",
+      "caveat": "Jangan menyebut orbit sebagai tempat tanpa gravitasi.",
+      "status": "verified",
+      "sources": [
+        {
+          "publisher": "NASA STEM Team",
+          "title": "What Is Microgravity?",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/"
+        },
+        {
+          "publisher": "NASA Science",
+          "title": "Chapter 3: Gravity & Mechanics — Freefall",
+          "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"
+        }
+      ],
+      "shot_ids": [
+        "SHOT_04",
+        "SHOT_05"
+      ],
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "C2",
+      "claim": "Astronot dan benda di dalam stasiun tampak melayang karena mereka jatuh bersama stasiun.",
+      "tier": "verified",
+      "visual_metaphor": "Demonstrasi lift jatuh hanya analogi visual; bukan gambaran kondisi aktual di stasiun.",
+      "caveat": "Hindari mengatakan semua pengaruh gravitasi hilang; tekankan gerak bersama.",
+      "status": "verified",
+      "sources": [
+        {
+          "publisher": "NASA STEM Team",
+          "title": "What Is Microgravity?",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/"
+        },
+        {
+          "publisher": "NASA Glenn Research Center",
+          "title": "Free Falling Objects",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/free-falling-objects/"
+        },
+        {
+          "publisher": "NASA Science",
+          "title": "Chapter 3: Gravity & Mechanics — Freefall",
+          "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"
+        }
+      ],
+      "shot_ids": [
+        "SHOT_06",
+        "SHOT_07",
+        "SHOT_08",
+        "SHOT_09",
+        "SHOT_10"
+      ],
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "C3",
+      "claim": "Gerak maju membuat stasiun terus jatuh mengitari Bumi dan tidak langsung jatuh ke permukaan.",
+      "tier": "verified",
+      "visual_metaphor": "Orbit divisualkan melalui lintasan objek dalam ruang; lintasan tidak diberi ukuran/dimensi kuantitatif.",
+      "caveat": "Tidak mengklaim orbit sempurna atau tanpa perubahan.",
+      "status": "verified",
+      "sources": [
+        {
+          "publisher": "NASA STEM Team",
+          "title": "What Is Microgravity?",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/"
+        },
+        {
+          "publisher": "NASA Science",
+          "title": "Chapter 3: Gravity & Mechanics — Freefall",
+          "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"
+        }
+      ],
+      "shot_ids": [
+        "SHOT_11",
+        "SHOT_12",
+        "SHOT_13",
+        "SHOT_14"
+      ],
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "C4",
+      "claim": "Astronot tampak melayang relatif terhadap dinding dan benda di dalam stasiun.",
+      "tier": "verified",
+      "visual_metaphor": "Adegan interior stasiun generik dan disederhanakan, bukan rekonstruksi ISS presisi.",
+      "caveat": "Efek mikrogravitasi disampaikan sebagai tampak melayang.",
+      "status": "verified",
+      "sources": [
+        {
+          "publisher": "NASA STEM Team",
+          "title": "What Is Microgravity?",
+          "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/"
+        },
+        {
+          "publisher": "NASA Science",
+          "title": "Chapter 3: Gravity & Mechanics — Freefall",
+          "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"
+        }
+      ],
+      "shot_ids": [
+        "SHOT_15",
+        "SHOT_16"
+      ],
+      "visualization_type": "conceptual"
+    }
+  ]
+}

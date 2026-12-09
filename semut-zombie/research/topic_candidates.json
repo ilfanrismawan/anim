@@ -1,0 +1,27 @@
+{
+  "candidates": [
+    {
+      "id": "semut-zombie",
+      "title": "Jamur yang mengendalikan semut jadi 'zombie'",
+      "niche": "horror-nature",
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 3,
+        "visualizability": 5,
+        "learning_value": 5,
+        "differentiation": 4,
+        "feasibility": 3
+      },
+      "research_status": "phase0_done_2026-11-28 (lihat research/claims.json)",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5703306",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4136743",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3030878",
+        "https://www.sciencenews.org/article/fungi-humans-zombies-last-of-us-science"
+      ],
+      "mechanism": "Ophiocordyceps tumbuh dalam tubuh semut, memicu naik & menggigit daun, lalu tumbuh tangkai spora",
+      "source_plan": "Paper Hughes dkk. (Penn State), PNAS 2017 Fredericksen dkk."
+    }
+  ]
+}

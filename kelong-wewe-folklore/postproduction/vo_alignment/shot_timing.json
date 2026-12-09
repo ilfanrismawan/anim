@@ -1,0 +1,227 @@
+{
+ "fps": 30,
+ "audio_duration": 78.524,
+ "total_frames": 2356,
+ "shots": [
+  {
+   "id": "S01",
+   "speech_start": 0.0,
+   "speech_end": 2.68,
+   "text": "Geus sareupna, maneh masih ulin di luar.",
+   "cut_in": 0.0,
+   "cut_out": 2.8,
+   "start_frame": 1,
+   "end_frame": 84,
+   "duration_s": 2.8
+  },
+  {
+   "id": "S02",
+   "speech_start": 2.92,
+   "speech_end": 4.84,
+   "text": "\"Ulah kaluar pas magrib, pamali!\"",
+   "cut_in": 2.8,
+   "cut_out": 4.95,
+   "start_frame": 85,
+   "end_frame": 148,
+   "duration_s": 2.133
+  },
+  {
+   "id": "S03",
+   "speech_start": 5.06,
+   "speech_end": 6.34,
+   "text": "\"Bisi diculik kélong wewe!\"",
+   "cut_in": 4.95,
+   "cut_out": 6.58,
+   "start_frame": 149,
+   "end_frame": 197,
+   "duration_s": 1.633
+  },
+  {
+   "id": "S04",
+   "speech_start": 6.82,
+   "speech_end": 8.2,
+   "text": "INNAMMAA SYUDUDUU!!",
+   "cut_in": 6.58,
+   "cut_out": 8.37,
+   "start_frame": 198,
+   "end_frame": 251,
+   "duration_s": 1.8
+  },
+  {
+   "id": "S05",
+   "speech_start": 8.54,
+   "speech_end": 13.48,
+   "text": "Kata orang Sunda baheula, kélong wewe suka nyulik anak yang masih main pas sareupna.",
+   "cut_in": 8.37,
+   "cut_out": 13.75,
+   "start_frame": 252,
+   "end_frame": 412,
+   "duration_s": 5.367
+  },
+  {
+   "id": "S06",
+   "speech_start": 14.02,
+   "speech_end": 17.4,
+   "text": "Katanyahhh, anaknyah disembunyiin di atas pohon kawung.",
+   "cut_in": 13.75,
+   "cut_out": 17.49,
+   "start_frame": 413,
+   "end_frame": 525,
+   "duration_s": 3.767
+  },
+  {
+   "id": "S07",
+   "speech_start": 17.58,
+   "speech_end": 21.32,
+   "text": "Ada yang cerita, di kampungna pernah ada anak hilang pas magrib,",
+   "cut_in": 17.49,
+   "cut_out": 21.51,
+   "start_frame": 526,
+   "end_frame": 645,
+   "duration_s": 4.0
+  },
+  {
+   "id": "S08",
+   "speech_start": 21.7,
+   "speech_end": 25.38,
+   "text": "Warga nyari semalaman, sambil nabeuh panci sama tampah.",
+   "cut_in": 21.51,
+   "cut_out": 25.38,
+   "start_frame": 646,
+   "end_frame": 761,
+   "duration_s": 3.867
+  },
+  {
+   "id": "S09",
+   "speech_start": 25.38,
+   "speech_end": 29.88,
+   "text": "Besok pagina, anak eta téh ketemu… di bawah pohon pisang deket kuburan.",
+   "cut_in": 25.38,
+   "cut_out": 30.09,
+   "start_frame": 762,
+   "end_frame": 903,
+   "duration_s": 4.733
+  },
+  {
+   "id": "S10",
+   "speech_start": 30.3,
+   "speech_end": 34.94,
+   "text": "Kenapah ceritanyah hampir selalu pas sareupna? Dan kenapah ketemunyah di tempat aneh?",
+   "cut_in": 30.09,
+   "cut_out": 35.16,
+   "start_frame": 904,
+   "end_frame": 1055,
+   "duration_s": 5.067
+  },
+  {
+   "id": "S11",
+   "speech_start": 35.38,
+   "speech_end": 36.76,
+   "text": "Ceuk béja, Di mata",
+   "cut_in": 35.16,
+   "cut_out": 36.76,
+   "start_frame": 1056,
+   "end_frame": 1103,
+   "duration_s": 1.6
+  },
+  {
+   "id": "S12",
+   "speech_start": 36.76,
+   "speech_end": 40.96,
+   "text": "ada sel kerucut buat liat warna, dan sel batang buat liat pas gelap.",
+   "cut_in": 36.76,
+   "cut_out": 41.05,
+   "start_frame": 1104,
+   "end_frame": 1232,
+   "duration_s": 4.3
+  },
+  {
+   "id": "S13",
+   "speech_start": 41.14,
+   "speech_end": 44.44,
+   "text": "Pas senja, dua-duanya kerja bareng, siga ganti sif.",
+   "cut_in": 41.05,
+   "cut_out": 44.62,
+   "start_frame": 1233,
+   "end_frame": 1339,
+   "duration_s": 3.567
+  },
+  {
+   "id": "S14",
+   "speech_start": 44.8,
+   "speech_end": 49.7,
+   "text": "Warna merah jadi gelap duluan, lama-lama warna memudar, dan bentuk jadi samar.",
+   "cut_in": 44.62,
+   "cut_out": 49.87,
+   "start_frame": 1340,
+   "end_frame": 1496,
+   "duration_s": 5.233
+  },
+  {
+   "id": "S15",
+   "speech_start": 50.04,
+   "speech_end": 53.28,
+   "text": "Jadi pas sareupna, jalan pulang bisa keliatan beda banget.",
+   "cut_in": 49.87,
+   "cut_out": 53.28,
+   "start_frame": 1497,
+   "end_frame": 1598,
+   "duration_s": 3.4
+  },
+  {
+   "id": "S16",
+   "speech_start": 53.28,
+   "speech_end": 58.04,
+   "text": "kata ahli pencarian orang hilang, anak kecil yang tersesat kadang malah ngumpet.",
+   "cut_in": 53.28,
+   "cut_out": 58.13,
+   "start_frame": 1599,
+   "end_frame": 1744,
+   "duration_s": 4.867
+  },
+  {
+   "id": "S17",
+   "speech_start": 58.22,
+   "speech_end": 63.16,
+   "text": "Takut sama orang asing, atau takut dimarahin, jadi diem ajah pas namanyah dipanggil.",
+   "cut_in": 58.13,
+   "cut_out": 63.32,
+   "start_frame": 1745,
+   "end_frame": 1900,
+   "duration_s": 5.2
+  },
+  {
+   "id": "S18",
+   "speech_start": 63.48,
+   "speech_end": 67.5,
+   "text": "Itu sebabna, aya anak yang ketemu di tempat CEUK katanya udah dicari.",
+   "cut_in": 63.32,
+   "cut_out": 67.82,
+   "start_frame": 1901,
+   "end_frame": 2035,
+   "duration_s": 4.5
+  },
+  {
+   "id": "S19",
+   "speech_start": 68.14,
+   "speech_end": 73.06,
+   "text": "Makanyahhh pas sareupnyahhh, dunia terasa beda… dan sedikit menyeramkan.",
+   "cut_in": 67.82,
+   "cut_out": 73.26,
+   "start_frame": 2036,
+   "end_frame": 2198,
+   "duration_s": 5.433
+  },
+  {
+   "id": "S20",
+   "speech_start": 73.46,
+   "speech_end": 78.32,
+   "text": "Jadi kalau dipanggil pulang pas sareupna, balik weh. Mata maneh oge keur ganti sif.",
+   "cut_in": 73.26,
+   "cut_out": 78.524,
+   "start_frame": 2199,
+   "end_frame": 2356,
+   "duration_s": 5.267
+  }
+ ]
+}

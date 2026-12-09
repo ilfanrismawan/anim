@@ -1,0 +1,125 @@
+{
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Dalam cerita rakyat Jawa dan Nusantara, tuyul digambarkan sebagai makhluk halus bertubuh kecil dan berkepala gundul seperti anak kecil yang dipercaya bisa disuruh mencuri uang untuk tuannya.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcb60dGt-B__Kvekf3tWCXzZ0g6VLSudKm5fGIU-LDFbN_MREb5llV2vaxyBtJyg0p9GqqlrNwuHFO7CDy-CAblASJnwT7dc5O-dl2DFZbtCNfosBBb1DmzNOE54UUXfn9s-2RGKog2oRJmOk6Qkc=",
+          "publisher": "Historia.id (mengulas Clifford Geertz)",
+          "title": "The Religion of Java / klasifikasi makhluk halus di Mojokuto"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEziwEzbKGImSjU-tMJhtxem-3_jr7WpFkl2FeJsOH-55-hFaBpymN_3A_FCZSF2nvx1cyRauU7e95QuM6BcmYxJq4VERBMkPfDYSjEYl_ggi0k2YZY5mNL",
+          "publisher": "Wikipedia Bahasa Indonesia",
+          "title": "Tuyul"
+        }
+      ],
+      "shot_ids": [
+        "SHOT_01",
+        "SHOT_02",
+        "SHOT_04"
+      ],
+      "visualization_type": "reconstruction",
+      "caveat": "Tuyul adalah tokoh cerita rakyat lisan, bukan makhluk nyata; visualisasi 3D menggunakan siluet bergaya kartun ramah anak tanpa unsur menyeramkan berlebihan atau kekerasan."
+    },
+    {
+      "id": "c02",
+      "claim": "Walau cerita roh pencuri berkepala gundul sudah beredar sejak akhir abad ke-19, istilah khusus 'tuyul' mulai tercatat luas dan populer sekitar tahun 1929, antara lain dalam tulisan G.W.J. Drewes (1929) di jurnal Djåwå yang dikaji sejarawan Peter Boomgaard.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoVgWTZD9ToMhfesvaWYqA6M45wLttMRbvUYu3BA2afvCGOcBlClYEVqjpS5M9zjIz2jvxEouNxgk9sPBJWqvTg-dW1Dx22N9u5Ml5zFVkdZPY5c-0qDobyuVERkR_oEKwg5HkbFNarG4BFeK2jrimxKkPvTsiv3nUY_3b",
+          "publisher": "ResearchGate (Peter Boomgaard)",
+          "title": "Illicit Riches: Economic Development and Changing Attitudes towards Money and Wealth"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-4JLJ0kW8Mm13yt1NimtTI_gpF8CKokhkWUWnfLHGXD7M3uUEZnR2VNCJugeaLAVUlMMni1ycjXhyHphO0jiVngo2R61Yrsnr54_W0kZM5S7TO8wAZt1PwGAzIUrmF2YROjUu_7xNHvj0tzRCVZPl08WpfJyqhtb3jl3jJbLqwhhCls_lEnxaGZyalMRO4WWEGrISkqH1FHTOyYjhElS5V00PjiuY59ht-A==",
+          "publisher": "Republika.co.id",
+          "title": "Catatan Tahun 1929 tentang Kepanikan Pencurian dan Folklor Tuyul di Jawa"
+        }
+      ],
+      "shot_ids": [
+        "SHOT_05"
+      ],
+      "visualization_type": "reconstruction",
+      "caveat": "Tahun 1929 merujuk pada catatan tertulis awal yang menonjol serta lonjakan popularitas cerita, bukan tanggal kelahiran tunggal yang pasti dari tradisi lisan."
+    },
+    {
+      "id": "c03",
+      "claim": "Krisis ekonomi besar tahun 1929 (Depresi Besar / Zaman Malaise) membuat harga gula Jawa jatuh drastis, banyak pabrik gula tutup atau memangkas pekerja, dan jumlah uang beredar di Hindia Belanda menyusut tajam sehingga uang tunai di desa menjadi langka.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmqEv6fzw9ZohPqiSKPee3Vhl4ACtS1DE4Y4XPlp8UB0aJ-IuP4m-ueKttS9c4t_ppJRUak308x6kMfkrMRIzqPabc3Ki8H3HtOGUeUmvFMoT3Vq6_DJ-5JuLyCDQFAJ22D5AwsNhN9BsU-mZ6Ag==",
+          "publisher": "Brill",
+          "title": "Great Depression Impact on Colonial Java Economy & Money Supply"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGZHKvb4WGRu_1u2yoSBwRuEK7n-q7hsloxMdeF_1R6xB_nyM56G3xyM1neehMNZEXQBuuK5cwtyFG3UMtHq7XZxboB0bdTGJsqU2eCZlP_iJzrxIp4jtXj46WioMRWKVgvtBBkf1MQUzY0TTfx6w=",
+          "publisher": "Universitas Muhammadiyah Purwokerto",
+          "title": "Dampak Depresi Besar 1929 pada Industri Gula dan Buruh di Jawa"
+        }
+      ],
+      "shot_ids": [
+        "SHOT_07",
+        "SHOT_08",
+        "SHOT_09",
+        "SHOT_10"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Aliran koin bercahaya dan pipa perdagangan pada diorama 1929 merupakan metafora visual skematis untuk menggambarkan menyusutnya peredaran uang dan ekspor gula."
+    },
+    {
+      "id": "c04",
+      "claim": "Dalam masyarakat desa agraris saat itu, warga terbiasa melihat kekayaan tumbuh pelan dan nyata dari hasil bertani; ketika sistem uang modern dan perdagangan jarak jauh membuat sebagian orang mendadak kaya di tengah krisis, prosesnya terasa misterius dan sulit dipahami.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELvVUnJSkyGeqGjuFmcT133ZbbKkmdqObkmIy8MGqcCBI2zSOSCtqb_YvEG972kZPDBVR8vj0IhQehIugKbscjWec-6Djq-CivOYAtjh_C650moiVwhbXVLIViBJ0dllQ6V0CX7_c7BHRfXqqT96cuswguI-zm9W2vsCZma8K6obU=",
+          "publisher": "Tirto.id (mengulas Ong Hok Ham)",
+          "title": "Analisis Sejarah Sosial Ong Hok Ham tentang Mitos Tuyul dan Ketimpangan Ekonomi"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoVgWTZD9ToMhfesvaWYqA6M45wLttMRbvUYu3BA2afvCGOcBlClYEVqjpS5M9zjIz2jvxEouNxgk9sPBJWqvTg-dW1Dx22N9u5Ml5zFVkdZPY5c-0qDobyuVERkR_oEKwg5HkbFNarG4BFeK2jrimxKkPvTsiv3nUY_3b",
+          "publisher": "ResearchGate (Peter Boomgaard)",
+          "title": "Illicit Riches"
+        }
+      ],
+      "shot_ids": [
+        "SHOT_11",
+        "SHOT_12",
+        "SHOT_13"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Penjelasan ini merupakan analisis sejarah sosial dan antropologi mengenai cara warga memaknai ketimpangan ekonomi, bukan catatan tunggal dari setiap desa."
+    },
+    {
+      "id": "c05",
+      "claim": "Menurut kajian sejarah sosial dan antropologi (Ong Hok Ham, Clifford Geertz, dan Peter Boomgaard), kisah tuyul berfungsi sebagai cara budaya menjelaskan hilangnya uang serta ketimpangan kekayaan mendadak, meredam tuduhan langsung antartetangga, sekaligus menyampaikan pesan moral agar tidak serakah.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELvVUnJSkyGeqGjuFmcT133ZbbKkmdqObkmIy8MGqcCBI2zSOSCtqb_YvEG972kZPDBVR8vj0IhQehIugKbscjWec-6Djq-CivOYAtjh_C650moiVwhbXVLIViBJ0dllQ6V0CX7_c7BHRfXqqT96cuswguI-zm9W2vsCZma8K6obU=",
+          "publisher": "Tirto.id (mengulas Ong Hok Ham)",
+          "title": "Analisis Sejarah Sosial Ong Hok Ham tentang Mitos Tuyul dan Ketimpangan Ekonomi"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcb60dGt-B__Kvekf3tWCXzZ0g6VLSudKm5fGIU-LDFbN_MREb5llV2vaxyBtJyg0p9GqqlrNwuHFO7CDy-CAblASJnwT7dc5O-dl2DFZbtCNfosBBb1DmzNOE54UUXfn9s-2RGKog2oRJmOk6Qkc=",
+          "publisher": "Historia.id (mengulas Clifford Geertz)",
+          "title": "The Religion of Java"
+        }
+      ],
+      "shot_ids": [
+        "SHOT_14",
+        "SHOT_15",
+        "SHOT_16",
+        "SHOT_17",
+        "SHOT_18"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Animasi perpindahan koin dan figur asap tuyul merupakan metafora visual tentang persepsi sosial saat krisis, bukan bukti keberadaan makhluk gaib atau tuduhan terhadap profesi tertentu."
+    }
+  ]
+}

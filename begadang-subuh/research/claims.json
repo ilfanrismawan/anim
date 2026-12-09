@@ -1,0 +1,171 @@
+{
+  "round": "begadang-subuh_2026-12-09",
+  "claims": [
+    {
+      "id": "bg-c01",
+      "topic_id": "begadang-subuh",
+      "status": "verified",
+      "claim": "Pada orang sehat, kurang tidur bisa memicu gangguan persepsi (salah lihat, salah dengar, salah rasa). Review sistematis 21 studi menemukan perubahan visual di sekitar 90% studi, rasa raba di 52%, dan pendengaran di 33%.",
+      "sources": [
+        {
+          "id": "s01",
+          "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2018.00303/full",
+          "publisher": "Frontiers in Psychiatry 9:303 (2018)",
+          "title": "Waters, Chiu, Atkinson & Blom — Severe Sleep Deprivation Causes Hallucinations and a Gradual Progression Toward Psychosis With Increasing Time Awake",
+          "accessed": "2026-12-09",
+          "inspected": "full text dibaca 2026-12-09 (web-fetch); Abstract, Results 'What sensory modality', Discussion"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "notes": "Jumlah peserta tertulis 760 (Results) dan 735 (Discussion); jangan sebut angka peserta. Angka persen tidak dibacakan (aturan 15), taruh di caption kalau perlu."
+    },
+    {
+      "id": "bg-c02",
+      "topic_id": "begadang-subuh",
+      "status": "verified",
+      "claim": "Perubahan persepsi jarang muncul sebelum 24 jam terjaga. Setelah satu malam penuh tanpa tidur muncul distorsi ringan: benda diam terlihat bergerak, ukuran/bentuk/kedalaman terasa berubah, disertai cemas dan mudah kesal.",
+      "sources": [
+        {
+          "id": "s01",
+          "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2018.00303/full",
+          "publisher": "Frontiers in Psychiatry 9:303 (2018)",
+          "title": "Waters dkk. 2018",
+          "accessed": "2026-12-09",
+          "inspected": "full text dibaca; Results 'Do symptoms evolve', Discussion"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "notes": "PENTING untuk naskah: karakter harus sudah melewati satu malam penuh tanpa tidur (begadang lalu lanjut sekolah/siang, ±24 jam+). Jangan bilang 'begadang sampai jam 2 langsung halusinasi'."
+    },
+    {
+      "id": "bg-c03",
+      "topic_id": "begadang-subuh",
+      "status": "verified",
+      "claim": "Ilusi visual (benda nyata disangka benda lain, misal saklar atau jaket) dan halusinasi sederhana muncul sekitar 30–48 jam terjaga. Halusinasi kompleks (tiba-tiba melihat orang/hewan yang tidak ada) dan suara (nama dipanggil) baru muncul setelah sekitar 48 jam lebih.",
+      "sources": [
+        {
+          "id": "s01",
+          "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2018.00303/full",
+          "publisher": "Frontiers in Psychiatry 9:303 (2018)",
+          "title": "Waters dkk. 2018",
+          "accessed": "2026-12-09",
+          "inspected": "full text dibaca; Results contoh: 'a switch, a fire alarm, a jacket', 'a voice calling the participant's name'"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "notes": "Kalau naskah menampilkan 'jaket di kursi kayak orang' atau 'kadenge nama dipanggil', karakter harus sudah ±2 malam kurang tidur, ATAU dinarasikan sebagai eskalasi 'mun diteruskeun'. Jangan menampilkan sosok orang lengkap di malam pertama."
+    },
+    {
+      "id": "bg-c04",
+      "topic_id": "begadang-subuh",
+      "status": "verified",
+      "claim": "Gejala hilang setelah tidur pemulihan pada banyak kasus; peneliti memperkirakan butuh tidur sekitar setengah dari lama waktu terjaga. Sebagian kecil peserta masih mengalami gangguan beberapa hari sampai minggu.",
+      "sources": [
+        {
+          "id": "s01",
+          "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2018.00303/full",
+          "publisher": "Frontiers in Psychiatry 9:303 (2018)",
+          "title": "Waters dkk. 2018",
+          "accessed": "2026-12-09",
+          "inspected": "full text dibaca; Results 'spontaneously resolve', Discussion 'Resolution of symptoms'"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "notes": "Persentase pemulihan di paper tidak konsisten (82% vs 7 dari 11/12); jangan sebut angka. Penutup aman: 'obatna mah ngan hiji: sare'."
+    },
+    {
+      "id": "bg-c05",
+      "topic_id": "begadang-subuh",
+      "status": "verified",
+      "claim": "Setelah ±35 jam tidak tidur (satu malam penuh), amigdala (pusat 'alarm' emosi) bereaksi jauh lebih kuat terhadap gambar yang menyeramkan/negatif dibanding orang yang tidur cukup, sedangkan hubungannya dengan korteks prefrontal medial (bagian 'rem') melemah dan hubungannya dengan pusat 'siaga' di batang otak menguat. Untuk gambar netral, reaksi kedua kelompok sama.",
+      "sources": [
+        {
+          "id": "s02",
+          "url": "https://walkerlab.berkeley.edu/reprints/Yoo-Walker_CurrBiol_2007.pdf",
+          "publisher": "Current Biology 17(20):R877–R878 (2007)",
+          "title": "Yoo, Gujar, Hu, Jolesz & Walker — The human emotional brain without sleep: a prefrontal amygdala disconnect",
+          "accessed": "2026-12-09",
+          "inspected": "full text dibaca 2026-12-09 (PDF reprint Walker lab, 2 halaman)"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "notes": "Detail paper: 26 orang (14 kurang tidur, 12 kontrol), umur 18–30; fMRI; 100 GAMBAR (IAPS) dari netral sampai menyeramkan; magnitudo amigdala +60%, volume aktif 3×. PENTING: untuk gambar paling netral reaksi kedua grup MIRIP, beda hanya untuk gambar paling negatif. Jadi JANGAN bilang hal netral (suara kipas) jadi serem karena amigdala; yang aman: 'yang udah agak serem jadi kerasa jauh lebih serem'. Studi hanya gambar, tanpa suara. Penulis menyebut implikasinya 'speculative'. Angka tidak dibacakan."
+    },
+    {
+      "id": "bg-c06",
+      "topic_id": "begadang-subuh",
+      "status": "qualified",
+      "claim": "Microsleep adalah tidur singkat tanpa sadar (umumnya ≤15 detik) yang bisa terjadi walau mata terbuka; otak berhenti memproses rangsang luar sebentar. Lebih sering muncul saat kurang tidur.",
+      "sources": [
+        {
+          "id": "s03",
+          "url": "https://www.sleepfoundation.org/how-sleep-works/microsleep",
+          "publisher": "Sleep Foundation",
+          "title": "Microsleep",
+          "accessed": "2026-12-09",
+          "inspected": "ringkasan hasil pencarian 2026-12-09; full text BELUM dibuka"
+        },
+        {
+          "id": "s04",
+          "url": "https://www.nimh.nih.gov/news/science-news/2011/tired-neurons-caught-nodding-off-in-sleep-deprived-rats",
+          "publisher": "NIMH (2011), tentang Vyazovskiy dkk. 2011, Nature 472:443",
+          "title": "Tired neurons caught nodding off in sleep-deprived rats",
+          "accessed": "2026-12-09",
+          "inspected": "ringkasan hasil pencarian; studi pada TIKUS"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "notes": "Batas durasi berbeda antar sumber (15 dtk / 30 dtk / beberapa menit); VO cukup 'sababaraha detik'. Studi 'neuron tidur lokal' itu pada tikus, jangan dinarasikan sebagai fakta manusia. Berguna untuk beat 'kok tiba-tiba geus beda'."
+    },
+    {
+      "id": "bg-c07",
+      "topic_id": "begadang-subuh",
+      "status": "verified",
+      "claim": "Remaja usia 13–18 tahun disarankan tidur 8–10 jam per 24 jam secara teratur.",
+      "sources": [
+        {
+          "id": "s05",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27250809/",
+          "publisher": "Journal of Clinical Sleep Medicine (2016), konsensus AASM",
+          "title": "Paruthi dkk. — Recommended Amount of Sleep for Pediatric Populations",
+          "accessed": "2026-12-09",
+          "inspected": "abstrak dibaca via ringkasan pencarian; konsisten dengan CDC dan halaman AASM"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "notes": "Opsional, untuk caption. Jangan jadi kuliah di VO."
+    },
+    {
+      "id": "bg-c08",
+      "topic_id": "begadang-subuh",
+      "status": "qualified",
+      "claim": "Pada anak dan remaja, waktu layar (TV, komputer, game, HP) berhubungan dengan tidur yang lebih pendek dan lebih larut di sekitar 90% dari 67 studi yang diulas.",
+      "sources": [
+        {
+          "id": "s06",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25193149/",
+          "publisher": "Sleep Medicine Reviews 21:50–58 (2015)",
+          "title": "Hale & Guan — Screen time and sleep among school-aged children and adolescents: a systematic literature review",
+          "accessed": "2026-12-09",
+          "inspected": "abstrak via ringkasan pencarian; full text BELUM dibuka"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "notes": "Hubungan (asosiasi), bukan bukti sebab-akibat. Jangan menceramahi penonton soal HP; cukup latar cerita."
+    }
+  ],
+  "rejected": [
+    {
+      "claim": "Satu malam begadang (belum 24 jam) langsung bikin lihat sosok/hantu.",
+      "reason": "Waters 2018: perubahan persepsi jarang sebelum 24 jam; sosok/orang = halusinasi kompleks ±48 jam+."
+    },
+    {
+      "claim": "Angka survei remaja Indonesia begadang karena game.",
+      "reason": "Hanya survei perusahaan 2019 dan studi lokal kecil (Yogyakarta, Palembang); tidak representatif."
+    },
+    {
+      "claim": "Begadang menyebabkan psikosis.",
+      "reason": "Paper hanya bilang gambaran 'menyerupai' psikosis setelah berhari-hari tanpa tidur; tidak relevan untuk begadang semalam dan bisa menakut-nakuti."
+    }
+  ]
+}

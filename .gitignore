@@ -2,12 +2,21 @@
 *
 !*/
 
-# Keep root docs, gitignore, main Assets/, and .agents/ skills
+# Keep root docs, config, setup script, main Assets/, and .agents/ skills
 !.gitignore
 !/AGENTS.md
+!/CLAUDE.md
 !/SKILL.md
+!/README.md
+!/DAFTAR_ASSET.md
+!/asset_manifest.json
+!/.env.example
+!/setup.ps1
 !/Assets/**
 !/.agents/**
+!/docs/**
+!/tools/**
+!/horror-topics/research/**
 
 # Keep 3D Blender & model files in project subfolders
 !*.blend
@@ -23,12 +32,21 @@
 !*.usdz
 !*.abc
 
-# Keep asset/model/texture subfolders in project directories
+# Keep asset/model/texture, script, research, and postproduction subfolders in project directories
 !**/assets/**
 !**/models/**
 !**/textures/**
+!**/script_vo.md
+!**/storyboard.md
+!**/research/**
+!**/scripts/**
+!**/postproduction/**
 
-# Exclude Blender backups, shots, previews, and rendered PNGs
+# Exclude secrets, caches, Blender backups, shots, previews, and large media/archives
+.env
+**/__pycache__/
+**/__pycache__/**
+*.pyc
 *.blend1
 **/shots/
 **/shots/**
@@ -38,3 +56,12 @@
 **/previews/**
 *preview*
 *.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.zip
+*.tar.gz
+*.gguf

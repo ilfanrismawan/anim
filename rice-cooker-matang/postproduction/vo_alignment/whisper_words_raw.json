@@ -1,0 +1,1095 @@
+{
+ "source": "voice over.mp3",
+ "model": "faster-whisper medium int8",
+ "language": "id",
+ "duration": 68.7543125,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.54,
+   "text": "Setiap hari, rice cooker teh memasak nasi untuk kita.",
+   "words": [
+    {
+     "word": "Setiap",
+     "start": 0.0,
+     "end": 0.58,
+     "prob": 0.95
+    },
+    {
+     "word": "hari,",
+     "start": 0.58,
+     "end": 1.2,
+     "prob": 0.996
+    },
+    {
+     "word": "rice",
+     "start": 1.44,
+     "end": 1.56,
+     "prob": 0.676
+    },
+    {
+     "word": "cooker",
+     "start": 1.56,
+     "end": 1.88,
+     "prob": 0.959
+    },
+    {
+     "word": "teh",
+     "start": 1.88,
+     "end": 2.08,
+     "prob": 0.965
+    },
+    {
+     "word": "memasak",
+     "start": 2.08,
+     "end": 2.52,
+     "prob": 0.997
+    },
+    {
+     "word": "nasi",
+     "start": 2.52,
+     "end": 2.9,
+     "prob": 0.976
+    },
+    {
+     "word": "untuk",
+     "start": 2.9,
+     "end": 3.14,
+     "prob": 0.993
+    },
+    {
+     "word": "kita.",
+     "start": 3.14,
+     "end": 3.54,
+     "prob": 0.996
+    }
+   ]
+  },
+  {
+   "start": 4.08,
+   "end": 9.66,
+   "text": "Lalu tiba-tiba lampunya pindah ke hangat, padahal si rice cooker gak punya mata.",
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 4.08,
+     "end": 4.26,
+     "prob": 0.993
+    },
+    {
+     "word": "tiba",
+     "start": 4.26,
+     "end": 4.56,
+     "prob": 0.963
+    },
+    {
+     "word": "-tiba",
+     "start": 4.56,
+     "end": 5.14,
+     "prob": 0.961
+    },
+    {
+     "word": "lampunya",
+     "start": 5.14,
+     "end": 5.74,
+     "prob": 0.831
+    },
+    {
+     "word": "pindah",
+     "start": 5.74,
+     "end": 6.28,
+     "prob": 0.999
+    },
+    {
+     "word": "ke",
+     "start": 6.28,
+     "end": 6.48,
+     "prob": 0.993
+    },
+    {
+     "word": "hangat,",
+     "start": 6.48,
+     "end": 7.16,
+     "prob": 0.985
+    },
+    {
+     "word": "padahal",
+     "start": 7.4,
+     "end": 8.1,
+     "prob": 0.984
+    },
+    {
+     "word": "si",
+     "start": 8.1,
+     "end": 8.36,
+     "prob": 0.958
+    },
+    {
+     "word": "rice",
+     "start": 8.36,
+     "end": 8.58,
+     "prob": 0.985
+    },
+    {
+     "word": "cooker",
+     "start": 8.58,
+     "end": 8.8,
+     "prob": 0.99
+    },
+    {
+     "word": "gak",
+     "start": 8.8,
+     "end": 8.96,
+     "prob": 0.168
+    },
+    {
+     "word": "punya",
+     "start": 8.96,
+     "end": 9.2,
+     "prob": 0.996
+    },
+    {
+     "word": "mata.",
+     "start": 9.2,
+     "end": 9.66,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "start": 10.22,
+   "end": 13.2,
+   "text": "Jadi, gimana beliau tahu nasinya sudah matang?",
+   "words": [
+    {
+     "word": "Jadi,",
+     "start": 10.22,
+     "end": 10.48,
+     "prob": 0.991
+    },
+    {
+     "word": "gimana",
+     "start": 11.1,
+     "end": 11.22,
+     "prob": 0.966
+    },
+    {
+     "word": "beliau",
+     "start": 11.22,
+     "end": 11.54,
+     "prob": 0.986
+    },
+    {
+     "word": "tahu",
+     "start": 11.54,
+     "end": 11.74,
+     "prob": 0.848
+    },
+    {
+     "word": "nasinya",
+     "start": 11.74,
+     "end": 12.14,
+     "prob": 0.98
+    },
+    {
+     "word": "sudah",
+     "start": 12.14,
+     "end": 12.42,
+     "prob": 0.986
+    },
+    {
+     "word": "matang?",
+     "start": 12.42,
+     "end": 13.2,
+     "prob": 0.99
+    }
+   ]
+  },
+  {
+   "start": 13.78,
+   "end": 15.32,
+   "text": "Rahasianya ada pada air.",
+   "words": [
+    {
+     "word": "Rahasianya",
+     "start": 13.78,
+     "end": 14.42,
+     "prob": 0.978
+    },
+    {
+     "word": "ada",
+     "start": 14.42,
+     "end": 14.68,
+     "prob": 0.937
+    },
+    {
+     "word": "pada",
+     "start": 14.68,
+     "end": 14.98,
+     "prob": 0.988
+    },
+    {
+     "word": "air.",
+     "start": 14.98,
+     "end": 15.32,
+     "prob": 0.996
+    }
+   ]
+  },
+  {
+   "start": 15.88,
+   "end": 18.9,
+   "text": "Saat air mendidih, panasnya tidak bisa naik lagi.",
+   "words": [
+    {
+     "word": "Saat",
+     "start": 15.88,
+     "end": 16.14,
+     "prob": 0.997
+    },
+    {
+     "word": "air",
+     "start": 16.14,
+     "end": 16.36,
+     "prob": 0.994
+    },
+    {
+     "word": "mendidih,",
+     "start": 16.36,
+     "end": 17.18,
+     "prob": 0.988
+    },
+    {
+     "word": "panasnya",
+     "start": 17.36,
+     "end": 17.78,
+     "prob": 0.995
+    },
+    {
+     "word": "tidak",
+     "start": 17.78,
+     "end": 18.0,
+     "prob": 0.989
+    },
+    {
+     "word": "bisa",
+     "start": 18.0,
+     "end": 18.24,
+     "prob": 0.997
+    },
+    {
+     "word": "naik",
+     "start": 18.24,
+     "end": 18.5,
+     "prob": 0.999
+    },
+    {
+     "word": "lagi.",
+     "start": 18.5,
+     "end": 18.9,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 19.46,
+   "end": 20.84,
+   "text": "Inama sududu!",
+   "words": [
+    {
+     "word": "Inama",
+     "start": 19.46,
+     "end": 20.08,
+     "prob": 0.434
+    },
+    {
+     "word": "sududu!",
+     "start": 20.08,
+     "end": 20.84,
+     "prob": 0.761
+    }
+   ]
+  },
+  {
+   "start": 21.04,
+   "end": 24.78,
+   "text": "Sekuat apapun pemanasnya, air menahan panasnya di situ.",
+   "words": [
+    {
+     "word": "Sekuat",
+     "start": 21.04,
+     "end": 21.48,
+     "prob": 0.899
+    },
+    {
+     "word": "apapun",
+     "start": 21.48,
+     "end": 22.04,
+     "prob": 0.989
+    },
+    {
+     "word": "pemanasnya,",
+     "start": 22.04,
+     "end": 22.8,
+     "prob": 0.792
+    },
+    {
+     "word": "air",
+     "start": 23.12,
+     "end": 23.36,
+     "prob": 0.994
+    },
+    {
+     "word": "menahan",
+     "start": 23.36,
+     "end": 23.9,
+     "prob": 0.989
+    },
+    {
+     "word": "panasnya",
+     "start": 23.9,
+     "end": 24.4,
+     "prob": 0.998
+    },
+    {
+     "word": "di",
+     "start": 24.4,
+     "end": 24.56,
+     "prob": 0.55
+    },
+    {
+     "word": "situ.",
+     "start": 24.56,
+     "end": 24.78,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "start": 25.2,
+   "end": 27.56,
+   "text": "Pelan-pelan, beras menyerap airnya.",
+   "words": [
+    {
+     "word": "Pelan",
+     "start": 25.2,
+     "end": 25.36,
+     "prob": 0.993
+    },
+    {
+     "word": "-pelan,",
+     "start": 25.36,
+     "end": 26.04,
+     "prob": 0.976
+    },
+    {
+     "word": "beras",
+     "start": 26.22,
+     "end": 26.52,
+     "prob": 0.987
+    },
+    {
+     "word": "menyerap",
+     "start": 26.52,
+     "end": 27.04,
+     "prob": 0.879
+    },
+    {
+     "word": "airnya.",
+     "start": 27.04,
+     "end": 27.56,
+     "prob": 0.993
+    }
+   ]
+  },
+  {
+   "start": 27.82,
+   "end": 29.58,
+   "text": "Sisa airnya berubah jadi uap.",
+   "words": [
+    {
+     "word": "Sisa",
+     "start": 27.82,
+     "end": 28.1,
+     "prob": 0.921
+    },
+    {
+     "word": "airnya",
+     "start": 28.1,
+     "end": 28.66,
+     "prob": 0.997
+    },
+    {
+     "word": "berubah",
+     "start": 28.66,
+     "end": 29.08,
+     "prob": 0.996
+    },
+    {
+     "word": "jadi",
+     "start": 29.08,
+     "end": 29.28,
+     "prob": 0.974
+    },
+    {
+     "word": "uap.",
+     "start": 29.28,
+     "end": 29.58,
+     "prob": 0.934
+    }
+   ]
+  },
+  {
+   "start": 29.58,
+   "end": 33.58,
+   "text": "Saat air habis, dasar panci mulai jadi lebih panas.",
+   "words": [
+    {
+     "word": "Saat",
+     "start": 29.58,
+     "end": 30.16,
+     "prob": 0.759
+    },
+    {
+     "word": "air",
+     "start": 30.16,
+     "end": 30.36,
+     "prob": 0.942
+    },
+    {
+     "word": "habis,",
+     "start": 30.36,
+     "end": 31.08,
+     "prob": 0.992
+    },
+    {
+     "word": "dasar",
+     "start": 31.22,
+     "end": 31.52,
+     "prob": 0.972
+    },
+    {
+     "word": "panci",
+     "start": 31.52,
+     "end": 31.92,
+     "prob": 0.982
+    },
+    {
+     "word": "mulai",
+     "start": 31.92,
+     "end": 32.46,
+     "prob": 0.995
+    },
+    {
+     "word": "jadi",
+     "start": 32.46,
+     "end": 32.64,
+     "prob": 0.946
+    },
+    {
+     "word": "lebih",
+     "start": 32.64,
+     "end": 32.86,
+     "prob": 0.991
+    },
+    {
+     "word": "panas.",
+     "start": 32.86,
+     "end": 33.58,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 33.62,
+   "end": 36.44,
+   "text": "Nah, di bawah panci ada penjaga kecil.",
+   "words": [
+    {
+     "word": "Nah,",
+     "start": 33.62,
+     "end": 34.08,
+     "prob": 0.86
+    },
+    {
+     "word": "di",
+     "start": 34.28,
+     "end": 34.38,
+     "prob": 0.722
+    },
+    {
+     "word": "bawah",
+     "start": 34.38,
+     "end": 34.62,
+     "prob": 0.999
+    },
+    {
+     "word": "panci",
+     "start": 34.62,
+     "end": 35.2,
+     "prob": 0.996
+    },
+    {
+     "word": "ada",
+     "start": 35.2,
+     "end": 35.48,
+     "prob": 0.875
+    },
+    {
+     "word": "penjaga",
+     "start": 35.48,
+     "end": 35.86,
+     "prob": 0.99
+    },
+    {
+     "word": "kecil.",
+     "start": 35.86,
+     "end": 36.44,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "start": 36.62,
+   "end": 39.14,
+   "text": "Isinya magnet dan sepotong logam khusus.",
+   "words": [
+    {
+     "word": "Isinya",
+     "start": 36.62,
+     "end": 36.96,
+     "prob": 0.947
+    },
+    {
+     "word": "magnet",
+     "start": 36.96,
+     "end": 37.38,
+     "prob": 0.921
+    },
+    {
+     "word": "dan",
+     "start": 37.38,
+     "end": 37.7,
+     "prob": 0.913
+    },
+    {
+     "word": "sepotong",
+     "start": 37.7,
+     "end": 38.22,
+     "prob": 0.976
+    },
+    {
+     "word": "logam",
+     "start": 38.22,
+     "end": 38.48,
+     "prob": 0.994
+    },
+    {
+     "word": "khusus.",
+     "start": 38.48,
+     "end": 39.14,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 39.36,
+   "end": 41.34,
+   "text": "Selama panci belum terlalu panas,",
+   "words": [
+    {
+     "word": "Selama",
+     "start": 39.36,
+     "end": 39.66,
+     "prob": 0.992
+    },
+    {
+     "word": "panci",
+     "start": 39.66,
+     "end": 40.02,
+     "prob": 0.996
+    },
+    {
+     "word": "belum",
+     "start": 40.02,
+     "end": 40.36,
+     "prob": 0.972
+    },
+    {
+     "word": "terlalu",
+     "start": 40.36,
+     "end": 40.72,
+     "prob": 0.999
+    },
+    {
+     "word": "panas,",
+     "start": 40.72,
+     "end": 41.34,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 41.6,
+   "end": 43.34,
+   "text": "magnet menempel erat ke logam itu.",
+   "words": [
+    {
+     "word": "magnet",
+     "start": 41.6,
+     "end": 41.82,
+     "prob": 0.991
+    },
+    {
+     "word": "menempel",
+     "start": 41.82,
+     "end": 42.38,
+     "prob": 0.989
+    },
+    {
+     "word": "erat",
+     "start": 42.38,
+     "end": 42.62,
+     "prob": 0.99
+    },
+    {
+     "word": "ke",
+     "start": 42.62,
+     "end": 42.76,
+     "prob": 0.997
+    },
+    {
+     "word": "logam",
+     "start": 42.76,
+     "end": 43.06,
+     "prob": 0.998
+    },
+    {
+     "word": "itu.",
+     "start": 43.06,
+     "end": 43.34,
+     "prob": 0.988
+    }
+   ]
+  },
+  {
+   "start": 43.66,
+   "end": 45.4,
+   "text": "Saat dasar panci makin panas,",
+   "words": [
+    {
+     "word": "Saat",
+     "start": 43.66,
+     "end": 43.96,
+     "prob": 0.998
+    },
+    {
+     "word": "dasar",
+     "start": 43.96,
+     "end": 44.28,
+     "prob": 0.998
+    },
+    {
+     "word": "panci",
+     "start": 44.28,
+     "end": 44.56,
+     "prob": 0.996
+    },
+    {
+     "word": "makin",
+     "start": 44.56,
+     "end": 44.9,
+     "prob": 0.958
+    },
+    {
+     "word": "panas,",
+     "start": 44.9,
+     "end": 45.4,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 45.62,
+   "end": 47.54,
+   "text": "logam itu berhenti tertarik magnet.",
+   "words": [
+    {
+     "word": "logam",
+     "start": 45.62,
+     "end": 46.02,
+     "prob": 0.998
+    },
+    {
+     "word": "itu",
+     "start": 46.02,
+     "end": 46.24,
+     "prob": 0.997
+    },
+    {
+     "word": "berhenti",
+     "start": 46.24,
+     "end": 46.76,
+     "prob": 0.997
+    },
+    {
+     "word": "tertarik",
+     "start": 46.76,
+     "end": 47.18,
+     "prob": 0.948
+    },
+    {
+     "word": "magnet.",
+     "start": 47.18,
+     "end": 47.54,
+     "prob": 0.994
+    }
+   ]
+  },
+  {
+   "start": 47.8,
+   "end": 48.9,
+   "text": "Magnetnya lepas,",
+   "words": [
+    {
+     "word": "Magnetnya",
+     "start": 47.8,
+     "end": 48.26,
+     "prob": 0.906
+    },
+    {
+     "word": "lepas,",
+     "start": 48.26,
+     "end": 48.9,
+     "prob": 0.993
+    }
+   ]
+  },
+  {
+   "start": 49.06,
+   "end": 50.52,
+   "text": "lalu ditarik turun oleh per.",
+   "words": [
+    {
+     "word": "lalu",
+     "start": 49.06,
+     "end": 49.3,
+     "prob": 0.996
+    },
+    {
+     "word": "ditarik",
+     "start": 49.3,
+     "end": 49.72,
+     "prob": 0.982
+    },
+    {
+     "word": "turun",
+     "start": 49.72,
+     "end": 50.04,
+     "prob": 0.999
+    },
+    {
+     "word": "oleh",
+     "start": 50.04,
+     "end": 50.28,
+     "prob": 0.993
+    },
+    {
+     "word": "per.",
+     "start": 50.28,
+     "end": 50.52,
+     "prob": 0.811
+    }
+   ]
+  },
+  {
+   "start": 50.78,
+   "end": 53.38,
+   "text": "Tarikan itu memutus listrik untuk memasak.",
+   "words": [
+    {
+     "word": "Tarikan",
+     "start": 50.78,
+     "end": 51.22,
+     "prob": 0.986
+    },
+    {
+     "word": "itu",
+     "start": 51.22,
+     "end": 51.6,
+     "prob": 0.989
+    },
+    {
+     "word": "memutus",
+     "start": 51.6,
+     "end": 52.16,
+     "prob": 0.998
+    },
+    {
+     "word": "listrik",
+     "start": 52.16,
+     "end": 52.52,
+     "prob": 0.997
+    },
+    {
+     "word": "untuk",
+     "start": 52.52,
+     "end": 52.76,
+     "prob": 0.997
+    },
+    {
+     "word": "memasak.",
+     "start": 52.76,
+     "end": 53.38,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "start": 53.58,
+   "end": 55.62,
+   "text": "Rice cooker pun pindah ke mode hangat.",
+   "words": [
+    {
+     "word": "Rice",
+     "start": 53.58,
+     "end": 53.76,
+     "prob": 0.935
+    },
+    {
+     "word": "cooker",
+     "start": 53.76,
+     "end": 53.98,
+     "prob": 0.957
+    },
+    {
+     "word": "pun",
+     "start": 53.98,
+     "end": 54.32,
+     "prob": 0.991
+    },
+    {
+     "word": "pindah",
+     "start": 54.32,
+     "end": 54.8,
+     "prob": 0.997
+    },
+    {
+     "word": "ke",
+     "start": 54.8,
+     "end": 54.92,
+     "prob": 0.999
+    },
+    {
+     "word": "mode",
+     "start": 54.92,
+     "end": 55.1,
+     "prob": 0.992
+    },
+    {
+     "word": "hangat.",
+     "start": 55.1,
+     "end": 55.62,
+     "prob": 0.995
+    }
+   ]
+  },
+  {
+   "start": 55.82,
+   "end": 58.26,
+   "text": "Jadi, rice cooker nggak ngeliat nasi.",
+   "words": [
+    {
+     "word": "Jadi,",
+     "start": 55.82,
+     "end": 56.28,
+     "prob": 0.984
+    },
+    {
+     "word": "rice",
+     "start": 56.54,
+     "end": 56.8,
+     "prob": 0.939
+    },
+    {
+     "word": "cooker",
+     "start": 56.8,
+     "end": 57.08,
+     "prob": 0.994
+    },
+    {
+     "word": "nggak",
+     "start": 57.08,
+     "end": 57.24,
+     "prob": 0.464
+    },
+    {
+     "word": "ngeliat",
+     "start": 57.24,
+     "end": 57.58,
+     "prob": 0.897
+    },
+    {
+     "word": "nasi.",
+     "start": 57.58,
+     "end": 58.26,
+     "prob": 0.935
+    }
+   ]
+  },
+  {
+   "start": 58.26,
+   "end": 60.7,
+   "text": "Beliau hanya menunggu airnya habis.",
+   "words": [
+    {
+     "word": "Beliau",
+     "start": 58.26,
+     "end": 58.8,
+     "prob": 0.765
+    },
+    {
+     "word": "hanya",
+     "start": 58.8,
+     "end": 59.06,
+     "prob": 0.986
+    },
+    {
+     "word": "menunggu",
+     "start": 59.06,
+     "end": 59.64,
+     "prob": 0.998
+    },
+    {
+     "word": "airnya",
+     "start": 59.64,
+     "end": 60.0,
+     "prob": 0.985
+    },
+    {
+     "word": "habis.",
+     "start": 60.0,
+     "end": 60.7,
+     "prob": 0.993
+    }
+   ]
+  },
+  {
+   "start": 60.86,
+   "end": 64.56,
+   "text": "Itulah sebabnya, untuk masak lagi, kamu menekan tombolnya.",
+   "words": [
+    {
+     "word": "Itulah",
+     "start": 60.86,
+     "end": 61.1,
+     "prob": 0.984
+    },
+    {
+     "word": "sebabnya,",
+     "start": 61.1,
+     "end": 61.82,
+     "prob": 0.993
+    },
+    {
+     "word": "untuk",
+     "start": 62.02,
+     "end": 62.16,
+     "prob": 0.961
+    },
+    {
+     "word": "masak",
+     "start": 62.16,
+     "end": 62.54,
+     "prob": 0.983
+    },
+    {
+     "word": "lagi,",
+     "start": 62.54,
+     "end": 62.94,
+     "prob": 0.998
+    },
+    {
+     "word": "kamu",
+     "start": 63.26,
+     "end": 63.42,
+     "prob": 0.799
+    },
+    {
+     "word": "menekan",
+     "start": 63.42,
+     "end": 63.9,
+     "prob": 0.982
+    },
+    {
+     "word": "tombolnya.",
+     "start": 63.9,
+     "end": 64.56,
+     "prob": 0.981
+    }
+   ]
+  },
+  {
+   "start": 64.78,
+   "end": 67.34,
+   "text": "Tombol itu mendorong magnet menempel kembali.",
+   "words": [
+    {
+     "word": "Tombol",
+     "start": 64.78,
+     "end": 65.08,
+     "prob": 0.808
+    },
+    {
+     "word": "itu",
+     "start": 65.08,
+     "end": 65.34,
+     "prob": 0.989
+    },
+    {
+     "word": "mendorong",
+     "start": 65.34,
+     "end": 65.92,
+     "prob": 0.979
+    },
+    {
+     "word": "magnet",
+     "start": 65.92,
+     "end": 66.26,
+     "prob": 0.921
+    },
+    {
+     "word": "menempel",
+     "start": 66.26,
+     "end": 66.88,
+     "prob": 0.988
+    },
+    {
+     "word": "kembali.",
+     "start": 66.88,
+     "end": 67.34,
+     "prob": 0.996
+    }
+   ]
+  },
+  {
+   "start": 67.58,
+   "end": 68.72,
+   "text": "KEPROK ATUH!",
+   "words": [
+    {
+     "word": "KEPROK",
+     "start": 67.58,
+     "end": 68.12,
+     "prob": 0.813
+    },
+    {
+     "word": "ATUH!",
+     "start": 68.12,
+     "end": 68.72,
+     "prob": 0.705
+    }
+   ]
+  }
+ ]
+}

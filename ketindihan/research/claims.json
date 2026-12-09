@@ -1,0 +1,299 @@
+{
+  "topic": "Ketindihan (sleep paralysis)",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Sleep paralysis (ketindihan) adalah ketidakmampuan sementara untuk bergerak atau bicara saat baru bangun atau mau tidur.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/conditions/sleep-paralysis/",
+          "publisher": "NHS (UK)",
+          "title": "Sleep paralysis",
+          "supports": "'when you cannot move or speak as you are waking up or falling asleep' (NHS)"
+        },
+        {
+          "url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments",
+          "publisher": "Harvard Health Publishing",
+          "title": "Sleep paralysis: Causes, symptoms, and treatments",
+          "supports": "'conscious but unable to move or speak' (Harvard)"
+        }
+      ],
+      "shot_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "visualization_type": "exact",
+      "caveat": ""
+    },
+    {
+      "id": "c02",
+      "claim": "Saat tidur REM (fase mimpi), otot tubuh dibuat lemas (atonia) sehingga kita tidak memperagakan mimpi.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments",
+          "publisher": "Harvard Health Publishing",
+          "title": "Sleep paralysis: Causes, symptoms, and treatments",
+          "supports": "'The purpose of atonia is to keep you from acting out your dreams' (Harvard)"
+        },
+        {
+          "url": "https://www.sfn.org/publications/latest-news/2012/07/18/study-identifies-how-muscles-are-paralyzed-during-sleep",
+          "publisher": "Society for Neuroscience",
+          "title": "Study Identifies How Muscles Are Paralyzed During Sleep",
+          "supports": "'most of the body's other muscles are stopped' (SfN)"
+        }
+      ],
+      "shot_ids": [
+        "S09",
+        "S10"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "SfN: 'potentially to prevent injury'; Harvard: tujuan atonia mencegah memperagakan mimpi"
+    },
+    {
+      "id": "c03",
+      "claim": "Ketindihan terjadi saat atonia fase REM masih berlangsung padahal kesadaran sudah bangun.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.dovepress.com/a-clinicianrsquos-guide-to-recurrent-isolated-sleep-paralysis-peer-reviewed-fulltext-article-NDT",
+          "publisher": "Dove Medical Press — Neuropsychiatric Disease and Treatment 12:1761-1767",
+          "title": "A clinician's guide to recurrent isolated sleep paralysis",
+          "supports": "'occurs when REM-based atonia perseverates into wakefulness' (Sharpless)"
+        },
+        {
+          "url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments",
+          "publisher": "Harvard Health Publishing",
+          "title": "Sleep paralysis: Causes, symptoms, and treatments",
+          "supports": "bangun dari REM 'even as your muscles are still relaxed, in atonia' (Harvard)"
+        }
+      ],
+      "shot_ids": [
+        "S14"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Mekanisme pasti pemicunya belum sepenuhnya diketahui"
+    },
+    {
+      "id": "c04",
+      "claim": "Atonia REM dihasilkan sirkuit di batang otak yang melepas zat penahan (GABA dan glisin) ke saraf penggerak otot.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2015.00123/full",
+          "publisher": "Frontiers in Neurology 6:123",
+          "title": "REM Sleep at its Core – Circuits, Neurotransmitters, and Pathophysiology",
+          "supports": "'glutamatergic SubC cells activate neurons in the ventral medial medulla, which causes release of GABA and glycine onto skeletal motoneurons' (Fraigne 2015)"
+        },
+        {
+          "url": "https://www.sfn.org/publications/latest-news/2012/07/18/study-identifies-how-muscles-are-paralyzed-during-sleep",
+          "publisher": "Society for Neuroscience",
+          "title": "Study Identifies How Muscles Are Paralyzed During Sleep",
+          "supports": ""
+        }
+      ],
+      "shot_ids": [
+        "S11",
+        "S12"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Bukti utama dari studi hewan (tikus); di naskah disederhanakan jadi 'pesan penahan'; tracer sinyal adalah skema, bukan benda nyata"
+    },
+    {
+      "id": "c05",
+      "claim": "Saat REM/ketindihan, gerak mata tetap berfungsi dan otot pernapasan tetap bekerja.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.sfn.org/publications/latest-news/2012/07/18/study-identifies-how-muscles-are-paralyzed-during-sleep",
+          "publisher": "Society for Neuroscience",
+          "title": "Study Identifies How Muscles Are Paralyzed During Sleep",
+          "supports": "'muscles that move the eyes and those involved in breathing continue to move' (SfN, REM)"
+        },
+        {
+          "url": "https://www.dovepress.com/a-clinicianrsquos-guide-to-recurrent-isolated-sleep-paralysis-peer-reviewed-fulltext-article-NDT",
+          "publisher": "Dove Medical Press — Neuropsychiatric Disease and Treatment 12:1761-1767",
+          "title": "A clinician's guide to recurrent isolated sleep paralysis",
+          "supports": "'Eye movements are intact' (Sharpless)"
+        }
+      ],
+      "shot_ids": [
+        "S02",
+        "S15"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Sharpless: 'some control over respiration' — jangan klaim napas bisa dikendalikan penuh"
+    },
+    {
+      "id": "c06",
+      "claim": "Saat ketindihan orang bisa merasa ada sosok di kamar, merasa ditekan/dada berat, merasa sesak, atau berhalusinasi.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/conditions/sleep-paralysis/",
+          "publisher": "NHS (UK)",
+          "title": "Sleep paralysis",
+          "supports": "'like someone is in your room', 'like something is pushing you down' (NHS)"
+        },
+        {
+          "url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments",
+          "publisher": "Harvard Health Publishing",
+          "title": "Sleep paralysis: Causes, symptoms, and treatments",
+          "supports": "intruder & chest pressure hallucinations (Harvard)"
+        },
+        {
+          "url": "https://www.dovepress.com/a-clinicianrsquos-guide-to-recurrent-isolated-sleep-paralysis-peer-reviewed-fulltext-article-NDT",
+          "publisher": "Dove Medical Press — Neuropsychiatric Disease and Treatment 12:1761-1767",
+          "title": "A clinician's guide to recurrent isolated sleep paralysis",
+          "supports": "'feelings of suffocation are common' (Sharpless)"
+        }
+      ],
+      "shot_ids": [
+        "S05",
+        "S06",
+        "S16"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Sosok bayangan di video adalah gambaran halusinasi, bukan makhluk nyata"
+    },
+    {
+      "id": "c07",
+      "claim": "Episode berlangsung beberapa detik sampai beberapa menit dan biasanya berhenti sendiri.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments",
+          "publisher": "Harvard Health Publishing",
+          "title": "Sleep paralysis: Causes, symptoms, and treatments",
+          "supports": "'last from a few seconds to a few minutes. The episode usually ends on its own.' (Harvard)"
+        },
+        {
+          "url": "https://www.nhs.uk/conditions/sleep-paralysis/",
+          "publisher": "NHS (UK)",
+          "title": "Sleep paralysis",
+          "supports": ""
+        }
+      ],
+      "shot_ids": [
+        "S17"
+      ],
+      "visualization_type": "exact",
+      "caveat": "Sharpless mencatat rentang sampai ~20 menit (rata-rata 6) pada kasus berulang; naskah pakai 'beberapa detik sampai beberapa menit'"
+    },
+    {
+      "id": "c08",
+      "claim": "Ketindihan menakutkan tapi tidak berbahaya.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/conditions/sleep-paralysis/",
+          "publisher": "NHS (UK)",
+          "title": "Sleep paralysis",
+          "supports": "'It can be scary but it's harmless.' (NHS)"
+        },
+        {
+          "url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments",
+          "publisher": "Harvard Health Publishing",
+          "title": "Sleep paralysis: Causes, symptoms, and treatments",
+          "supports": "'not a serious medical risk on its own' (Harvard)"
+        }
+      ],
+      "shot_ids": [
+        "S17"
+      ],
+      "visualization_type": "exact",
+      "caveat": "Bisa menandakan gangguan lain (mis. narkolepsi) bila sering — tetap ada kalimat ke dokter"
+    },
+    {
+      "id": "c09",
+      "claim": "Ketindihan lebih mungkin terjadi saat kurang tidur, jadwal tidur tidak teratur, stres/cemas, dan tidur telentang.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/conditions/sleep-paralysis/",
+          "publisher": "NHS (UK)",
+          "title": "Sleep paralysis",
+          "supports": "NHS: shift work/jet lag, insomnia, 'do not sleep on your back'"
+        },
+        {
+          "url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments",
+          "publisher": "Harvard Health Publishing",
+          "title": "Sleep paralysis: Causes, symptoms, and treatments",
+          "supports": "Harvard: inadequate sleep, irregular schedule, sleeping on your back, stress"
+        },
+        {
+          "url": "https://www.dovepress.com/a-clinicianrsquos-guide-to-recurrent-isolated-sleep-paralysis-peer-reviewed-fulltext-article-NDT",
+          "publisher": "Dove Medical Press — Neuropsychiatric Disease and Treatment 12:1761-1767",
+          "title": "A clinician's guide to recurrent isolated sleep paralysis",
+          "supports": ""
+        }
+      ],
+      "shot_ids": [
+        "S18"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Ini faktor risiko, bukan penyebab pasti"
+    },
+    {
+      "id": "c10",
+      "claim": "Banyak budaya menjelaskan ketindihan dengan hal gaib (setan, makhluk menindih, dsb).",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://www.dovepress.com/a-clinicianrsquos-guide-to-recurrent-isolated-sleep-paralysis-peer-reviewed-fulltext-article-NDT",
+          "publisher": "Dove Medical Press — Neuropsychiatric Disease and Treatment 12:1761-1767",
+          "title": "A clinician's guide to recurrent isolated sleep paralysis",
+          "supports": "'supernatural beliefs (eg, nocturnal alien abductions and demonic attacks)' (Sharpless)"
+        }
+      ],
+      "shot_ids": [
+        "S07"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Sumber menyebut 'supernatural beliefs (eg ... demonic attacks)'; istilah 'ketindihan' dipakai sebagai kata sehari-hari, tanpa klaim folklor spesifik daerah"
+    },
+    {
+      "id": "c11",
+      "claim": "Perlu ke dokter bila sering terjadi dan membuat takut tidur atau selalu lelah.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.nhs.uk/conditions/sleep-paralysis/",
+          "publisher": "NHS (UK)",
+          "title": "Sleep paralysis",
+          "supports": "see a GP if 'very anxious or scared to go to sleep' or 'tired all the time' (NHS)"
+        },
+        {
+          "url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments",
+          "publisher": "Harvard Health Publishing",
+          "title": "Sleep paralysis: Causes, symptoms, and treatments",
+          "supports": ""
+        }
+      ],
+      "shot_ids": [
+        "S19"
+      ],
+      "visualization_type": "exact",
+      "caveat": "Kalimat keamanan, bukan CTA"
+    },
+    {
+      "id": "c12",
+      "claim": "Sekitar 7,6% populasi umum pernah mengalami ketindihan setidaknya sekali.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://www.dovepress.com/a-clinicianrsquos-guide-to-recurrent-isolated-sleep-paralysis-peer-reviewed-fulltext-article-NDT",
+          "publisher": "Dove Medical Press — Neuropsychiatric Disease and Treatment 12:1761-1767",
+          "title": "A clinician's guide to recurrent isolated sleep paralysis",
+          "supports": "'7.6% of the general population' (Sharpless, dari Sharpless & Barber 2011)"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "exact",
+      "caveat": "TIDAK dipakai di naskah: estimasi antar-studi sangat bervariasi (2–60%)"
+    }
+  ]
+}

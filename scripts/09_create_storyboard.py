@@ -1,0 +1,12 @@
+"""Storyboard metadata. Actual voice timings are authoritative; no shot gaps."""
+import json
+from pathlib import Path
+BASE=Path(__file__).resolve().parents[1]
+NAMES=['Hook','ScreenCutaway','ElectrodeGrid','ElectricField','SignalProcessing','UIResponse','Closing']
+TEXTS=['Setiap poé, kita téh menyentuh layar ipon tanpa pernah berpikir, gimana layar eta sebenarnya bisa merasakan jari kita?',"Ternyata, Al-'aqlu as-salīm fī al-jismi as-salīm. Di balik eta permukaan kaca, aya sistem sensor sentuh yang keur bekerja menggunakan prinsip listrik.",'INNAMMA SYUDUDUU!! Sensor ieu terdiri dari jaringan elektroda yang membentuk banyak titik pengukuran di seluruh area layar.','Pas jari mendekat, sifat konduktif tubuh ngubah kopling kapasitif di sekitar elektroda. Perubahan kecil inilah yang dideteksi oleh sensor.','Pengontrol layar mengukur perubahan tersebut, ngabandingkeun dengan kondisi normal, lalu memperkirakan posisi jari.','Posisi itu kemudian ditranslate jadi sebuah interaksi, seperti ngabuka aplikasi yang saria sentuh.','Semua proses itu berlangsung begitu cepat, sampai satu sentuhan terasa seperti hal yang sangat sederhana. KEPROK ATUHH!!']
+def create_storyboard(audio):
+ frames=1;shots=[]
+ for i,ch in enumerate(audio['chapters']):
+  n=round(ch['output_end_seconds']*30)-(frames-1);shots.append({'index':i+1,'name':f'SHOT_{i+1:02d}_'+NAMES[i],'start':frames,'end':frames+n-1,'duration_seconds':n/30,'narration_provisional_text':TEXTS[i],'audio':ch,'camera_motion':['hero dolly to macro match cut','exploded reframe','technical grid hold/pan','field macro push','signal flow / matrix / coordinate match cuts','front UI hold','everyday slow dolly out'][i],'scientific_scope':'Conceptual educational visualization, not Apple manufacturing/firmware.'});frames+=n
+ assert frames==1801;result={'fps':30,'frames':1800,'duration_seconds':60,'timing_mode':audio['timing_mode'],'original_requested_ranges':[[1,210],[211,450],[451,720],[721,1080],[1081,1410],[1411,1650],[1651,1800]],'range_policy':'Actual narration sections preserved at natural speed; unmodified recording padded only with a closing hold.' if audio['timing_mode']=='NATURAL' else 'Exact proposed ranges; tempo adjustment documented per chapter.','shots':shots};(BASE/'reports/09_storyboard_timing.json').write_text(json.dumps(result,indent=2));return result
+if __name__=='__main__':print(json.dumps(create_storyboard(json.loads((BASE/'reports/09_audio_timing.json').read_text())),ensure_ascii=True))

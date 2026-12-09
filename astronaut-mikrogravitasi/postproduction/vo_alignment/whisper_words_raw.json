@@ -1,0 +1,896 @@
+{
+ "source": "Voice over astronaut.mp3",
+ "model": "faster-whisper medium int8",
+ "language": "id",
+ "duration": 58.1224375,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.14,
+   "text": "Pernah lihat astronot melayang di dalam stasiun antariksa?",
+   "words": [
+    {
+     "word": "Pernah",
+     "start": 0.0,
+     "end": 0.4,
+     "prob": 0.78
+    },
+    {
+     "word": "lihat",
+     "start": 0.4,
+     "end": 0.7,
+     "prob": 0.923
+    },
+    {
+     "word": "astronot",
+     "start": 0.7,
+     "end": 1.26,
+     "prob": 0.739
+    },
+    {
+     "word": "melayang",
+     "start": 1.26,
+     "end": 1.74,
+     "prob": 0.972
+    },
+    {
+     "word": "di",
+     "start": 1.74,
+     "end": 1.9,
+     "prob": 0.915
+    },
+    {
+     "word": "dalam",
+     "start": 1.9,
+     "end": 2.12,
+     "prob": 0.976
+    },
+    {
+     "word": "stasiun",
+     "start": 2.12,
+     "end": 2.52,
+     "prob": 0.984
+    },
+    {
+     "word": "antariksa?",
+     "start": 2.52,
+     "end": 3.14,
+     "prob": 0.917
+    }
+   ]
+  },
+  {
+   "start": 3.62,
+   "end": 5.58,
+   "text": "Apa gravitasi di sana hilang?",
+   "words": [
+    {
+     "word": "Apa",
+     "start": 3.62,
+     "end": 3.92,
+     "prob": 0.754
+    },
+    {
+     "word": "gravitasi",
+     "start": 3.92,
+     "end": 4.48,
+     "prob": 0.723
+    },
+    {
+     "word": "di",
+     "start": 4.48,
+     "end": 4.64,
+     "prob": 0.869
+    },
+    {
+     "word": "sana",
+     "start": 4.64,
+     "end": 4.76,
+     "prob": 0.997
+    },
+    {
+     "word": "hilang?",
+     "start": 4.76,
+     "end": 5.58,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "start": 5.96,
+   "end": 9.5,
+   "text": "Ternyata, gravitasi Bumi masih menarik stasiun itu.",
+   "words": [
+    {
+     "word": "Ternyata,",
+     "start": 5.96,
+     "end": 6.66,
+     "prob": 0.995
+    },
+    {
+     "word": "gravitasi",
+     "start": 7.1,
+     "end": 7.38,
+     "prob": 0.958
+    },
+    {
+     "word": "Bumi",
+     "start": 7.38,
+     "end": 7.68,
+     "prob": 0.686
+    },
+    {
+     "word": "masih",
+     "start": 7.68,
+     "end": 8.1,
+     "prob": 0.989
+    },
+    {
+     "word": "menarik",
+     "start": 8.1,
+     "end": 8.68,
+     "prob": 0.999
+    },
+    {
+     "word": "stasiun",
+     "start": 8.68,
+     "end": 9.16,
+     "prob": 0.993
+    },
+    {
+     "word": "itu.",
+     "start": 9.16,
+     "end": 9.5,
+     "prob": 0.993
+    }
+   ]
+  },
+  {
+   "start": 9.8,
+   "end": 12.68,
+   "text": "Bahkan, tarikan Bumi di sana masih kuat.",
+   "words": [
+    {
+     "word": "Bahkan,",
+     "start": 9.8,
+     "end": 10.48,
+     "prob": 0.989
+    },
+    {
+     "word": "tarikan",
+     "start": 10.68,
+     "end": 10.96,
+     "prob": 0.977
+    },
+    {
+     "word": "Bumi",
+     "start": 10.96,
+     "end": 11.28,
+     "prob": 0.964
+    },
+    {
+     "word": "di",
+     "start": 11.28,
+     "end": 11.5,
+     "prob": 0.942
+    },
+    {
+     "word": "sana",
+     "start": 11.5,
+     "end": 11.64,
+     "prob": 0.998
+    },
+    {
+     "word": "masih",
+     "start": 11.64,
+     "end": 11.94,
+     "prob": 0.998
+    },
+    {
+     "word": "kuat.",
+     "start": 11.94,
+     "end": 12.68,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "start": 12.86,
+   "end": 15.36,
+   "text": "Jadi, kenapa astronot tidak jatuh ke lantai?",
+   "words": [
+    {
+     "word": "Jadi,",
+     "start": 12.86,
+     "end": 13.14,
+     "prob": 0.984
+    },
+    {
+     "word": "kenapa",
+     "start": 13.46,
+     "end": 13.86,
+     "prob": 0.993
+    },
+    {
+     "word": "astronot",
+     "start": 13.86,
+     "end": 14.28,
+     "prob": 0.985
+    },
+    {
+     "word": "tidak",
+     "start": 14.28,
+     "end": 14.54,
+     "prob": 0.985
+    },
+    {
+     "word": "jatuh",
+     "start": 14.54,
+     "end": 14.82,
+     "prob": 0.995
+    },
+    {
+     "word": "ke",
+     "start": 14.82,
+     "end": 14.94,
+     "prob": 0.992
+    },
+    {
+     "word": "lantai?",
+     "start": 14.94,
+     "end": 15.36,
+     "prob": 0.993
+    }
+   ]
+  },
+  {
+   "start": 15.88,
+   "end": 19.18,
+   "text": "Bayangkan kamu dan bola jatuh bersama di dalam lift.",
+   "words": [
+    {
+     "word": "Bayangkan",
+     "start": 15.88,
+     "end": 16.46,
+     "prob": 0.992
+    },
+    {
+     "word": "kamu",
+     "start": 16.46,
+     "end": 16.78,
+     "prob": 0.931
+    },
+    {
+     "word": "dan",
+     "start": 16.78,
+     "end": 17.08,
+     "prob": 0.986
+    },
+    {
+     "word": "bola",
+     "start": 17.08,
+     "end": 17.46,
+     "prob": 0.938
+    },
+    {
+     "word": "jatuh",
+     "start": 17.46,
+     "end": 18.04,
+     "prob": 0.968
+    },
+    {
+     "word": "bersama",
+     "start": 18.04,
+     "end": 18.54,
+     "prob": 0.989
+    },
+    {
+     "word": "di",
+     "start": 18.54,
+     "end": 18.68,
+     "prob": 0.943
+    },
+    {
+     "word": "dalam",
+     "start": 18.68,
+     "end": 18.92,
+     "prob": 0.994
+    },
+    {
+     "word": "lift.",
+     "start": 18.92,
+     "end": 19.18,
+     "prob": 0.947
+    }
+   ]
+  },
+  {
+   "start": 19.76,
+   "end": 21.54,
+   "text": "Bola tampak melayang di sampingmu.",
+   "words": [
+    {
+     "word": "Bola",
+     "start": 19.76,
+     "end": 19.98,
+     "prob": 0.994
+    },
+    {
+     "word": "tampak",
+     "start": 19.98,
+     "end": 20.36,
+     "prob": 0.5
+    },
+    {
+     "word": "melayang",
+     "start": 20.36,
+     "end": 20.86,
+     "prob": 0.996
+    },
+    {
+     "word": "di",
+     "start": 20.86,
+     "end": 21.02,
+     "prob": 0.944
+    },
+    {
+     "word": "sampingmu.",
+     "start": 21.02,
+     "end": 21.54,
+     "prob": 0.958
+    }
+   ]
+  },
+  {
+   "start": 21.96,
+   "end": 25.0,
+   "text": "Itu hanya perumpamaan untuk membantu kita membayangkannya.",
+   "words": [
+    {
+     "word": "Itu",
+     "start": 21.96,
+     "end": 22.14,
+     "prob": 0.987
+    },
+    {
+     "word": "hanya",
+     "start": 22.14,
+     "end": 22.4,
+     "prob": 0.969
+    },
+    {
+     "word": "perumpamaan",
+     "start": 22.4,
+     "end": 23.12,
+     "prob": 0.956
+    },
+    {
+     "word": "untuk",
+     "start": 23.12,
+     "end": 23.46,
+     "prob": 0.986
+    },
+    {
+     "word": "membantu",
+     "start": 23.46,
+     "end": 23.9,
+     "prob": 0.996
+    },
+    {
+     "word": "kita",
+     "start": 23.9,
+     "end": 24.24,
+     "prob": 0.997
+    },
+    {
+     "word": "membayangkannya.",
+     "start": 24.24,
+     "end": 25.0,
+     "prob": 0.968
+    }
+   ]
+  },
+  {
+   "start": 25.48,
+   "end": 29.02,
+   "text": "Di orbit, astronot dan stasiun sama-sama jatuh.",
+   "words": [
+    {
+     "word": "Di",
+     "start": 25.48,
+     "end": 25.66,
+     "prob": 0.975
+    },
+    {
+     "word": "orbit,",
+     "start": 25.66,
+     "end": 26.08,
+     "prob": 0.982
+    },
+    {
+     "word": "astronot",
+     "start": 26.54,
+     "end": 26.9,
+     "prob": 0.991
+    },
+    {
+     "word": "dan",
+     "start": 26.9,
+     "end": 27.1,
+     "prob": 0.993
+    },
+    {
+     "word": "stasiun",
+     "start": 27.1,
+     "end": 27.78,
+     "prob": 0.996
+    },
+    {
+     "word": "sama",
+     "start": 27.78,
+     "end": 28.16,
+     "prob": 0.987
+    },
+    {
+     "word": "-sama",
+     "start": 28.16,
+     "end": 28.38,
+     "prob": 0.994
+    },
+    {
+     "word": "jatuh.",
+     "start": 28.38,
+     "end": 29.02,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "start": 29.02,
+   "end": 31.94,
+   "text": "Benda-benda di dalamnya ikut jatuh bersama mereka.",
+   "words": [
+    {
+     "word": "Benda",
+     "start": 29.02,
+     "end": 29.48,
+     "prob": 0.93
+    },
+    {
+     "word": "-benda",
+     "start": 29.48,
+     "end": 29.78,
+     "prob": 0.988
+    },
+    {
+     "word": "di",
+     "start": 29.78,
+     "end": 29.94,
+     "prob": 0.661
+    },
+    {
+     "word": "dalamnya",
+     "start": 29.94,
+     "end": 30.42,
+     "prob": 0.974
+    },
+    {
+     "word": "ikut",
+     "start": 30.42,
+     "end": 30.8,
+     "prob": 0.986
+    },
+    {
+     "word": "jatuh",
+     "start": 30.8,
+     "end": 31.18,
+     "prob": 0.989
+    },
+    {
+     "word": "bersama",
+     "start": 31.18,
+     "end": 31.56,
+     "prob": 0.996
+    },
+    {
+     "word": "mereka.",
+     "start": 31.56,
+     "end": 31.94,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "start": 32.36,
+   "end": 35.42,
+   "text": "Tapi stasiun juga melaju sangat cepat ke depan.",
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 32.36,
+     "end": 32.72,
+     "prob": 0.981
+    },
+    {
+     "word": "stasiun",
+     "start": 32.72,
+     "end": 33.26,
+     "prob": 0.965
+    },
+    {
+     "word": "juga",
+     "start": 33.26,
+     "end": 33.58,
+     "prob": 0.965
+    },
+    {
+     "word": "melaju",
+     "start": 33.58,
+     "end": 33.92,
+     "prob": 0.946
+    },
+    {
+     "word": "sangat",
+     "start": 33.92,
+     "end": 34.38,
+     "prob": 0.992
+    },
+    {
+     "word": "cepat",
+     "start": 34.38,
+     "end": 34.72,
+     "prob": 0.99
+    },
+    {
+     "word": "ke",
+     "start": 34.72,
+     "end": 34.86,
+     "prob": 0.981
+    },
+    {
+     "word": "depan.",
+     "start": 34.86,
+     "end": 35.42,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 35.64,
+   "end": 38.42,
+   "text": "Saat jatuh, ia terus bergerak mengitari Bumi.",
+   "words": [
+    {
+     "word": "Saat",
+     "start": 35.64,
+     "end": 35.86,
+     "prob": 0.995
+    },
+    {
+     "word": "jatuh,",
+     "start": 35.86,
+     "end": 36.48,
+     "prob": 0.998
+    },
+    {
+     "word": "ia",
+     "start": 36.52,
+     "end": 36.76,
+     "prob": 0.992
+    },
+    {
+     "word": "terus",
+     "start": 36.76,
+     "end": 37.16,
+     "prob": 0.991
+    },
+    {
+     "word": "bergerak",
+     "start": 37.16,
+     "end": 37.66,
+     "prob": 1.0
+    },
+    {
+     "word": "mengitari",
+     "start": 37.66,
+     "end": 38.06,
+     "prob": 0.784
+    },
+    {
+     "word": "Bumi.",
+     "start": 38.06,
+     "end": 38.42,
+     "prob": 0.656
+    }
+   ]
+  },
+  {
+   "start": 38.78,
+   "end": 41.56,
+   "text": "Permukaan Bumi melengkung menjauh di bawahnya.",
+   "words": [
+    {
+     "word": "Permukaan",
+     "start": 38.78,
+     "end": 39.36,
+     "prob": 0.99
+    },
+    {
+     "word": "Bumi",
+     "start": 39.36,
+     "end": 39.62,
+     "prob": 0.989
+    },
+    {
+     "word": "melengkung",
+     "start": 39.62,
+     "end": 40.26,
+     "prob": 0.984
+    },
+    {
+     "word": "menjauh",
+     "start": 40.26,
+     "end": 40.9,
+     "prob": 0.985
+    },
+    {
+     "word": "di",
+     "start": 40.9,
+     "end": 41.04,
+     "prob": 0.841
+    },
+    {
+     "word": "bawahnya.",
+     "start": 41.04,
+     "end": 41.56,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 41.94,
+   "end": 46.2,
+   "text": "Jadi, stasiun terus jatuh, tetapi terus meleset dari tanah.",
+   "words": [
+    {
+     "word": "Jadi,",
+     "start": 41.94,
+     "end": 42.32,
+     "prob": 0.989
+    },
+    {
+     "word": "stasiun",
+     "start": 42.58,
+     "end": 43.04,
+     "prob": 0.99
+    },
+    {
+     "word": "terus",
+     "start": 43.04,
+     "end": 43.4,
+     "prob": 0.993
+    },
+    {
+     "word": "jatuh,",
+     "start": 43.4,
+     "end": 44.02,
+     "prob": 0.998
+    },
+    {
+     "word": "tetapi",
+     "start": 44.2,
+     "end": 44.46,
+     "prob": 0.988
+    },
+    {
+     "word": "terus",
+     "start": 44.46,
+     "end": 44.86,
+     "prob": 0.968
+    },
+    {
+     "word": "meleset",
+     "start": 44.86,
+     "end": 45.4,
+     "prob": 0.798
+    },
+    {
+     "word": "dari",
+     "start": 45.4,
+     "end": 45.64,
+     "prob": 0.996
+    },
+    {
+     "word": "tanah.",
+     "start": 45.64,
+     "end": 46.2,
+     "prob": 0.97
+    }
+   ]
+  },
+  {
+   "start": 46.4,
+   "end": 48.76,
+   "text": "Astronot ikut jatuh bersama stasiun itu.",
+   "words": [
+    {
+     "word": "Astronot",
+     "start": 46.4,
+     "end": 46.92,
+     "prob": 0.985
+    },
+    {
+     "word": "ikut",
+     "start": 46.92,
+     "end": 47.34,
+     "prob": 0.996
+    },
+    {
+     "word": "jatuh",
+     "start": 47.34,
+     "end": 47.72,
+     "prob": 0.998
+    },
+    {
+     "word": "bersama",
+     "start": 47.72,
+     "end": 48.08,
+     "prob": 0.997
+    },
+    {
+     "word": "stasiun",
+     "start": 48.08,
+     "end": 48.54,
+     "prob": 0.996
+    },
+    {
+     "word": "itu.",
+     "start": 48.54,
+     "end": 48.76,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "start": 49.12,
+   "end": 51.86,
+   "text": "Karena itulah mereka tampak melayang di dalamnya.",
+   "words": [
+    {
+     "word": "Karena",
+     "start": 49.12,
+     "end": 49.42,
+     "prob": 0.753
+    },
+    {
+     "word": "itulah",
+     "start": 49.42,
+     "end": 49.9,
+     "prob": 0.994
+    },
+    {
+     "word": "mereka",
+     "start": 49.9,
+     "end": 50.22,
+     "prob": 0.886
+    },
+    {
+     "word": "tampak",
+     "start": 50.22,
+     "end": 50.62,
+     "prob": 0.998
+    },
+    {
+     "word": "melayang",
+     "start": 50.62,
+     "end": 51.14,
+     "prob": 0.987
+    },
+    {
+     "word": "di",
+     "start": 51.14,
+     "end": 51.32,
+     "prob": 0.872
+    },
+    {
+     "word": "dalamnya.",
+     "start": 51.32,
+     "end": 51.86,
+     "prob": 0.988
+    }
+   ]
+  },
+  {
+   "start": 52.1,
+   "end": 53.98,
+   "text": "Mereka bukan jauh dari gravitasi.",
+   "words": [
+    {
+     "word": "Mereka",
+     "start": 52.1,
+     "end": 52.42,
+     "prob": 0.997
+    },
+    {
+     "word": "bukan",
+     "start": 52.42,
+     "end": 52.7,
+     "prob": 0.992
+    },
+    {
+     "word": "jauh",
+     "start": 52.7,
+     "end": 53.1,
+     "prob": 0.998
+    },
+    {
+     "word": "dari",
+     "start": 53.1,
+     "end": 53.34,
+     "prob": 0.998
+    },
+    {
+     "word": "gravitasi.",
+     "start": 53.34,
+     "end": 53.98,
+     "prob": 0.744
+    }
+   ]
+  },
+  {
+   "start": 54.3,
+   "end": 57.86,
+   "text": "Mereka jatuh mengitari Bumi bersama rumah antariksa mereka.",
+   "words": [
+    {
+     "word": "Mereka",
+     "start": 54.3,
+     "end": 54.66,
+     "prob": 0.999
+    },
+    {
+     "word": "jatuh",
+     "start": 54.66,
+     "end": 55.16,
+     "prob": 0.999
+    },
+    {
+     "word": "mengitari",
+     "start": 55.16,
+     "end": 55.66,
+     "prob": 0.959
+    },
+    {
+     "word": "Bumi",
+     "start": 55.66,
+     "end": 56.14,
+     "prob": 0.992
+    },
+    {
+     "word": "bersama",
+     "start": 56.14,
+     "end": 56.78,
+     "prob": 0.986
+    },
+    {
+     "word": "rumah",
+     "start": 56.78,
+     "end": 57.02,
+     "prob": 0.804
+    },
+    {
+     "word": "antariksa",
+     "start": 57.02,
+     "end": 57.48,
+     "prob": 0.927
+    },
+    {
+     "word": "mereka.",
+     "start": 57.48,
+     "end": 57.86,
+     "prob": 0.993
+    }
+   ]
+  }
+ ]
+}

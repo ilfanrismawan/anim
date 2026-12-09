@@ -1,0 +1,206 @@
+{
+  "round": "horror_round3_2026-11-29",
+  "claims": [
+    {
+      "id": "h3-c01",
+      "topic_id": "mimpi-gigi-copot",
+      "claim": "Studi 210 mahasiswa (Rozen & Soffer-Dudek, 2018): mimpi gigi copot berkaitan dengan iritasi gigi — rasa tegang di gigi, gusi, atau rahang saat bangun — dan TIDAK berkaitan dengan stres psikologis; mimpi jatuh & tercekik justru yang berkaitan dengan stres.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "h01",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01812/full",
+          "publisher": "Frontiers in Psychology 9:1812 (2018)",
+          "title": "Rozen & Soffer-Dudek — Dreams of Teeth Falling Out: An Empirical Investigation of Physiological and Psychological Correlates",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Penulis menyebut temuan 'preliminary', desain potong-lintang (bukan sebab-akibat), sampel mahasiswa mayoritas perempuan. Narasikan 'peneliti menemukan hubungan'."
+    },
+    {
+      "id": "h3-c02",
+      "topic_id": "mimpi-gigi-copot",
+      "claim": "Studi yang dikutip di paper yang sama (Yu, 2012): 39,0% responden pernah mimpi gigi copot minimal sekali; 16,2% berulang.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "h01",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.01812/full",
+          "publisher": "Frontiers in Psychology 9:1812 (2018)",
+          "title": "Rozen & Soffer-Dudek — Dreams of Teeth Falling Out: An Empirical Investigation of Physiological and Psychological Correlates",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "exact",
+      "caveat": "Angka dari sampel studi lain; jangan bilang '39% orang Indonesia'."
+    },
+    {
+      "id": "h3-c03",
+      "topic_id": "mimpi-gigi-copot",
+      "claim": "Dalam tafsir primbon Jawa yang populer, mimpi gigi copot dikaitkan dengan anggota keluarga yang akan sakit/meninggal (gigi atas = laki-laki, gigi bawah = perempuan).",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "h02",
+          "url": "https://www.detik.com/jateng/berita/d-7379299/22-arti-mimpi-gigi-copot-pertanda-apa",
+          "publisher": "detikJateng",
+          "title": "22 Arti Mimpi Gigi Copot Pertanda Apa",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Sumber media populer; varian Sunda belum ditemukan — tanyakan pemilik channel (penutur Sunda)."
+    },
+    {
+      "id": "h3-c04",
+      "topic_id": "sit-uncuing",
+      "claim": "Burung uncuing/kedasih (Cacomantis merulinus) bersuara siulan tinggi empat nada, biasanya terdengar pagi dan sore; bertelur di sarang burung lain (parasit sarang), anaknya sering menyingkirkan telur/anak inang; membantu petani mengendalikan hama ulat.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "h04",
+          "url": "https://www.ipb.ac.id/news/index/2015/03/ipb-ornitologist-talks-on-uncuing-bird-cacomantis-merulinus/48fec18ad2eb86cc8800108dc4d39188/",
+          "publisher": "IPB University (2015)",
+          "title": "IPB Ornitologist Talks on Uncuing Bird (Cacomantis merulinus)",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "IPB menyebut PAGI & SORE, bukan tengah malam — hook 'tengah peuting' harus diubah ke sore/sareupna."
+    },
+    {
+      "id": "h3-c05",
+      "topic_id": "sit-uncuing",
+      "claim": "Dalam kepercayaan Sunda/Jawa, suara sit uncuing dianggap pertanda kematian atau keberadaan makhluk halus.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "h05",
+          "url": "https://www.merdeka.com/jatim/read/8211378/mitos-burung-kedasih-di-tengah-masyarakat-indonesia-simak-ulasannya",
+          "publisher": "Merdeka",
+          "title": "Mitos Burung Kedasih di Tengah Masyarakat Indonesia",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+        },
+        {
+          "id": "h06",
+          "url": "https://journals.unpad.ac.id/lopian/article/download/33248/15347",
+          "publisher": "Lopian (Universitas Padjadjaran)",
+          "title": "Mitos flora & fauna dalam cerpen Sunda Mangle",
+          "inspected": "dicoba dibuka 2026-11-29 tapi GAGAL dimuat; isi hanya dari ringkasan pencarian ('jurnal sedang di-suspend')"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Sumber akademik Unpad gagal dibuka (jurnal di-suspend); sementara hanya media populer. Konfirmasi ke pemilik channel/penutur Sunda."
+    },
+    {
+      "id": "h3-c06",
+      "topic_id": "telinga-berdenging",
+      "claim": "Tinnitus adalah persepsi suara tanpa sumber dari luar; survei memperkirakan 10–25% orang dewasa mengalaminya; banyak orang mengalaminya setelah terpapar suara keras (konser, tempat kerja); kotoran telinga/infeksi juga bisa memicu.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "h07",
+          "url": "https://www.nidcd.nih.gov/health/tinnitus",
+          "publisher": "NIDCD, National Institutes of Health (2023)",
+          "title": "What Is Tinnitus? — Causes and Treatment",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Denging >3 hari / disertai pusing atau tuli → sarankan ke dokter; jangan beri saran medis lain."
+    },
+    {
+      "id": "h3-c07",
+      "topic_id": "telinga-berdenging",
+      "claim": "Mitos populer: telinga berdenging tanda sedang dibicarakan orang / kabar baik-buruk (primbon).",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "h08",
+          "url": "https://www.halodoc.com/artikel/terungkap-arti-kuping-berdenging-medis-atau-mitos",
+          "publisher": "Halodoc",
+          "title": "Terungkap arti kuping berdenging, medis atau mitos",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Sumber populer; varian 'ada makhluk lewat' belum bersumber."
+    },
+    {
+      "id": "h3-c08",
+      "topic_id": "kunang-kunang-kuku",
+      "claim": "Kunang-kunang bercahaya lewat reaksi oksidasi luciferin yang dibantu enzim luciferase; reaksi butuh oksigen, ATP, dan magnesium.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "h09",
+          "url": "https://edu.rsc.org/everyday-chemistry/how-do-fireflies-produce-light/4017472.article",
+          "publisher": "Royal Society of Chemistry — RSC Education (2023)",
+          "title": "How do fireflies produce light?",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Klaim 'cahaya dingin tanpa panas' TIDAK ada di sumber yang dibaca; jangan dipakai dulu."
+    },
+    {
+      "id": "h3-c09",
+      "topic_id": "kunang-kunang-kuku",
+      "claim": "Di Jawa ada mitos kunang-kunang jelmaan kuku orang mati; di Madura dianggap jelmaan arwah yang baru dikubur; asal-usul mitos tidak diketahui pasti.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "h10",
+          "url": "https://www.naskah.id/hiburan/pr-4323151859/mitos-kunang-kunang-kuku-orang-mati-jelmaan-iblis-atau-pembawa-keberuntungan-cek-penjelasannya",
+          "publisher": "Naskah ID",
+          "title": "Mitos Kunang-Kunang: Kuku Orang Mati, Jelmaan Iblis atau Pembawa Keberuntungan?",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+        },
+        {
+          "id": "h11",
+          "url": "https://ifaikahkalidin.com/nang-konang-kunang-kunang-dalam-mitos-dan-lagu-anak-madura/",
+          "publisher": "Carèta Embuk (blog)",
+          "title": "Nang-konang: Kunang-kunang dalam mitos dan lagu anak Madura",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Hanya media/blog; varian Sunda belum ditemukan."
+    },
+    {
+      "id": "h3-c10",
+      "topic_id": "deja-vu",
+      "claim": "Sekitar 60% orang pernah mengalami déjà vu dan frekuensinya menurun dengan usia (Brown, 2003, Psychological Bulletin).",
+      "status": "unverified",
+      "sources": [
+        {
+          "id": "h12",
+          "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00881/full",
+          "publisher": "Frontiers in Psychology (2013)",
+          "title": "Déjà vu & recognition memory study",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Angka dari ringkasan pencarian; buka Brown 2003 sebelum dipakai."
+    },
+    {
+      "id": "h3-c11",
+      "topic_id": "anjing-melolong",
+      "claim": "Anjing melolong pada sirene mungkin karena menganggapnya lolongan anjing lain / komunikasi jarak jauh ala serigala.",
+      "status": "disputed",
+      "sources": [
+        {
+          "id": "h13",
+          "url": "https://www.petmd.com/dog/behavior/why-do-dogs-howl-at-sirens",
+          "publisher": "PetMD",
+          "title": "Why Do Dogs Howl at Sirens?",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Tidak ada studi peer-review; para sumber sendiri bilang penyebab pastinya belum diketahui."
+    }
+  ]
+}

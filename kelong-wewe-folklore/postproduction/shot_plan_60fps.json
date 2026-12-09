@@ -1,0 +1,984 @@
+{
+ "fps": 60,
+ "total_frames": 4712,
+ "duration_s": 78.53,
+ "status": "Fase 1 terkunci ke VO asli; menunggu listen-check, lalu Fase 2 aset",
+ "shots": [
+  {
+   "id": "S01",
+   "segment": "1 Hook",
+   "start_frame": 1,
+   "end_frame": 168,
+   "duration_s": 2.8,
+   "beat": "S01",
+   "narration": "Geus sareupna, maneh masih ulin di luar.",
+   "focal_target": "bola",
+   "new_information": "Frame 1 langsung aksi: bola menggelinding ke kamera di gang kampung, langit oranye mulai biru, anak berlari mengejar",
+   "shot_size": "wide",
+   "angle_family": "low-angle ground level",
+   "camera_move": "tracking",
+   "camera_angle_reason": "Dari tanah supaya bola & bayangan panjang mendominasi",
+   "camera_movement_reason": "Mengikuti bola = energi sejak frame pertama",
+   "movement_start": "bola dari jauh",
+   "movement_end": "anak menghentikan bola di depan lensa",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke panggilan",
+   "assets": [
+    "SET_gang_senja",
+    "CHR_kid",
+    "PROP_ball"
+   ],
+   "claims": [],
+   "orientation_anchor": "bola",
+   "camera": "CAM_S01",
+   "lens_mm_or_ortho": null,
+   "fact_status": "tanpa klaim faktual",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Geus sareupna, maneh masih ulin di luar.",
+   "vo_speech_s": [
+    0.0,
+    2.68
+   ],
+   "vo_cut_s": [
+    0.0,
+    2.8
+   ],
+   "phase7_scene": "scenes/shot_S01.blend",
+   "phase7_note": "Frame 1 sudah aksi: bola menggelinding ke lensa, anak berlari mengejar; kamera rendah mundur pelan.",
+   "frames_60fps": 168,
+   "source_video": "clips/S01.mp4",
+   "source_sequence": "renders/final/S01/f####.png"
+  },
+  {
+   "id": "S02",
+   "segment": "1 Hook",
+   "start_frame": 169,
+   "end_frame": 296,
+   "duration_s": 2.133,
+   "beat": "S02",
+   "narration": "\"Ulah kaluar pas magrib, pamali!\"",
+   "focal_target": "orang tua di pintu",
+   "new_information": "Orang tua memanggil dari pintu berlampu hangat",
+   "shot_size": "medium",
+   "angle_family": "over-the-shoulder from kid",
+   "camera_move": "locked",
+   "camera_angle_reason": "Penonton di posisi anak yang dimarahi",
+   "camera_movement_reason": "Diam supaya fokus ke panggilan",
+   "movement_start": "bahu anak kiri bawah",
+   "movement_end": "sama",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke reaksi",
+   "assets": [
+    "SET_house_exterior",
+    "CHR_parent",
+    "CHR_kid"
+   ],
+   "claims": [
+    "c02"
+   ],
+   "orientation_anchor": "orang tua di pintu",
+   "camera": "CAM_S02",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "\"Ulah kaluar pas magrib, pamali!\"",
+   "vo_speech_s": [
+    2.92,
+    4.84
+   ],
+   "vo_cut_s": [
+    2.8,
+    4.95
+   ],
+   "phase7_scene": "scenes/shot_S02.blend",
+   "phase7_note": "OTS bahu kiri anak; ibu melambai memanggil di pintu (glow pintu diturunkan 1.0 -> 0.4).",
+   "frames_60fps": 128,
+   "source_video": "clips/S02.mp4",
+   "source_sequence": "renders/final/S02/f####.png"
+  },
+  {
+   "id": "S03",
+   "segment": "1 Hook",
+   "start_frame": 297,
+   "end_frame": 394,
+   "duration_s": 1.633,
+   "beat": "S03",
+   "narration": "\"Bisi diculik kélong wewe!\"",
+   "focal_target": "mata anak",
+   "new_information": "Mata anak membesar; latar ujung gang ada bayangan samar",
+   "shot_size": "extreme close-up",
+   "angle_family": "three-quarter front (wajah kanan, siluet kiri-belakang)",
+   "camera_move": "slow dolly push",
+   "camera_angle_reason": "Simetris frontal = tegang",
+   "camera_movement_reason": "Push pelan menaikkan ketegangan",
+   "movement_start": "wajah penuh",
+   "movement_end": "mata penuh",
+   "reveal_technique": "none",
+   "transition_intent": "cut keras ke beat",
+   "assets": [
+    "CHR_kid",
+    "FX_kelong_shadow"
+   ],
+   "claims": [
+    "c01",
+    "c02"
+   ],
+   "orientation_anchor": "mata anak",
+   "camera": "CAM_S03",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "\"Bisi diculik kélong wewe!\"",
+   "vo_speech_s": [
+    5.06,
+    6.34
+   ],
+   "vo_cut_s": [
+    4.95,
+    6.58
+   ],
+   "phase7_scene": "scenes/shot_S03.blend",
+   "phase7_note": "Dolly push wajah->mata; siluet samar muncul pelan (presence 0->0.8) di samping semak ujung gang, blur DOF.",
+   "phase7_deviation": "Bukan simetri depan penuh: 3/4 depan supaya siluet di ujung gang terbaca di samping wajah; DOF f/9 -> f/2.8 saat push ke mata.",
+   "frames_60fps": 98,
+   "source_video": "clips/S03.mp4",
+   "source_sequence": "renders/final/S03/f####.png"
+  },
+  {
+   "id": "S04",
+   "segment": "1 Hook",
+   "start_frame": 395,
+   "end_frame": 502,
+   "duration_s": 1.8,
+   "beat": "S04",
+   "narration": "INNAMMAA SYUDUDUU!!",
+   "focal_target": "anak membeku",
+   "new_information": "Beat reaksi: waktu membeku, bola melayang di udara",
+   "shot_size": "medium",
+   "angle_family": "eye-level three-quarter",
+   "camera_move": "orbit",
+   "camera_angle_reason": "Pose kaget terbaca",
+   "camera_movement_reason": "Orbit di waktu beku = komedi",
+   "movement_start": "anak dari kiri",
+   "movement_end": "anak dari kanan",
+   "reveal_technique": "bullet_time_orbit",
+   "transition_intent": "cut ke wide kampung",
+   "assets": [
+    "CHR_kid",
+    "PROP_ball",
+    "SET_gang_senja"
+   ],
+   "claims": [],
+   "orientation_anchor": "anak membeku",
+   "camera": "CAM_S04",
+   "lens_mm_or_ortho": null,
+   "fact_status": "tanpa klaim faktual",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "reveal_reason": "Beat komedi: membekukan momen kaget",
+   "geometry_visibility_strategy": "Tidak perlu cutaway",
+   "scale_transition_strategy": "Tidak ada pindah skala",
+   "vo_text_spoken_here": "INNAMMAA SYUDUDUU!!",
+   "vo_speech_s": [
+    6.82,
+    8.2
+   ],
+   "vo_cut_s": [
+    6.58,
+    8.37
+   ],
+   "phase7_scene": "scenes/shot_S04.blend",
+   "phase7_note": "Waktu membeku: anak di tengah langkah, bola melayang; orbit kiri->kanan.",
+   "frames_60fps": 108,
+   "source_video": "clips/S04.mp4",
+   "source_sequence": "renders/final/S04/f####.png"
+  },
+  {
+   "id": "S05",
+   "segment": "2 Cerita",
+   "start_frame": 503,
+   "end_frame": 824,
+   "duration_s": 5.367,
+   "beat": "S05",
+   "narration": "Kata orang Sunda baheula, kélong wewe suka nyulik anak yang masih main pas sareupna.",
+   "focal_target": "atap kampung",
+   "new_information": "Kampung senja dari atas; bayangan samar melintas menuju anak-anak yang masih main",
+   "shot_size": "wide",
+   "angle_family": "high-angle aerial",
+   "camera_move": "crane up",
+   "camera_angle_reason": "Konteks seluruh kampung",
+   "camera_movement_reason": "Naik pelan = nada cerita rakyat",
+   "movement_start": "atap dekat",
+   "movement_end": "kampung utuh + langit",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke pohon aren",
+   "assets": [
+    "SET_gang_senja",
+    "FX_kelong_shadow"
+   ],
+   "claims": [
+    "c01",
+    "c02"
+   ],
+   "orientation_anchor": "atap kampung",
+   "camera": "CAM_S05",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Kata orang Sunda baheula, kélong wewe suka nyulik anak yang masih main pas sareupna.",
+   "vo_speech_s": [
+    8.54,
+    13.48
+   ],
+   "vo_cut_s": [
+    8.37,
+    13.75
+   ],
+   "phase7_scene": "scenes/shot_S05.blend",
+   "phase7_note": "Crane up dari atap ke kampung utuh; hanya BAYANGAN panjang (caster tak terlihat) yang melintas ke arah anak-anak. Anak tambahan = instance koleksi.",
+   "frames_60fps": 322,
+   "source_video": "clips/S05.mp4",
+   "source_sequence": "renders/final/S05/f####.png"
+  },
+  {
+   "id": "S06",
+   "segment": "2 Cerita",
+   "start_frame": 825,
+   "end_frame": 1050,
+   "duration_s": 3.767,
+   "beat": "S06",
+   "narration": "Katanyahhh, anaknyah disembunyiin di atas pohon kawung.",
+   "focal_target": "pucuk pohon aren",
+   "new_information": "Siluet aren tinggi melawan langit senja; pelepah pucuk bergoyang",
+   "shot_size": "medium wide",
+   "angle_family": "low-angle",
+   "camera_move": "slow tilt up",
+   "camera_angle_reason": "Dari bawah supaya pohon terasa tinggi",
+   "camera_movement_reason": "Tilt mengikuti arah 'di atas'",
+   "movement_start": "batang aren",
+   "movement_end": "pucuk aren",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke gang kosong",
+   "assets": [
+    "SET_gang_senja",
+    "PROP_aren_palm",
+    "PROP_sky_dusk"
+   ],
+   "claims": [
+    "c03"
+   ],
+   "orientation_anchor": "pucuk pohon aren",
+   "camera": "CAM_S06",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Katanyahhh, anaknyah disembunyiin di atas pohon kawung.",
+   "vo_speech_s": [
+    14.02,
+    17.4
+   ],
+   "vo_cut_s": [
+    13.75,
+    17.49
+   ],
+   "phase7_scene": "scenes/shot_S06.blend",
+   "phase7_note": "Low angle tilt-up batang -> pucuk kawung melawan langit senja; pohon bergoyang pelan.",
+   "frames_60fps": 226,
+   "source_video": "clips/S06.mp4",
+   "source_sequence": "renders/final/S06/f####.png"
+  },
+  {
+   "id": "S07",
+   "segment": "2 Cerita",
+   "start_frame": 1051,
+   "end_frame": 1290,
+   "duration_s": 4.0,
+   "beat": "S07",
+   "narration": "Ada yang cerita, di kampungna pernah ada anak hilang pas magrib,",
+   "focal_target": "sandal tertinggal",
+   "new_information": "Rekonstruksi: gang kosong, bola diam, sepasang sandal anak tertinggal",
+   "shot_size": "medium",
+   "angle_family": "eye-level",
+   "camera_move": "lateral truck",
+   "camera_angle_reason": "Eye-level = sudut saksi",
+   "camera_movement_reason": "Truck pelan menyusuri gang kosong",
+   "movement_start": "gang kosong",
+   "movement_end": "sandal di tengah frame",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke warga mencari",
+   "assets": [
+    "SET_gang_senja",
+    "PROP_ball",
+    "PROP_sandals"
+   ],
+   "claims": [
+    "c12"
+   ],
+   "orientation_anchor": "sandal tertinggal",
+   "camera": "CAM_S07",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Ada yang cerita, di kampungna pernah ada anak hilang pas magrib,",
+   "vo_speech_s": [
+    17.58,
+    21.32
+   ],
+   "vo_cut_s": [
+    17.49,
+    21.51
+   ],
+   "phase7_scene": "scenes/shot_S07.blend",
+   "phase7_note": "Lateral truck: gang kosong, bola diam, sandal anak berakhir di tengah frame.",
+   "frames_60fps": 240,
+   "source_video": "clips/S07.mp4",
+   "source_sequence": "renders/final/S07/f####.png"
+  },
+  {
+   "id": "S08",
+   "segment": "2 Cerita",
+   "start_frame": 1291,
+   "end_frame": 1522,
+   "duration_s": 3.867,
+   "beat": "S08",
+   "narration": "Warga nyari semalaman, sambil nabeuh panci sama tampah.",
+   "focal_target": "rombongan warga",
+   "new_information": "Warga berjalan malam membawa senter, menabuh panci & tampah",
+   "shot_size": "wide",
+   "angle_family": "rear three-quarter",
+   "camera_move": "follow",
+   "camera_angle_reason": "Dari belakang = ikut rombongan",
+   "camera_movement_reason": "Follow = ikut mencari",
+   "movement_start": "punggung warga",
+   "movement_end": "warga menyebar di kebun",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke pagi",
+   "assets": [
+    "SET_gang_senja",
+    "CHR_villagers",
+    "PROP_panci_tampah"
+   ],
+   "claims": [
+    "c12",
+    "c13"
+   ],
+   "orientation_anchor": "rombongan warga",
+   "camera": "CAM_S08",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Warga nyari semalaman, sambil nabeuh panci sama tampah.",
+   "vo_speech_s": [
+    21.7,
+    25.38
+   ],
+   "vo_cut_s": [
+    21.51,
+    25.38
+   ],
+   "phase7_scene": "scenes/shot_S08.blend",
+   "phase7_note": "Follow rear 3/4: tiga warga berjalan malam, senter + panci + tampah ditabuh (tangan bergantian).",
+   "frames_60fps": 232,
+   "source_video": "clips/S08.mp4",
+   "source_sequence": "renders/final/S08/f####.png"
+  },
+  {
+   "id": "S09",
+   "segment": "2 Cerita",
+   "start_frame": 1523,
+   "end_frame": 1806,
+   "duration_s": 4.733,
+   "beat": "S09",
+   "narration": "Besok pagina, anak eta téh ketemu… di bawah pohon pisang deket kuburan.",
+   "focal_target": "anak di bawah pohon pisang",
+   "new_information": "Pagi berkabut: anak duduk diam di bawah pohon pisang, nisan di latar",
+   "shot_size": "wide",
+   "angle_family": "high-angle",
+   "camera_move": "slow dolly push",
+   "camera_angle_reason": "High-angle = anak terlihat kecil & bingung",
+   "camera_movement_reason": "Push pelan ke anak = reveal",
+   "movement_start": "kebun berkabut",
+   "movement_end": "anak di bawah pohon pisang",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke pertanyaan",
+   "assets": [
+    "SET_kebun_kuburan",
+    "PROP_banana_tree",
+    "CHR_kid"
+   ],
+   "claims": [
+    "c12"
+   ],
+   "orientation_anchor": "anak di bawah pohon pisang",
+   "camera": "CAM_S09",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Besok pagina, anak eta téh ketemu… di bawah pohon pisang deket kuburan.",
+   "vo_speech_s": [
+    25.38,
+    29.88
+   ],
+   "vo_cut_s": [
+    25.38,
+    30.09
+   ],
+   "phase7_scene": "scenes/shot_S09.blend",
+   "phase7_note": "Pagi berkabut, high-angle dolly push ke anak yang duduk diam di bawah pohon pisang; nisan di latar.",
+   "frames_60fps": 284,
+   "source_video": "clips/S09.mp4",
+   "source_sequence": "renders/final/S09/f####.png"
+  },
+  {
+   "id": "S10",
+   "segment": "3 Pertanyaan",
+   "start_frame": 1807,
+   "end_frame": 2110,
+   "duration_s": 5.067,
+   "beat": "S10",
+   "narration": "Kenapah ceritanyah hampir selalu pas sareupna? Dan kenapah ketemunyah di tempat aneh?",
+   "focal_target": "wajah anak",
+   "new_information": "Anak menoleh pelan ke kamera: pertanyaan inti video",
+   "shot_size": "close-up",
+   "angle_family": "front-on symmetry",
+   "camera_move": "locked",
+   "camera_angle_reason": "Tatapan langsung = penonton ditanya",
+   "camera_movement_reason": "Diam = jeda pertanyaan",
+   "movement_start": "anak menunduk",
+   "movement_end": "anak menatap kamera",
+   "reveal_technique": "none",
+   "transition_intent": "push ke mata",
+   "assets": [
+    "CHR_kid",
+    "SET_kebun_kuburan"
+   ],
+   "claims": [
+    "c02",
+    "c12"
+   ],
+   "orientation_anchor": "wajah anak",
+   "camera": "CAM_S10",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Kenapah ceritanyah hampir selalu pas sareupna? Dan kenapah ketemunyah di tempat aneh?",
+   "vo_speech_s": [
+    30.3,
+    34.94
+   ],
+   "vo_cut_s": [
+    30.09,
+    35.16
+   ],
+   "phase7_scene": "scenes/shot_S10.blend",
+   "phase7_note": "Locked front-on: anak menunduk lalu pelan mengangkat kepala dan menatap kamera (pertanyaan inti).",
+   "frames_60fps": 304,
+   "source_video": "clips/S10.mp4",
+   "source_sequence": "renders/final/S10/f####.png"
+  },
+  {
+   "id": "S11",
+   "segment": "4 Petunjuk 1: mata",
+   "start_frame": 2111,
+   "end_frame": 2206,
+   "duration_s": 1.6,
+   "beat": "S11",
+   "narration": "Ceuk béja, Di mata",
+   "focal_target": "pupil anak",
+   "new_information": "Kamera menembus pupil menuju bagian dalam mata",
+   "shot_size": "close-up",
+   "angle_family": "diagonal reveal",
+   "camera_move": "push-through",
+   "camera_angle_reason": "Diagonal dari depan ke pupil",
+   "camera_movement_reason": "Masuk ke tempat kejadian sebenarnya",
+   "movement_start": "wajah anak",
+   "movement_end": "dalam bola mata",
+   "reveal_technique": "micro_flythrough",
+   "transition_intent": "lanjut ke retina",
+   "assets": [
+    "CHR_kid",
+    "ASSET_eye_cutaway"
+   ],
+   "claims": [],
+   "orientation_anchor": "pupil anak",
+   "camera": "CAM_S11",
+   "lens_mm_or_ortho": null,
+   "fact_status": "tanpa klaim faktual",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "reveal_reason": "Petunjuk pertama ada di dalam mata",
+   "geometry_visibility_strategy": "Set mata/retina berskala besar terpisah, cutaway khusus shot",
+   "scale_transition_strategy": "Match lingkaran pupil di tengah frame",
+   "vo_text_spoken_here": "Ceuk béja, Di mata",
+   "vo_speech_s": [
+    35.38,
+    36.76
+   ],
+   "vo_cut_s": [
+    35.16,
+    36.76
+   ],
+   "phase7_scene": "scenes/shot_S11.blend",
+   "phase7_note": "Push ke pupil kiri anak; potong tak terlihat di frame 22->23 (30fps) saat pupil hitam memenuhi layar, lanjut di set mata berskala (x38) menembus pupil -> retina menyala. Kornea/lensa disembunyikan saat dilewati.",
+   "phase7_deviation": "Potong tak terlihat di dalam shot (frame 22->23 @30fps = 43->45 @60fps) saat pupil hitam memenuhi layar; set mata berskala x38.",
+   "frames_60fps": 96,
+   "source_video": "clips/S11.mp4",
+   "source_sequence": "renders/final/S11/f####.png"
+  },
+  {
+   "id": "S12",
+   "segment": "4 Petunjuk 1: mata",
+   "start_frame": 2207,
+   "end_frame": 2464,
+   "duration_s": 4.3,
+   "beat": "S12",
+   "narration": "ada sel kerucut buat liat warna, dan sel batang buat liat pas gelap.",
+   "focal_target": "ladang sel retina",
+   "new_information": "Kerucut menyala berwarna, batang menyala abu-abu",
+   "shot_size": "wide",
+   "angle_family": "top-down orthographic",
+   "camera_move": "crane down",
+   "camera_angle_reason": "Atas memperlihatkan dua jenis sel",
+   "camera_movement_reason": "Turun memperkenalkan dunia baru",
+   "movement_start": "retina utuh",
+   "movement_end": "dua sel jelas",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke ganti sif",
+   "assets": [
+    "ASSET_retina_cells",
+    "FX_light_particles"
+   ],
+   "claims": [
+    "c06"
+   ],
+   "orientation_anchor": "ladang sel retina",
+   "camera": "CAM_S12",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "ada sel kerucut buat liat warna, dan sel batang buat liat pas gelap.",
+   "vo_speech_s": [
+    36.76,
+    40.96
+   ],
+   "vo_cut_s": [
+    36.76,
+    41.05
+   ],
+   "phase7_scene": "scenes/shot_S12.blend",
+   "phase7_note": "Crane down top-down: ladang sel retina utuh -> kerucut berwarna & batang abu-abu jelas; garis cahaya turun. (Perspektif 35 mm, bukan ortho, supaya kedalaman terbaca.)",
+   "lens_or_ortho": "perspective 35 mm",
+   "phase7_deviation": "Perspektif 35 mm, bukan ortho, agar tinggi sel batang vs kerucut terbaca saat crane down.",
+   "frames_60fps": 258,
+   "source_video": "clips/S12.mp4",
+   "source_sequence": "renders/final/S12/f####.png"
+  },
+  {
+   "id": "S13",
+   "segment": "4 Petunjuk 1: mata",
+   "start_frame": 2465,
+   "end_frame": 2678,
+   "duration_s": 3.567,
+   "beat": "S13",
+   "narration": "Pas senja, dua-duanya kerja bareng, siga ganti sif.",
+   "focal_target": "garis siang-malam",
+   "new_information": "Sapuan cahaya: kerucut meredup, batang menyala bersamaan",
+   "shot_size": "medium wide",
+   "angle_family": "eye-level",
+   "camera_move": "slow dolly pull + match cut ke dalam mata (pupil dari dalam)",
+   "camera_angle_reason": "Dua jenis sel berdampingan",
+   "camera_movement_reason": "Mundur memperlihatkan seluruh sapuan",
+   "movement_start": "beberapa sel",
+   "movement_end": "ladang terbagi",
+   "reveal_technique": "perspective_morph",
+   "transition_intent": "match pupil ke lampu jalan",
+   "assets": [
+    "ASSET_retina_cells"
+   ],
+   "claims": [
+    "c05"
+   ],
+   "orientation_anchor": "garis siang-malam",
+   "camera": "CAM_S13",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "reveal_reason": "Dua sistem bekerja bersamaan saat peralihan",
+   "geometry_visibility_strategy": "Tidak perlu cutaway",
+   "scale_transition_strategy": "Tidak ada pindah skala",
+   "vo_text_spoken_here": "Pas senja, dua-duanya kerja bareng, siga ganti sif.",
+   "vo_speech_s": [
+    41.14,
+    44.44
+   ],
+   "vo_cut_s": [
+    41.05,
+    44.62
+   ],
+   "phase7_scene": "scenes/shot_S13.blend",
+   "phase7_note": "Dolly pull dari satu kerucut -> ladang terbagi, lalu 10 frame terakhir (30fps) dari dalam mata menatap keluar: pupil = lingkaran terang (match ke bohlam S14); garis siang/malam (sweep_pos) bergerak: kerucut meredup, batang menyala, pita senja keduanya menyala.",
+   "phase7_deviation": "10 frame terakhir (30fps) potong di dalam shot ke ASSET_eye_cutaway: dari dalam mata menatap keluar, pupil = lingkaran terang -> match ke bohlam lampu S14 (multi-scale pullback).",
+   "frames_60fps": 214,
+   "source_video": "clips/S13.mp4",
+   "source_sequence": "renders/final/S13/f####.png"
+  },
+  {
+   "id": "S14",
+   "segment": "4 Petunjuk 1: mata",
+   "start_frame": 2679,
+   "end_frame": 2992,
+   "duration_s": 5.233,
+   "beat": "S14",
+   "narration": "Warna merah jadi gelap duluan, lama-lama warna memudar, dan bentuk jadi samar.",
+   "focal_target": "baju merah & daun hijau",
+   "new_information": "Kembali ke gang: merah menggelap dulu, hijau/biru bertahan, lalu semua pudar",
+   "shot_size": "wide",
+   "angle_family": "eye-level",
+   "camera_move": "pull-back cepat dari bohlam lampu (0,8 dtk) lalu locked",
+   "camera_angle_reason": "Warna dibandingkan berdampingan",
+   "camera_movement_reason": "Diam: perubahan warna adalah aksinya",
+   "movement_start": "warna normal",
+   "movement_end": "semua pudar",
+   "reveal_technique": "portal_matchcut",
+   "transition_intent": "cut ke POV",
+   "assets": [
+    "SET_gang_senja",
+    "CHR_kid"
+   ],
+   "claims": [
+    "c06",
+    "c07",
+    "c08"
+   ],
+   "orientation_anchor": "baju merah & daun hijau",
+   "camera": "CAM_S14",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "reveal_reason": "Kembali dari retina ke gang lewat lingkaran pupil = lampu jalan",
+   "geometry_visibility_strategy": "Set mata/retina berskala besar terpisah, cutaway khusus shot",
+   "scale_transition_strategy": "Match lingkaran pupil di tengah frame",
+   "vo_text_spoken_here": "Warna merah jadi gelap duluan, lama-lama warna memudar, dan bentuk jadi samar.",
+   "vo_speech_s": [
+    44.8,
+    49.7
+   ],
+   "vo_cut_s": [
+    44.62,
+    49.87
+   ],
+   "phase7_scene": "scenes/shot_S14.blend",
+   "phase7_note": "Portal match: dibuka dari bohlam lampu jalan (lingkaran terang = pupil dari dalam di akhir S13), mundur cepat lalu TERKUNCI. Purkinje: merah gelap dulu (f55), warna pudar (f100), samar (f150).",
+   "phase7_deviation": "Portal match-cut dieksekusi di awal S14: dibuka rapat pada bohlam lampu, mundur ke wide lalu terkunci untuk perbandingan warna.",
+   "frames_60fps": 314,
+   "source_video": "clips/S14.mp4",
+   "source_sequence": "renders/final/S14/f####.png"
+  },
+  {
+   "id": "S15",
+   "segment": "4 Petunjuk 1: mata",
+   "start_frame": 2993,
+   "end_frame": 3196,
+   "duration_s": 3.4,
+   "beat": "S15",
+   "narration": "Jadi pas sareupna, jalan pulang bisa keliatan beda banget.",
+   "focal_target": "ujung gang",
+   "new_information": "POV anak: gang yang tadi akrab kini abu-abu dan samar, percabangan sulit dibedakan",
+   "shot_size": "medium",
+   "angle_family": "POV",
+   "camera_move": "slow dolly push",
+   "camera_angle_reason": "POV menempatkan penonton di mata anak",
+   "camera_movement_reason": "Push pelan = ragu melangkah",
+   "movement_start": "gang pudar",
+   "movement_end": "percabangan gang samar",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke persembunyian",
+   "assets": [
+    "SET_gang_senja",
+    "PROP_bush"
+   ],
+   "claims": [
+    "c16"
+   ],
+   "orientation_anchor": "ujung gang",
+   "camera": "CAM_S15",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Jadi pas sareupna, jalan pulang bisa keliatan beda banget.",
+   "vo_speech_s": [
+    50.04,
+    53.28
+   ],
+   "vo_cut_s": [
+    49.87,
+    53.28
+   ],
+   "phase7_scene": "scenes/shot_S15.blend",
+   "phase7_note": "POV anak (tinggi mata 1 m), push pelan dengan goyang tangan halus; gang abu-abu & samar (vision 0.15).",
+   "frames_60fps": 204,
+   "source_video": "clips/S15.mp4",
+   "source_sequence": "renders/final/S15/f####.png"
+  },
+  {
+   "id": "S16",
+   "segment": "5 Petunjuk 2: anak tersesat",
+   "start_frame": 3197,
+   "end_frame": 3488,
+   "duration_s": 4.867,
+   "beat": "S16",
+   "narration": "kata ahli pencarian orang hilang, anak kecil yang tersesat kadang malah ngumpet.",
+   "focal_target": "rumpun daun pisang",
+   "new_information": "Senter pencari menyapu kebun; anak meringkuk di balik daun pisang",
+   "shot_size": "medium",
+   "angle_family": "over-the-shoulder from searcher",
+   "camera_move": "locked",
+   "camera_angle_reason": "Dari bahu pencari = penonton ikut mencari",
+   "camera_movement_reason": "Diam; gerak datang dari senter",
+   "movement_start": "senter di kiri",
+   "movement_end": "senter melewati anak",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke anak",
+   "assets": [
+    "SET_kebun_kuburan",
+    "CHR_villagers",
+    "CHR_kid",
+    "PROP_banana_tree"
+   ],
+   "claims": [
+    "c14"
+   ],
+   "orientation_anchor": "rumpun daun pisang",
+   "camera": "CAM_S16",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "kata ahli pencarian orang hilang, anak kecil yang tersesat kadang malah ngumpet.",
+   "vo_speech_s": [
+    53.28,
+    58.04
+   ],
+   "vo_cut_s": [
+    53.28,
+    58.13
+   ],
+   "phase7_scene": "scenes/shot_S16.blend",
+   "phase7_note": "OTS dari bahu warga: sorot senter menyapu dari kiri, lewat persis di atas anak yang meringkuk di balik daun pisang, lalu ke kanan.",
+   "frames_60fps": 292,
+   "source_video": "clips/S16.mp4",
+   "source_sequence": "renders/final/S16/f####.png"
+  },
+  {
+   "id": "S17",
+   "segment": "5 Petunjuk 2: anak tersesat",
+   "start_frame": 3489,
+   "end_frame": 3800,
+   "duration_s": 5.2,
+   "beat": "S17",
+   "narration": "Takut sama orang asing, atau takut dimarahin, jadi diem ajah pas namanyah dipanggil.",
+   "focal_target": "wajah anak bersembunyi",
+   "new_information": "Anak memeluk lutut, mendengar namanya dipanggil, tetap diam",
+   "shot_size": "close-up",
+   "angle_family": "profile macro",
+   "camera_move": "locked",
+   "camera_angle_reason": "Profil = ekspresi takut tanpa menatap kamera",
+   "camera_movement_reason": "Diam = menahan napas",
+   "movement_start": "anak diam",
+   "movement_end": "cahaya senter lewat di wajah",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke top-down",
+   "assets": [
+    "CHR_kid",
+    "PROP_banana_tree"
+   ],
+   "claims": [
+    "c14"
+   ],
+   "orientation_anchor": "wajah anak bersembunyi",
+   "camera": "CAM_S17",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Takut sama orang asing, atau takut dimarahin, jadi diem ajah pas namanyah dipanggil.",
+   "vo_speech_s": [
+    58.22,
+    63.16
+   ],
+   "vo_cut_s": [
+    58.13,
+    63.32
+   ],
+   "phase7_scene": "scenes/shot_S17.blend",
+   "phase7_note": "Profil close-up: anak memeluk lutut, mata melirik saat namanya dipanggil (audio di CapCut), cahaya senter lewat di wajah; tetap diam.",
+   "frames_60fps": 312,
+   "source_video": "clips/S17.mp4",
+   "source_sequence": "renders/final/S17/f####.png"
+  },
+  {
+   "id": "S18",
+   "segment": "5 Petunjuk 2: anak tersesat",
+   "start_frame": 3801,
+   "end_frame": 4070,
+   "duration_s": 4.5,
+   "beat": "S18",
+   "narration": "Itu sebabna, aya anak yang ketemu di tempat CEUK katanya udah dicari.",
+   "focal_target": "jejak senter",
+   "new_information": "Dari atas: jalur senter para pencari melewati persis di samping tempat anak bersembunyi",
+   "shot_size": "wide",
+   "angle_family": "top-down",
+   "camera_move": "crane up",
+   "camera_angle_reason": "Top-down memperlihatkan pola pencarian",
+   "camera_movement_reason": "Naik = membuka gambaran besar",
+   "movement_start": "anak di balik daun",
+   "movement_end": "seluruh jalur pencarian",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke semak",
+   "assets": [
+    "SET_kebun_kuburan",
+    "CHR_villagers",
+    "FX_flashlight_trails"
+   ],
+   "claims": [
+    "c15"
+   ],
+   "orientation_anchor": "jejak senter",
+   "camera": "CAM_S18",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Itu sebabna, aya anak yang ketemu di tempat CEUK katanya udah dicari.",
+   "vo_speech_s": [
+    63.48,
+    67.5
+   ],
+   "vo_cut_s": [
+    63.32,
+    67.82
+   ],
+   "phase7_scene": "scenes/shot_S18.blend",
+   "phase7_note": "Top-down crane up: dari anak di balik daun -> tiga jejak senter yang lewat 0.8-1.8 m dari tempat sembunyi; warga di ujung jejak.",
+   "frames_60fps": 270,
+   "source_video": "clips/S18.mp4",
+   "source_sequence": "renders/final/S18/f####.png"
+  },
+  {
+   "id": "S19",
+   "segment": "6 Penutup",
+   "start_frame": 4071,
+   "end_frame": 4396,
+   "duration_s": 5.433,
+   "beat": "S19",
+   "narration": "Makanyahhh pas sareupnyahhh, dunia terasa beda… dan sedikit menyeramkan.",
+   "focal_target": "semak",
+   "new_information": "Bentuk gelap ternyata hanya semak yang bergoyang",
+   "shot_size": "medium",
+   "angle_family": "over-the-shoulder",
+   "camera_move": "reverse dolly reveal",
+   "camera_angle_reason": "Dari belakang anak",
+   "camera_movement_reason": "Mundur membuka konteks = lega",
+   "movement_start": "bentuk gelap",
+   "movement_end": "semak biasa + anak",
+   "reveal_technique": "none",
+   "transition_intent": "cut ke pulang",
+   "assets": [
+    "SET_gang_senja",
+    "PROP_bush",
+    "CHR_kid"
+   ],
+   "claims": [
+    "c11"
+   ],
+   "orientation_anchor": "semak",
+   "camera": "CAM_S19",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Makanyahhh pas sareupnyahhh, dunia terasa beda… dan sedikit menyeramkan.",
+   "vo_speech_s": [
+    68.14,
+    73.06
+   ],
+   "vo_cut_s": [
+    67.82,
+    73.26
+   ],
+   "phase7_scene": "scenes/shot_S19.blend",
+   "phase7_note": "Reverse dolly reveal: mulai rapat di bentuk gelap, mundur ke OTS anak; siluet memudar (presence 0.8->0) dan ternyata hanya semak yang bergoyang.",
+   "frames_60fps": 326,
+   "source_video": "clips/S19.mp4",
+   "source_sequence": "renders/final/S19/f####.png"
+  },
+  {
+   "id": "S20",
+   "segment": "6 Penutup",
+   "start_frame": 4397,
+   "end_frame": 4712,
+   "duration_s": 5.267,
+   "beat": "S20",
+   "narration": "Jadi kalau dipanggil pulang pas sareupna, balik weh. Mata maneh oge keur ganti sif.",
+   "focal_target": "anak masuk rumah",
+   "new_information": "Anak memungut bola, lari masuk rumah berlampu hangat; kamera naik ke langit biru tua (loop ke S01)",
+   "shot_size": "wide",
+   "angle_family": "rear three-quarter",
+   "camera_move": "crane up",
+   "camera_angle_reason": "Mengikuti anak pulang",
+   "camera_movement_reason": "Naik ke langit = loop",
+   "movement_start": "anak + bola",
+   "movement_end": "langit senja",
+   "reveal_technique": "none",
+   "transition_intent": "akhir / loop",
+   "assets": [
+    "SET_gang_senja",
+    "SET_house_exterior",
+    "CHR_kid",
+    "PROP_ball"
+   ],
+   "claims": [
+    "c05"
+   ],
+   "orientation_anchor": "anak masuk rumah",
+   "camera": "CAM_S20",
+   "lens_mm_or_ortho": null,
+   "fact_status": "qualified - lihat research/claims.json",
+   "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+   "timing_status": "vo_aligned (faster-whisper words + naskah final; listen-check pending)",
+   "vo_text_spoken_here": "Jadi kalau dipanggil pulang pas sareupna, balik weh. Mata maneh oge keur ganti sif.",
+   "vo_speech_s": [
+    73.46,
+    78.32
+   ],
+   "vo_cut_s": [
+    73.26,
+    78.524
+   ],
+   "phase7_scene": "scenes/shot_S20.blend",
+   "phase7_note": "Anak memungut bola, lari masuk rumah berlampu hangat; kamera crane up dan tilt ke langit biru tua (loop ke S01).",
+   "frames_60fps": 316,
+   "source_video": "clips/S20.mp4",
+   "source_sequence": "renders/final/S20/f####.png"
+  }
+ ],
+ "voiceover": {
+  "file": "voice over.mp3",
+  "duration_s": 78.524
+ },
+ "phase7_status": "blocking selesai 2026-11-28: 20 scene shot, contact sheet v1-v3, motion test S11",
+ "note_60fps": "Turunan shot_plan.json untuk handoff CapCut 60 fps. Sumber timing tetap shot_plan.json (detik sama)."
+}

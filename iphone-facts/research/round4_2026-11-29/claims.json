@@ -1,0 +1,223 @@
+{
+  "round": "iphone_round4_2026-11-29",
+  "claims": [
+    {
+      "id": "i4-c01",
+      "topic_id": "aksesori-tidak-didukung",
+      "claim": "Apple: alert 'Accessory may not be supported' bisa muncul bila aksesori rusak, tidak bersertifikat Apple/tidak didukung perangkat, atau port perangkat rusak/kotor.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "i01",
+          "url": "https://support.apple.com/en-us/101565",
+          "publisher": "Apple Support",
+          "title": "If an 'Accessory may not be supported' alert appears on your Apple device",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "exact",
+      "caveat": "Jangan bilang alert ini SELALU berarti kabel palsu; port kotor juga penyebab resmi."
+    },
+    {
+      "id": "i4-c02",
+      "topic_id": "aksesori-tidak-didukung",
+      "claim": "Aksesori MFi memakai IC khusus dari Apple yang mengirim sertifikat dan menjawab tantangan (challenge) dengan respons bertanda tangan; aksesori tanpa autentikasi dibatasi ke audio analog dan sebagian kecil kontrol pemutaran serial (UART).",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "i02",
+          "url": "https://support.apple.com/guide/security/sec70a4f377d/web",
+          "publisher": "Apple Platform Security",
+          "title": "Verifying accessories for Apple devices and services",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Bentuk chip & 'salaman' divisualkan konseptual; jangan klaim letak chip spesifik per kabel."
+    },
+    {
+      "id": "i4-c03",
+      "topic_id": "aksesori-tidak-didukung",
+      "claim": "Kabel tanpa sertifikasi bisa memicu alert karena gagal autentikasi.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "i01",
+          "url": "https://support.apple.com/en-us/101565",
+          "publisher": "Apple Support",
+          "title": "If an 'Accessory may not be supported' alert appears on your Apple device",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        },
+        {
+          "id": "i02",
+          "url": "https://support.apple.com/guide/security/sec70a4f377d/web",
+          "publisher": "Apple Platform Security",
+          "title": "Verifying accessories for Apple devices and services",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Inferensi dari dua dokumen Apple; Apple tidak menyatakan hubungan langsung alert = autentikasi gagal. Narasikan 'salah satu penyebabnya'."
+    },
+    {
+      "id": "i4-c04",
+      "topic_id": "riwayat-komponen-layar",
+      "claim": "Pesan 'Unknown Part' muncul bila display bukan part asli Apple, tidak berfungsi semestinya, belum diverifikasi/ditautkan setelah perbaikan, atau dimodifikasi; pesan ini tidak menghalangi pemakaian iPhone.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "i03",
+          "url": "https://support.apple.com/en-us/103256",
+          "publisher": "Apple Support",
+          "title": "About genuine iPhone displays",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "exact",
+      "caveat": ""
+    },
+    {
+      "id": "i4-c05",
+      "topic_id": "riwayat-komponen-layar",
+      "claim": "Dengan display non-genuine, True Tone mungkin tidak bekerja benar; juga Multi-Touch, sensor cahaya sekitar, kalibrasi warna, dan kecerahan bisa bermasalah.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "i03",
+          "url": "https://support.apple.com/en-us/103256",
+          "publisher": "Apple Support",
+          "title": "About genuine iPhone displays",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "exact",
+      "caveat": ""
+    },
+    {
+      "id": "i4-c06",
+      "topic_id": "riwayat-komponen-layar",
+      "claim": "Riwayat bisa dicek di Pengaturan > Umum > Info > Riwayat Komponen & Servis; iPhone 15 ke atas dengan iOS 18 menampilkan 'Used' bila display pernah terpasang di iPhone lain.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "i03",
+          "url": "https://support.apple.com/en-us/103256",
+          "publisher": "Apple Support",
+          "title": "About genuine iPhone displays",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "exact",
+      "caveat": "Cek nama menu versi bahasa Indonesia di iPhone asli sebelum dinarasikan."
+    },
+    {
+      "id": "i4-c07",
+      "topic_id": "riwayat-komponen-layar",
+      "claim": "True Tone hilang karena data kalibrasi tersimpan di chip display asli.",
+      "status": "unverified",
+      "sources": [
+        {
+          "id": "i04",
+          "url": "https://www.ifixit.com/Answers/View/784185/Auto+Brightness+and+True+tone+not+working+after+display+swap",
+          "publisher": "iFixit Answers",
+          "title": "Auto Brightness and True tone not working after display swap",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka (forum/anekdot)"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Hanya anekdot teknisi forum. JANGAN dinarasikan sebagai fakta."
+    },
+    {
+      "id": "i4-c08",
+      "topic_id": "cairan-terdeteksi-usbc",
+      "claim": "iPhone XS ke atas menampilkan alert cairan saat kabel/aksesori dicolok dan ada cairan di konektor; alasannya pin konektor/kabel bisa berkarat dan rusak permanen; ada opsi override darurat untuk tetap mengecas.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "i05",
+          "url": "https://support.apple.com/en-us/102643",
+          "publisher": "Apple Support",
+          "title": "If you see a liquid-detection alert on your iPhone",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "exact",
+      "caveat": ""
+    },
+    {
+      "id": "i4-c09",
+      "topic_id": "cairan-terdeteksi-usbc",
+      "claim": "Deteksi cairan dilakukan dengan mengukur perubahan resistansi listrik antar-pin.",
+      "status": "unverified",
+      "sources": [
+        {
+          "id": "i06",
+          "url": "https://www.ifixit.com/Wiki/Liquid_Detected_in_Lightning_Connector",
+          "publisher": "iFixit Wiki",
+          "title": "Liquid Detected in Lightning Connector",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka (dugaan pihak ketiga)"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Apple tidak menjelaskan cara deteksi. Fokuskan naskah ke KENAPA (korosi), bukan BAGAIMANA."
+    },
+    {
+      "id": "i4-c10",
+      "topic_id": "titik-hijau-foto-malam",
+      "claim": "Titik hijau di foto malam adalah lens flare/ghost: pantulan cahaya terang antar-elemen lensa, muncul berlawanan arah dari sumber cahaya.",
+      "status": "unverified",
+      "sources": [
+        {
+          "id": "i07",
+          "url": "https://discussions.apple.com/docs/DOC-250004327",
+          "publisher": "Apple Community (pengguna, bukan Apple)",
+          "title": "iPhone Camera Lens Flare and Reflections",
+          "inspected": "dicoba dibuka 2026-11-29 tapi GAGAL dimuat; isi hanya dari ringkasan pencarian (redirect ke beranda Apple)"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Sumber satu-satunya forum pengguna dan gagal dibuka. Cari referensi optik (lens ghosting) sebelum produksi."
+    },
+    {
+      "id": "i4-c11",
+      "topic_id": "panorama-hantu",
+      "claim": "Foto viral iPhone 'glitch in the matrix' (2023) kemungkinan diambil tanpa sengaja dengan mode panorama; subjek bergerak saat kamera menyapu sehingga pose berbeda dijahit jadi satu.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "i08",
+          "url": "https://9to5mac.com/2023/12/02/heres-whats-actually-going-on-in-that-viral-glitch-in-the-matrix-iphone-mirror-picture/",
+          "publisher": "9to5Mac",
+          "title": "Here's what's actually going on in that viral 'glitch in the matrix' iPhone mirror picture",
+          "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+        }
+      ],
+      "visualization_type": "reconstruction",
+      "caveat": "Satu kasus, analisis kreator YouTube via jurnalisme; bukan pernyataan Apple."
+    },
+    {
+      "id": "i4-c12",
+      "topic_id": "sinyal-iphone",
+      "claim": "iPhone Air memakai modem Apple C1X, sedangkan iPhone 17 Pro Max memakai modem Qualcomm Snapdragon X80.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "i09",
+          "url": "https://9to5mac.com/2025/09/24/why-iphone-17-pro-doesnt-have-apples-new-c1x-modem/",
+          "publisher": "9to5Mac",
+          "title": "Why iPhone 17 Pro doesn't have Apple's new C1X modem",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+        },
+        {
+          "id": "i10",
+          "url": "https://www.macrumors.com/2025/09/19/iphone-17-pro-max-qualcomm-snapdragon-x80",
+          "publisher": "MacRumors",
+          "title": "iPhone 17 Pro Max Teardown Reveals Qualcomm's Snapdragon X80 Modem",
+          "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+        }
+      ],
+      "visualization_type": "exact",
+      "caveat": "Dari ringkasan pencarian; klaim 'sinyal iPhone jelek' sendiri TIDAK punya sumber."
+    }
+  ]
+}

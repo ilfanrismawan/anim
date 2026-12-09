@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "id": "NASA-1",
+      "publisher": "NASA STEM Team",
+      "title": "What Is Microgravity?",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
+      "published": "2012-02-15",
+      "accessed": "2026-11-18",
+      "source_type": "official NASA educational source",
+      "inspected_sections": [
+        "Is There Gravity in Space?",
+        "Why Do Objects Float in Orbit?",
+        "How Can Spacecraft Fall Around Earth?"
+      ],
+      "supports": [
+        "Gravitasi tetap ada di orbit rendah; NASA memberi contoh gravitasi di ketinggian ISS sekitar 90% gravitasi permukaan.",
+        "Kru, wahana, dan benda di dalamnya sama-sama jatuh sehingga tampak melayang relatif satu sama lain.",
+        "Wahana bergerak maju cukup cepat sehingga lintasan jatuhnya mengikuti lengkungan Bumi."
+      ],
+      "caveat": "Angka 90% dan 17.500 mil/jam tidak wajib masuk naskah agar tidak membebani video."
+    },
+    {
+      "id": "NASA-2",
+      "publisher": "NASA Glenn Research Center",
+      "title": "Free Falling Objects",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/free-falling-objects/",
+      "published": null,
+      "accessed": "2026-11-18",
+      "source_type": "official NASA technical education page",
+      "inspected_sections": [
+        "Free Falling",
+        "Acceleration"
+      ],
+      "supports": [
+        "Objek yang jatuh bebas bersama akan mengalami percepatan gravitasi yang sama (dengan asumsi hambatan udara diabaikan); astronaut dan wahana mengorbit berada dalam jatuh bebas bersama."
+      ],
+      "caveat": "Penjelasan dasar mekanika; model video tetap skematis."
+    },
+    {
+      "id": "NASA-3",
+      "publisher": "NASA Science",
+      "title": "Chapter 3: Gravity & Mechanics — Freefall",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/",
+      "published": null,
+      "accessed": "2026-11-18",
+      "source_type": "official NASA flight education page",
+      "inspected_sections": [
+        "How Orbits Work",
+        "Orbiting a Real Planet",
+        "Freefall"
+      ],
+      "supports": [
+        "Wahana mendapat dorongan awal untuk mencapai orbit dan kemudian terus jatuh mengelilingi Bumi; orang di dalam wahana jatuh pada laju yang sama."
+      ],
+      "caveat": "Analogi meriam Newton di halaman NASA merupakan model penjelas yang mengabaikan beberapa detail fisik; animasi tidak akan menyajikannya sebagai rekonstruksi literal."
+    }
+  ]
+}

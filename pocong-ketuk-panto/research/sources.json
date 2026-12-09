@@ -1,0 +1,60 @@
+{
+  "sources": [
+    {
+      "id": "k01",
+      "url": "https://www.metrotvnews.com/read/ba4CPleB-geger-teror-pocong-resahkan-warga-bandung-barat-polisi-gencarkan-patroli",
+      "publisher": "Metro TV News, Roni Kurniawan, 25 Mei 2026",
+      "title": "Geger Teror Pocong Resahkan Warga Bandung Barat, Polisi Gencarkan Patroli",
+      "accessed": "2026-12-04",
+      "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+    },
+    {
+      "id": "k02",
+      "url": "https://www.cna.id/indonesia/viral-pocong-bersenjata-golok-bergentayangan-di-bandung-barat-warga-resah-47556",
+      "publisher": "CNA Indonesia (Mediacorp), 26 Mei 2026",
+      "title": "Viral pocong bersenjata golok 'bergentayangan' di Bandung Barat, warga resah",
+      "accessed": "2026-12-04",
+      "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+    },
+    {
+      "id": "k03",
+      "url": "https://www.inews.id/playlists/polres-cimahi-pastikan-video-viral-teror-ketuk-pintu-pocong-di-kbb-cimahi-murni-hoaks",
+      "publisher": "iNews.id, 28 Mei 2026",
+      "title": "Polres Cimahi Pastikan Video Viral Teror Ketuk Pintu Pocong di KBB-Cimahi Murni Hoaks",
+      "accessed": "2026-12-04",
+      "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+    },
+    {
+      "id": "k04",
+      "url": "https://www.rctiplus.com/news/detail/terkini/5393257/polres-cimahi-pastikan-video-viral-teror-ketuk-pintu-pocong-di-kbb-cimahi-murni-hoaks",
+      "publisher": "RCTI+ (isi = artikel iNews yang sama, BUKAN sumber independen)",
+      "title": "Polres Cimahi Pastikan Video Viral Teror Ketuk Pintu Pocong di KBB-Cimahi Murni Hoaks",
+      "accessed": "2026-12-04",
+      "inspected": "full text dibaca 2026-12-04 (web-fetch); teks identik dengan k03"
+    },
+    {
+      "id": "k05",
+      "url": "https://www.rctiplus.com/news/detail/nasional/5390978/penampakan-pocong-viral-yang-teror-warga-jember--ternyata-hoaks-hasil-ai",
+      "publisher": "RCTI+",
+      "title": "Penampakan Pocong Viral yang Teror Warga Jember, Ternyata Hoaks Hasil AI",
+      "accessed": "2026-12-04",
+      "inspected": "judul dari hasil pencarian; full text BELUM dibuka"
+    },
+    {
+      "id": "k06",
+      "url": "https://www.detik.com/jabar/berita/d-8505888/polisi-sebut-teror-pocong-resahkan-warga-kbb-ulah-remaja-iseng-gunakan-ai",
+      "publisher": "detikJabar, Whisnu Pradana, 26 Mei 2026 15:46 WIB",
+      "title": "Polisi Sebut Teror Pocong Resahkan Warga KBB Ulah Remaja Iseng Gunakan AI",
+      "accessed": "2026-12-08",
+      "inspected": "full text dibaca 2026-12-08 (web-fetch); liputan sendiri, bukan salinan iNews"
+    },
+    {
+      "id": "k07",
+      "url": "https://news.detik.com/berita/d-8506021/heboh-pocong-gedor-rumah-di-bandung-barat-ternyata-video-ai-ulah-5-remaja",
+      "publisher": "detikNews, 26 Mei 2026 (versi ringkas dari k06, BUKAN sumber independen terpisah)",
+      "title": "Heboh Pocong Gedor Rumah di Bandung Barat, Ternyata Video AI Ulah 5 Remaja",
+      "accessed": "2026-12-08",
+      "inspected": "full text dibaca 2026-12-08 (web-fetch)"
+    }
+  ]
+}

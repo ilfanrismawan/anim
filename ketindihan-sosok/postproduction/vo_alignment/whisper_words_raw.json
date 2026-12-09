@@ -1,0 +1,1487 @@
+{
+ "source": "vo_ketindihan.mp3",
+ "model": "faster-whisper medium int8",
+ "language": "id",
+ "duration": 106.919,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.6,
+   "text": "Maneh hudang tengah malem, awak gak bisa gerak. Terus, di pojok kamar, ada yang nangtung.",
+   "words": [
+    {
+     "word": "Maneh",
+     "start": 0.0,
+     "end": 0.62,
+     "prob": 0.477
+    },
+    {
+     "word": "hudang",
+     "start": 0.62,
+     "end": 0.96,
+     "prob": 0.839
+    },
+    {
+     "word": "tengah",
+     "start": 0.96,
+     "end": 1.34,
+     "prob": 0.98
+    },
+    {
+     "word": "malem,",
+     "start": 1.34,
+     "end": 2.18,
+     "prob": 0.716
+    },
+    {
+     "word": "awak",
+     "start": 2.38,
+     "end": 2.54,
+     "prob": 0.187
+    },
+    {
+     "word": "gak",
+     "start": 2.54,
+     "end": 2.7,
+     "prob": 0.612
+    },
+    {
+     "word": "bisa",
+     "start": 2.7,
+     "end": 2.94,
+     "prob": 0.989
+    },
+    {
+     "word": "gerak.",
+     "start": 2.94,
+     "end": 3.8,
+     "prob": 0.999
+    },
+    {
+     "word": "Terus,",
+     "start": 3.84,
+     "end": 4.26,
+     "prob": 0.986
+    },
+    {
+     "word": "di",
+     "start": 4.4,
+     "end": 4.44,
+     "prob": 0.97
+    },
+    {
+     "word": "pojok",
+     "start": 4.44,
+     "end": 4.7,
+     "prob": 0.946
+    },
+    {
+     "word": "kamar,",
+     "start": 4.7,
+     "end": 5.3,
+     "prob": 0.995
+    },
+    {
+     "word": "ada",
+     "start": 5.5,
+     "end": 5.54,
+     "prob": 0.996
+    },
+    {
+     "word": "yang",
+     "start": 5.54,
+     "end": 5.72,
+     "prob": 0.992
+    },
+    {
+     "word": "nangtung.",
+     "start": 5.72,
+     "end": 6.6,
+     "prob": 0.738
+    }
+   ]
+  },
+  {
+   "start": 6.76,
+   "end": 12.9,
+   "text": "Ningalian maneh, ayah ngajorowok. Suara gak kaluar. Dada berasa berat. Kayak ayah nuneken.",
+   "words": [
+    {
+     "word": "Ningalian",
+     "start": 6.76,
+     "end": 7.16,
+     "prob": 0.391
+    },
+    {
+     "word": "maneh,",
+     "start": 7.16,
+     "end": 7.56,
+     "prob": 0.803
+    },
+    {
+     "word": "ayah",
+     "start": 7.58,
+     "end": 7.78,
+     "prob": 0.642
+    },
+    {
+     "word": "ngajorowok.",
+     "start": 7.78,
+     "end": 8.68,
+     "prob": 0.651
+    },
+    {
+     "word": "Suara",
+     "start": 8.82,
+     "end": 9.12,
+     "prob": 0.99
+    },
+    {
+     "word": "gak",
+     "start": 9.12,
+     "end": 9.3,
+     "prob": 0.944
+    },
+    {
+     "word": "kaluar.",
+     "start": 9.3,
+     "end": 9.9,
+     "prob": 0.656
+    },
+    {
+     "word": "Dada",
+     "start": 10.38,
+     "end": 10.64,
+     "prob": 0.782
+    },
+    {
+     "word": "berasa",
+     "start": 10.64,
+     "end": 11.02,
+     "prob": 0.977
+    },
+    {
+     "word": "berat.",
+     "start": 11.02,
+     "end": 11.56,
+     "prob": 0.998
+    },
+    {
+     "word": "Kayak",
+     "start": 11.72,
+     "end": 11.92,
+     "prob": 0.96
+    },
+    {
+     "word": "ayah",
+     "start": 11.92,
+     "end": 12.18,
+     "prob": 0.976
+    },
+    {
+     "word": "nuneken.",
+     "start": 12.18,
+     "end": 12.9,
+     "prob": 0.756
+    }
+   ]
+  },
+  {
+   "start": 13.26,
+   "end": 20.38,
+   "text": "Nah, hanya pas ketindihan, sok ayah sosok. Gak kabeh ngalamin, tapi banyak pisan yang ngerasa.",
+   "words": [
+    {
+     "word": "Nah,",
+     "start": 13.26,
+     "end": 13.44,
+     "prob": 0.97
+    },
+    {
+     "word": "hanya",
+     "start": 13.62,
+     "end": 13.74,
+     "prob": 0.957
+    },
+    {
+     "word": "pas",
+     "start": 13.74,
+     "end": 14.24,
+     "prob": 0.956
+    },
+    {
+     "word": "ketindihan,",
+     "start": 14.24,
+     "end": 14.88,
+     "prob": 0.903
+    },
+    {
+     "word": "sok",
+     "start": 15.08,
+     "end": 15.4,
+     "prob": 0.631
+    },
+    {
+     "word": "ayah",
+     "start": 15.4,
+     "end": 16.04,
+     "prob": 0.981
+    },
+    {
+     "word": "sosok.",
+     "start": 16.04,
+     "end": 16.54,
+     "prob": 0.887
+    },
+    {
+     "word": "Gak",
+     "start": 17.04,
+     "end": 17.24,
+     "prob": 0.808
+    },
+    {
+     "word": "kabeh",
+     "start": 17.24,
+     "end": 17.62,
+     "prob": 0.796
+    },
+    {
+     "word": "ngalamin,",
+     "start": 17.62,
+     "end": 18.04,
+     "prob": 0.967
+    },
+    {
+     "word": "tapi",
+     "start": 18.3,
+     "end": 18.56,
+     "prob": 0.991
+    },
+    {
+     "word": "banyak",
+     "start": 18.56,
+     "end": 19.1,
+     "prob": 0.995
+    },
+    {
+     "word": "pisan",
+     "start": 19.1,
+     "end": 19.56,
+     "prob": 0.585
+    },
+    {
+     "word": "yang",
+     "start": 19.56,
+     "end": 19.7,
+     "prob": 0.975
+    },
+    {
+     "word": "ngerasa.",
+     "start": 19.7,
+     "end": 20.38,
+     "prob": 0.888
+    }
+   ]
+  },
+  {
+   "start": 20.6,
+   "end": 26.5,
+   "text": "Sama ia yang paling aneh. Kata hiji peneliti, banyak yang merasa itu bukan jelemah.",
+   "words": [
+    {
+     "word": "Sama",
+     "start": 20.6,
+     "end": 20.88,
+     "prob": 0.989
+    },
+    {
+     "word": "ia",
+     "start": 20.88,
+     "end": 21.18,
+     "prob": 0.475
+    },
+    {
+     "word": "yang",
+     "start": 21.18,
+     "end": 21.36,
+     "prob": 0.975
+    },
+    {
+     "word": "paling",
+     "start": 21.36,
+     "end": 21.64,
+     "prob": 0.999
+    },
+    {
+     "word": "aneh.",
+     "start": 21.64,
+     "end": 22.1,
+     "prob": 0.985
+    },
+    {
+     "word": "Kata",
+     "start": 22.38,
+     "end": 22.62,
+     "prob": 0.93
+    },
+    {
+     "word": "hiji",
+     "start": 22.62,
+     "end": 22.94,
+     "prob": 0.5
+    },
+    {
+     "word": "peneliti,",
+     "start": 22.94,
+     "end": 23.62,
+     "prob": 0.883
+    },
+    {
+     "word": "banyak",
+     "start": 23.98,
+     "end": 24.16,
+     "prob": 0.971
+    },
+    {
+     "word": "yang",
+     "start": 24.16,
+     "end": 24.42,
+     "prob": 0.996
+    },
+    {
+     "word": "merasa",
+     "start": 24.42,
+     "end": 24.88,
+     "prob": 0.936
+    },
+    {
+     "word": "itu",
+     "start": 24.88,
+     "end": 25.32,
+     "prob": 0.955
+    },
+    {
+     "word": "bukan",
+     "start": 25.32,
+     "end": 25.68,
+     "prob": 0.995
+    },
+    {
+     "word": "jelemah.",
+     "start": 25.68,
+     "end": 26.5,
+     "prob": 0.709
+    }
+   ]
+  },
+  {
+   "start": 26.5,
+   "end": 31.32,
+   "text": "Walaupun kelihatannya manusia, biasanya manusia yang gak dikenal, ngaku.",
+   "words": [
+    {
+     "word": "Walaupun",
+     "start": 26.5,
+     "end": 27.06,
+     "prob": 0.738
+    },
+    {
+     "word": "kelihatannya",
+     "start": 27.06,
+     "end": 27.54,
+     "prob": 0.87
+    },
+    {
+     "word": "manusia,",
+     "start": 27.54,
+     "end": 28.18,
+     "prob": 0.951
+    },
+    {
+     "word": "biasanya",
+     "start": 28.6,
+     "end": 29.5,
+     "prob": 0.721
+    },
+    {
+     "word": "manusia",
+     "start": 29.5,
+     "end": 30.12,
+     "prob": 0.958
+    },
+    {
+     "word": "yang",
+     "start": 30.12,
+     "end": 30.24,
+     "prob": 0.976
+    },
+    {
+     "word": "gak",
+     "start": 30.24,
+     "end": 30.42,
+     "prob": 0.194
+    },
+    {
+     "word": "dikenal,",
+     "start": 30.42,
+     "end": 30.8,
+     "prob": 0.984
+    },
+    {
+     "word": "ngaku.",
+     "start": 31.1,
+     "end": 31.32,
+     "prob": 0.802
+    }
+   ]
+  },
+  {
+   "start": 31.92,
+   "end": 36.88,
+   "text": "Maneh pernah kan? Belum liat nanahon, tapi dah yakin ada ngeliatin di pojok?",
+   "words": [
+    {
+     "word": "Maneh",
+     "start": 31.92,
+     "end": 32.3,
+     "prob": 0.403
+    },
+    {
+     "word": "pernah",
+     "start": 32.3,
+     "end": 32.6,
+     "prob": 0.937
+    },
+    {
+     "word": "kan?",
+     "start": 32.6,
+     "end": 33.12,
+     "prob": 0.882
+    },
+    {
+     "word": "Belum",
+     "start": 33.14,
+     "end": 33.32,
+     "prob": 0.978
+    },
+    {
+     "word": "liat",
+     "start": 33.32,
+     "end": 33.54,
+     "prob": 0.827
+    },
+    {
+     "word": "nanahon,",
+     "start": 33.54,
+     "end": 34.18,
+     "prob": 0.437
+    },
+    {
+     "word": "tapi",
+     "start": 34.38,
+     "end": 34.52,
+     "prob": 0.981
+    },
+    {
+     "word": "dah",
+     "start": 34.52,
+     "end": 34.74,
+     "prob": 0.784
+    },
+    {
+     "word": "yakin",
+     "start": 34.74,
+     "end": 35.24,
+     "prob": 0.984
+    },
+    {
+     "word": "ada",
+     "start": 35.24,
+     "end": 35.54,
+     "prob": 0.916
+    },
+    {
+     "word": "ngeliatin",
+     "start": 35.54,
+     "end": 36.04,
+     "prob": 0.802
+    },
+    {
+     "word": "di",
+     "start": 36.04,
+     "end": 36.24,
+     "prob": 0.964
+    },
+    {
+     "word": "pojok?",
+     "start": 36.24,
+     "end": 36.88,
+     "prob": 0.957
+    }
+   ]
+  },
+  {
+   "start": 37.04,
+   "end": 41.18,
+   "text": "Rasa ayah nun hadir datang hela. Sosoknya nanti.",
+   "words": [
+    {
+     "word": "Rasa",
+     "start": 37.04,
+     "end": 37.54,
+     "prob": 0.964
+    },
+    {
+     "word": "ayah",
+     "start": 37.54,
+     "end": 37.98,
+     "prob": 0.787
+    },
+    {
+     "word": "nun",
+     "start": 37.98,
+     "end": 38.16,
+     "prob": 0.004
+    },
+    {
+     "word": "hadir",
+     "start": 38.16,
+     "end": 38.74,
+     "prob": 0.906
+    },
+    {
+     "word": "datang",
+     "start": 38.74,
+     "end": 39.18,
+     "prob": 0.914
+    },
+    {
+     "word": "hela.",
+     "start": 39.18,
+     "end": 39.78,
+     "prob": 0.503
+    },
+    {
+     "word": "Sosoknya",
+     "start": 39.96,
+     "end": 40.46,
+     "prob": 0.852
+    },
+    {
+     "word": "nanti.",
+     "start": 40.46,
+     "end": 41.18,
+     "prob": 0.992
+    }
+   ]
+  },
+  {
+   "start": 41.44,
+   "end": 45.68,
+   "text": "Di Turki disebutnya Karabasan. Di Italia, Pandafeche.",
+   "words": [
+    {
+     "word": "Di",
+     "start": 41.44,
+     "end": 41.58,
+     "prob": 0.979
+    },
+    {
+     "word": "Turki",
+     "start": 41.58,
+     "end": 42.16,
+     "prob": 0.964
+    },
+    {
+     "word": "disebutnya",
+     "start": 42.16,
+     "end": 42.92,
+     "prob": 0.917
+    },
+    {
+     "word": "Karabasan.",
+     "start": 42.92,
+     "end": 43.64,
+     "prob": 0.744
+    },
+    {
+     "word": "Di",
+     "start": 43.98,
+     "end": 44.16,
+     "prob": 0.986
+    },
+    {
+     "word": "Italia,",
+     "start": 44.16,
+     "end": 44.64,
+     "prob": 0.977
+    },
+    {
+     "word": "Pandafeche.",
+     "start": 44.9,
+     "end": 45.68,
+     "prob": 0.317
+    }
+   ]
+  },
+  {
+   "start": 45.94,
+   "end": 51.92,
+   "text": "Di Kitamah, ereup-ereup. Beda nagara, tapi ceritanya mirip pisan. Kenapa bisa saruah?",
+   "words": [
+    {
+     "word": "Di",
+     "start": 45.94,
+     "end": 46.06,
+     "prob": 0.844
+    },
+    {
+     "word": "Kitamah,",
+     "start": 46.06,
+     "end": 46.64,
+     "prob": 0.797
+    },
+    {
+     "word": "ereup",
+     "start": 46.8,
+     "end": 46.98,
+     "prob": 0.096
+    },
+    {
+     "word": "-ereup.",
+     "start": 46.98,
+     "end": 47.62,
+     "prob": 0.816
+    },
+    {
+     "word": "Beda",
+     "start": 47.76,
+     "end": 48.0,
+     "prob": 0.977
+    },
+    {
+     "word": "nagara,",
+     "start": 48.0,
+     "end": 48.62,
+     "prob": 0.664
+    },
+    {
+     "word": "tapi",
+     "start": 48.74,
+     "end": 48.94,
+     "prob": 0.997
+    },
+    {
+     "word": "ceritanya",
+     "start": 48.94,
+     "end": 49.52,
+     "prob": 0.995
+    },
+    {
+     "word": "mirip",
+     "start": 49.52,
+     "end": 50.0,
+     "prob": 0.997
+    },
+    {
+     "word": "pisan.",
+     "start": 50.0,
+     "end": 50.68,
+     "prob": 0.155
+    },
+    {
+     "word": "Kenapa",
+     "start": 50.82,
+     "end": 51.2,
+     "prob": 0.943
+    },
+    {
+     "word": "bisa",
+     "start": 51.2,
+     "end": 51.44,
+     "prob": 0.865
+    },
+    {
+     "word": "saruah?",
+     "start": 51.44,
+     "end": 51.92,
+     "prob": 0.53
+    }
+   ]
+  },
+  {
+   "start": 52.3,
+   "end": 55.36,
+   "text": "Al-qiththatu naa-imatun tahtas-sariir.",
+   "words": [
+    {
+     "word": "Al",
+     "start": 52.3,
+     "end": 52.56,
+     "prob": 0.616
+    },
+    {
+     "word": "-qiththatu",
+     "start": 52.56,
+     "end": 53.46,
+     "prob": 0.276
+    },
+    {
+     "word": "naa",
+     "start": 53.46,
+     "end": 53.92,
+     "prob": 0.382
+    },
+    {
+     "word": "-imatun",
+     "start": 53.92,
+     "end": 54.4,
+     "prob": 0.311
+    },
+    {
+     "word": "tahtas",
+     "start": 54.4,
+     "end": 54.96,
+     "prob": 0.32
+    },
+    {
+     "word": "-sariir.",
+     "start": 54.96,
+     "end": 55.36,
+     "prob": 0.437
+    }
+   ]
+  },
+  {
+   "start": 55.36,
+   "end": 61.54,
+   "text": "Sebab yang bikin saruah, otak maneh sendiri. Pas ketindihan, otak udah hudang setengah.",
+   "words": [
+    {
+     "word": "Sebab",
+     "start": 55.36,
+     "end": 56.18,
+     "prob": 0.473
+    },
+    {
+     "word": "yang",
+     "start": 56.18,
+     "end": 56.38,
+     "prob": 0.615
+    },
+    {
+     "word": "bikin",
+     "start": 56.38,
+     "end": 56.64,
+     "prob": 0.804
+    },
+    {
+     "word": "saruah,",
+     "start": 56.64,
+     "end": 57.26,
+     "prob": 0.225
+    },
+    {
+     "word": "otak",
+     "start": 57.46,
+     "end": 57.7,
+     "prob": 0.998
+    },
+    {
+     "word": "maneh",
+     "start": 57.7,
+     "end": 57.98,
+     "prob": 0.521
+    },
+    {
+     "word": "sendiri.",
+     "start": 57.98,
+     "end": 58.58,
+     "prob": 0.985
+    },
+    {
+     "word": "Pas",
+     "start": 59.0,
+     "end": 59.1,
+     "prob": 0.799
+    },
+    {
+     "word": "ketindihan,",
+     "start": 59.1,
+     "end": 59.88,
+     "prob": 0.913
+    },
+    {
+     "word": "otak",
+     "start": 60.1,
+     "end": 60.32,
+     "prob": 0.998
+    },
+    {
+     "word": "udah",
+     "start": 60.32,
+     "end": 60.56,
+     "prob": 0.821
+    },
+    {
+     "word": "hudang",
+     "start": 60.56,
+     "end": 60.84,
+     "prob": 0.953
+    },
+    {
+     "word": "setengah.",
+     "start": 60.84,
+     "end": 61.54,
+     "prob": 0.945
+    }
+   ]
+  },
+  {
+   "start": 61.64,
+   "end": 65.96,
+   "text": "Tapi setengahnya lagi masih mimpi. Otot masih dikunci lemes.",
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 61.64,
+     "end": 61.9,
+     "prob": 0.968
+    },
+    {
+     "word": "setengahnya",
+     "start": 61.9,
+     "end": 62.52,
+     "prob": 0.985
+    },
+    {
+     "word": "lagi",
+     "start": 62.52,
+     "end": 62.84,
+     "prob": 0.984
+    },
+    {
+     "word": "masih",
+     "start": 62.84,
+     "end": 63.22,
+     "prob": 0.91
+    },
+    {
+     "word": "mimpi.",
+     "start": 63.22,
+     "end": 64.0,
+     "prob": 0.997
+    },
+    {
+     "word": "Otot",
+     "start": 64.2,
+     "end": 64.48,
+     "prob": 0.986
+    },
+    {
+     "word": "masih",
+     "start": 64.48,
+     "end": 64.78,
+     "prob": 0.988
+    },
+    {
+     "word": "dikunci",
+     "start": 64.78,
+     "end": 65.2,
+     "prob": 0.789
+    },
+    {
+     "word": "lemes.",
+     "start": 65.2,
+     "end": 65.96,
+     "prob": 0.955
+    }
+   ]
+  },
+  {
+   "start": 66.16,
+   "end": 70.88,
+   "text": "Para peneliti menyongka, bagian otak yang tugasnya jaga bahaya ikut hurung.",
+   "words": [
+    {
+     "word": "Para",
+     "start": 66.16,
+     "end": 66.36,
+     "prob": 0.986
+    },
+    {
+     "word": "peneliti",
+     "start": 66.36,
+     "end": 66.78,
+     "prob": 0.936
+    },
+    {
+     "word": "menyongka,",
+     "start": 66.78,
+     "end": 67.46,
+     "prob": 0.713
+    },
+    {
+     "word": "bagian",
+     "start": 67.8,
+     "end": 68.08,
+     "prob": 0.992
+    },
+    {
+     "word": "otak",
+     "start": 68.08,
+     "end": 68.46,
+     "prob": 0.999
+    },
+    {
+     "word": "yang",
+     "start": 68.46,
+     "end": 68.62,
+     "prob": 0.972
+    },
+    {
+     "word": "tugasnya",
+     "start": 68.62,
+     "end": 69.22,
+     "prob": 0.969
+    },
+    {
+     "word": "jaga",
+     "start": 69.22,
+     "end": 69.58,
+     "prob": 0.992
+    },
+    {
+     "word": "bahaya",
+     "start": 69.58,
+     "end": 70.04,
+     "prob": 0.998
+    },
+    {
+     "word": "ikut",
+     "start": 70.04,
+     "end": 70.48,
+     "prob": 0.791
+    },
+    {
+     "word": "hurung.",
+     "start": 70.48,
+     "end": 70.88,
+     "prob": 0.985
+    }
+   ]
+  },
+  {
+   "start": 71.12,
+   "end": 76.0,
+   "text": "Siagapol! Tapi awak gak bisa kabur. Otak yang keringimpi, nyari jawaban.",
+   "words": [
+    {
+     "word": "Siagapol!",
+     "start": 71.12,
+     "end": 71.74,
+     "prob": 0.757
+    },
+    {
+     "word": "Tapi",
+     "start": 72.16,
+     "end": 72.32,
+     "prob": 0.949
+    },
+    {
+     "word": "awak",
+     "start": 72.32,
+     "end": 72.52,
+     "prob": 0.486
+    },
+    {
+     "word": "gak",
+     "start": 72.52,
+     "end": 72.7,
+     "prob": 0.567
+    },
+    {
+     "word": "bisa",
+     "start": 72.7,
+     "end": 72.9,
+     "prob": 0.995
+    },
+    {
+     "word": "kabur.",
+     "start": 72.9,
+     "end": 73.56,
+     "prob": 0.991
+    },
+    {
+     "word": "Otak",
+     "start": 73.86,
+     "end": 74.22,
+     "prob": 0.993
+    },
+    {
+     "word": "yang",
+     "start": 74.22,
+     "end": 74.4,
+     "prob": 0.996
+    },
+    {
+     "word": "keringimpi,",
+     "start": 74.4,
+     "end": 74.94,
+     "prob": 0.735
+    },
+    {
+     "word": "nyari",
+     "start": 75.06,
+     "end": 75.34,
+     "prob": 0.656
+    },
+    {
+     "word": "jawaban.",
+     "start": 75.34,
+     "end": 76.0,
+     "prob": 0.985
+    }
+   ]
+  },
+  {
+   "start": 76.32,
+   "end": 80.88,
+   "text": "Bahayanya dimana? Terus ngagambar sendiri diri. Inamashudubu!",
+   "words": [
+    {
+     "word": "Bahayanya",
+     "start": 76.32,
+     "end": 76.74,
+     "prob": 0.982
+    },
+    {
+     "word": "dimana?",
+     "start": 76.74,
+     "end": 77.48,
+     "prob": 0.866
+    },
+    {
+     "word": "Terus",
+     "start": 77.72,
+     "end": 78.06,
+     "prob": 0.988
+    },
+    {
+     "word": "ngagambar",
+     "start": 78.06,
+     "end": 78.6,
+     "prob": 0.764
+    },
+    {
+     "word": "sendiri",
+     "start": 78.6,
+     "end": 78.86,
+     "prob": 0.887
+    },
+    {
+     "word": "diri.",
+     "start": 78.86,
+     "end": 79.36,
+     "prob": 0.826
+    },
+    {
+     "word": "Inamashudubu!",
+     "start": 80.22,
+     "end": 80.88,
+     "prob": 0.578
+    }
+   ]
+  },
+  {
+   "start": 80.88,
+   "end": 86.18,
+   "text": "Dadah berat juga saruah. Para peneliti menyongka soalnya otot lagi dikunci.",
+   "words": [
+    {
+     "word": "Dadah",
+     "start": 80.88,
+     "end": 81.58,
+     "prob": 0.621
+    },
+    {
+     "word": "berat",
+     "start": 81.58,
+     "end": 81.84,
+     "prob": 0.995
+    },
+    {
+     "word": "juga",
+     "start": 81.84,
+     "end": 82.28,
+     "prob": 0.995
+    },
+    {
+     "word": "saruah.",
+     "start": 82.28,
+     "end": 82.96,
+     "prob": 0.334
+    },
+    {
+     "word": "Para",
+     "start": 83.24,
+     "end": 83.32,
+     "prob": 0.982
+    },
+    {
+     "word": "peneliti",
+     "start": 83.32,
+     "end": 83.76,
+     "prob": 0.948
+    },
+    {
+     "word": "menyongka",
+     "start": 83.76,
+     "end": 84.44,
+     "prob": 0.865
+    },
+    {
+     "word": "soalnya",
+     "start": 84.44,
+     "end": 84.94,
+     "prob": 0.898
+    },
+    {
+     "word": "otot",
+     "start": 84.94,
+     "end": 85.36,
+     "prob": 0.996
+    },
+    {
+     "word": "lagi",
+     "start": 85.36,
+     "end": 85.6,
+     "prob": 0.976
+    },
+    {
+     "word": "dikunci.",
+     "start": 85.6,
+     "end": 86.18,
+     "prob": 0.688
+    }
+   ]
+  },
+  {
+   "start": 86.5,
+   "end": 90.26,
+   "text": "Napas berasa berat. Padahal otot napas mah tetep jalan.",
+   "words": [
+    {
+     "word": "Napas",
+     "start": 86.5,
+     "end": 86.88,
+     "prob": 0.911
+    },
+    {
+     "word": "berasa",
+     "start": 86.88,
+     "end": 87.22,
+     "prob": 0.979
+    },
+    {
+     "word": "berat.",
+     "start": 87.22,
+     "end": 87.78,
+     "prob": 0.998
+    },
+    {
+     "word": "Padahal",
+     "start": 87.86,
+     "end": 88.4,
+     "prob": 0.988
+    },
+    {
+     "word": "otot",
+     "start": 88.4,
+     "end": 88.74,
+     "prob": 0.968
+    },
+    {
+     "word": "napas",
+     "start": 88.74,
+     "end": 89.12,
+     "prob": 0.958
+    },
+    {
+     "word": "mah",
+     "start": 89.12,
+     "end": 89.26,
+     "prob": 0.928
+    },
+    {
+     "word": "tetep",
+     "start": 89.26,
+     "end": 89.56,
+     "prob": 0.845
+    },
+    {
+     "word": "jalan.",
+     "start": 89.56,
+     "end": 90.26,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "start": 90.5,
+   "end": 94.48,
+   "text": "Kabar bagusnya, sosok eta gak bisa nyabak maneh. Gak bahaya.",
+   "words": [
+    {
+     "word": "Kabar",
+     "start": 90.5,
+     "end": 90.72,
+     "prob": 0.859
+    },
+    {
+     "word": "bagusnya,",
+     "start": 90.72,
+     "end": 91.46,
+     "prob": 0.982
+    },
+    {
+     "word": "sosok",
+     "start": 91.66,
+     "end": 91.88,
+     "prob": 0.973
+    },
+    {
+     "word": "eta",
+     "start": 91.88,
+     "end": 92.18,
+     "prob": 0.587
+    },
+    {
+     "word": "gak",
+     "start": 92.18,
+     "end": 92.42,
+     "prob": 0.59
+    },
+    {
+     "word": "bisa",
+     "start": 92.42,
+     "end": 92.84,
+     "prob": 0.989
+    },
+    {
+     "word": "nyabak",
+     "start": 92.84,
+     "end": 93.16,
+     "prob": 0.771
+    },
+    {
+     "word": "maneh.",
+     "start": 93.16,
+     "end": 93.58,
+     "prob": 0.57
+    },
+    {
+     "word": "Gak",
+     "start": 93.74,
+     "end": 93.94,
+     "prob": 0.883
+    },
+    {
+     "word": "bahaya.",
+     "start": 93.94,
+     "end": 94.48,
+     "prob": 0.996
+    }
+   ]
+  },
+  {
+   "start": 94.76,
+   "end": 98.7,
+   "text": "Biasanya ilang sorangan. Beberapa detik sampai ke beberapa menit.",
+   "words": [
+    {
+     "word": "Biasanya",
+     "start": 94.76,
+     "end": 95.26,
+     "prob": 0.979
+    },
+    {
+     "word": "ilang",
+     "start": 95.26,
+     "end": 95.68,
+     "prob": 0.811
+    },
+    {
+     "word": "sorangan.",
+     "start": 95.68,
+     "end": 96.2,
+     "prob": 0.981
+    },
+    {
+     "word": "Beberapa",
+     "start": 96.5,
+     "end": 96.9,
+     "prob": 0.994
+    },
+    {
+     "word": "detik",
+     "start": 96.9,
+     "end": 97.3,
+     "prob": 0.998
+    },
+    {
+     "word": "sampai",
+     "start": 97.3,
+     "end": 97.68,
+     "prob": 0.721
+    },
+    {
+     "word": "ke",
+     "start": 97.68,
+     "end": 97.9,
+     "prob": 0.905
+    },
+    {
+     "word": "beberapa",
+     "start": 97.9,
+     "end": 98.28,
+     "prob": 0.997
+    },
+    {
+     "word": "menit.",
+     "start": 98.28,
+     "end": 98.7,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 98.92,
+   "end": 102.1,
+   "text": "Mengsering banget sampai kasih enmolor. Cerita ke dokter.",
+   "words": [
+    {
+     "word": "Mengsering",
+     "start": 98.92,
+     "end": 99.28,
+     "prob": 0.745
+    },
+    {
+     "word": "banget",
+     "start": 99.28,
+     "end": 99.7,
+     "prob": 0.995
+    },
+    {
+     "word": "sampai",
+     "start": 99.7,
+     "end": 99.96,
+     "prob": 0.931
+    },
+    {
+     "word": "kasih",
+     "start": 99.96,
+     "end": 100.22,
+     "prob": 0.333
+    },
+    {
+     "word": "enmolor.",
+     "start": 100.22,
+     "end": 100.92,
+     "prob": 0.639
+    },
+    {
+     "word": "Cerita",
+     "start": 101.08,
+     "end": 101.32,
+     "prob": 0.979
+    },
+    {
+     "word": "ke",
+     "start": 101.32,
+     "end": 101.42,
+     "prob": 0.978
+    },
+    {
+     "word": "dokter.",
+     "start": 101.42,
+     "end": 102.1,
+     "prob": 0.937
+    }
+   ]
+  },
+  {
+   "start": 102.48,
+   "end": 106.68,
+   "text": "Jadi lain sosokna nu datang ke maneh. Maneh nu nyian sosokna!",
+   "words": [
+    {
+     "word": "Jadi",
+     "start": 102.48,
+     "end": 102.9,
+     "prob": 0.978
+    },
+    {
+     "word": "lain",
+     "start": 102.9,
+     "end": 103.54,
+     "prob": 0.58
+    },
+    {
+     "word": "sosokna",
+     "start": 103.54,
+     "end": 104.12,
+     "prob": 0.704
+    },
+    {
+     "word": "nu",
+     "start": 104.12,
+     "end": 104.24,
+     "prob": 0.39
+    },
+    {
+     "word": "datang",
+     "start": 104.24,
+     "end": 104.58,
+     "prob": 0.94
+    },
+    {
+     "word": "ke",
+     "start": 104.58,
+     "end": 104.74,
+     "prob": 0.798
+    },
+    {
+     "word": "maneh.",
+     "start": 104.74,
+     "end": 105.24,
+     "prob": 0.974
+    },
+    {
+     "word": "Maneh",
+     "start": 105.42,
+     "end": 105.84,
+     "prob": 0.915
+    },
+    {
+     "word": "nu",
+     "start": 105.84,
+     "end": 105.94,
+     "prob": 0.45
+    },
+    {
+     "word": "nyian",
+     "start": 105.94,
+     "end": 106.12,
+     "prob": 0.543
+    },
+    {
+     "word": "sosokna!",
+     "start": 106.12,
+     "end": 106.68,
+     "prob": 0.99
+    }
+   ]
+  }
+ ]
+}

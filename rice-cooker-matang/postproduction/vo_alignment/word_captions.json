@@ -1,0 +1,1207 @@
+{
+ "source": "voice over.mp3",
+ "method": "faster-whisper medium int8 word timestamps; recording is authoritative",
+ "manual_review": "pending listen-check (low_confidence flags + ad-lib spellings)",
+ "words": [
+  {
+   "start": 0.0,
+   "end": 0.58,
+   "text": "Setiap",
+   "asr": "Setiap",
+   "prob": 0.95,
+   "flag": ""
+  },
+  {
+   "start": 0.58,
+   "end": 1.2,
+   "text": "hari,",
+   "asr": "hari,",
+   "prob": 0.996,
+   "flag": ""
+  },
+  {
+   "start": 1.44,
+   "end": 1.56,
+   "text": "rice",
+   "asr": "rice",
+   "prob": 0.676,
+   "flag": ""
+  },
+  {
+   "start": 1.56,
+   "end": 1.88,
+   "text": "cooker",
+   "asr": "cooker",
+   "prob": 0.959,
+   "flag": ""
+  },
+  {
+   "start": 1.88,
+   "end": 2.08,
+   "text": "teh",
+   "asr": "teh",
+   "prob": 0.965,
+   "flag": ""
+  },
+  {
+   "start": 2.08,
+   "end": 2.52,
+   "text": "memasak",
+   "asr": "memasak",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 2.52,
+   "end": 2.9,
+   "text": "nasi",
+   "asr": "nasi",
+   "prob": 0.976,
+   "flag": ""
+  },
+  {
+   "start": 2.9,
+   "end": 3.14,
+   "text": "untuk",
+   "asr": "untuk",
+   "prob": 0.993,
+   "flag": ""
+  },
+  {
+   "start": 3.14,
+   "end": 3.54,
+   "text": "kita.",
+   "asr": "kita.",
+   "prob": 0.996,
+   "flag": ""
+  },
+  {
+   "start": 4.08,
+   "end": 4.26,
+   "text": "Lalu",
+   "asr": "Lalu",
+   "prob": 0.993,
+   "flag": ""
+  },
+  {
+   "start": 4.26,
+   "end": 5.14,
+   "text": "tiba-tiba",
+   "asr": "tiba-tiba",
+   "prob": 0.961,
+   "flag": ""
+  },
+  {
+   "start": 5.14,
+   "end": 5.74,
+   "text": "lampunya",
+   "asr": "lampunya",
+   "prob": 0.831,
+   "flag": ""
+  },
+  {
+   "start": 5.74,
+   "end": 6.28,
+   "text": "pindah",
+   "asr": "pindah",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 6.28,
+   "end": 6.48,
+   "text": "ke",
+   "asr": "ke",
+   "prob": 0.993,
+   "flag": ""
+  },
+  {
+   "start": 6.48,
+   "end": 7.16,
+   "text": "hangat,",
+   "asr": "hangat,",
+   "prob": 0.985,
+   "flag": ""
+  },
+  {
+   "start": 7.4,
+   "end": 8.1,
+   "text": "padahal",
+   "asr": "padahal",
+   "prob": 0.984,
+   "flag": ""
+  },
+  {
+   "start": 8.1,
+   "end": 8.36,
+   "text": "si",
+   "asr": "si",
+   "prob": 0.958,
+   "flag": ""
+  },
+  {
+   "start": 8.36,
+   "end": 8.58,
+   "text": "rice",
+   "asr": "rice",
+   "prob": 0.985,
+   "flag": ""
+  },
+  {
+   "start": 8.58,
+   "end": 8.8,
+   "text": "cooker",
+   "asr": "cooker",
+   "prob": 0.99,
+   "flag": ""
+  },
+  {
+   "start": 8.8,
+   "end": 8.96,
+   "text": "gak",
+   "asr": "gak",
+   "prob": 0.168,
+   "flag": "low_confidence"
+  },
+  {
+   "start": 8.96,
+   "end": 9.2,
+   "text": "punya",
+   "asr": "punya",
+   "prob": 0.996,
+   "flag": ""
+  },
+  {
+   "start": 9.2,
+   "end": 9.66,
+   "text": "mata.",
+   "asr": "mata.",
+   "prob": 0.998,
+   "flag": ""
+  },
+  {
+   "start": 10.22,
+   "end": 10.48,
+   "text": "Jadi,",
+   "asr": "Jadi,",
+   "prob": 0.991,
+   "flag": ""
+  },
+  {
+   "start": 11.1,
+   "end": 11.22,
+   "text": "gimana",
+   "asr": "gimana",
+   "prob": 0.966,
+   "flag": ""
+  },
+  {
+   "start": 11.22,
+   "end": 11.54,
+   "text": "beliau",
+   "asr": "beliau",
+   "prob": 0.986,
+   "flag": ""
+  },
+  {
+   "start": 11.54,
+   "end": 11.74,
+   "text": "tahu",
+   "asr": "tahu",
+   "prob": 0.848,
+   "flag": ""
+  },
+  {
+   "start": 11.74,
+   "end": 12.14,
+   "text": "nasinya",
+   "asr": "nasinya",
+   "prob": 0.98,
+   "flag": ""
+  },
+  {
+   "start": 12.14,
+   "end": 12.42,
+   "text": "sudah",
+   "asr": "sudah",
+   "prob": 0.986,
+   "flag": ""
+  },
+  {
+   "start": 12.42,
+   "end": 13.2,
+   "text": "matang?",
+   "asr": "matang?",
+   "prob": 0.99,
+   "flag": ""
+  },
+  {
+   "start": 13.78,
+   "end": 14.42,
+   "text": "Rahasianya",
+   "asr": "Rahasianya",
+   "prob": 0.978,
+   "flag": ""
+  },
+  {
+   "start": 14.42,
+   "end": 14.68,
+   "text": "ada",
+   "asr": "ada",
+   "prob": 0.937,
+   "flag": ""
+  },
+  {
+   "start": 14.68,
+   "end": 14.98,
+   "text": "pada",
+   "asr": "pada",
+   "prob": 0.988,
+   "flag": ""
+  },
+  {
+   "start": 14.98,
+   "end": 15.32,
+   "text": "air.",
+   "asr": "air.",
+   "prob": 0.996,
+   "flag": ""
+  },
+  {
+   "start": 15.88,
+   "end": 16.14,
+   "text": "Saat",
+   "asr": "Saat",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 16.14,
+   "end": 16.36,
+   "text": "air",
+   "asr": "air",
+   "prob": 0.994,
+   "flag": ""
+  },
+  {
+   "start": 16.36,
+   "end": 17.18,
+   "text": "mendidih,",
+   "asr": "mendidih,",
+   "prob": 0.988,
+   "flag": ""
+  },
+  {
+   "start": 17.36,
+   "end": 17.78,
+   "text": "panasnya",
+   "asr": "panasnya",
+   "prob": 0.995,
+   "flag": ""
+  },
+  {
+   "start": 17.78,
+   "end": 18.0,
+   "text": "tidak",
+   "asr": "tidak",
+   "prob": 0.989,
+   "flag": ""
+  },
+  {
+   "start": 18.0,
+   "end": 18.24,
+   "text": "bisa",
+   "asr": "bisa",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 18.24,
+   "end": 18.5,
+   "text": "naik",
+   "asr": "naik",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 18.5,
+   "end": 18.9,
+   "text": "lagi.",
+   "asr": "lagi.",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 19.46,
+   "end": 20.08,
+   "text": "INNAMMA",
+   "asr": "Inama",
+   "prob": 0.434,
+   "flag": "low_confidence"
+  },
+  {
+   "start": 20.08,
+   "end": 20.84,
+   "text": "SYUDUDUU!",
+   "asr": "sududu!",
+   "prob": 0.761,
+   "flag": ""
+  },
+  {
+   "start": 21.04,
+   "end": 21.48,
+   "text": "Sekuat",
+   "asr": "Sekuat",
+   "prob": 0.899,
+   "flag": ""
+  },
+  {
+   "start": 21.48,
+   "end": 22.04,
+   "text": "apapun",
+   "asr": "apapun",
+   "prob": 0.989,
+   "flag": ""
+  },
+  {
+   "start": 22.04,
+   "end": 22.8,
+   "text": "pemanasnya,",
+   "asr": "pemanasnya,",
+   "prob": 0.792,
+   "flag": ""
+  },
+  {
+   "start": 23.12,
+   "end": 23.36,
+   "text": "air",
+   "asr": "air",
+   "prob": 0.994,
+   "flag": ""
+  },
+  {
+   "start": 23.36,
+   "end": 23.9,
+   "text": "menahan",
+   "asr": "menahan",
+   "prob": 0.989,
+   "flag": ""
+  },
+  {
+   "start": 23.9,
+   "end": 24.4,
+   "text": "panasnya",
+   "asr": "panasnya",
+   "prob": 0.998,
+   "flag": ""
+  },
+  {
+   "start": 24.4,
+   "end": 24.56,
+   "text": "di",
+   "asr": "di",
+   "prob": 0.55,
+   "flag": ""
+  },
+  {
+   "start": 24.56,
+   "end": 24.78,
+   "text": "situ.",
+   "asr": "situ.",
+   "prob": 0.998,
+   "flag": ""
+  },
+  {
+   "start": 25.2,
+   "end": 26.04,
+   "text": "Pelan-pelan,",
+   "asr": "Pelan-pelan,",
+   "prob": 0.976,
+   "flag": ""
+  },
+  {
+   "start": 26.22,
+   "end": 26.52,
+   "text": "beras",
+   "asr": "beras",
+   "prob": 0.987,
+   "flag": ""
+  },
+  {
+   "start": 26.52,
+   "end": 27.04,
+   "text": "menyerap",
+   "asr": "menyerap",
+   "prob": 0.879,
+   "flag": ""
+  },
+  {
+   "start": 27.04,
+   "end": 27.56,
+   "text": "airnya.",
+   "asr": "airnya.",
+   "prob": 0.993,
+   "flag": ""
+  },
+  {
+   "start": 27.82,
+   "end": 28.1,
+   "text": "Sisa",
+   "asr": "Sisa",
+   "prob": 0.921,
+   "flag": ""
+  },
+  {
+   "start": 28.1,
+   "end": 28.66,
+   "text": "airnya",
+   "asr": "airnya",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 28.66,
+   "end": 29.08,
+   "text": "berubah",
+   "asr": "berubah",
+   "prob": 0.996,
+   "flag": ""
+  },
+  {
+   "start": 29.08,
+   "end": 29.28,
+   "text": "jadi",
+   "asr": "jadi",
+   "prob": 0.974,
+   "flag": ""
+  },
+  {
+   "start": 29.28,
+   "end": 29.58,
+   "text": "uap.",
+   "asr": "uap.",
+   "prob": 0.934,
+   "flag": ""
+  },
+  {
+   "start": 29.58,
+   "end": 30.16,
+   "text": "Saat",
+   "asr": "Saat",
+   "prob": 0.759,
+   "flag": ""
+  },
+  {
+   "start": 30.16,
+   "end": 30.36,
+   "text": "air",
+   "asr": "air",
+   "prob": 0.942,
+   "flag": ""
+  },
+  {
+   "start": 30.36,
+   "end": 31.08,
+   "text": "habis,",
+   "asr": "habis,",
+   "prob": 0.992,
+   "flag": ""
+  },
+  {
+   "start": 31.22,
+   "end": 31.52,
+   "text": "dasar",
+   "asr": "dasar",
+   "prob": 0.972,
+   "flag": ""
+  },
+  {
+   "start": 31.52,
+   "end": 31.92,
+   "text": "panci",
+   "asr": "panci",
+   "prob": 0.982,
+   "flag": ""
+  },
+  {
+   "start": 31.92,
+   "end": 32.46,
+   "text": "mulai",
+   "asr": "mulai",
+   "prob": 0.995,
+   "flag": ""
+  },
+  {
+   "start": 32.46,
+   "end": 32.64,
+   "text": "jadi",
+   "asr": "jadi",
+   "prob": 0.946,
+   "flag": ""
+  },
+  {
+   "start": 32.64,
+   "end": 32.86,
+   "text": "lebih",
+   "asr": "lebih",
+   "prob": 0.991,
+   "flag": ""
+  },
+  {
+   "start": 32.86,
+   "end": 33.58,
+   "text": "panas.",
+   "asr": "panas.",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 33.62,
+   "end": 34.08,
+   "text": "Nah,",
+   "asr": "Nah,",
+   "prob": 0.86,
+   "flag": ""
+  },
+  {
+   "start": 34.28,
+   "end": 34.38,
+   "text": "di",
+   "asr": "di",
+   "prob": 0.722,
+   "flag": ""
+  },
+  {
+   "start": 34.38,
+   "end": 34.62,
+   "text": "bawah",
+   "asr": "bawah",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 34.62,
+   "end": 35.2,
+   "text": "panci",
+   "asr": "panci",
+   "prob": 0.996,
+   "flag": ""
+  },
+  {
+   "start": 35.2,
+   "end": 35.48,
+   "text": "ada",
+   "asr": "ada",
+   "prob": 0.875,
+   "flag": ""
+  },
+  {
+   "start": 35.48,
+   "end": 35.86,
+   "text": "penjaga",
+   "asr": "penjaga",
+   "prob": 0.99,
+   "flag": ""
+  },
+  {
+   "start": 35.86,
+   "end": 36.44,
+   "text": "kecil.",
+   "asr": "kecil.",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 36.62,
+   "end": 36.96,
+   "text": "Isinya",
+   "asr": "Isinya",
+   "prob": 0.947,
+   "flag": ""
+  },
+  {
+   "start": 36.96,
+   "end": 37.38,
+   "text": "magnet",
+   "asr": "magnet",
+   "prob": 0.921,
+   "flag": ""
+  },
+  {
+   "start": 37.38,
+   "end": 37.7,
+   "text": "dan",
+   "asr": "dan",
+   "prob": 0.913,
+   "flag": ""
+  },
+  {
+   "start": 37.7,
+   "end": 38.22,
+   "text": "sepotong",
+   "asr": "sepotong",
+   "prob": 0.976,
+   "flag": ""
+  },
+  {
+   "start": 38.22,
+   "end": 38.48,
+   "text": "logam",
+   "asr": "logam",
+   "prob": 0.994,
+   "flag": ""
+  },
+  {
+   "start": 38.48,
+   "end": 39.14,
+   "text": "khusus.",
+   "asr": "khusus.",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 39.36,
+   "end": 39.66,
+   "text": "Selama",
+   "asr": "Selama",
+   "prob": 0.992,
+   "flag": ""
+  },
+  {
+   "start": 39.66,
+   "end": 40.02,
+   "text": "panci",
+   "asr": "panci",
+   "prob": 0.996,
+   "flag": ""
+  },
+  {
+   "start": 40.02,
+   "end": 40.36,
+   "text": "belum",
+   "asr": "belum",
+   "prob": 0.972,
+   "flag": ""
+  },
+  {
+   "start": 40.36,
+   "end": 40.72,
+   "text": "terlalu",
+   "asr": "terlalu",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 40.72,
+   "end": 41.34,
+   "text": "panas,",
+   "asr": "panas,",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 41.6,
+   "end": 41.82,
+   "text": "magnet",
+   "asr": "magnet",
+   "prob": 0.991,
+   "flag": ""
+  },
+  {
+   "start": 41.82,
+   "end": 42.38,
+   "text": "menempel",
+   "asr": "menempel",
+   "prob": 0.989,
+   "flag": ""
+  },
+  {
+   "start": 42.38,
+   "end": 42.62,
+   "text": "erat",
+   "asr": "erat",
+   "prob": 0.99,
+   "flag": ""
+  },
+  {
+   "start": 42.62,
+   "end": 42.76,
+   "text": "ke",
+   "asr": "ke",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 42.76,
+   "end": 43.06,
+   "text": "logam",
+   "asr": "logam",
+   "prob": 0.998,
+   "flag": ""
+  },
+  {
+   "start": 43.06,
+   "end": 43.34,
+   "text": "itu.",
+   "asr": "itu.",
+   "prob": 0.988,
+   "flag": ""
+  },
+  {
+   "start": 43.66,
+   "end": 43.96,
+   "text": "Saat",
+   "asr": "Saat",
+   "prob": 0.998,
+   "flag": ""
+  },
+  {
+   "start": 43.96,
+   "end": 44.28,
+   "text": "dasar",
+   "asr": "dasar",
+   "prob": 0.998,
+   "flag": ""
+  },
+  {
+   "start": 44.28,
+   "end": 44.56,
+   "text": "panci",
+   "asr": "panci",
+   "prob": 0.996,
+   "flag": ""
+  },
+  {
+   "start": 44.56,
+   "end": 44.9,
+   "text": "makin",
+   "asr": "makin",
+   "prob": 0.958,
+   "flag": ""
+  },
+  {
+   "start": 44.9,
+   "end": 45.4,
+   "text": "panas,",
+   "asr": "panas,",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 45.62,
+   "end": 46.02,
+   "text": "logam",
+   "asr": "logam",
+   "prob": 0.998,
+   "flag": ""
+  },
+  {
+   "start": 46.02,
+   "end": 46.24,
+   "text": "itu",
+   "asr": "itu",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 46.24,
+   "end": 46.76,
+   "text": "berhenti",
+   "asr": "berhenti",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 46.76,
+   "end": 47.18,
+   "text": "tertarik",
+   "asr": "tertarik",
+   "prob": 0.948,
+   "flag": ""
+  },
+  {
+   "start": 47.18,
+   "end": 47.54,
+   "text": "magnet.",
+   "asr": "magnet.",
+   "prob": 0.994,
+   "flag": ""
+  },
+  {
+   "start": 47.8,
+   "end": 48.26,
+   "text": "Magnetnya",
+   "asr": "Magnetnya",
+   "prob": 0.906,
+   "flag": ""
+  },
+  {
+   "start": 48.26,
+   "end": 48.9,
+   "text": "lepas,",
+   "asr": "lepas,",
+   "prob": 0.993,
+   "flag": ""
+  },
+  {
+   "start": 49.06,
+   "end": 49.3,
+   "text": "lalu",
+   "asr": "lalu",
+   "prob": 0.996,
+   "flag": ""
+  },
+  {
+   "start": 49.3,
+   "end": 49.72,
+   "text": "ditarik",
+   "asr": "ditarik",
+   "prob": 0.982,
+   "flag": ""
+  },
+  {
+   "start": 49.72,
+   "end": 50.04,
+   "text": "turun",
+   "asr": "turun",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 50.04,
+   "end": 50.28,
+   "text": "oleh",
+   "asr": "oleh",
+   "prob": 0.993,
+   "flag": ""
+  },
+  {
+   "start": 50.28,
+   "end": 50.52,
+   "text": "per.",
+   "asr": "per.",
+   "prob": 0.811,
+   "flag": ""
+  },
+  {
+   "start": 50.78,
+   "end": 51.22,
+   "text": "Tarikan",
+   "asr": "Tarikan",
+   "prob": 0.986,
+   "flag": ""
+  },
+  {
+   "start": 51.22,
+   "end": 51.6,
+   "text": "itu",
+   "asr": "itu",
+   "prob": 0.989,
+   "flag": ""
+  },
+  {
+   "start": 51.6,
+   "end": 52.16,
+   "text": "memutus",
+   "asr": "memutus",
+   "prob": 0.998,
+   "flag": ""
+  },
+  {
+   "start": 52.16,
+   "end": 52.52,
+   "text": "listrik",
+   "asr": "listrik",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 52.52,
+   "end": 52.76,
+   "text": "untuk",
+   "asr": "untuk",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 52.76,
+   "end": 53.38,
+   "text": "memasak.",
+   "asr": "memasak.",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 53.58,
+   "end": 53.76,
+   "text": "Rice",
+   "asr": "Rice",
+   "prob": 0.935,
+   "flag": ""
+  },
+  {
+   "start": 53.76,
+   "end": 53.98,
+   "text": "cooker",
+   "asr": "cooker",
+   "prob": 0.957,
+   "flag": ""
+  },
+  {
+   "start": 53.98,
+   "end": 54.32,
+   "text": "pun",
+   "asr": "pun",
+   "prob": 0.991,
+   "flag": ""
+  },
+  {
+   "start": 54.32,
+   "end": 54.8,
+   "text": "pindah",
+   "asr": "pindah",
+   "prob": 0.997,
+   "flag": ""
+  },
+  {
+   "start": 54.8,
+   "end": 54.92,
+   "text": "ke",
+   "asr": "ke",
+   "prob": 0.999,
+   "flag": ""
+  },
+  {
+   "start": 54.92,
+   "end": 55.1,
+   "text": "mode",
+   "asr": "mode",
+   "prob": 0.992,
+   "flag": ""
+  },
+  {
+   "start": 55.1,
+   "end": 55.62,
+   "text": "hangat.",
+   "asr": "hangat.",
+   "prob": 0.995,
+   "flag": ""
+  },
+  {
+   "start": 55.82,
+   "end": 56.28,
+   "text": "Jadi,",
+   "asr": "Jadi,",
+   "prob": 0.984,
+   "flag": ""
+  },
+  {
+   "start": 56.54,
+   "end": 56.8,
+   "text": "rice",
+   "asr": "rice",
+   "prob": 0.939,
+   "flag": ""
+  },
+  {
+   "start": 56.8,
+   "end": 57.08,
+   "text": "cooker",
+   "asr": "cooker",
+   "prob": 0.994,
+   "flag": ""
+  },
+  {
+   "start": 57.08,
+   "end": 57.24,
+   "text": "nggak",
+   "asr": "nggak",
+   "prob": 0.464,
+   "flag": "low_confidence"
+  },
+  {
+   "start": 57.24,
+   "end": 57.58,
+   "text": "ngeliat",
+   "asr": "ngeliat",
+   "prob": 0.897,
+   "flag": ""
+  },
+  {
+   "start": 57.58,
+   "end": 58.26,
+   "text": "nasi.",
+   "asr": "nasi.",
+   "prob": 0.935,
+   "flag": ""
+  },
+  {
+   "start": 58.26,
+   "end": 58.8,
+   "text": "Beliau",
+   "asr": "Beliau",
+   "prob": 0.765,
+   "flag": ""
+  },
+  {
+   "start": 58.8,
+   "end": 59.06,
+   "text": "hanya",
+   "asr": "hanya",
+   "prob": 0.986,
+   "flag": ""
+  },
+  {
+   "start": 59.06,
+   "end": 59.64,
+   "text": "menunggu",
+   "asr": "menunggu",
+   "prob": 0.998,
+   "flag": ""
+  },
+  {
+   "start": 59.64,
+   "end": 60.0,
+   "text": "airnya",
+   "asr": "airnya",
+   "prob": 0.985,
+   "flag": ""
+  },
+  {
+   "start": 60.0,
+   "end": 60.7,
+   "text": "habis.",
+   "asr": "habis.",
+   "prob": 0.993,
+   "flag": ""
+  },
+  {
+   "start": 60.86,
+   "end": 61.1,
+   "text": "Itulah",
+   "asr": "Itulah",
+   "prob": 0.984,
+   "flag": ""
+  },
+  {
+   "start": 61.1,
+   "end": 61.82,
+   "text": "sebabnya,",
+   "asr": "sebabnya,",
+   "prob": 0.993,
+   "flag": ""
+  },
+  {
+   "start": 62.02,
+   "end": 62.16,
+   "text": "untuk",
+   "asr": "untuk",
+   "prob": 0.961,
+   "flag": ""
+  },
+  {
+   "start": 62.16,
+   "end": 62.54,
+   "text": "masak",
+   "asr": "masak",
+   "prob": 0.983,
+   "flag": ""
+  },
+  {
+   "start": 62.54,
+   "end": 62.94,
+   "text": "lagi,",
+   "asr": "lagi,",
+   "prob": 0.998,
+   "flag": ""
+  },
+  {
+   "start": 63.26,
+   "end": 63.42,
+   "text": "kamu",
+   "asr": "kamu",
+   "prob": 0.799,
+   "flag": ""
+  },
+  {
+   "start": 63.42,
+   "end": 63.9,
+   "text": "menekan",
+   "asr": "menekan",
+   "prob": 0.982,
+   "flag": ""
+  },
+  {
+   "start": 63.9,
+   "end": 64.56,
+   "text": "tombolnya.",
+   "asr": "tombolnya.",
+   "prob": 0.981,
+   "flag": ""
+  },
+  {
+   "start": 64.78,
+   "end": 65.08,
+   "text": "Tombol",
+   "asr": "Tombol",
+   "prob": 0.808,
+   "flag": ""
+  },
+  {
+   "start": 65.08,
+   "end": 65.34,
+   "text": "itu",
+   "asr": "itu",
+   "prob": 0.989,
+   "flag": ""
+  },
+  {
+   "start": 65.34,
+   "end": 65.92,
+   "text": "mendorong",
+   "asr": "mendorong",
+   "prob": 0.979,
+   "flag": ""
+  },
+  {
+   "start": 65.92,
+   "end": 66.26,
+   "text": "magnet",
+   "asr": "magnet",
+   "prob": 0.921,
+   "flag": ""
+  },
+  {
+   "start": 66.26,
+   "end": 66.88,
+   "text": "menempel",
+   "asr": "menempel",
+   "prob": 0.988,
+   "flag": ""
+  },
+  {
+   "start": 66.88,
+   "end": 67.34,
+   "text": "kembali.",
+   "asr": "kembali.",
+   "prob": 0.996,
+   "flag": ""
+  },
+  {
+   "start": 67.58,
+   "end": 68.12,
+   "text": "KEPROK",
+   "asr": "KEPROK",
+   "prob": 0.813,
+   "flag": ""
+  },
+  {
+   "start": 68.12,
+   "end": 68.72,
+   "text": "ATUH!",
+   "asr": "ATUH!",
+   "prob": 0.705,
+   "flag": ""
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "source": "vo_ngaca_part2.mp3",
+ "model": "faster-whisper medium int8, no prompt, ffmpeg f32le 16k",
+ "language": "id",
+ "duration": 2.508,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.24,
+   "text": "Lain ngajak, kontol!"
+  }
+ ],
+ "words": [
+  {
+   "word": "Lain",
+   "start": 0.0,
+   "end": 0.4,
+   "prob": 0.657
+  },
+  {
+   "word": "ngajak,",
+   "start": 0.4,
+   "end": 1.42,
+   "prob": 0.712
+  },
+  {
+   "word": "kontol!",
+   "start": 1.82,
+   "end": 2.24,
+   "prob": 0.896
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+  "shots": {
+    "SHOT_01": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_02": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_03": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_04": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_05": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_06": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_07": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_08": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_09": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_10": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_11": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_12": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_13": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_14": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_15": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_16": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_17": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_18": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_19": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "SHOT_20": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    }
+  }
+}

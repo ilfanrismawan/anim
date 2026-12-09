@@ -1,0 +1,205 @@
+{
+  "round": "iphone_round4_2026-11-29",
+  "audience": "Remaja & dewasa muda Indonesia, banyak Jawa Barat (paham Sunda) — dari komentar video ketindihan",
+  "rating_note": "familiarity_10 & relevancy_10 = penilaian editorial 1-10 (permintaan pemilik channel); scores = rubrik skill 1-5. Keduanya BUKAN verifikasi fakta.",
+  "excluded_already_in_project": [
+    "T01-T30 (reports/iphone_hidden_technology_2026-11-10)",
+    "motor-kamera",
+    "helium",
+    "face-id",
+    "home-button",
+    "crash-detection",
+    "lidar",
+    "sensor-shift-5000",
+    "stiker-air",
+    "ruang-uap",
+    "port-cetak-3d",
+    "engsel-duo",
+    "empat-jadi-satu",
+    "camera-control",
+    "robot-daisy",
+    "lem-listrik",
+    "find-my-mati",
+    "tetraprism",
+    "satelit-sos",
+    "layar-1hz",
+    "isolasi-suara",
+    "sensor-jarak",
+    "touchscreen (exports/11_final)",
+    "wireless charging (productions/wireless_*)"
+  ],
+  "topics": [
+    {
+      "id": "aksesori-tidak-didukung",
+      "title": "Muncul 'Aksesori ini mungkin tidak didukung': kenapa iPhone nolak kabel?",
+      "niche": "iPhone: aksesori & keamanan",
+      "relate_test": "Hampir semua pengguna iPhone pernah lihat pop-up ini dari kabel/charger murah",
+      "familiarity_10": 10,
+      "relevancy_10": 10,
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 5,
+        "visualizability": 5,
+        "learning_value": 5,
+        "differentiation": 4,
+        "feasibility": 5
+      },
+      "research_status": "qualified",
+      "claim_ids": [
+        "i4-c01",
+        "i4-c02",
+        "i4-c03"
+      ],
+      "sources": [
+        "i01",
+        "i02"
+      ],
+      "asset_reuse": "iPhone + kabel dari video wireless/holder motor"
+    },
+    {
+      "id": "riwayat-komponen-layar",
+      "title": "Abis ganti LCD, True Tone hilang & muncul 'Komponen tidak dikenal'",
+      "niche": "iPhone: servis & iPhone bekas",
+      "relate_test": "Pasar iPhone bekas/servis di Indonesia besar; banyak yang pernah ganti LCD atau cek iPhone second",
+      "familiarity_10": 9,
+      "relevancy_10": 10,
+      "scores": {
+        "curiosity": 4,
+        "familiarity": 5,
+        "visualizability": 4,
+        "learning_value": 5,
+        "differentiation": 5,
+        "feasibility": 4
+      },
+      "research_status": "qualified",
+      "claim_ids": [
+        "i4-c04",
+        "i4-c05",
+        "i4-c06",
+        "i4-c07"
+      ],
+      "sources": [
+        "i03",
+        "i04"
+      ],
+      "asset_reuse": "iPhone + layar terpisah (exploded view)"
+    },
+    {
+      "id": "cairan-terdeteksi-usbc",
+      "title": "'Cairan terdeteksi di konektor USB-C': kok HP tahu lubang casnya basah?",
+      "niche": "iPhone: port & pengecasan",
+      "relate_test": "Banyak yang pernah dapat peringatan ini habis hujan/keringat",
+      "familiarity_10": 9,
+      "relevancy_10": 9,
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 4,
+        "visualizability": 5,
+        "learning_value": 4,
+        "differentiation": 4,
+        "feasibility": 5
+      },
+      "research_status": "qualified",
+      "claim_ids": [
+        "i4-c08",
+        "i4-c09"
+      ],
+      "sources": [
+        "i05",
+        "i06"
+      ],
+      "asset_reuse": "port USB-C dari iphone-printed-port"
+    },
+    {
+      "id": "panorama-hantu",
+      "title": "Foto panorama 'hantu': kepala hilang atau badan jadi dobel",
+      "niche": "iPhone kamera x horror",
+      "relate_test": "Banyak yang pernah iseng/gagal panorama dengan teman yang bergerak",
+      "familiarity_10": 8,
+      "relevancy_10": 9,
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 4,
+        "visualizability": 5,
+        "learning_value": 4,
+        "differentiation": 4,
+        "feasibility": 4
+      },
+      "research_status": "qualified",
+      "claim_ids": [
+        "i4-c11"
+      ],
+      "sources": [
+        "i08"
+      ],
+      "asset_reuse": "iPhone + karakter dari set horror"
+    },
+    {
+      "id": "titik-hijau-foto-malam",
+      "title": "Titik hijau misterius di foto malam: hantu atau lensa?",
+      "niche": "iPhone kamera x horror",
+      "relate_test": "Muncul di foto lampu jalan/bulan; sering dikira 'orb'",
+      "familiarity_10": 9,
+      "relevancy_10": 9,
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 4,
+        "visualizability": 5,
+        "learning_value": 4,
+        "differentiation": 3,
+        "feasibility": 4
+      },
+      "research_status": "research_required",
+      "claim_ids": [
+        "i4-c10"
+      ],
+      "sources": [],
+      "note": "Mekanisme beda dari horror 'orb-foto' (debu + flash), tapi tema 'hantu di foto' tumpang tindih"
+    },
+    {
+      "id": "sinyal-iphone",
+      "title": "Kenapa sinyal iPhone sering dicap jelek?",
+      "niche": "iPhone: modem",
+      "relate_test": "Meme 'sinyal iPhone jelek' sangat umum",
+      "familiarity_10": 9,
+      "relevancy_10": 6,
+      "scores": {
+        "curiosity": 4,
+        "familiarity": 5,
+        "visualizability": 3,
+        "learning_value": 4,
+        "differentiation": 3,
+        "feasibility": 3
+      },
+      "research_status": "research_required",
+      "claim_ids": [
+        "i4-c12"
+      ],
+      "sources": [
+        "i09",
+        "i10"
+      ],
+      "note": "Inti klaim (sinyal jelek) tidak bersumber; risiko misinformasi tinggi"
+    },
+    {
+      "id": "garis-hijau-layar",
+      "title": "Garis hijau vertikal di layar iPhone",
+      "niche": "iPhone: layar OLED",
+      "relate_test": "Keluhan umum di iPhone OLED",
+      "familiarity_10": 8,
+      "relevancy_10": 7,
+      "scores": {
+        "curiosity": 4,
+        "familiarity": 4,
+        "visualizability": 4,
+        "learning_value": 3,
+        "differentiation": 4,
+        "feasibility": 4
+      },
+      "research_status": "research_required",
+      "claim_ids": [],
+      "sources": [],
+      "note": "Belum ada sumber teknis; penyebab beragam"
+    }
+  ]
+}

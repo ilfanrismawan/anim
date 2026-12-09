@@ -1,0 +1,1712 @@
+[
+  {
+    "index": 1,
+    "shot": "S01",
+    "word": "Maneh",
+    "start": 0.0,
+    "end": 0.38,
+    "whisper": "Maneh",
+    "prob": 0.669,
+    "match": "exact"
+  },
+  {
+    "index": 2,
+    "shot": "S01",
+    "word": "lagi",
+    "start": 0.38,
+    "end": 0.72,
+    "whisper": "lagi",
+    "prob": 0.985,
+    "match": "exact"
+  },
+  {
+    "index": 3,
+    "shot": "S01",
+    "word": "keur",
+    "start": 0.72,
+    "end": 1.09,
+    "whisper": "kergo -golerin",
+    "prob": 0.68,
+    "match": "replaced"
+  },
+  {
+    "index": 4,
+    "shot": "S01",
+    "word": "gogoleran",
+    "start": 1.09,
+    "end": 1.46,
+    "whisper": "kergo -golerin",
+    "prob": 0.68,
+    "match": "replaced"
+  },
+  {
+    "index": 5,
+    "shot": "S01",
+    "word": "di",
+    "start": 1.46,
+    "end": 1.64,
+    "whisper": "di",
+    "prob": 0.989,
+    "match": "exact"
+  },
+  {
+    "index": 6,
+    "shot": "S01",
+    "word": "kamar",
+    "start": 1.64,
+    "end": 1.88,
+    "whisper": "kamar",
+    "prob": 0.993,
+    "match": "exact"
+  },
+  {
+    "index": 7,
+    "shot": "S01",
+    "word": "sepi.",
+    "start": 1.88,
+    "end": 2.32,
+    "whisper": "sepi.",
+    "prob": 0.856,
+    "match": "exact"
+  },
+  {
+    "index": 8,
+    "shot": "S02",
+    "word": "Tiba-tiba",
+    "start": 2.74,
+    "end": 3.36,
+    "whisper": "Tiba -tiba",
+    "prob": 0.957,
+    "match": "replaced"
+  },
+  {
+    "index": 9,
+    "shot": "S02",
+    "word": "kuping",
+    "start": 3.36,
+    "end": 3.84,
+    "whisper": "kuping",
+    "prob": 0.799,
+    "match": "exact"
+  },
+  {
+    "index": 10,
+    "shot": "S02",
+    "word": "kiri",
+    "start": 3.84,
+    "end": 4.14,
+    "whisper": "kiri",
+    "prob": 0.965,
+    "match": "exact"
+  },
+  {
+    "index": 11,
+    "shot": "S02",
+    "word": "bunyi",
+    "start": 4.14,
+    "end": 4.52,
+    "whisper": "bunyi",
+    "prob": 0.818,
+    "match": "exact"
+  },
+  {
+    "index": 12,
+    "shot": "S02",
+    "word": "ngahiung",
+    "start": 4.52,
+    "end": 5.2,
+    "whisper": "ngahuing",
+    "prob": 0.823,
+    "match": "replaced"
+  },
+  {
+    "index": 13,
+    "shot": "S02",
+    "word": "panjang.",
+    "start": 5.2,
+    "end": 5.7,
+    "whisper": "panjang.",
+    "prob": 0.979,
+    "match": "exact"
+  },
+  {
+    "index": 14,
+    "shot": "S03",
+    "word": "Maneh",
+    "start": 6.08,
+    "end": 6.54,
+    "whisper": "Maneh",
+    "prob": 0.963,
+    "match": "exact"
+  },
+  {
+    "index": 15,
+    "shot": "S03",
+    "word": "curiga,",
+    "start": 6.54,
+    "end": 7.0,
+    "whisper": "curiga,",
+    "prob": 0.932,
+    "match": "exact"
+  },
+  {
+    "index": 16,
+    "shot": "S03",
+    "word": "aya",
+    "start": 7.36,
+    "end": 7.59,
+    "whisper": "ayah yang",
+    "prob": 0.929,
+    "match": "replaced"
+  },
+  {
+    "index": 17,
+    "shot": "S03",
+    "word": "nu",
+    "start": 7.59,
+    "end": 7.82,
+    "whisper": "ayah yang",
+    "prob": 0.929,
+    "match": "replaced"
+  },
+  {
+    "index": 18,
+    "shot": "S03",
+    "word": "ngomongin.",
+    "start": 7.82,
+    "end": 8.24,
+    "whisper": "ngomongin.",
+    "prob": 0.971,
+    "match": "exact"
+  },
+  {
+    "index": 19,
+    "shot": "S04",
+    "word": "Jadi,",
+    "start": 8.64,
+    "end": 8.9,
+    "whisper": "Jadi,",
+    "prob": 0.959,
+    "match": "exact"
+  },
+  {
+    "index": 20,
+    "shot": "S04",
+    "word": "maneh",
+    "start": 9.16,
+    "end": 9.38,
+    "whisper": "maneh",
+    "prob": 0.866,
+    "match": "exact"
+  },
+  {
+    "index": 21,
+    "shot": "S04",
+    "word": "teh",
+    "start": 9.38,
+    "end": 9.5,
+    "whisper": "teh",
+    "prob": 0.794,
+    "match": "exact"
+  },
+  {
+    "index": 22,
+    "shot": "S04",
+    "word": "tutup",
+    "start": 9.5,
+    "end": 9.8,
+    "whisper": "tutup",
+    "prob": 0.992,
+    "match": "exact"
+  },
+  {
+    "index": 23,
+    "shot": "S04",
+    "word": "kuping",
+    "start": 9.8,
+    "end": 10.14,
+    "whisper": "kuping",
+    "prob": 0.991,
+    "match": "exact"
+  },
+  {
+    "index": 24,
+    "shot": "S04",
+    "word": "weh",
+    "start": 10.14,
+    "end": 10.52,
+    "whisper": "weh",
+    "prob": 0.618,
+    "match": "exact"
+  },
+  {
+    "index": 25,
+    "shot": "S04",
+    "word": "rapet-rapet.",
+    "start": 10.52,
+    "end": 11.06,
+    "whisper": "rapet -rapet.",
+    "prob": 0.926,
+    "match": "replaced"
+  },
+  {
+    "index": 26,
+    "shot": "S04",
+    "word": "Eh,",
+    "start": 11.46,
+    "end": 11.64,
+    "whisper": "Eh,",
+    "prob": 0.842,
+    "match": "exact"
+  },
+  {
+    "index": 27,
+    "shot": "S04",
+    "word": "malah",
+    "start": 11.92,
+    "end": 12.16,
+    "whisper": "malah",
+    "prob": 0.96,
+    "match": "exact"
+  },
+  {
+    "index": 28,
+    "shot": "S04",
+    "word": "makin",
+    "start": 12.16,
+    "end": 12.42,
+    "whisper": "makin",
+    "prob": 0.985,
+    "match": "exact"
+  },
+  {
+    "index": 29,
+    "shot": "S04",
+    "word": "tarik.",
+    "start": 12.42,
+    "end": 12.98,
+    "whisper": "tarik.",
+    "prob": 0.988,
+    "match": "exact"
+  },
+  {
+    "index": 30,
+    "shot": "S05",
+    "word": "INNAMMAA",
+    "start": 13.38,
+    "end": 13.92,
+    "whisper": "Innama",
+    "prob": 0.492,
+    "match": "exact"
+  },
+  {
+    "index": 31,
+    "shot": "S05",
+    "word": "SYUDUDUU!!",
+    "start": 13.92,
+    "end": 14.86,
+    "whisper": "shudu -duh!",
+    "prob": 0.621,
+    "match": "replaced"
+  },
+  {
+    "index": 32,
+    "shot": "S06",
+    "word": "Maneh",
+    "start": 15.14,
+    "end": 15.54,
+    "whisper": "Maneh",
+    "prob": 0.989,
+    "match": "exact"
+  },
+  {
+    "index": 33,
+    "shot": "S06",
+    "word": "cek",
+    "start": 15.54,
+    "end": 15.8,
+    "whisper": "cek",
+    "prob": 0.876,
+    "match": "exact"
+  },
+  {
+    "index": 34,
+    "shot": "S06",
+    "word": "jendela,",
+    "start": 15.8,
+    "end": 16.2,
+    "whisper": "jendela,",
+    "prob": 0.925,
+    "match": "exact"
+  },
+  {
+    "index": 35,
+    "shot": "S06",
+    "word": "sepi.",
+    "start": 16.58,
+    "end": 16.98,
+    "whisper": "sepi.",
+    "prob": 0.993,
+    "match": "exact"
+  },
+  {
+    "index": 36,
+    "shot": "S07",
+    "word": "Dicoba",
+    "start": 17.46,
+    "end": 17.8,
+    "whisper": "Di coba",
+    "prob": 0.602,
+    "match": "replaced"
+  },
+  {
+    "index": 37,
+    "shot": "S07",
+    "word": "rekam",
+    "start": 17.8,
+    "end": 18.14,
+    "whisper": "rekam",
+    "prob": 0.976,
+    "match": "exact"
+  },
+  {
+    "index": 38,
+    "shot": "S07",
+    "word": "pake",
+    "start": 18.14,
+    "end": 18.34,
+    "whisper": "pakai",
+    "prob": 0.647,
+    "match": "replaced"
+  },
+  {
+    "index": 39,
+    "shot": "S07",
+    "word": "HP.",
+    "start": 18.34,
+    "end": 18.7,
+    "whisper": "HP.",
+    "prob": 0.527,
+    "match": "exact"
+  },
+  {
+    "index": 40,
+    "shot": "S07",
+    "word": "Rekamannya",
+    "start": 19.2,
+    "end": 19.78,
+    "whisper": "Rekamannya",
+    "prob": 0.937,
+    "match": "exact"
+  },
+  {
+    "index": 41,
+    "shot": "S07",
+    "word": "hening,",
+    "start": 19.78,
+    "end": 20.24,
+    "whisper": "hening,",
+    "prob": 0.392,
+    "match": "exact"
+  },
+  {
+    "index": 42,
+    "shot": "S07",
+    "word": "teu",
+    "start": 20.5,
+    "end": 20.807,
+    "whisper": "teayanan naon.",
+    "prob": 0.574,
+    "match": "replaced"
+  },
+  {
+    "index": 43,
+    "shot": "S07",
+    "word": "aya",
+    "start": 20.807,
+    "end": 21.113,
+    "whisper": "teayanan naon.",
+    "prob": 0.574,
+    "match": "replaced"
+  },
+  {
+    "index": 44,
+    "shot": "S07",
+    "word": "nanaon.",
+    "start": 21.113,
+    "end": 21.42,
+    "whisper": "teayanan naon.",
+    "prob": 0.574,
+    "match": "replaced"
+  },
+  {
+    "index": 45,
+    "shot": "S08",
+    "word": "Berarti",
+    "start": 21.88,
+    "end": 22.4,
+    "whisper": "Berarti",
+    "prob": 0.96,
+    "match": "exact"
+  },
+  {
+    "index": 46,
+    "shot": "S08",
+    "word": "suaranya",
+    "start": 22.4,
+    "end": 22.98,
+    "whisper": "suaranya",
+    "prob": 0.911,
+    "match": "exact"
+  },
+  {
+    "index": 47,
+    "shot": "S08",
+    "word": "bukan",
+    "start": 22.98,
+    "end": 23.46,
+    "whisper": "bukan",
+    "prob": 0.946,
+    "match": "exact"
+  },
+  {
+    "index": 48,
+    "shot": "S08",
+    "word": "dari",
+    "start": 23.46,
+    "end": 23.78,
+    "whisper": "dari",
+    "prob": 0.998,
+    "match": "exact"
+  },
+  {
+    "index": 49,
+    "shot": "S08",
+    "word": "luar.",
+    "start": 23.78,
+    "end": 24.1,
+    "whisper": "luar.",
+    "prob": 0.999,
+    "match": "exact"
+  },
+  {
+    "index": 50,
+    "shot": "S08",
+    "word": "Sumbernya",
+    "start": 24.44,
+    "end": 24.96,
+    "whisper": "Sumbernya",
+    "prob": 0.8,
+    "match": "exact"
+  },
+  {
+    "index": 51,
+    "shot": "S08",
+    "word": "di",
+    "start": 24.96,
+    "end": 25.2,
+    "whisper": "di",
+    "prob": 0.686,
+    "match": "exact"
+  },
+  {
+    "index": 52,
+    "shot": "S08",
+    "word": "dalam",
+    "start": 25.2,
+    "end": 25.56,
+    "whisper": "dalam",
+    "prob": 0.868,
+    "match": "exact"
+  },
+  {
+    "index": 53,
+    "shot": "S08",
+    "word": "kuping",
+    "start": 25.56,
+    "end": 25.94,
+    "whisper": "kuping",
+    "prob": 0.996,
+    "match": "exact"
+  },
+  {
+    "index": 54,
+    "shot": "S08",
+    "word": "maneh.",
+    "start": 25.94,
+    "end": 26.3,
+    "whisper": "maneh.",
+    "prob": 0.928,
+    "match": "exact"
+  },
+  {
+    "index": 55,
+    "shot": "S09",
+    "word": "Di",
+    "start": 26.3,
+    "end": 26.84,
+    "whisper": "Di",
+    "prob": 0.109,
+    "match": "exact"
+  },
+  {
+    "index": 56,
+    "shot": "S09",
+    "word": "dalam",
+    "start": 26.84,
+    "end": 27.0,
+    "whisper": "dalam",
+    "prob": 0.979,
+    "match": "exact"
+  },
+  {
+    "index": 57,
+    "shot": "S09",
+    "word": "kuping,",
+    "start": 27.0,
+    "end": 27.5,
+    "whisper": "kuping,",
+    "prob": 0.767,
+    "match": "exact"
+  },
+  {
+    "index": 58,
+    "shot": "S09",
+    "word": "aya",
+    "start": 27.7,
+    "end": 28.02,
+    "whisper": "ayah bulu -bulu",
+    "prob": 0.909,
+    "match": "replaced"
+  },
+  {
+    "index": 59,
+    "shot": "S09",
+    "word": "bulu-bulu",
+    "start": 28.02,
+    "end": 28.34,
+    "whisper": "ayah bulu -bulu",
+    "prob": 0.909,
+    "match": "replaced"
+  },
+  {
+    "index": 60,
+    "shot": "S09",
+    "word": "alus",
+    "start": 28.34,
+    "end": 28.7,
+    "whisper": "alus",
+    "prob": 0.947,
+    "match": "exact"
+  },
+  {
+    "index": 61,
+    "shot": "S09",
+    "word": "tukang",
+    "start": 28.7,
+    "end": 29.16,
+    "whisper": "tukang",
+    "prob": 0.911,
+    "match": "exact"
+  },
+  {
+    "index": 62,
+    "shot": "S09",
+    "word": "nangkep",
+    "start": 29.16,
+    "end": 29.43,
+    "whisper": "nangkepsora.",
+    "prob": 0.687,
+    "match": "replaced"
+  },
+  {
+    "index": 63,
+    "shot": "S09",
+    "word": "sora.",
+    "start": 29.43,
+    "end": 29.7,
+    "whisper": "nangkepsora.",
+    "prob": 0.687,
+    "match": "replaced"
+  },
+  {
+    "index": 64,
+    "shot": "S10",
+    "word": "Kadang",
+    "start": 30.16,
+    "end": 30.66,
+    "whisper": "Kadang",
+    "prob": 0.979,
+    "match": "exact"
+  },
+  {
+    "index": 65,
+    "shot": "S10",
+    "word": "si",
+    "start": 30.66,
+    "end": 30.84,
+    "whisper": "si",
+    "prob": 0.626,
+    "match": "exact"
+  },
+  {
+    "index": 66,
+    "shot": "S10",
+    "word": "eta",
+    "start": 30.84,
+    "end": 31.02,
+    "whisper": "Eta",
+    "prob": 0.744,
+    "match": "exact"
+  },
+  {
+    "index": 67,
+    "shot": "S10",
+    "word": "korslet",
+    "start": 31.02,
+    "end": 31.54,
+    "whisper": "Korslet",
+    "prob": 0.592,
+    "match": "exact"
+  },
+  {
+    "index": 68,
+    "shot": "S10",
+    "word": "sebentar,",
+    "start": 31.54,
+    "end": 31.98,
+    "whisper": "sebentar,",
+    "prob": 0.62,
+    "match": "exact"
+  },
+  {
+    "index": 69,
+    "shot": "S10",
+    "word": "ngirim",
+    "start": 32.36,
+    "end": 32.64,
+    "whisper": "nyerim",
+    "prob": 0.583,
+    "match": "replaced"
+  },
+  {
+    "index": 70,
+    "shot": "S10",
+    "word": "bunyi",
+    "start": 32.64,
+    "end": 32.92,
+    "whisper": "bunyi",
+    "prob": 0.979,
+    "match": "exact"
+  },
+  {
+    "index": 71,
+    "shot": "S10",
+    "word": "bobodoan",
+    "start": 32.92,
+    "end": 33.16,
+    "whisper": "bobo doan kerkasi",
+    "prob": 0.583,
+    "match": "replaced"
+  },
+  {
+    "index": 72,
+    "shot": "S10",
+    "word": "keur",
+    "start": 33.16,
+    "end": 33.4,
+    "whisper": "bobo doan kerkasi",
+    "prob": 0.583,
+    "match": "replaced"
+  },
+  {
+    "index": 73,
+    "shot": "S10",
+    "word": "ka",
+    "start": 33.4,
+    "end": 33.64,
+    "whisper": "bobo doan kerkasi",
+    "prob": 0.583,
+    "match": "replaced"
+  },
+  {
+    "index": 74,
+    "shot": "S10",
+    "word": "si",
+    "start": 33.64,
+    "end": 33.88,
+    "whisper": "bobo doan kerkasi",
+    "prob": 0.583,
+    "match": "replaced"
+  },
+  {
+    "index": 75,
+    "shot": "S10",
+    "word": "otak.",
+    "start": 33.88,
+    "end": 34.4,
+    "whisper": "otak.",
+    "prob": 0.989,
+    "match": "exact"
+  },
+  {
+    "index": 76,
+    "shot": "S11",
+    "word": "Harusnya",
+    "start": 34.7,
+    "end": 35.2,
+    "whisper": "Harusnya",
+    "prob": 0.991,
+    "match": "exact"
+  },
+  {
+    "index": 77,
+    "shot": "S11",
+    "word": "dicicingin",
+    "start": 35.2,
+    "end": 35.88,
+    "whisper": "dicicinkin",
+    "prob": 0.577,
+    "match": "replaced"
+  },
+  {
+    "index": 78,
+    "shot": "S11",
+    "word": "10",
+    "start": 35.88,
+    "end": 36.14,
+    "whisper": "10",
+    "prob": 0.81,
+    "match": "exact"
+  },
+  {
+    "index": 79,
+    "shot": "S11",
+    "word": "detik",
+    "start": 36.14,
+    "end": 36.56,
+    "whisper": "detik",
+    "prob": 0.986,
+    "match": "exact"
+  },
+  {
+    "index": 80,
+    "shot": "S11",
+    "word": "juga",
+    "start": 36.56,
+    "end": 36.8,
+    "whisper": "juga",
+    "prob": 0.883,
+    "match": "exact"
+  },
+  {
+    "index": 81,
+    "shot": "S11",
+    "word": "hilang",
+    "start": 36.8,
+    "end": 37.22,
+    "whisper": "hilang",
+    "prob": 0.879,
+    "match": "exact"
+  },
+  {
+    "index": 82,
+    "shot": "S11",
+    "word": "sendiri.",
+    "start": 37.22,
+    "end": 37.54,
+    "whisper": "sendiri.",
+    "prob": 0.988,
+    "match": "exact"
+  },
+  {
+    "index": 83,
+    "shot": "S12",
+    "word": "Tapi",
+    "start": 38.08,
+    "end": 38.38,
+    "whisper": "Tapi",
+    "prob": 0.975,
+    "match": "exact"
+  },
+  {
+    "index": 84,
+    "shot": "S12",
+    "word": "masalahnya,",
+    "start": 38.38,
+    "end": 39.06,
+    "whisper": "masalahnya,",
+    "prob": 0.995,
+    "match": "exact"
+  },
+  {
+    "index": 85,
+    "shot": "S12",
+    "word": "kenapa",
+    "start": 39.4,
+    "end": 39.88,
+    "whisper": "kenapa",
+    "prob": 0.869,
+    "match": "exact"
+  },
+  {
+    "index": 86,
+    "shot": "S12",
+    "word": "pas",
+    "start": 39.88,
+    "end": 40.1,
+    "whisper": "semalam",
+    "prob": 0.673,
+    "match": "replaced"
+  },
+  {
+    "index": 87,
+    "shot": "S12",
+    "word": "malem",
+    "start": 40.1,
+    "end": 40.32,
+    "whisper": "semalam",
+    "prob": 0.673,
+    "match": "replaced"
+  },
+  {
+    "index": 88,
+    "shot": "S12",
+    "word": "bunyinya",
+    "start": 40.32,
+    "end": 40.88,
+    "whisper": "bunyinya",
+    "prob": 0.846,
+    "match": "exact"
+  },
+  {
+    "index": 89,
+    "shot": "S12",
+    "word": "keur",
+    "start": 40.88,
+    "end": 41.187,
+    "whisper": "keksi gasirina?",
+    "prob": 0.578,
+    "match": "replaced"
+  },
+  {
+    "index": 90,
+    "shot": "S12",
+    "word": "siga",
+    "start": 41.187,
+    "end": 41.493,
+    "whisper": "keksi gasirina?",
+    "prob": 0.578,
+    "match": "replaced"
+  },
+  {
+    "index": 91,
+    "shot": "S12",
+    "word": "sirine?",
+    "start": 41.493,
+    "end": 41.8,
+    "whisper": "keksi gasirina?",
+    "prob": 0.578,
+    "match": "replaced"
+  },
+  {
+    "index": 92,
+    "shot": "S13",
+    "word": "Siang",
+    "start": 42.28,
+    "end": 42.64,
+    "whisper": "Siang",
+    "prob": 0.766,
+    "match": "exact"
+  },
+  {
+    "index": 93,
+    "shot": "S13",
+    "word": "mah",
+    "start": 42.64,
+    "end": 42.82,
+    "whisper": "mah",
+    "prob": 0.746,
+    "match": "exact"
+  },
+  {
+    "index": 94,
+    "shot": "S13",
+    "word": "da",
+    "start": 42.82,
+    "end": 42.96,
+    "whisper": "dah",
+    "prob": 0.253,
+    "match": "replaced"
+  },
+  {
+    "index": 95,
+    "shot": "S13",
+    "word": "ketutup",
+    "start": 42.96,
+    "end": 43.48,
+    "whisper": "ketutup",
+    "prob": 0.962,
+    "match": "exact"
+  },
+  {
+    "index": 96,
+    "shot": "S13",
+    "word": "suara",
+    "start": 43.48,
+    "end": 43.72,
+    "whisper": "suara",
+    "prob": 0.989,
+    "match": "exact"
+  },
+  {
+    "index": 97,
+    "shot": "S13",
+    "word": "motor.",
+    "start": 43.72,
+    "end": 44.06,
+    "whisper": "motor.",
+    "prob": 0.988,
+    "match": "exact"
+  },
+  {
+    "index": 98,
+    "shot": "S13",
+    "word": "Pas",
+    "start": 44.64,
+    "end": 44.88,
+    "whisper": "Pas",
+    "prob": 0.97,
+    "match": "exact"
+  },
+  {
+    "index": 99,
+    "shot": "S13",
+    "word": "sepi,",
+    "start": 44.88,
+    "end": 45.2,
+    "whisper": "sepi,",
+    "prob": 0.875,
+    "match": "exact"
+  },
+  {
+    "index": 100,
+    "shot": "S13",
+    "word": "otak",
+    "start": 45.6,
+    "end": 45.82,
+    "whisper": "otak",
+    "prob": 0.971,
+    "match": "exact"
+  },
+  {
+    "index": 101,
+    "shot": "S13",
+    "word": "maneh",
+    "start": 45.82,
+    "end": 46.12,
+    "whisper": "maneh",
+    "prob": 0.525,
+    "match": "exact"
+  },
+  {
+    "index": 102,
+    "shot": "S13",
+    "word": "muter",
+    "start": 46.12,
+    "end": 46.64,
+    "whisper": "muter",
+    "prob": 0.73,
+    "match": "exact"
+  },
+  {
+    "index": 103,
+    "shot": "S13",
+    "word": "volume",
+    "start": 46.64,
+    "end": 46.9,
+    "whisper": "volume",
+    "prob": 0.909,
+    "match": "exact"
+  },
+  {
+    "index": 104,
+    "shot": "S13",
+    "word": "kuping",
+    "start": 46.9,
+    "end": 47.34,
+    "whisper": "kuping",
+    "prob": 0.97,
+    "match": "exact"
+  },
+  {
+    "index": 105,
+    "shot": "S13",
+    "word": "sampai",
+    "start": 47.34,
+    "end": 47.74,
+    "whisper": "sampai",
+    "prob": 0.581,
+    "match": "exact"
+  },
+  {
+    "index": 106,
+    "shot": "S13",
+    "word": "ke",
+    "start": 47.74,
+    "end": 47.94,
+    "whisper": "ke",
+    "prob": 0.429,
+    "match": "exact"
+  },
+  {
+    "index": 107,
+    "shot": "S13",
+    "word": "mentok.",
+    "start": 47.94,
+    "end": 48.28,
+    "whisper": "mentok.",
+    "prob": 0.968,
+    "match": "exact"
+  },
+  {
+    "index": 108,
+    "shot": "S14",
+    "word": "Mataknya,",
+    "start": 48.62,
+    "end": 49.22,
+    "whisper": "Mataknya,",
+    "prob": 0.972,
+    "match": "exact"
+  },
+  {
+    "index": 109,
+    "shot": "S14",
+    "word": "korslet",
+    "start": 49.52,
+    "end": 49.88,
+    "whisper": "Korslet",
+    "prob": 0.942,
+    "match": "exact"
+  },
+  {
+    "index": 110,
+    "shot": "S14",
+    "word": "kecil",
+    "start": 49.88,
+    "end": 50.22,
+    "whisper": "kecil",
+    "prob": 0.953,
+    "match": "exact"
+  },
+  {
+    "index": 111,
+    "shot": "S14",
+    "word": "bieu",
+    "start": 50.22,
+    "end": 50.53,
+    "whisper": "biateh",
+    "prob": 0.528,
+    "match": "replaced"
+  },
+  {
+    "index": 112,
+    "shot": "S14",
+    "word": "teh",
+    "start": 50.53,
+    "end": 50.84,
+    "whisper": "biateh",
+    "prob": 0.528,
+    "match": "replaced"
+  },
+  {
+    "index": 113,
+    "shot": "S14",
+    "word": "kadengaran",
+    "start": 50.84,
+    "end": 51.24,
+    "whisper": "kadengaran",
+    "prob": 0.675,
+    "match": "exact"
+  },
+  {
+    "index": 114,
+    "shot": "S14",
+    "word": "nyaring",
+    "start": 51.24,
+    "end": 51.66,
+    "whisper": "nyaring",
+    "prob": 0.934,
+    "match": "exact"
+  },
+  {
+    "index": 115,
+    "shot": "S14",
+    "word": "pisan.",
+    "start": 51.66,
+    "end": 52.16,
+    "whisper": "pisan.",
+    "prob": 0.666,
+    "match": "exact"
+  },
+  {
+    "index": 116,
+    "shot": "S15",
+    "word": "أَشْرَبُ",
+    "start": 52.5,
+    "end": 53.14,
+    "whisper": "Ashirobul",
+    "prob": 0.373,
+    "match": "exact"
+  },
+  {
+    "index": 117,
+    "shot": "S15",
+    "word": "القَهْوَةَ",
+    "start": 53.14,
+    "end": 53.72,
+    "whisper": "kohwata",
+    "prob": 0.443,
+    "match": "exact"
+  },
+  {
+    "index": 118,
+    "shot": "S15",
+    "word": "كُلَّ",
+    "start": 53.72,
+    "end": 54.14,
+    "whisper": "kula",
+    "prob": 0.426,
+    "match": "exact"
+  },
+  {
+    "index": 119,
+    "shot": "S15",
+    "word": "صَبَاحٍ",
+    "start": 54.14,
+    "end": 54.92,
+    "whisper": "soba hintah.",
+    "prob": 0.668,
+    "match": "replaced"
+  },
+  {
+    "index": 120,
+    "shot": "S16",
+    "word": "Bahayanya",
+    "start": 54.92,
+    "end": 55.86,
+    "whisper": "Bahayanya",
+    "prob": 0.944,
+    "match": "exact"
+  },
+  {
+    "index": 121,
+    "shot": "S16",
+    "word": "kalau",
+    "start": 55.86,
+    "end": 56.14,
+    "whisper": "kalau",
+    "prob": 0.558,
+    "match": "exact"
+  },
+  {
+    "index": 122,
+    "shot": "S16",
+    "word": "maneh",
+    "start": 56.14,
+    "end": 56.44,
+    "whisper": "manis",
+    "prob": 0.478,
+    "match": "replaced"
+  },
+  {
+    "index": 123,
+    "shot": "S16",
+    "word": "panik",
+    "start": 56.44,
+    "end": 56.86,
+    "whisper": "panik",
+    "prob": 0.934,
+    "match": "exact"
+  },
+  {
+    "index": 124,
+    "shot": "S16",
+    "word": "mikir",
+    "start": 56.86,
+    "end": 57.18,
+    "whisper": "mikir",
+    "prob": 0.938,
+    "match": "exact"
+  },
+  {
+    "index": 125,
+    "shot": "S16",
+    "word": "ada",
+    "start": 57.18,
+    "end": 57.32,
+    "whisper": "ada",
+    "prob": 0.988,
+    "match": "exact"
+  },
+  {
+    "index": 126,
+    "shot": "S16",
+    "word": "jurig.",
+    "start": 57.32,
+    "end": 57.86,
+    "whisper": "jurig.",
+    "prob": 0.768,
+    "match": "exact"
+  },
+  {
+    "index": 127,
+    "shot": "S16",
+    "word": "Rahang",
+    "start": 58.18,
+    "end": 58.5,
+    "whisper": "Rahang",
+    "prob": 0.921,
+    "match": "exact"
+  },
+  {
+    "index": 128,
+    "shot": "S16",
+    "word": "maneh",
+    "start": 58.5,
+    "end": 58.78,
+    "whisper": "manis",
+    "prob": 0.77,
+    "match": "replaced"
+  },
+  {
+    "index": 129,
+    "shot": "S16",
+    "word": "ikut",
+    "start": 58.78,
+    "end": 59.0,
+    "whisper": "ikut",
+    "prob": 0.987,
+    "match": "exact"
+  },
+  {
+    "index": 130,
+    "shot": "S16",
+    "word": "kaku,",
+    "start": 59.0,
+    "end": 59.46,
+    "whisper": "kaku,",
+    "prob": 0.893,
+    "match": "exact"
+  },
+  {
+    "index": 131,
+    "shot": "S16",
+    "word": "narik",
+    "start": 59.7,
+    "end": 59.98,
+    "whisper": "narik",
+    "prob": 0.823,
+    "match": "exact"
+  },
+  {
+    "index": 132,
+    "shot": "S16",
+    "word": "kuping",
+    "start": 59.98,
+    "end": 60.4,
+    "whisper": "kuping",
+    "prob": 0.861,
+    "match": "exact"
+  },
+  {
+    "index": 133,
+    "shot": "S16",
+    "word": "dari",
+    "start": 60.4,
+    "end": 60.6,
+    "whisper": "dari",
+    "prob": 0.984,
+    "match": "exact"
+  },
+  {
+    "index": 134,
+    "shot": "S16",
+    "word": "dalem.",
+    "start": 60.6,
+    "end": 61.02,
+    "whisper": "dalem.",
+    "prob": 0.666,
+    "match": "exact"
+  },
+  {
+    "index": 135,
+    "shot": "S17",
+    "word": "Mun",
+    "start": 61.36,
+    "end": 61.58,
+    "whisper": "Mung bikin",
+    "prob": 0.625,
+    "match": "replaced"
+  },
+  {
+    "index": 136,
+    "shot": "S17",
+    "word": "beuki",
+    "start": 61.58,
+    "end": 61.8,
+    "whisper": "Mung bikin",
+    "prob": 0.625,
+    "match": "replaced"
+  },
+  {
+    "index": 137,
+    "shot": "S17",
+    "word": "panik,",
+    "start": 61.8,
+    "end": 62.24,
+    "whisper": "panik,",
+    "prob": 0.979,
+    "match": "exact"
+  },
+  {
+    "index": 138,
+    "shot": "S17",
+    "word": "bunyi",
+    "start": 62.4,
+    "end": 62.68,
+    "whisper": "bunyi",
+    "prob": 0.911,
+    "match": "exact"
+  },
+  {
+    "index": 139,
+    "shot": "S17",
+    "word": "ngahiungna",
+    "start": 62.68,
+    "end": 63.28,
+    "whisper": "ngahyungnya",
+    "prob": 0.833,
+    "match": "replaced"
+  },
+  {
+    "index": 140,
+    "shot": "S17",
+    "word": "malah",
+    "start": 63.28,
+    "end": 63.58,
+    "whisper": "malah",
+    "prob": 0.937,
+    "match": "exact"
+  },
+  {
+    "index": 141,
+    "shot": "S17",
+    "word": "beuki",
+    "start": 63.58,
+    "end": 63.9,
+    "whisper": "bikin",
+    "prob": 0.95,
+    "match": "replaced"
+  },
+  {
+    "index": 142,
+    "shot": "S17",
+    "word": "awet.",
+    "start": 63.9,
+    "end": 64.36,
+    "whisper": "awet.",
+    "prob": 0.935,
+    "match": "exact"
+  },
+  {
+    "index": 143,
+    "shot": "S18",
+    "word": "Jadi",
+    "start": 64.76,
+    "end": 64.98,
+    "whisper": "Jadi",
+    "prob": 0.954,
+    "match": "exact"
+  },
+  {
+    "index": 144,
+    "shot": "S18",
+    "word": "santai",
+    "start": 64.98,
+    "end": 65.66,
+    "whisper": "santai",
+    "prob": 0.828,
+    "match": "exact"
+  },
+  {
+    "index": 145,
+    "shot": "S18",
+    "word": "weh",
+    "start": 65.66,
+    "end": 65.93,
+    "whisper": "wey elak,",
+    "prob": 0.349,
+    "match": "replaced"
+  },
+  {
+    "index": 146,
+    "shot": "S18",
+    "word": "lah,",
+    "start": 65.93,
+    "end": 66.2,
+    "whisper": "wey elak,",
+    "prob": 0.349,
+    "match": "replaced"
+  },
+  {
+    "index": 147,
+    "shot": "S18",
+    "word": "lemesin",
+    "start": 66.48,
+    "end": 67.0,
+    "whisper": "lemesin",
+    "prob": 0.778,
+    "match": "exact"
+  },
+  {
+    "index": 148,
+    "shot": "S18",
+    "word": "rahangnya.",
+    "start": 67.0,
+    "end": 67.52,
+    "whisper": "rahangnya.",
+    "prob": 0.934,
+    "match": "exact"
+  },
+  {
+    "index": 149,
+    "shot": "S18",
+    "word": "Eta",
+    "start": 67.88,
+    "end": 68.24,
+    "whisper": "Eta",
+    "prob": 0.696,
+    "match": "exact"
+  },
+  {
+    "index": 150,
+    "shot": "S18",
+    "word": "ngan",
+    "start": 68.24,
+    "end": 68.47,
+    "whisper": "nganceli",
+    "prob": 0.544,
+    "match": "replaced"
+  },
+  {
+    "index": 151,
+    "shot": "S18",
+    "word": "ceuli",
+    "start": 68.47,
+    "end": 68.7,
+    "whisper": "nganceli",
+    "prob": 0.544,
+    "match": "replaced"
+  },
+  {
+    "index": 152,
+    "shot": "S18",
+    "word": "nge-lag",
+    "start": 68.7,
+    "end": 69.12,
+    "whisper": "ngelag",
+    "prob": 0.706,
+    "match": "exact"
+  },
+  {
+    "index": 153,
+    "shot": "S18",
+    "word": "sabentar.",
+    "start": 69.12,
+    "end": 69.58,
+    "whisper": "sabentar.",
+    "prob": 0.701,
+    "match": "exact"
+  },
+  {
+    "index": 154,
+    "shot": "S18",
+    "word": "Kecuali",
+    "start": 69.96,
+    "end": 70.36,
+    "whisper": "Kecuali",
+    "prob": 0.946,
+    "match": "exact"
+  },
+  {
+    "index": 155,
+    "shot": "S18",
+    "word": "mun",
+    "start": 70.36,
+    "end": 70.54,
+    "whisper": "mung",
+    "prob": 0.907,
+    "match": "replaced"
+  },
+  {
+    "index": 156,
+    "shot": "S18",
+    "word": "awet",
+    "start": 70.54,
+    "end": 70.96,
+    "whisper": "awet",
+    "prob": 0.988,
+    "match": "exact"
+  },
+  {
+    "index": 157,
+    "shot": "S18",
+    "word": "berhari-hari,",
+    "start": 70.96,
+    "end": 71.58,
+    "whisper": "berhari -hari,",
+    "prob": 0.929,
+    "match": "replaced"
+  },
+  {
+    "index": 158,
+    "shot": "S18",
+    "word": "baru",
+    "start": 71.82,
+    "end": 72.2,
+    "whisper": "baru",
+    "prob": 0.976,
+    "match": "exact"
+  },
+  {
+    "index": 159,
+    "shot": "S18",
+    "word": "cek",
+    "start": 72.2,
+    "end": 72.48,
+    "whisper": "cek",
+    "prob": 0.978,
+    "match": "exact"
+  },
+  {
+    "index": 160,
+    "shot": "S18",
+    "word": "ke",
+    "start": 72.48,
+    "end": 72.56,
+    "whisper": "ke",
+    "prob": 0.582,
+    "match": "exact"
+  },
+  {
+    "index": 161,
+    "shot": "S18",
+    "word": "dokter.",
+    "start": 72.56,
+    "end": 72.92,
+    "whisper": "dokter.",
+    "prob": 0.859,
+    "match": "exact"
+  },
+  {
+    "index": 162,
+    "shot": "S19",
+    "word": "Abis",
+    "start": 73.38,
+    "end": 73.64,
+    "whisper": "Abis",
+    "prob": 0.843,
+    "match": "exact"
+  },
+  {
+    "index": 163,
+    "shot": "S19",
+    "word": "ieu,",
+    "start": 73.64,
+    "end": 73.96,
+    "whisper": "iya,",
+    "prob": 0.633,
+    "match": "replaced"
+  },
+  {
+    "index": 164,
+    "shot": "S19",
+    "word": "mitos",
+    "start": 74.22,
+    "end": 74.46,
+    "whisper": "mitos",
+    "prob": 0.812,
+    "match": "exact"
+  },
+  {
+    "index": 165,
+    "shot": "S19",
+    "word": "badan",
+    "start": 74.46,
+    "end": 74.78,
+    "whisper": "badan",
+    "prob": 0.974,
+    "match": "exact"
+  },
+  {
+    "index": 166,
+    "shot": "S19",
+    "word": "naon",
+    "start": 74.78,
+    "end": 75.08,
+    "whisper": "naun",
+    "prob": 0.744,
+    "match": "replaced"
+  },
+  {
+    "index": 167,
+    "shot": "S19",
+    "word": "lagi",
+    "start": 75.08,
+    "end": 75.42,
+    "whisper": "lagi",
+    "prob": 0.995,
+    "match": "exact"
+  },
+  {
+    "index": 168,
+    "shot": "S19",
+    "word": "yang",
+    "start": 75.42,
+    "end": 75.64,
+    "whisper": "yang",
+    "prob": 0.985,
+    "match": "exact"
+  },
+  {
+    "index": 169,
+    "shot": "S19",
+    "word": "mau",
+    "start": 75.64,
+    "end": 75.78,
+    "whisper": "mau",
+    "prob": 0.94,
+    "match": "exact"
+  },
+  {
+    "index": 170,
+    "shot": "S19",
+    "word": "aing",
+    "start": 75.78,
+    "end": 75.96,
+    "whisper": "aing",
+    "prob": 0.714,
+    "match": "exact"
+  },
+  {
+    "index": 171,
+    "shot": "S19",
+    "word": "bongkar?",
+    "start": 75.96,
+    "end": 76.36,
+    "whisper": "bongkar.",
+    "prob": 0.865,
+    "match": "exact"
+  }
+]

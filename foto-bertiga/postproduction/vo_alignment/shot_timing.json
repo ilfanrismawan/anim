@@ -1,0 +1,950 @@
+{
+  "fps": 60,
+  "duration_s": 132.989,
+  "total_frames": 7979,
+  "source": "voice over foto-bertiga.mp3",
+  "shots": [
+    {
+      "shot": "S01",
+      "chunks": [
+        1,
+        4
+      ],
+      "visual": "Foto bertiga, maneh di tengah, flash cekrek",
+      "vo_text": "Maneh lagi keur foto bertilu sama babaturan. Maneh téh di tengah weh. Cekrek!",
+      "subtitle": "Kamu lagi foto bertiga sama temen-temen. Kamu kebagian di tengah. Cekrek!",
+      "speech_start": 0.0,
+      "speech_end": 4.94,
+      "cut_start_s": 0.0,
+      "cut_end_s": 5.19,
+      "start_frame": 1,
+      "end_frame": 311,
+      "duration_frames": 311,
+      "duration_s": 5.183
+    },
+    {
+      "shot": "S02",
+      "chunks": [
+        5,
+        8
+      ],
+      "visual": "Jule berbisik soal mitos",
+      "vo_text": "Terus si Jule ngomong, \"Eh, maneh nyaho teu? Cenah mah, lamun foto bertilu, yang di tengah téh bakal maot duluan.\"",
+      "subtitle": "Terus si Jule bilang, \"Eh, kamu tau nggak? Katanya, kalau foto bertiga, yang di tengah bakal mati duluan.\"",
+      "speech_start": 5.44,
+      "speech_end": 12.76,
+      "cut_start_s": 5.19,
+      "cut_end_s": 13.04,
+      "start_frame": 312,
+      "end_frame": 782,
+      "duration_frames": 471,
+      "duration_s": 7.85
+    },
+    {
+      "shot": "S03",
+      "chunks": [
+        9,
+        10
+      ],
+      "visual": "Maneh melotot parno, keringat",
+      "vo_text": "Maneh langsung parno. Pokonyah maneh teu mau di tengah!",
+      "subtitle": "Kamu langsung parno. Pokoknya kamu nggak mau di tengah!",
+      "speech_start": 13.32,
+      "speech_end": 16.36,
+      "cut_start_s": 13.04,
+      "cut_end_s": 16.51,
+      "start_frame": 783,
+      "end_frame": 991,
+      "duration_frames": 209,
+      "duration_s": 3.483
+    },
+    {
+      "shot": "S04",
+      "chunks": [
+        11,
+        12
+      ],
+      "visual": "Maneh kabur ke pinggir, jempol 'Aman'",
+      "vo_text": "Jadi maneh téh langsung weh kabur ka pingir. \"Aman.\"",
+      "subtitle": "Jadi kamu langsung kabur ke pinggir. \"Aman.\"",
+      "speech_start": 16.66,
+      "speech_end": 19.26,
+      "cut_start_s": 16.51,
+      "cut_end_s": 19.65,
+      "start_frame": 992,
+      "end_frame": 1179,
+      "duration_frames": 188,
+      "duration_s": 3.133
+    },
+    {
+      "shot": "S05",
+      "chunks": [
+        13,
+        14
+      ],
+      "visual": "Jule sekarang di tengah, ikut kabur ke pinggir",
+      "vo_text": "Tapi ayeunyah si Jule yang di tengah. Dia juga teu mau, pindah wéh ka pingir.",
+      "subtitle": "Tapi sekarang si Jule yang di tengah. Dia juga nggak mau, pindah ke pinggir.",
+      "speech_start": 20.04,
+      "speech_end": 24.48,
+      "cut_start_s": 19.65,
+      "cut_end_s": 24.7,
+      "start_frame": 1180,
+      "end_frame": 1482,
+      "duration_frames": 303,
+      "duration_s": 5.05
+    },
+    {
+      "shot": "S06",
+      "chunks": [
+        15,
+        16
+      ],
+      "visual": "Top-down: bertiga dorong-dorongan rebutan pinggir",
+      "vo_text": "Jadi kalian bertilu téh rebutin dipingir. Dorong-dorongan kek antri minyak goyeng.",
+      "subtitle": "Jadi kalian bertiga rebutan pinggir. Dorong-dorongan kayak antre minyak goreng.",
+      "speech_start": 24.92,
+      "speech_end": 29.42,
+      "cut_start_s": 24.7,
+      "cut_end_s": 29.42,
+      "start_frame": 1483,
+      "end_frame": 1765,
+      "duration_frames": 283,
+      "duration_s": 4.717
+    },
+    {
+      "shot": "S07",
+      "chunks": [
+        17,
+        18
+      ],
+      "visual": "Diagram 3 kotak, kotak tengah merah",
+      "vo_text": "Masalahnyah, lamun bertilu mah, pasti ada hiji yang kebagéan di tengah.",
+      "subtitle": "Masalahnya, kalau bertiga, pasti ada satu yang kebagian di tengah.",
+      "speech_start": 29.42,
+      "speech_end": 34.46,
+      "cut_start_s": 29.42,
+      "cut_end_s": 34.51,
+      "start_frame": 1766,
+      "end_frame": 2071,
+      "duration_frames": 306,
+      "duration_s": 5.1
+    },
+    {
+      "shot": "S08",
+      "chunks": [
+        19,
+        21
+      ],
+      "visual": "Kucing masuk frame, jadi berempat",
+      "vo_text": "Jadi maneh nambah satu deui, ambéh beropat. Beropat mah nggak aya yang tengahnyah. Jadinya téh maneh ngajak ucing.",
+      "subtitle": "Jadi kamu nambah satu lagi, biar berempat. Kalau berempat, nggak ada tengahnya. Jadinya kamu ngajak kucing.",
+      "speech_start": 34.56,
+      "speech_end": 41.14,
+      "cut_start_s": 34.51,
+      "cut_end_s": 41.39,
+      "start_frame": 2072,
+      "end_frame": 2483,
+      "duration_frames": 412,
+      "duration_s": 6.867
+    },
+    {
+      "shot": "S09",
+      "chunks": [
+        22,
+        24
+      ],
+      "visual": "Flash, kucing kabur, balik bertiga",
+      "vo_text": "Tapi pas mau dicekrekin, ucingnyah kabur. Balik bertilu lagih.",
+      "subtitle": "Tapi pas mau difoto, kucingnya kabur. Balik bertiga lagi.",
+      "speech_start": 41.64,
+      "speech_end": 45.48,
+      "cut_start_s": 41.39,
+      "cut_end_s": 45.73,
+      "start_frame": 2484,
+      "end_frame": 2744,
+      "duration_frames": 261,
+      "duration_s": 4.35
+    },
+    {
+      "shot": "S10",
+      "chunks": [
+        25,
+        28
+      ],
+      "visual": "Guling dipakaikan kacamata, 'Kang Guling'",
+      "vo_text": "Jadi maneh menyokot yang teu bisa kabur: guling. Dipakehin kacapanon, disimpen di tengah. \"Kenalin, ieu Kang Guling.\"",
+      "subtitle": "Jadi kamu ambil yang nggak bisa kabur: guling. Dipakein kacamata, ditaruh di tengah. \"Kenalin, ini Kang Guling.\"",
+      "speech_start": 45.98,
+      "speech_end": 53.7,
+      "cut_start_s": 45.73,
+      "cut_end_s": 53.85,
+      "start_frame": 2745,
+      "end_frame": 3231,
+      "duration_frames": 487,
+      "duration_s": 8.117
+    },
+    {
+      "shot": "S11",
+      "chunks": [
+        29,
+        29
+      ],
+      "visual": "Cekrek, semua santai",
+      "vo_text": "Cekrek. Aman. Semua nyantui.",
+      "subtitle": "Cekrek. Aman. Semua santai.",
+      "speech_start": 54.0,
+      "speech_end": 56.48,
+      "cut_start_s": 53.85,
+      "cut_end_s": 56.48,
+      "start_frame": 3232,
+      "end_frame": 3389,
+      "duration_frames": 158,
+      "duration_s": 2.633
+    },
+    {
+      "shot": "S12",
+      "chunks": [
+        30,
+        32
+      ],
+      "visual": "Zoom layar HP ke jendela, wajah mengintip pelan",
+      "vo_text": "Tapi kenaha pas maneh nge-zoomin téh fotonyah… di jandela tukangin Kang Guling, jol weh aya beungeut yang no'ong.",
+      "subtitle": "Tapi kenapa pas kamu nge-zoom fotonya… di jendela belakang Kang Guling, tiba-tiba ada muka yang ngintip.",
+      "speech_start": 56.48,
+      "speech_end": 63.46,
+      "cut_start_s": 56.48,
+      "cut_end_s": 63.62,
+      "start_frame": 3390,
+      "end_frame": 3817,
+      "duration_frames": 428,
+      "duration_s": 7.133
+    },
+    {
+      "shot": "S13",
+      "chunks": [
+        33,
+        33
+      ],
+      "visual": "INNAMAA SYUDUDUU!! reaksi",
+      "vo_text": "INNAMAA SYUDUDUU!!",
+      "subtitle": "INNAMAA SYUDUDUU!!",
+      "speech_start": 63.78,
+      "speech_end": 65.06,
+      "cut_start_s": 63.62,
+      "cut_end_s": 65.29,
+      "start_frame": 3818,
+      "end_frame": 3917,
+      "duration_frames": 100,
+      "duration_s": 1.667
+    },
+    {
+      "shot": "S14",
+      "chunks": [
+        34,
+        37
+      ],
+      "visual": "Ibu di jendela/pintu, ngomel",
+      "vo_text": "Ternyata indungmu. Terus ngabangus: \"Ari maraneh lagi naon-naonan foto jeung guling?\"",
+      "subtitle": "Ternyata ibumu. Terus ngomel: \"Kalian lagi ngapain sih, foto sama guling?\"",
+      "speech_start": 65.52,
+      "speech_end": 70.48,
+      "cut_start_s": 65.29,
+      "cut_end_s": 70.7,
+      "start_frame": 3918,
+      "end_frame": 4242,
+      "duration_frames": 325,
+      "duration_s": 5.417
+    },
+    {
+      "shot": "S15",
+      "chunks": [
+        38,
+        41
+      ],
+      "visual": "Ibu ketawa, 'mamah juga dulu dimarahin'",
+      "vo_text": "Pas dijelasin soal mitos tadi, indungmu malah keketawaan: \"Itu mah mitos dari baheula. Mamah jugé baheula dicarekin.\"",
+      "subtitle": "Pas dijelasin soal mitos tadi, ibumu malah ketawa: \"Itu mah mitos dari zaman dulu. Mamah juga dulu dimarahin.\"",
+      "speech_start": 70.92,
+      "speech_end": 78.62,
+      "cut_start_s": 70.7,
+      "cut_end_s": 78.87,
+      "start_frame": 4243,
+      "end_frame": 4732,
+      "duration_frames": 490,
+      "duration_s": 8.167
+    },
+    {
+      "shot": "S16",
+      "chunks": [
+        42,
+        43
+      ],
+      "visual": "Maneh mikir: mitos tua, asalnya dari mana?",
+      "vo_text": "Lah, berarti mitos ini geus kolot bangett. Tapi asalnyah daritimana?",
+      "subtitle": "Lah, berarti mitos ini udah tua banget. Tapi asalnya dari mana?",
+      "speech_start": 79.12,
+      "speech_end": 83.513,
+      "cut_start_s": 78.87,
+      "cut_end_s": 83.513,
+      "start_frame": 4733,
+      "end_frame": 5011,
+      "duration_frames": 279,
+      "duration_s": 4.65
+    },
+    {
+      "shot": "S17",
+      "chunks": [
+        44,
+        47
+      ],
+      "visual": "Peta: Vietnam vs Jepang berkedip, tanda tanya",
+      "vo_text": "Aya yang bilang dari Vietnam, aya juga yang bilang dari Jepang. Enggak aya yang yakin. Tapi crita di Jepang yang paling masup akal.",
+      "subtitle": "Ada yang bilang dari Vietnam, ada juga yang bilang dari Jepang. Nggak ada yang yakin. Tapi cerita dari Jepang yang paling masuk akal.",
+      "speech_start": 83.513,
+      "speech_end": 91.84,
+      "cut_start_s": 83.513,
+      "cut_end_s": 92.05,
+      "start_frame": 5012,
+      "end_frame": 5523,
+      "duration_frames": 512,
+      "duration_s": 8.533
+    },
+    {
+      "shot": "S18",
+      "chunks": [
+        48,
+        51
+      ],
+      "visual": "Foto sepia zaman kamera awal, kakek di kursi tengah",
+      "vo_text": "Dulu, pas kamera baru ada, foto téh acara penting. Yang didiukin di tengah téh yang paling dihormati.",
+      "subtitle": "Dulu, pas kamera baru ada, foto itu acara penting. Yang didudukin di tengah itu yang paling dihormati.",
+      "speech_start": 92.26,
+      "speech_end": 98.42,
+      "cut_start_s": 92.05,
+      "cut_end_s": 98.61,
+      "start_frame": 5524,
+      "end_frame": 5917,
+      "duration_frames": 394,
+      "duration_s": 6.567
+    },
+    {
+      "shot": "S19",
+      "chunks": [
+        52,
+        53
+      ],
+      "visual": "Close-up kakek tua, 'bau tanah'",
+      "vo_text": "Biasanyah yang paling kolot, atau yang geus bau taneuh.",
+      "subtitle": "Biasanya yang paling tua, atau yang udah bau tanah.",
+      "speech_start": 98.8,
+      "speech_end": 102.15,
+      "cut_start_s": 98.61,
+      "cut_end_s": 102.15,
+      "start_frame": 5918,
+      "end_frame": 6129,
+      "duration_frames": 212,
+      "duration_s": 3.533
+    },
+    {
+      "shot": "S20",
+      "chunks": [
+        54,
+        57
+      ],
+      "visual": "Pertanyaan 'siapa?', kamera dorong ke kakek",
+      "vo_text": "Ayeunyah pikir: di foto itu téh, siapaha yang paling mungkin maot duluan? Nyah puguh atuh… yang pangkolotnyah.",
+      "subtitle": "Sekarang pikir: di foto itu, siapa yang paling mungkin mati duluan? Ya jelas lah… yang paling tua.",
+      "speech_start": 102.15,
+      "speech_end": 109.2,
+      "cut_start_s": 102.15,
+      "cut_end_s": 109.2,
+      "start_frame": 6130,
+      "end_frame": 6552,
+      "duration_frames": 423,
+      "duration_s": 7.05
+    },
+    {
+      "shot": "S21",
+      "chunks": [
+        58,
+        61
+      ],
+      "visual": "Foto sepia memudar, tinggal teks mitos",
+      "vo_text": "Mungkin disitunyah, lama-kelilaan manusa cumngan inget \"yang di tengah maot duluan\". Alesanyah mah poho.",
+      "subtitle": "Mungkin dari situ, lama-lama orang cuma inget \"yang di tengah mati duluan\". Alasannya udah lupa.",
+      "speech_start": 109.2,
+      "speech_end": 116.22,
+      "cut_start_s": 109.2,
+      "cut_end_s": 116.36,
+      "start_frame": 6553,
+      "end_frame": 6982,
+      "duration_frames": 430,
+      "duration_s": 7.167
+    },
+    {
+      "shot": "S22",
+      "chunks": [
+        62,
+        62
+      ],
+      "visual": "Kalimat Arab: Kang Guling pegang pisang",
+      "vo_text": "Al-mauzu ashfaru wa ladziidzun.",
+      "subtitle": "اَلْمَوْزُ أَصْفَرُ وَلَذِيْذٌ al-mauzu ashfaru wa ladziidzun",
+      "speech_start": 116.5,
+      "speech_end": 118.64,
+      "cut_start_s": 116.36,
+      "cut_end_s": 118.77,
+      "start_frame": 6983,
+      "end_frame": 7126,
+      "duration_frames": 144,
+      "duration_s": 2.4
+    },
+    {
+      "shot": "S23",
+      "chunks": [
+        63,
+        64
+      ],
+      "visual": "Bukan fotonya yang bahaya, tapi umur",
+      "vo_text": "Jadi bukan fotonyah yang bahaya. Tapi umur yang di tengahnyah.",
+      "subtitle": "Jadi bukan fotonya yang bahaya. Tapi umur yang di tengahnya.",
+      "speech_start": 118.9,
+      "speech_end": 122.713,
+      "cut_start_s": 118.77,
+      "cut_end_s": 122.713,
+      "start_frame": 7127,
+      "end_frame": 7363,
+      "duration_frames": 237,
+      "duration_s": 3.95
+    },
+    {
+      "shot": "S24",
+      "chunks": [
+        65,
+        68
+      ],
+      "visual": "Loop: foto bertiga lagi, Jule didorong ke tengah",
+      "vo_text": "Tag dua babatemen kamu yang sok foto bareng sama maneh. Siapaha yang pangkolotnyah? Itu yang harus di tengah.",
+      "subtitle": "Tag dua temen kamu yang suka foto bareng kamu. Siapa yang paling tua? Dia yang harus di tengah.",
+      "speech_start": 122.713,
+      "speech_end": 129.268,
+      "cut_start_s": 122.713,
+      "cut_end_s": 129.268,
+      "start_frame": 7364,
+      "end_frame": 7756,
+      "duration_frames": 393,
+      "duration_s": 6.55
+    },
+    {
+      "shot": "S25",
+      "chunks": [
+        69,
+        70
+      ],
+      "visual": "Penutup seri, flash",
+      "vo_text": "Takicuu ti pusat mah, Besok aing harus bahas apa lagi?",
+      "subtitle": "Segitu dulu dari pusat, besok aku harus bahas apa lagi?",
+      "speech_start": 129.268,
+      "speech_end": 132.6,
+      "cut_start_s": 129.268,
+      "cut_end_s": 132.989,
+      "start_frame": 7757,
+      "end_frame": 7979,
+      "duration_frames": 223,
+      "duration_s": 3.717
+    }
+  ],
+  "chunks": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 1.88,
+      "vo": "Maneh lagi keur foto bertilu",
+      "sub": "Kamu lagi foto bertiga"
+    },
+    {
+      "n": 2,
+      "start": 1.88,
+      "end": 2.66,
+      "vo": "sama babaturan.",
+      "sub": "sama temen-temen."
+    },
+    {
+      "n": 3,
+      "start": 3.0,
+      "end": 4.42,
+      "vo": "Maneh téh di tengah weh.",
+      "sub": "Kamu kebagian di tengah."
+    },
+    {
+      "n": 4,
+      "start": 4.48,
+      "end": 4.94,
+      "vo": "Cekrek!",
+      "sub": "Cekrek!"
+    },
+    {
+      "n": 5,
+      "start": 5.44,
+      "end": 6.46,
+      "vo": "Terus si Jule ngomong,",
+      "sub": "Terus si Jule bilang,"
+    },
+    {
+      "n": 6,
+      "start": 6.8,
+      "end": 8.1,
+      "vo": "\"Eh, maneh nyaho teu?",
+      "sub": "\"Eh, kamu tau nggak?"
+    },
+    {
+      "n": 7,
+      "start": 8.52,
+      "end": 10.64,
+      "vo": "Cenah mah, lamun foto bertilu,",
+      "sub": "Katanya, kalau foto bertiga,"
+    },
+    {
+      "n": 8,
+      "start": 10.64,
+      "end": 12.76,
+      "vo": "yang di tengah téh bakal maot duluan.\"",
+      "sub": "yang di tengah bakal mati duluan.\""
+    },
+    {
+      "n": 9,
+      "start": 13.32,
+      "end": 14.6,
+      "vo": "Maneh langsung parno.",
+      "sub": "Kamu langsung parno."
+    },
+    {
+      "n": 10,
+      "start": 14.6,
+      "end": 16.36,
+      "vo": "Pokonyah maneh teu mau di tengah!",
+      "sub": "Pokoknya kamu nggak mau di tengah!"
+    },
+    {
+      "n": 11,
+      "start": 16.66,
+      "end": 18.66,
+      "vo": "Jadi maneh téh langsung weh kabur ka pingir.",
+      "sub": "Jadi kamu langsung kabur ke pinggir."
+    },
+    {
+      "n": 12,
+      "start": 19.0,
+      "end": 19.26,
+      "vo": "\"Aman.\"",
+      "sub": "\"Aman.\""
+    },
+    {
+      "n": 13,
+      "start": 20.04,
+      "end": 22.2,
+      "vo": "Tapi ayeunyah si Jule yang di tengah.",
+      "sub": "Tapi sekarang si Jule yang di tengah."
+    },
+    {
+      "n": 14,
+      "start": 22.32,
+      "end": 24.48,
+      "vo": "Dia juga teu mau, pindah wéh ka pingir.",
+      "sub": "Dia juga nggak mau, pindah ke pinggir."
+    },
+    {
+      "n": 15,
+      "start": 24.92,
+      "end": 27.2,
+      "vo": "Jadi kalian bertilu téh rebutin dipingir.",
+      "sub": "Jadi kalian bertiga rebutan pinggir."
+    },
+    {
+      "n": 16,
+      "start": 27.52,
+      "end": 29.42,
+      "vo": "Dorong-dorongan kek antri minyak goyeng.",
+      "sub": "Dorong-dorongan kayak antre minyak goreng."
+    },
+    {
+      "n": 17,
+      "start": 29.42,
+      "end": 31.78,
+      "vo": "Masalahnyah, lamun bertilu mah,",
+      "sub": "Masalahnya, kalau bertiga,"
+    },
+    {
+      "n": 18,
+      "start": 32.0,
+      "end": 34.46,
+      "vo": "pasti ada hiji yang kebagéan di tengah.",
+      "sub": "pasti ada satu yang kebagian di tengah."
+    },
+    {
+      "n": 19,
+      "start": 34.56,
+      "end": 37.16,
+      "vo": "Jadi maneh nambah satu deui, ambéh beropat.",
+      "sub": "Jadi kamu nambah satu lagi, biar berempat."
+    },
+    {
+      "n": 20,
+      "start": 37.5,
+      "end": 39.273,
+      "vo": "Beropat mah nggak aya yang tengahnyah.",
+      "sub": "Kalau berempat, nggak ada tengahnya."
+    },
+    {
+      "n": 21,
+      "start": 39.273,
+      "end": 41.14,
+      "vo": "Jadinya téh maneh ngajak ucing.",
+      "sub": "Jadinya kamu ngajak kucing."
+    },
+    {
+      "n": 22,
+      "start": 41.64,
+      "end": 42.94,
+      "vo": "Tapi pas mau dicekrekin,",
+      "sub": "Tapi pas mau difoto,"
+    },
+    {
+      "n": 23,
+      "start": 43.16,
+      "end": 44.08,
+      "vo": "ucingnyah kabur.",
+      "sub": "kucingnya kabur."
+    },
+    {
+      "n": 24,
+      "start": 44.4,
+      "end": 45.48,
+      "vo": "Balik bertilu lagih.",
+      "sub": "Balik bertiga lagi."
+    },
+    {
+      "n": 25,
+      "start": 45.98,
+      "end": 48.18,
+      "vo": "Jadi maneh menyokot yang teu bisa kabur:",
+      "sub": "Jadi kamu ambil yang nggak bisa kabur:"
+    },
+    {
+      "n": 26,
+      "start": 48.56,
+      "end": 48.94,
+      "vo": "guling.",
+      "sub": "guling."
+    },
+    {
+      "n": 27,
+      "start": 49.36,
+      "end": 51.74,
+      "vo": "Dipakehin kacapanon, disimpen di tengah.",
+      "sub": "Dipakein kacamata, ditaruh di tengah."
+    },
+    {
+      "n": 28,
+      "start": 52.0,
+      "end": 53.7,
+      "vo": "\"Kenalin, ieu Kang Guling.\"",
+      "sub": "\"Kenalin, ini Kang Guling.\""
+    },
+    {
+      "n": 29,
+      "start": 54.0,
+      "end": 56.48,
+      "vo": "Cekrek. Aman. Semua nyantui.",
+      "sub": "Cekrek. Aman. Semua santai."
+    },
+    {
+      "n": 30,
+      "start": 56.48,
+      "end": 59.5,
+      "vo": "Tapi kenaha pas maneh nge-zoomin téh fotonyah…",
+      "sub": "Tapi kenapa pas kamu nge-zoom fotonya…"
+    },
+    {
+      "n": 31,
+      "start": 59.82,
+      "end": 61.58,
+      "vo": "di jandela tukangin Kang Guling,",
+      "sub": "di jendela belakang Kang Guling,"
+    },
+    {
+      "n": 32,
+      "start": 61.58,
+      "end": 63.46,
+      "vo": "jol weh aya beungeut yang no'ong.",
+      "sub": "tiba-tiba ada muka yang ngintip."
+    },
+    {
+      "n": 33,
+      "start": 63.78,
+      "end": 65.06,
+      "vo": "INNAMAA SYUDUDUU!!",
+      "sub": "INNAMAA SYUDUDUU!!"
+    },
+    {
+      "n": 34,
+      "start": 65.52,
+      "end": 66.96,
+      "vo": "Ternyata indungmu.",
+      "sub": "Ternyata ibumu."
+    },
+    {
+      "n": 35,
+      "start": 67.36,
+      "end": 67.973,
+      "vo": "Terus ngabangus:",
+      "sub": "Terus ngomel:"
+    },
+    {
+      "n": 36,
+      "start": 67.973,
+      "end": 69.68,
+      "vo": "\"Ari maraneh lagi naon-naonan",
+      "sub": "\"Kalian lagi ngapain sih,"
+    },
+    {
+      "n": 37,
+      "start": 69.68,
+      "end": 70.48,
+      "vo": "foto jeung guling?\"",
+      "sub": "foto sama guling?\""
+    },
+    {
+      "n": 38,
+      "start": 70.92,
+      "end": 72.62,
+      "vo": "Pas dijelasin soal mitos tadi,",
+      "sub": "Pas dijelasin soal mitos tadi,"
+    },
+    {
+      "n": 39,
+      "start": 72.92,
+      "end": 74.38,
+      "vo": "indungmu malah keketawaan:",
+      "sub": "ibumu malah ketawa:"
+    },
+    {
+      "n": 40,
+      "start": 74.78,
+      "end": 76.3,
+      "vo": "\"Itu mah mitos dari baheula.",
+      "sub": "\"Itu mah mitos dari zaman dulu."
+    },
+    {
+      "n": 41,
+      "start": 76.76,
+      "end": 78.62,
+      "vo": "Mamah jugé baheula dicarekin.\"",
+      "sub": "Mamah juga dulu dimarahin.\""
+    },
+    {
+      "n": 42,
+      "start": 79.12,
+      "end": 81.56,
+      "vo": "Lah, berarti mitos ini geus kolot bangett.",
+      "sub": "Lah, berarti mitos ini udah tua banget."
+    },
+    {
+      "n": 43,
+      "start": 81.98,
+      "end": 83.513,
+      "vo": "Tapi asalnyah daritimana?",
+      "sub": "Tapi asalnya dari mana?"
+    },
+    {
+      "n": 44,
+      "start": 83.513,
+      "end": 85.34,
+      "vo": "Aya yang bilang dari Vietnam,",
+      "sub": "Ada yang bilang dari Vietnam,"
+    },
+    {
+      "n": 45,
+      "start": 85.78,
+      "end": 87.44,
+      "vo": "aya juga yang bilang dari Jepang.",
+      "sub": "ada juga yang bilang dari Jepang."
+    },
+    {
+      "n": 46,
+      "start": 87.76,
+      "end": 88.82,
+      "vo": "Enggak aya yang yakin.",
+      "sub": "Nggak ada yang yakin."
+    },
+    {
+      "n": 47,
+      "start": 89.2,
+      "end": 91.84,
+      "vo": "Tapi crita di Jepang yang paling masup akal.",
+      "sub": "Tapi cerita dari Jepang yang paling masuk akal."
+    },
+    {
+      "n": 48,
+      "start": 92.26,
+      "end": 93.88,
+      "vo": "Dulu, pas kamera baru ada,",
+      "sub": "Dulu, pas kamera baru ada,"
+    },
+    {
+      "n": 49,
+      "start": 94.24,
+      "end": 95.6,
+      "vo": "foto téh acara penting.",
+      "sub": "foto itu acara penting."
+    },
+    {
+      "n": 50,
+      "start": 95.86,
+      "end": 97.16,
+      "vo": "Yang didiukin di tengah téh",
+      "sub": "Yang didudukin di tengah"
+    },
+    {
+      "n": 51,
+      "start": 97.16,
+      "end": 98.42,
+      "vo": "yang paling dihormati.",
+      "sub": "itu yang paling dihormati."
+    },
+    {
+      "n": 52,
+      "start": 98.8,
+      "end": 100.26,
+      "vo": "Biasanyah yang paling kolot,",
+      "sub": "Biasanya yang paling tua,"
+    },
+    {
+      "n": 53,
+      "start": 100.26,
+      "end": 102.15,
+      "vo": "atau yang geus bau taneuh.",
+      "sub": "atau yang udah bau tanah."
+    },
+    {
+      "n": 54,
+      "start": 102.15,
+      "end": 104.18,
+      "vo": "Ayeunyah pikir: di foto itu téh,",
+      "sub": "Sekarang pikir: di foto itu,"
+    },
+    {
+      "n": 55,
+      "start": 104.18,
+      "end": 106.42,
+      "vo": "siapaha yang paling mungkin maot duluan?",
+      "sub": "siapa yang paling mungkin mati duluan?"
+    },
+    {
+      "n": 56,
+      "start": 107.0,
+      "end": 107.86,
+      "vo": "Nyah puguh atuh…",
+      "sub": "Ya jelas lah…"
+    },
+    {
+      "n": 57,
+      "start": 107.86,
+      "end": 109.2,
+      "vo": "yang pangkolotnyah.",
+      "sub": "yang paling tua."
+    },
+    {
+      "n": 58,
+      "start": 109.2,
+      "end": 110.63,
+      "vo": "Mungkin disitunyah,",
+      "sub": "Mungkin dari situ,"
+    },
+    {
+      "n": 59,
+      "start": 110.63,
+      "end": 112.92,
+      "vo": "lama-kelilaan manusa cumngan inget",
+      "sub": "lama-lama orang cuma inget"
+    },
+    {
+      "n": 60,
+      "start": 112.92,
+      "end": 114.66,
+      "vo": "\"yang di tengah maot duluan\".",
+      "sub": "\"yang di tengah mati duluan\"."
+    },
+    {
+      "n": 61,
+      "start": 115.0,
+      "end": 116.22,
+      "vo": "Alesanyah mah poho.",
+      "sub": "Alasannya udah lupa."
+    },
+    {
+      "n": 62,
+      "start": 116.5,
+      "end": 118.64,
+      "vo": "Al-mauzu ashfaru wa ladziidzun.",
+      "sub": "اَلْمَوْزُ أَصْفَرُ وَلَذِيْذٌ\nal-mauzu ashfaru wa ladziidzun"
+    },
+    {
+      "n": 63,
+      "start": 118.9,
+      "end": 120.68,
+      "vo": "Jadi bukan fotonyah yang bahaya.",
+      "sub": "Jadi bukan fotonya yang bahaya."
+    },
+    {
+      "n": 64,
+      "start": 120.94,
+      "end": 122.713,
+      "vo": "Tapi umur yang di tengahnyah.",
+      "sub": "Tapi umur yang di tengahnya."
+    },
+    {
+      "n": 65,
+      "start": 122.713,
+      "end": 124.2,
+      "vo": "Tag dua babatemen kamu",
+      "sub": "Tag dua temen kamu"
+    },
+    {
+      "n": 66,
+      "start": 124.2,
+      "end": 126.12,
+      "vo": "yang sok foto bareng sama maneh.",
+      "sub": "yang suka foto bareng kamu."
+    },
+    {
+      "n": 67,
+      "start": 126.14,
+      "end": 127.5,
+      "vo": "Siapaha yang pangkolotnyah?",
+      "sub": "Siapa yang paling tua?"
+    },
+    {
+      "n": 68,
+      "start": 127.84,
+      "end": 129.268,
+      "vo": "Itu yang harus di tengah.",
+      "sub": "Dia yang harus di tengah."
+    },
+    {
+      "n": 69,
+      "start": 129.268,
+      "end": 130.52,
+      "vo": "Takicuu ti pusat mah,",
+      "sub": "Segitu dulu dari pusat,"
+    },
+    {
+      "n": 70,
+      "start": 130.96,
+      "end": 132.6,
+      "vo": "Besok aing harus bahas apa lagi?",
+      "sub": "besok aku harus bahas apa lagi?"
+    }
+  ]
+}

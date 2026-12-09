@@ -1,0 +1,157 @@
+{
+  "shots": {
+    "SHOT_01": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_01.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_02": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_02.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_03": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_03_v2.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false,
+      "replaces_clip": "renders/shot_03.mp4 (very dark; phone left inside the dash body; keyed a non-existent 'alert_glow')",
+      "scene": "scenes/shot_03_v2.blend",
+      "stage_script": "scripts/stage_shot_03_v2.py",
+      "frames": "renders/frames/shot_03_v2/frame_0218..0315.png",
+      "frames_count": 98,
+      "duration_seconds": 3.267,
+      "agent_visual_qa": "passed: dash-mounted phone from the driver side (no person); warning with nearly full countdown switches to the call screen on 'menelepon' (f272); slow push-in; icon-only UI; no overlays"
+    },
+    "SHOT_04": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_04.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_05": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_05.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_06": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_06.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_07": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_07.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_08": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_08.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_09": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_09_v2.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false,
+      "replaces_clip": "renders/shot_09.mp4 (all frames blank: camera inside the package wall, wrong control name)",
+      "scene": "scenes/shot_09_v2.blend",
+      "stage_script": "scripts/stage_shot_09_v2.py",
+      "frames": "renders/frames/shot_09_v2/frame_0939..1059.png",
+      "frames_count": 121,
+      "duration_seconds": 4.033,
+      "agent_visual_qa": "passed: membrane flat -> dip -> rebound -> flat readable; chip edge in frame; no overlays; no burnt white"
+    },
+    "SHOT_10": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_10.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_11": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_11_v2.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false,
+      "replaces_clip": "renders/shot_11.mp4 (small phone in an empty frame; sound ripple asset never used)",
+      "scene": "scenes/shot_11_v2.blend",
+      "stage_script": "scripts/stage_shot_11_v2.py",
+      "frames": "renders/frames/shot_11_v2/frame_1166..1239.png",
+      "frames_count": 74,
+      "duration_seconds": 2.467,
+      "agent_visual_qa": "passed: bottom edge, port and mic holes readable; ripples appear on 'mendengar' and collapse onto the mic hole twice; slow push-in; no overlays; no burnt white"
+    },
+    "SHOT_12": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_12.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_13": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_13_v2.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false,
+      "replaces_clip": "renders/shot_13.mp4 (a stand-in 0.35 m emissive cube filled the frame; wrong chip name)",
+      "scene": "scenes/shot_13_v2.blend",
+      "stage_script": "scripts/stage_shot_13_v2.py",
+      "frames": "renders/frames/shot_13_v2/frame_1369..1442.png",
+      "frames_count": 74,
+      "duration_seconds": 2.467,
+      "agent_visual_qa": "passed: isometric follow from motion sensor pulse to processor; five schematic paths arrive together on 'menggabungkan'; processor lights pale blue (no burnt white); no overlays"
+    },
+    "SHOT_14": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_14.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_15": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_15_v2.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false,
+      "replaces_clip": "renders/shot_15.mp4 (near-flat frames: phone never placed on the dash mount, legacy UI asset)",
+      "scene": "scenes/shot_15_v2.blend",
+      "stage_script": "scripts/stage_shot_15_v2.py",
+      "frames": "renders/frames/shot_15_v2/frame_1581..1692.png",
+      "frames_count": 112,
+      "duration_seconds": 3.733,
+      "agent_visual_qa": "passed: dark screen -> warning appears (f1600) -> countdown dots advance ~1/3 turn; screen pulses on the alarm beat; dash mount and hood visible; icon-only UI, no text"
+    },
+    "SHOT_16": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_16.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_17": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_17.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_18": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "renders/shot_18_v2.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false,
+      "replaces_clip": "renders/shot_18.mp4 (phone a speck: camera 1.8-3.2 m away; nothing animated)",
+      "scene": "scenes/shot_18_v2.blend",
+      "stage_script": "scripts/stage_shot_18_v2.py",
+      "frames": "renders/frames/shot_18_v2/frame_1910..2067.png",
+      "frames_count": 158,
+      "duration_seconds": 5.267,
+      "agent_visual_qa": "passed: see-through phone, sensors light in turn, pulses reach processor on 'bekerja sama', shell closes to a whole phone during dolly-pull; no burnt white; no overlays"
+    }
+  },
+  "known_issues": {
+    "word_captions": "resolved: use postproduction/word_captions_audio.srt (audio-derived); word_captions.srt is deprecated"
+  }
+}

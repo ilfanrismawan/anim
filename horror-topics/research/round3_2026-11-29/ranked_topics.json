@@ -1,0 +1,55 @@
+{
+  "rubric_weights": {
+    "curiosity": 0.23,
+    "familiarity": 0.17,
+    "visualizability": 0.22,
+    "learning_value": 0.2,
+    "differentiation": 0.1,
+    "feasibility": 0.08
+  },
+  "ranked_topics": [
+    {
+      "id": "mimpi-gigi-copot",
+      "title": "Ngimpi huntu potong = aya nu rek maot? (mimpi gigi copot)",
+      "score_out_of_5": 4.68,
+      "research_status": "verified",
+      "production_ready": true
+    },
+    {
+      "id": "sit-uncuing",
+      "title": "Kadenge 'sit... uncuing' pas sore: tanda aya nu maot?",
+      "score_out_of_5": 4.67,
+      "research_status": "qualified",
+      "production_ready": true
+    },
+    {
+      "id": "kunang-kunang-kuku",
+      "title": "Kunang-kunang teh kuku jalma nu geus maot?",
+      "score_out_of_5": 4.58,
+      "research_status": "qualified",
+      "production_ready": true
+    },
+    {
+      "id": "telinga-berdenging",
+      "title": "Ceuli ngahiung: aya nu ngomongkeun? (telinga berdenging)",
+      "score_out_of_5": 4.17,
+      "research_status": "qualified",
+      "production_ready": true
+    },
+    {
+      "id": "deja-vu",
+      "title": "Pernah ngerasa kejadian ini udah pernah? (déjà vu)",
+      "score_out_of_5": 4.08,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "anjing-melolong",
+      "title": "Anjing ngagaung tengah peuting = ningali jurig?",
+      "score_out_of_5": 3.29,
+      "research_status": "research_required",
+      "production_ready": false
+    }
+  ],
+  "warning": "Editorial scores do not verify factual claims or source authenticity."
+}

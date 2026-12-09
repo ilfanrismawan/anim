@@ -1,0 +1,19 @@
+﻿shot_id,in_seconds,out_seconds,transition_in,transition_sfx,scene_sfx,bgm_notes,manual_review
+SHOT_01,0.0,3.333,hard cut,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_02,3.333,5.467,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_03,5.467,9.533,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_04,9.533,12.533,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_05,12.533,15.567,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_06,15.567,19.333,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_07,19.333,21.667,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_08,21.667,25.2,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_09,25.2,29.0,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_10,29.0,32.133,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_11,32.133,35.3,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_12,35.3,38.567,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_13,38.567,41.6,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_14,41.6,46.133,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_15,46.133,48.9,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_16,48.9,51.867,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_17,51.867,54.1,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES
+SHOT_18,54.1,58.133,match cut / short dissolve only if motivated,none / subtle whoosh if transition is used,select sound matching visible action; never imply false physics,low-volume ambience beneath voice,YES

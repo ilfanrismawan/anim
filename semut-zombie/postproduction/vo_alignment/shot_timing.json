@@ -1,0 +1,183 @@
+{
+ "fps": 30,
+ "audio_duration": 60.918,
+ "total_frames": 1828,
+ "shots": [
+  {
+   "id": "S01",
+   "speech_start": 0.0,
+   "speech_end": 4.92,
+   "text": "Bayangin, awak dirimu leumpang sendiri, tapi bukan maneh yang ngatur.",
+   "cut_in": 0.0,
+   "cut_out": 5.12,
+   "start_frame": 1,
+   "end_frame": 154,
+   "duration_s": 5.133
+  },
+  {
+   "id": "S02",
+   "speech_start": 5.32,
+   "speech_end": 9.28,
+   "text": "Ini kejadian kisah nyata, di hutan tropis, ke semut.",
+   "cut_in": 5.12,
+   "cut_out": 9.35,
+   "start_frame": 155,
+   "end_frame": 280,
+   "duration_s": 4.2
+  },
+  {
+   "id": "S03",
+   "speech_start": 9.42,
+   "speech_end": 13.12,
+   "text": "Pelakunya jamur kecil. Jamurnya masuk ke badan semut.",
+   "cut_in": 9.35,
+   "cut_out": 13.2,
+   "start_frame": 281,
+   "end_frame": 396,
+   "duration_s": 3.867
+  },
+  {
+   "id": "S04",
+   "speech_start": 13.28,
+   "speech_end": 18.02,
+   "text": "Semutnya ninggalin sarang. Jalan sendirian, sempoyongan, terus jatuh.",
+   "cut_in": 13.2,
+   "cut_out": 18.08,
+   "start_frame": 397,
+   "end_frame": 542,
+   "duration_s": 4.867
+  },
+  {
+   "id": "S05",
+   "speech_start": 18.14,
+   "speech_end": 21.34,
+   "text": "Tapi dia bangun lagi, dan manjat tanaman kecil.",
+   "cut_in": 18.08,
+   "cut_out": 21.43,
+   "start_frame": 543,
+   "end_frame": 643,
+   "duration_s": 3.367
+  },
+  {
+   "id": "S06",
+   "speech_start": 21.52,
+   "speech_end": 24.42,
+   "text": "Tingginya kira-kira sepanjang penggaris dari tanah.",
+   "cut_in": 21.43,
+   "cut_out": 24.47,
+   "start_frame": 644,
+   "end_frame": 734,
+   "duration_s": 3.033
+  },
+  {
+   "id": "S07",
+   "speech_start": 24.52,
+   "speech_end": 27.84,
+   "text": "Pas tengah hari, dia gigit tulang daun di bawah daun.",
+   "cut_in": 24.47,
+   "cut_out": 27.84,
+   "start_frame": 735,
+   "end_frame": 835,
+   "duration_s": 3.367
+  },
+  {
+   "id": "S08",
+   "speech_start": 27.84,
+   "speech_end": 30.44,
+   "text": "Rahangnya kekunci, gak bisa lepas lagi.",
+   "cut_in": 27.84,
+   "cut_out": 30.57,
+   "start_frame": 836,
+   "end_frame": 917,
+   "duration_s": 2.733
+  },
+  {
+   "id": "S09",
+   "speech_start": 30.7,
+   "speech_end": 32.8,
+   "text": "Ilmuwan ngintip ke dalam badan semutnya.",
+   "cut_in": 30.57,
+   "cut_out": 32.99,
+   "start_frame": 918,
+   "end_frame": 990,
+   "duration_s": 2.433
+  },
+  {
+   "id": "S10",
+   "speech_start": 33.18,
+   "speech_end": 36.48,
+   "text": "Jamurnya nyebar di otot, kayak jaring yang meluk ototnya.",
+   "cut_in": 32.99,
+   "cut_out": 36.59,
+   "start_frame": 991,
+   "end_frame": 1098,
+   "duration_s": 3.6
+  },
+  {
+   "id": "S11",
+   "speech_start": 36.7,
+   "speech_end": 40.94,
+   "text": "Tapi di otaknya… jamurnya gak ada! INNAMMAA SYUDUDUU!!",
+   "cut_in": 36.59,
+   "cut_out": 40.94,
+   "start_frame": 1099,
+   "end_frame": 1228,
+   "duration_s": 4.333
+  },
+  {
+   "id": "S12",
+   "speech_start": 40.94,
+   "speech_end": 45.92,
+   "text": "Jadi jamurnya kayaknya ngatur dari otot. Caranya? Ilmuwan masih nyari tau.",
+   "cut_in": 40.94,
+   "cut_out": 46.08,
+   "start_frame": 1229,
+   "end_frame": 1382,
+   "duration_s": 5.133
+  },
+  {
+   "id": "S13",
+   "speech_start": 46.24,
+   "speech_end": 51.34,
+   "text": "Beberapa jam kemudian, semutnya mati. Dari belakang kepalanya, tumbuh tangkai jamur.",
+   "cut_in": 46.08,
+   "cut_out": 51.49,
+   "start_frame": 1383,
+   "end_frame": 1545,
+   "duration_s": 5.433
+  },
+  {
+   "id": "S14",
+   "speech_start": 51.64,
+   "speech_end": 54.88,
+   "text": "Spora jatuh ke tanah… pas di jalan semut-semut lain.",
+   "cut_in": 51.49,
+   "cut_out": 54.88,
+   "start_frame": 1546,
+   "end_frame": 1646,
+   "duration_s": 3.367
+  },
+  {
+   "id": "S15",
+   "speech_start": 54.88,
+   "speech_end": 58.06,
+   "text": "Tenang, jamurnya ngan cocok sama sireum.",
+   "cut_in": 54.88,
+   "cut_out": 58.16,
+   "start_frame": 1647,
+   "end_frame": 1745,
+   "duration_s": 3.3
+  },
+  {
+   "id": "S16",
+   "speech_start": 58.26,
+   "speech_end": 60.74,
+   "text": "Tapi semut di bawah sana… baru mulai jalan.",
+   "cut_in": 58.16,
+   "cut_out": 60.918,
+   "start_frame": 1746,
+   "end_frame": 1828,
+   "duration_s": 2.767
+  }
+ ]
+}

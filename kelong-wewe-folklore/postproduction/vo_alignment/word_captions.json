@@ -1,0 +1,1525 @@
+{
+ "source": "voice over.mp3",
+ "method": "faster-whisper medium int8 word_timestamps + global difflib vs owner's final script; matched 158/188",
+ "caption_text_source": "naskah final pemilik channel (verbatim), timing dari Whisper",
+ "manual_review": "pending listen-check (lihat LISTEN_CHECK.md)",
+ "flagged_words": [
+  "Geus@0.0s (replaced:nge, p=0.202)",
+  "sareupna,@0.3s (matched, p=0.462)",
+  "kaluar@3.1s (replaced:ke luar, p=0.0)",
+  "kélong@5.76s (matched, p=0.314)",
+  "nabeuh@23.66s (matched, p=0.327)",
+  "eta@26.78s (replaced:etatnya, p=0.0)",
+  "téh@26.97s (replaced:etatnya, p=0.0)",
+  "dua-duanya@42.04s (replaced:dua -duanya, p=0.0)",
+  "siga@43.46s (matched, p=0.463)",
+  "lama-lama@46.8s (replaced:lama -lama, p=0.0)",
+  "oge@77.48s (replaced:OG, p=0.392)"
+ ],
+ "words": [
+  {
+   "start": 0.0,
+   "end": 0.3,
+   "text": "Geus",
+   "shot_id": "S01",
+   "prob": 0.202,
+   "status": "replaced:nge"
+  },
+  {
+   "start": 0.3,
+   "end": 1.04,
+   "text": "sareupna,",
+   "shot_id": "S01",
+   "prob": 0.462,
+   "status": "matched"
+  },
+  {
+   "start": 1.2,
+   "end": 1.5,
+   "text": "maneh",
+   "shot_id": "S01",
+   "prob": 0.683,
+   "status": "matched"
+  },
+  {
+   "start": 1.5,
+   "end": 1.68,
+   "text": "masih",
+   "shot_id": "S01",
+   "prob": 0.949,
+   "status": "matched"
+  },
+  {
+   "start": 1.68,
+   "end": 2.0,
+   "text": "ulin",
+   "shot_id": "S01",
+   "prob": 0.587,
+   "status": "matched"
+  },
+  {
+   "start": 2.0,
+   "end": 2.2,
+   "text": "di",
+   "shot_id": "S01",
+   "prob": 0.58,
+   "status": "matched"
+  },
+  {
+   "start": 2.2,
+   "end": 2.68,
+   "text": "luar.",
+   "shot_id": "S01",
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 2.92,
+   "end": 3.1,
+   "text": "\"Ulah",
+   "shot_id": "S02",
+   "prob": 0.81,
+   "status": "matched"
+  },
+  {
+   "start": 3.1,
+   "end": 3.5,
+   "text": "kaluar",
+   "shot_id": "S02",
+   "prob": 0.0,
+   "status": "replaced:ke luar"
+  },
+  {
+   "start": 3.5,
+   "end": 3.66,
+   "text": "pas",
+   "shot_id": "S02",
+   "prob": 0.981,
+   "status": "matched"
+  },
+  {
+   "start": 3.66,
+   "end": 4.12,
+   "text": "magrib,",
+   "shot_id": "S02",
+   "prob": 0.679,
+   "status": "matched"
+  },
+  {
+   "start": 4.32,
+   "end": 4.84,
+   "text": "pamali!\"",
+   "shot_id": "S02",
+   "prob": 0.937,
+   "status": "matched"
+  },
+  {
+   "start": 5.06,
+   "end": 5.28,
+   "text": "\"Bisi",
+   "shot_id": "S03",
+   "prob": 0.743,
+   "status": "replaced:Bisa"
+  },
+  {
+   "start": 5.28,
+   "end": 5.76,
+   "text": "diculik",
+   "shot_id": "S03",
+   "prob": 0.952,
+   "status": "matched"
+  },
+  {
+   "start": 5.76,
+   "end": 6.02,
+   "text": "kélong",
+   "shot_id": "S03",
+   "prob": 0.314,
+   "status": "matched"
+  },
+  {
+   "start": 6.02,
+   "end": 6.34,
+   "text": "wewe!\"",
+   "shot_id": "S03",
+   "prob": 0.917,
+   "status": "matched"
+  },
+  {
+   "start": 6.82,
+   "end": 7.42,
+   "text": "INNAMMAA",
+   "shot_id": "S04",
+   "prob": 0.535,
+   "status": "matched"
+  },
+  {
+   "start": 7.42,
+   "end": 8.2,
+   "text": "SYUDUDUU!!",
+   "shot_id": "S04",
+   "prob": 0.67,
+   "status": "matched"
+  },
+  {
+   "start": 8.54,
+   "end": 8.76,
+   "text": "Kata",
+   "shot_id": "S05",
+   "prob": 0.824,
+   "status": "matched"
+  },
+  {
+   "start": 8.76,
+   "end": 9.0,
+   "text": "orang",
+   "shot_id": "S05",
+   "prob": 0.976,
+   "status": "matched"
+  },
+  {
+   "start": 9.0,
+   "end": 9.4,
+   "text": "Sunda",
+   "shot_id": "S05",
+   "prob": 0.816,
+   "status": "matched"
+  },
+  {
+   "start": 9.4,
+   "end": 9.96,
+   "text": "baheula,",
+   "shot_id": "S05",
+   "prob": 0.696,
+   "status": "replaced:Bahela,"
+  },
+  {
+   "start": 10.2,
+   "end": 10.54,
+   "text": "kélong",
+   "shot_id": "S05",
+   "prob": 0.734,
+   "status": "matched"
+  },
+  {
+   "start": 10.54,
+   "end": 10.84,
+   "text": "wewe",
+   "shot_id": "S05",
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 10.84,
+   "end": 11.14,
+   "text": "suka",
+   "shot_id": "S05",
+   "prob": 0.991,
+   "status": "matched"
+  },
+  {
+   "start": 11.14,
+   "end": 11.5,
+   "text": "nyulik",
+   "shot_id": "S05",
+   "prob": 0.974,
+   "status": "matched"
+  },
+  {
+   "start": 11.5,
+   "end": 11.78,
+   "text": "anak",
+   "shot_id": "S05",
+   "prob": 0.992,
+   "status": "matched"
+  },
+  {
+   "start": 11.78,
+   "end": 12.02,
+   "text": "yang",
+   "shot_id": "S05",
+   "prob": 0.978,
+   "status": "matched"
+  },
+  {
+   "start": 12.02,
+   "end": 12.28,
+   "text": "masih",
+   "shot_id": "S05",
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 12.28,
+   "end": 12.54,
+   "text": "main",
+   "shot_id": "S05",
+   "prob": 0.955,
+   "status": "matched"
+  },
+  {
+   "start": 12.54,
+   "end": 12.76,
+   "text": "pas",
+   "shot_id": "S05",
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 12.76,
+   "end": 13.48,
+   "text": "sareupna.",
+   "shot_id": "S05",
+   "prob": 0.755,
+   "status": "replaced:sarepna."
+  },
+  {
+   "start": 14.02,
+   "end": 14.62,
+   "text": "Katanyahhh,",
+   "shot_id": "S06",
+   "prob": 0.984,
+   "status": "replaced:Katanya,"
+  },
+  {
+   "start": 14.96,
+   "end": 15.24,
+   "text": "anaknyah",
+   "shot_id": "S06",
+   "prob": 0.976,
+   "status": "replaced:anaknya"
+  },
+  {
+   "start": 15.24,
+   "end": 15.98,
+   "text": "disembunyiin",
+   "shot_id": "S06",
+   "prob": 0.817,
+   "status": "matched"
+  },
+  {
+   "start": 15.98,
+   "end": 16.14,
+   "text": "di",
+   "shot_id": "S06",
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 16.14,
+   "end": 16.28,
+   "text": "atas",
+   "shot_id": "S06",
+   "prob": 0.852,
+   "status": "matched"
+  },
+  {
+   "start": 16.28,
+   "end": 16.54,
+   "text": "pohon",
+   "shot_id": "S06",
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 16.54,
+   "end": 17.4,
+   "text": "kawung.",
+   "shot_id": "S06",
+   "prob": 0.955,
+   "status": "matched"
+  },
+  {
+   "start": 17.58,
+   "end": 17.74,
+   "text": "Ada",
+   "shot_id": "S07",
+   "prob": 0.987,
+   "status": "matched"
+  },
+  {
+   "start": 17.74,
+   "end": 17.92,
+   "text": "yang",
+   "shot_id": "S07",
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 17.92,
+   "end": 18.54,
+   "text": "cerita,",
+   "shot_id": "S07",
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 18.72,
+   "end": 18.82,
+   "text": "di",
+   "shot_id": "S07",
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 18.82,
+   "end": 19.32,
+   "text": "kampungna",
+   "shot_id": "S07",
+   "prob": 0.915,
+   "status": "matched"
+  },
+  {
+   "start": 19.32,
+   "end": 19.62,
+   "text": "pernah",
+   "shot_id": "S07",
+   "prob": 0.991,
+   "status": "matched"
+  },
+  {
+   "start": 19.62,
+   "end": 19.9,
+   "text": "ada",
+   "shot_id": "S07",
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 19.9,
+   "end": 20.14,
+   "text": "anak",
+   "shot_id": "S07",
+   "prob": 0.992,
+   "status": "matched"
+  },
+  {
+   "start": 20.14,
+   "end": 20.54,
+   "text": "hilang",
+   "shot_id": "S07",
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 20.54,
+   "end": 20.76,
+   "text": "pas",
+   "shot_id": "S07",
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 20.76,
+   "end": 21.32,
+   "text": "magrib,",
+   "shot_id": "S07",
+   "prob": 0.976,
+   "status": "matched"
+  },
+  {
+   "start": 21.7,
+   "end": 22.02,
+   "text": "Warga",
+   "shot_id": "S08",
+   "prob": 0.904,
+   "status": "matched"
+  },
+  {
+   "start": 22.02,
+   "end": 22.58,
+   "text": "nyari",
+   "shot_id": "S08",
+   "prob": 0.98,
+   "status": "matched"
+  },
+  {
+   "start": 22.58,
+   "end": 23.18,
+   "text": "semalaman,",
+   "shot_id": "S08",
+   "prob": 0.796,
+   "status": "matched"
+  },
+  {
+   "start": 23.38,
+   "end": 23.66,
+   "text": "sambil",
+   "shot_id": "S08",
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 23.66,
+   "end": 24.04,
+   "text": "nabeuh",
+   "shot_id": "S08",
+   "prob": 0.327,
+   "status": "matched"
+  },
+  {
+   "start": 24.04,
+   "end": 24.34,
+   "text": "panci",
+   "shot_id": "S08",
+   "prob": 0.961,
+   "status": "matched"
+  },
+  {
+   "start": 24.34,
+   "end": 24.6,
+   "text": "sama",
+   "shot_id": "S08",
+   "prob": 0.968,
+   "status": "matched"
+  },
+  {
+   "start": 24.6,
+   "end": 25.38,
+   "text": "tampah.",
+   "shot_id": "S08",
+   "prob": 0.959,
+   "status": "matched"
+  },
+  {
+   "start": 25.38,
+   "end": 25.8,
+   "text": "Besok",
+   "shot_id": "S09",
+   "prob": 0.895,
+   "status": "matched"
+  },
+  {
+   "start": 25.8,
+   "end": 26.38,
+   "text": "pagina,",
+   "shot_id": "S09",
+   "prob": 0.745,
+   "status": "matched"
+  },
+  {
+   "start": 26.7,
+   "end": 26.78,
+   "text": "anak",
+   "shot_id": "S09",
+   "prob": 0.913,
+   "status": "matched"
+  },
+  {
+   "start": 26.78,
+   "end": 26.97,
+   "text": "eta",
+   "shot_id": "S09",
+   "prob": 0.0,
+   "status": "replaced:etatnya"
+  },
+  {
+   "start": 26.97,
+   "end": 27.16,
+   "text": "téh",
+   "shot_id": "S09",
+   "prob": 0.0,
+   "status": "replaced:etatnya"
+  },
+  {
+   "start": 27.16,
+   "end": 27.84,
+   "text": "ketemu…",
+   "shot_id": "S09",
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 27.84,
+   "end": 28.16,
+   "text": "di",
+   "shot_id": "S09",
+   "prob": 0.821,
+   "status": "matched"
+  },
+  {
+   "start": 28.16,
+   "end": 28.38,
+   "text": "bawah",
+   "shot_id": "S09",
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 28.38,
+   "end": 28.68,
+   "text": "pohon",
+   "shot_id": "S09",
+   "prob": 0.983,
+   "status": "matched"
+  },
+  {
+   "start": 28.68,
+   "end": 29.0,
+   "text": "pisang",
+   "shot_id": "S09",
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 29.0,
+   "end": 29.28,
+   "text": "deket",
+   "shot_id": "S09",
+   "prob": 0.82,
+   "status": "matched"
+  },
+  {
+   "start": 29.28,
+   "end": 29.88,
+   "text": "kuburan.",
+   "shot_id": "S09",
+   "prob": 0.987,
+   "status": "matched"
+  },
+  {
+   "start": 30.3,
+   "end": 30.68,
+   "text": "Kenapah",
+   "shot_id": "S10",
+   "prob": 0.956,
+   "status": "replaced:Kenapa"
+  },
+  {
+   "start": 30.68,
+   "end": 31.18,
+   "text": "ceritanyah",
+   "shot_id": "S10",
+   "prob": 0.989,
+   "status": "replaced:ceritanya"
+  },
+  {
+   "start": 31.18,
+   "end": 31.52,
+   "text": "hampir",
+   "shot_id": "S10",
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 31.52,
+   "end": 31.9,
+   "text": "selalu",
+   "shot_id": "S10",
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 31.9,
+   "end": 32.08,
+   "text": "pas",
+   "shot_id": "S10",
+   "prob": 0.761,
+   "status": "matched"
+  },
+  {
+   "start": 32.08,
+   "end": 32.6,
+   "text": "sareupna?",
+   "shot_id": "S10",
+   "prob": 0.559,
+   "status": "replaced:sarepna?"
+  },
+  {
+   "start": 32.96,
+   "end": 33.18,
+   "text": "Dan",
+   "shot_id": "S10",
+   "prob": 0.859,
+   "status": "matched"
+  },
+  {
+   "start": 33.18,
+   "end": 33.68,
+   "text": "kenapah",
+   "shot_id": "S10",
+   "prob": 0.991,
+   "status": "replaced:kenapa"
+  },
+  {
+   "start": 33.68,
+   "end": 34.16,
+   "text": "ketemunyah",
+   "shot_id": "S10",
+   "prob": 0.982,
+   "status": "replaced:ketemunya"
+  },
+  {
+   "start": 34.16,
+   "end": 34.34,
+   "text": "di",
+   "shot_id": "S10",
+   "prob": 0.682,
+   "status": "matched"
+  },
+  {
+   "start": 34.34,
+   "end": 34.62,
+   "text": "tempat",
+   "shot_id": "S10",
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 34.62,
+   "end": 34.94,
+   "text": "aneh?",
+   "shot_id": "S10",
+   "prob": 0.99,
+   "status": "matched"
+  },
+  {
+   "start": 35.38,
+   "end": 35.62,
+   "text": "Ceuk",
+   "shot_id": "S11",
+   "prob": 0.913,
+   "status": "replaced:Cek"
+  },
+  {
+   "start": 35.62,
+   "end": 36.04,
+   "text": "béja,",
+   "shot_id": "S11",
+   "prob": 0.941,
+   "status": "matched"
+  },
+  {
+   "start": 36.38,
+   "end": 36.48,
+   "text": "Di",
+   "shot_id": "S11",
+   "prob": 0.934,
+   "status": "matched"
+  },
+  {
+   "start": 36.48,
+   "end": 36.76,
+   "text": "mata",
+   "shot_id": "S11",
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 36.76,
+   "end": 37.0,
+   "text": "ada",
+   "shot_id": "S12",
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 37.0,
+   "end": 37.22,
+   "text": "sel",
+   "shot_id": "S12",
+   "prob": 0.957,
+   "status": "matched"
+  },
+  {
+   "start": 37.22,
+   "end": 37.7,
+   "text": "kerucut",
+   "shot_id": "S12",
+   "prob": 0.981,
+   "status": "matched"
+  },
+  {
+   "start": 37.7,
+   "end": 37.9,
+   "text": "buat",
+   "shot_id": "S12",
+   "prob": 0.969,
+   "status": "matched"
+  },
+  {
+   "start": 37.9,
+   "end": 38.14,
+   "text": "liat",
+   "shot_id": "S12",
+   "prob": 0.793,
+   "status": "matched"
+  },
+  {
+   "start": 38.14,
+   "end": 38.72,
+   "text": "warna,",
+   "shot_id": "S12",
+   "prob": 0.987,
+   "status": "matched"
+  },
+  {
+   "start": 38.86,
+   "end": 38.98,
+   "text": "dan",
+   "shot_id": "S12",
+   "prob": 0.989,
+   "status": "matched"
+  },
+  {
+   "start": 38.98,
+   "end": 39.2,
+   "text": "sel",
+   "shot_id": "S12",
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 39.2,
+   "end": 39.64,
+   "text": "batang",
+   "shot_id": "S12",
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 39.64,
+   "end": 39.86,
+   "text": "buat",
+   "shot_id": "S12",
+   "prob": 0.988,
+   "status": "matched"
+  },
+  {
+   "start": 39.86,
+   "end": 40.12,
+   "text": "liat",
+   "shot_id": "S12",
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 40.12,
+   "end": 40.3,
+   "text": "pas",
+   "shot_id": "S12",
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 40.3,
+   "end": 40.96,
+   "text": "gelap.",
+   "shot_id": "S12",
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 41.14,
+   "end": 41.28,
+   "text": "Pas",
+   "shot_id": "S13",
+   "prob": 0.987,
+   "status": "matched"
+  },
+  {
+   "start": 41.28,
+   "end": 41.82,
+   "text": "senja,",
+   "shot_id": "S13",
+   "prob": 0.958,
+   "status": "matched"
+  },
+  {
+   "start": 42.04,
+   "end": 42.4,
+   "text": "dua-duanya",
+   "shot_id": "S13",
+   "prob": 0.0,
+   "status": "replaced:dua -duanya"
+  },
+  {
+   "start": 42.4,
+   "end": 42.78,
+   "text": "kerja",
+   "shot_id": "S13",
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 42.78,
+   "end": 43.28,
+   "text": "bareng,",
+   "shot_id": "S13",
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 43.46,
+   "end": 43.76,
+   "text": "siga",
+   "shot_id": "S13",
+   "prob": 0.463,
+   "status": "matched"
+  },
+  {
+   "start": 43.76,
+   "end": 44.1,
+   "text": "ganti",
+   "shot_id": "S13",
+   "prob": 0.981,
+   "status": "matched"
+  },
+  {
+   "start": 44.1,
+   "end": 44.44,
+   "text": "sif.",
+   "shot_id": "S13",
+   "prob": 0.666,
+   "status": "matched"
+  },
+  {
+   "start": 44.8,
+   "end": 45.12,
+   "text": "Warna",
+   "shot_id": "S14",
+   "prob": 0.965,
+   "status": "matched"
+  },
+  {
+   "start": 45.12,
+   "end": 45.48,
+   "text": "merah",
+   "shot_id": "S14",
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 45.48,
+   "end": 45.68,
+   "text": "jadi",
+   "shot_id": "S14",
+   "prob": 0.972,
+   "status": "matched"
+  },
+  {
+   "start": 45.68,
+   "end": 45.98,
+   "text": "gelap",
+   "shot_id": "S14",
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 45.98,
+   "end": 46.42,
+   "text": "duluan,",
+   "shot_id": "S14",
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 46.8,
+   "end": 47.22,
+   "text": "lama-lama",
+   "shot_id": "S14",
+   "prob": 0.0,
+   "status": "replaced:lama -lama"
+  },
+  {
+   "start": 47.22,
+   "end": 47.56,
+   "text": "warna",
+   "shot_id": "S14",
+   "prob": 0.951,
+   "status": "matched"
+  },
+  {
+   "start": 47.56,
+   "end": 48.22,
+   "text": "memudar,",
+   "shot_id": "S14",
+   "prob": 0.987,
+   "status": "matched"
+  },
+  {
+   "start": 48.42,
+   "end": 48.52,
+   "text": "dan",
+   "shot_id": "S14",
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 48.52,
+   "end": 48.92,
+   "text": "bentuk",
+   "shot_id": "S14",
+   "prob": 0.991,
+   "status": "matched"
+  },
+  {
+   "start": 48.92,
+   "end": 49.12,
+   "text": "jadi",
+   "shot_id": "S14",
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 49.12,
+   "end": 49.7,
+   "text": "samar.",
+   "shot_id": "S14",
+   "prob": 0.987,
+   "status": "matched"
+  },
+  {
+   "start": 50.04,
+   "end": 50.22,
+   "text": "Jadi",
+   "shot_id": "S15",
+   "prob": 0.992,
+   "status": "matched"
+  },
+  {
+   "start": 50.22,
+   "end": 50.42,
+   "text": "pas",
+   "shot_id": "S15",
+   "prob": 0.973,
+   "status": "matched"
+  },
+  {
+   "start": 50.42,
+   "end": 51.04,
+   "text": "sareupna,",
+   "shot_id": "S15",
+   "prob": 0.981,
+   "status": "replaced:sarepna,"
+  },
+  {
+   "start": 51.36,
+   "end": 51.52,
+   "text": "jalan",
+   "shot_id": "S15",
+   "prob": 0.981,
+   "status": "matched"
+  },
+  {
+   "start": 51.52,
+   "end": 51.8,
+   "text": "pulang",
+   "shot_id": "S15",
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 51.8,
+   "end": 52.08,
+   "text": "bisa",
+   "shot_id": "S15",
+   "prob": 0.991,
+   "status": "matched"
+  },
+  {
+   "start": 52.08,
+   "end": 52.64,
+   "text": "keliatan",
+   "shot_id": "S15",
+   "prob": 0.911,
+   "status": "replaced:kelihatan"
+  },
+  {
+   "start": 52.64,
+   "end": 53.06,
+   "text": "beda",
+   "shot_id": "S15",
+   "prob": 0.986,
+   "status": "matched"
+  },
+  {
+   "start": 53.06,
+   "end": 53.28,
+   "text": "banget.",
+   "shot_id": "S15",
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 53.28,
+   "end": 53.94,
+   "text": "kata",
+   "shot_id": "S16",
+   "prob": 0.839,
+   "status": "matched"
+  },
+  {
+   "start": 53.94,
+   "end": 54.16,
+   "text": "ahli",
+   "shot_id": "S16",
+   "prob": 0.969,
+   "status": "matched"
+  },
+  {
+   "start": 54.16,
+   "end": 54.64,
+   "text": "pencarian",
+   "shot_id": "S16",
+   "prob": 0.958,
+   "status": "matched"
+  },
+  {
+   "start": 54.64,
+   "end": 54.82,
+   "text": "orang",
+   "shot_id": "S16",
+   "prob": 0.977,
+   "status": "matched"
+  },
+  {
+   "start": 54.82,
+   "end": 55.5,
+   "text": "hilang,",
+   "shot_id": "S16",
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 55.78,
+   "end": 55.82,
+   "text": "anak",
+   "shot_id": "S16",
+   "prob": 0.974,
+   "status": "matched"
+  },
+  {
+   "start": 55.82,
+   "end": 56.12,
+   "text": "kecil",
+   "shot_id": "S16",
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 56.12,
+   "end": 56.26,
+   "text": "yang",
+   "shot_id": "S16",
+   "prob": 0.988,
+   "status": "matched"
+  },
+  {
+   "start": 56.26,
+   "end": 56.78,
+   "text": "tersesat",
+   "shot_id": "S16",
+   "prob": 0.992,
+   "status": "matched"
+  },
+  {
+   "start": 56.78,
+   "end": 57.14,
+   "text": "kadang",
+   "shot_id": "S16",
+   "prob": 0.967,
+   "status": "matched"
+  },
+  {
+   "start": 57.14,
+   "end": 57.4,
+   "text": "malah",
+   "shot_id": "S16",
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 57.4,
+   "end": 58.04,
+   "text": "ngumpet.",
+   "shot_id": "S16",
+   "prob": 0.956,
+   "status": "replaced:mumpet."
+  },
+  {
+   "start": 58.22,
+   "end": 58.58,
+   "text": "Takut",
+   "shot_id": "S17",
+   "prob": 0.987,
+   "status": "matched"
+  },
+  {
+   "start": 58.58,
+   "end": 58.84,
+   "text": "sama",
+   "shot_id": "S17",
+   "prob": 0.961,
+   "status": "matched"
+  },
+  {
+   "start": 58.84,
+   "end": 59.0,
+   "text": "orang",
+   "shot_id": "S17",
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 59.0,
+   "end": 59.5,
+   "text": "asing,",
+   "shot_id": "S17",
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 59.74,
+   "end": 59.84,
+   "text": "atau",
+   "shot_id": "S17",
+   "prob": 0.983,
+   "status": "matched"
+  },
+  {
+   "start": 59.84,
+   "end": 60.12,
+   "text": "takut",
+   "shot_id": "S17",
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 60.12,
+   "end": 60.9,
+   "text": "dimarahin,",
+   "shot_id": "S17",
+   "prob": 0.907,
+   "status": "matched"
+  },
+  {
+   "start": 61.06,
+   "end": 61.22,
+   "text": "jadi",
+   "shot_id": "S17",
+   "prob": 0.977,
+   "status": "matched"
+  },
+  {
+   "start": 61.22,
+   "end": 61.64,
+   "text": "diem",
+   "shot_id": "S17",
+   "prob": 0.854,
+   "status": "matched"
+  },
+  {
+   "start": 61.64,
+   "end": 61.86,
+   "text": "ajah",
+   "shot_id": "S17",
+   "prob": 0.918,
+   "status": "replaced:aja"
+  },
+  {
+   "start": 61.86,
+   "end": 62.08,
+   "text": "pas",
+   "shot_id": "S17",
+   "prob": 0.986,
+   "status": "matched"
+  },
+  {
+   "start": 62.08,
+   "end": 62.38,
+   "text": "namanyah",
+   "shot_id": "S17",
+   "prob": 0.981,
+   "status": "replaced:namanya"
+  },
+  {
+   "start": 62.38,
+   "end": 63.16,
+   "text": "dipanggil.",
+   "shot_id": "S17",
+   "prob": 0.98,
+   "status": "matched"
+  },
+  {
+   "start": 63.48,
+   "end": 63.6,
+   "text": "Itu",
+   "shot_id": "S18",
+   "prob": 0.98,
+   "status": "matched"
+  },
+  {
+   "start": 63.6,
+   "end": 64.0,
+   "text": "sebabna,",
+   "shot_id": "S18",
+   "prob": 0.973,
+   "status": "replaced:sebab"
+  },
+  {
+   "start": 64.0,
+   "end": 64.76,
+   "text": "aya",
+   "shot_id": "S18",
+   "prob": 0.735,
+   "status": "replaced:ayah"
+  },
+  {
+   "start": 64.76,
+   "end": 64.96,
+   "text": "anak",
+   "shot_id": "S18",
+   "prob": 0.939,
+   "status": "matched"
+  },
+  {
+   "start": 64.96,
+   "end": 65.16,
+   "text": "yang",
+   "shot_id": "S18",
+   "prob": 0.975,
+   "status": "matched"
+  },
+  {
+   "start": 65.16,
+   "end": 65.48,
+   "text": "ketemu",
+   "shot_id": "S18",
+   "prob": 0.98,
+   "status": "matched"
+  },
+  {
+   "start": 65.48,
+   "end": 65.66,
+   "text": "di",
+   "shot_id": "S18",
+   "prob": 0.625,
+   "status": "matched"
+  },
+  {
+   "start": 65.66,
+   "end": 66.04,
+   "text": "tempat",
+   "shot_id": "S18",
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 66.04,
+   "end": 66.3,
+   "text": "CEUK",
+   "shot_id": "S18",
+   "prob": 0.801,
+   "status": "replaced:cek"
+  },
+  {
+   "start": 66.3,
+   "end": 66.68,
+   "text": "katanya",
+   "shot_id": "S18",
+   "prob": 0.979,
+   "status": "matched"
+  },
+  {
+   "start": 66.68,
+   "end": 66.9,
+   "text": "udah",
+   "shot_id": "S18",
+   "prob": 0.849,
+   "status": "matched"
+  },
+  {
+   "start": 66.9,
+   "end": 67.5,
+   "text": "dicari.",
+   "shot_id": "S18",
+   "prob": 0.953,
+   "status": "matched"
+  },
+  {
+   "start": 68.14,
+   "end": 68.74,
+   "text": "Makanyahhh",
+   "shot_id": "S19",
+   "prob": 0.981,
+   "status": "replaced:Makanya"
+  },
+  {
+   "start": 68.74,
+   "end": 69.06,
+   "text": "pas",
+   "shot_id": "S19",
+   "prob": 0.901,
+   "status": "matched"
+  },
+  {
+   "start": 69.06,
+   "end": 69.86,
+   "text": "sareupnyahhh,",
+   "shot_id": "S19",
+   "prob": 0.733,
+   "status": "replaced:sarepnya,"
+  },
+  {
+   "start": 69.88,
+   "end": 70.3,
+   "text": "dunia",
+   "shot_id": "S19",
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 70.3,
+   "end": 70.62,
+   "text": "terasa",
+   "shot_id": "S19",
+   "prob": 0.986,
+   "status": "matched"
+  },
+  {
+   "start": 70.62,
+   "end": 71.36,
+   "text": "beda…",
+   "shot_id": "S19",
+   "prob": 0.99,
+   "status": "matched"
+  },
+  {
+   "start": 71.58,
+   "end": 71.72,
+   "text": "dan",
+   "shot_id": "S19",
+   "prob": 0.988,
+   "status": "matched"
+  },
+  {
+   "start": 71.72,
+   "end": 72.28,
+   "text": "sedikit",
+   "shot_id": "S19",
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 72.28,
+   "end": 73.06,
+   "text": "menyeramkan.",
+   "shot_id": "S19",
+   "prob": 0.982,
+   "status": "matched"
+  },
+  {
+   "start": 73.46,
+   "end": 73.86,
+   "text": "Jadi",
+   "shot_id": "S20",
+   "prob": 0.97,
+   "status": "matched"
+  },
+  {
+   "start": 74.06,
+   "end": 74.12,
+   "text": "kalau",
+   "shot_id": "S20",
+   "prob": 0.504,
+   "status": "matched"
+  },
+  {
+   "start": 74.12,
+   "end": 74.54,
+   "text": "dipanggil",
+   "shot_id": "S20",
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 74.54,
+   "end": 74.88,
+   "text": "pulang",
+   "shot_id": "S20",
+   "prob": 0.965,
+   "status": "matched"
+  },
+  {
+   "start": 74.88,
+   "end": 75.12,
+   "text": "pas",
+   "shot_id": "S20",
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 75.12,
+   "end": 75.72,
+   "text": "sareupna,",
+   "shot_id": "S20",
+   "prob": 0.684,
+   "status": "replaced:sarepna,"
+  },
+  {
+   "start": 76.02,
+   "end": 76.3,
+   "text": "balik",
+   "shot_id": "S20",
+   "prob": 0.908,
+   "status": "matched"
+  },
+  {
+   "start": 76.3,
+   "end": 76.8,
+   "text": "weh.",
+   "shot_id": "S20",
+   "prob": 0.883,
+   "status": "matched"
+  },
+  {
+   "start": 76.94,
+   "end": 77.16,
+   "text": "Mata",
+   "shot_id": "S20",
+   "prob": 0.75,
+   "status": "matched"
+  },
+  {
+   "start": 77.16,
+   "end": 77.48,
+   "text": "maneh",
+   "shot_id": "S20",
+   "prob": 0.709,
+   "status": "matched"
+  },
+  {
+   "start": 77.48,
+   "end": 77.66,
+   "text": "oge",
+   "shot_id": "S20",
+   "prob": 0.392,
+   "status": "replaced:OG"
+  },
+  {
+   "start": 77.66,
+   "end": 77.86,
+   "text": "keur",
+   "shot_id": "S20",
+   "prob": 0.547,
+   "status": "replaced:ker"
+  },
+  {
+   "start": 77.86,
+   "end": 78.1,
+   "text": "ganti",
+   "shot_id": "S20",
+   "prob": 0.669,
+   "status": "matched"
+  },
+  {
+   "start": 78.1,
+   "end": 78.32,
+   "text": "sif.",
+   "shot_id": "S20",
+   "prob": 0.69,
+   "status": "matched"
+  }
+ ]
+}

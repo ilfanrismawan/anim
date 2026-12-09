@@ -1,0 +1,27 @@
+{
+  "audience": "Penonton umum TikTok/Reels (Indonesia), bahasa sederhana setara anak sekitar 7 tahun; seram tapi edukatif dan tanpa gore",
+  "niche": "horror-folklore-history",
+  "topics": [
+    {
+      "id": "tuyul",
+      "title": "Tuyul: Kenapa Cerita Hantu Pencuri Uang Ini Populer Saat Krisis 1929?",
+      "niche": "horror-folklore-history",
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 5,
+        "visualizability": 4,
+        "learning_value": 5,
+        "differentiation": 5,
+        "feasibility": 4
+      },
+      "research_status": "verified",
+      "sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoVgWTZD9ToMhfesvaWYqA6M45wLttMRbvUYu3BA2afvCGOcBlClYEVqjpS5M9zjIz2jvxEouNxgk9sPBJWqvTg-dW1Dx22N9u5Ml5zFVkdZPY5c-0qDobyuVERkR_oEKwg5HkbFNarG4BFeK2jrimxKkPvTsiv3nUY_3b",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcb60dGt-B__Kvekf3tWCXzZ0g6VLSudKm5fGIU-LDFbN_MREb5llV2vaxyBtJyg0p9GqqlrNwuHFO7CDy-CAblASJnwT7dc5O-dl2DFZbtCNfosBBb1DmzNOE54UUXfn9s-2RGKog2oRJmOk6Qkc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELvVUnJSkyGeqGjuFmcT133ZbbKkmdqObkmIy8MGqcCBI2zSOSCtqb_YvEG972kZPDBVR8vj0IhQehIugKbscjWec-6Djq-CivOYAtjh_C650moiVwhbXVLIViBJ0dllQ6V0CX7_c7BHRfXqqT96cuswguI-zm9W2vsCZma8K6obU=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmqEv6fzw9ZohPqiSKPee3Vhl4ACtS1DE4Y4XPlp8UB0aJ-IuP4m-ueKttS9c4t_ppJRUak308x6kMfkrMRIzqPabc3Ki8H3HtOGUeUmvFMoT3Vq6_DJ-5JuLyCDQFAJ22D5AwsNhN9BsU-mZ6Ag=="
+      ],
+      "mechanism": "Respons kultural masyarakat agraris Jawa saat krisis ekonomi 1929 (jatuhnya harga gula & menyusutnya uang beredar) dalam memaknai hilangnya uang dan ketimpangan kekayaan mendadak."
+    }
+  ]
+}

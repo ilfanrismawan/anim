@@ -1,0 +1,433 @@
+{
+  "topic": "kelong-wewe",
+  "revision": 2,
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Di tatar Sunda, sosok penculik anak saat sareupna/magrib biasa disebut 'kélong wewe' (kalong wewe), kerabat cerita wewe gombel.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "owner",
+          "url": "https://claude.ai",
+          "publisher": "Pemilik channel (penutur Sunda)",
+          "title": "Konfirmasi lisan 27 Nov 2026: sebutan 'kélong wewe' & naskah final memakai 'pohon kawung'",
+          "inspected": "pengetahuan penutur asli",
+          "accessed": "2026-11-27"
+        },
+        {
+          "id": "s06",
+          "accessed": "2026-11-27",
+          "url": "https://www.inews.id/lifestyle/music/korban-penculikan-kalong-wewe",
+          "publisher": "iNews.id (25 Agu 2022)",
+          "title": "Korban Penculikan Kalong Wewe",
+          "inspected": "dibaca penuh via web-fetch; artikel populer"
+        },
+        {
+          "id": "s07",
+          "accessed": "2026-11-27",
+          "url": "https://en.wikipedia.org/wiki/Wewe_Gombel",
+          "publisher": "Wikipedia",
+          "title": "Wewe Gombel (lore Sunda: sarang di pucuk pohon aren)",
+          "inspected": "ringkasan hasil pencarian saja"
+        },
+        {
+          "id": "s01",
+          "accessed": "2026-11-27",
+          "url": "https://www.merahputih.com/post/read/mengenal-mitos-sandekala",
+          "publisher": "MerahPutih.com",
+          "title": "Mengenal Mitos Sandekala (Andrew Francois, 20 Sep 2022; mengutip Ajip Rosidi, Ensiklopedi Sunda)",
+          "inspected": "dibaca penuh via web-fetch"
+        }
+      ],
+      "shot_ids": [
+        "S03",
+        "S05"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Kepercayaan, bukan fakta keberadaan. Ensiklopedi Sunda memakai istilah 'sandekala' untuk makhluk senja."
+    },
+    {
+      "id": "c02",
+      "claim": "Anak dilarang keluar/main saat magrib karena dipercaya bisa diculik makhluk halus (pamali).",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s01",
+          "accessed": "2026-11-27",
+          "url": "https://www.merahputih.com/post/read/mengenal-mitos-sandekala",
+          "publisher": "MerahPutih.com",
+          "title": "Mengenal Mitos Sandekala (Andrew Francois, 20 Sep 2022; mengutip Ajip Rosidi, Ensiklopedi Sunda)",
+          "inspected": "dibaca penuh via web-fetch"
+        },
+        {
+          "id": "s02",
+          "accessed": "2026-11-27",
+          "url": "https://ejournal.insuriponorogo.ac.id/index.php/muharrik/article/view/553",
+          "publisher": "Muharrik: Jurnal Dakwah dan Sosial 4(01), 2021",
+          "title": "The Sacralization of the Myth of Prohibition of Leaving the House at Dusk in Sandekala Film (Marwantika)",
+          "inspected": "abstrak saja"
+        },
+        {
+          "id": "s06",
+          "accessed": "2026-11-27",
+          "url": "https://www.inews.id/lifestyle/music/korban-penculikan-kalong-wewe",
+          "publisher": "iNews.id (25 Agu 2022)",
+          "title": "Korban Penculikan Kalong Wewe",
+          "inspected": "dibaca penuh via web-fetch; artikel populer"
+        }
+      ],
+      "shot_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S10"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Wujud berbeda-beda versi; visual dibuat samar."
+    },
+    {
+      "id": "c03",
+      "claim": "Dalam cerita Sunda, anak yang diculik disembunyikan di pucuk pohon aren (kawung) dan dikembalikan setelah orang tuanya sadar.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "owner",
+          "url": "https://claude.ai",
+          "publisher": "Pemilik channel (penutur Sunda)",
+          "title": "Konfirmasi lisan 27 Nov 2026: sebutan 'kélong wewe' & naskah final memakai 'pohon kawung'",
+          "inspected": "pengetahuan penutur asli",
+          "accessed": "2026-11-27"
+        },
+        {
+          "id": "s07",
+          "accessed": "2026-11-27",
+          "url": "https://en.wikipedia.org/wiki/Wewe_Gombel",
+          "publisher": "Wikipedia",
+          "title": "Wewe Gombel (lore Sunda: sarang di pucuk pohon aren)",
+          "inspected": "ringkasan hasil pencarian saja"
+        },
+        {
+          "id": "s06",
+          "accessed": "2026-11-27",
+          "url": "https://www.inews.id/lifestyle/music/korban-penculikan-kalong-wewe",
+          "publisher": "iNews.id (25 Agu 2022)",
+          "title": "Korban Penculikan Kalong Wewe",
+          "inspected": "dibaca penuh via web-fetch; artikel populer"
+        }
+      ],
+      "shot_ids": [
+        "S06"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Versi cerita berbeda-beda; VO memakai 'katanya'."
+    },
+    {
+      "id": "c04",
+      "claim": "Larangan keluar saat senja juga terkait kepercayaan agama (setan dipercaya berkeliaran saat itu).",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s02",
+          "accessed": "2026-11-27",
+          "url": "https://ejournal.insuriponorogo.ac.id/index.php/muharrik/article/view/553",
+          "publisher": "Muharrik: Jurnal Dakwah dan Sosial 4(01), 2021",
+          "title": "The Sacralization of the Myth of Prohibition of Leaving the House at Dusk in Sandekala Film (Marwantika)",
+          "inspected": "abstrak saja"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "illustrative",
+      "caveat": "TIDAK dinarasikan; naskah tidak boleh menyangkal/mengejek alasan agama."
+    },
+    {
+      "id": "c05",
+      "claim": "Di cahaya redup ada rentang ketika sel kerucut dan sel batang bekerja bersamaan (mesopik), tanpa perpindahan mendadak.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s03",
+          "accessed": "2026-11-27",
+          "url": "https://www.webvision.pitt.edu/book/part-viii-psychophysics-of-vision/light-and-dark-adaptation/",
+          "publisher": "Webvision",
+          "title": "Light and Dark Adaptation (Kalloniatis M, Luu C)",
+          "inspected": "dibaca penuh via web-fetch"
+        },
+        {
+          "id": "s04",
+          "accessed": "2026-11-27",
+          "url": "https://en.wikipedia.org/wiki/Purkinje_effect",
+          "publisher": "Wikipedia (rev. oldid=1371656030)",
+          "title": "Purkinje effect",
+          "inspected": "dibaca penuh via web-fetch; sekunder"
+        }
+      ],
+      "shot_ids": [
+        "S13",
+        "S20"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "'Ganti sif' = perumpamaan. VO diawali \"Ceuk béja\" (gaya pemilik channel); fakta ini tetap terverifikasi, bukan sekadar kabar."
+    },
+    {
+      "id": "c06",
+      "claim": "Hanya jalur sel kerucut yang membawa informasi warna; saat sel batang mengambil alih, warna tampak hilang.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s03",
+          "accessed": "2026-11-27",
+          "url": "https://www.webvision.pitt.edu/book/part-viii-psychophysics-of-vision/light-and-dark-adaptation/",
+          "publisher": "Webvision",
+          "title": "Light and Dark Adaptation (Kalloniatis M, Luu C)",
+          "inspected": "dibaca penuh via web-fetch"
+        },
+        {
+          "id": "s04",
+          "accessed": "2026-11-27",
+          "url": "https://en.wikipedia.org/wiki/Purkinje_effect",
+          "publisher": "Wikipedia (rev. oldid=1371656030)",
+          "title": "Purkinje effect",
+          "inspected": "dibaca penuh via web-fetch; sekunder"
+        }
+      ],
+      "shot_ids": [
+        "S12",
+        "S14"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Aman."
+    },
+    {
+      "id": "c07",
+      "claim": "Saat cahaya meredup, merah tampak menggelap lebih dulu, hijau dan biru relatif terang (efek Purkinje).",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s04",
+          "accessed": "2026-11-27",
+          "url": "https://en.wikipedia.org/wiki/Purkinje_effect",
+          "publisher": "Wikipedia (rev. oldid=1371656030)",
+          "title": "Purkinje effect",
+          "inspected": "dibaca penuh via web-fetch; sekunder"
+        },
+        {
+          "id": "s05",
+          "accessed": "2026-11-27",
+          "url": "https://doi.org/10.1113/jphysiol.1971.sp009511",
+          "publisher": "Journal of Physiology 216(1):99-109 (1971)",
+          "title": "The Purkinje shift in cat: extent of the mesopic range (Hammond & James)",
+          "inspected": "belum dibuka; referensi primer dari Wikipedia"
+        }
+      ],
+      "shot_ids": [
+        "S14"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Efek dilebih-lebihkan agar terbaca di HP."
+    },
+    {
+      "id": "c08",
+      "claim": "Penglihatan sel batang punya ketajaman rendah dibanding sel kerucut, sehingga bentuk tampak samar.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s04",
+          "accessed": "2026-11-27",
+          "url": "https://en.wikipedia.org/wiki/Purkinje_effect",
+          "publisher": "Wikipedia (rev. oldid=1371656030)",
+          "title": "Purkinje effect",
+          "inspected": "dibaca penuh via web-fetch; sekunder"
+        }
+      ],
+      "shot_ids": [
+        "S14",
+        "S15"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Sumber sekunder."
+    },
+    {
+      "id": "c09",
+      "claim": "Mata butuh beberapa menit untuk beradaptasi dengan gelap (jalur sel batang membaik nyata setelah 5-10 menit).",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s03",
+          "accessed": "2026-11-27",
+          "url": "https://www.webvision.pitt.edu/book/part-viii-psychophysics-of-vision/light-and-dark-adaptation/",
+          "publisher": "Webvision",
+          "title": "Light and Dark Adaptation (Kalloniatis M, Luu C)",
+          "inspected": "dibaca penuh via web-fetch"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Tidak lagi dinarasikan di revisi 2 (dipadatkan); boleh tampil sebagai visual pupil di S15."
+    },
+    {
+      "id": "c10",
+      "claim": "Larangan main saat magrib berasal dari / berfungsi sebagai aturan keselamatan anak.",
+      "status": "disputed",
+      "sources": [
+        {
+          "id": "s01",
+          "accessed": "2026-11-27",
+          "url": "https://www.merahputih.com/post/read/mengenal-mitos-sandekala",
+          "publisher": "MerahPutih.com",
+          "title": "Mengenal Mitos Sandekala (Andrew Francois, 20 Sep 2022; mengutip Ajip Rosidi, Ensiklopedi Sunda)",
+          "inspected": "dibaca penuh via web-fetch"
+        },
+        {
+          "id": "s06",
+          "accessed": "2026-11-27",
+          "url": "https://www.inews.id/lifestyle/music/korban-penculikan-kalong-wewe",
+          "publisher": "iNews.id (25 Agu 2022)",
+          "title": "Korban Penculikan Kalong Wewe",
+          "inspected": "dibaca penuh via web-fetch; artikel populer"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "illustrative",
+      "caveat": "Sumber berbeda-beda. TIDAK dinarasikan sebagai asal-usul."
+    },
+    {
+      "id": "c11",
+      "claim": "Di senja hari orang mudah salah mengenali bentuk (semak terlihat seperti sosok).",
+      "status": "unverified",
+      "sources": [],
+      "shot_ids": [
+        "S19"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Tidak dinarasikan. VO hanya 'bentuk jadi samar' / 'jalan pulang keliatan beda'."
+    },
+    {
+      "id": "c12",
+      "claim": "ADA CERITA YANG BEREDAR: seorang anak di sebuah desa 'diculik wewe gombel', dicari semalaman tidak ketemu, paginya ditemukan di bawah pohon pisang dekat kuburan.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s10",
+          "accessed": "2026-11-27",
+          "url": "https://mojok.co/terminal/malamjumat-hantu-baik-yang-mau-gendong-dan-nganterin-pulang-orang-malas-mandi/",
+          "publisher": "Terminal Mojok (UGC), Reni Soengkunie, 21 Nov 2019",
+          "title": "#MALAMJUMAT Hantu Baik Yang Mau Gendong Dan Nganterin Pulang Orang Malas Mandi",
+          "inspected": "dibaca penuh via web-fetch; kenangan pribadi penulis, tidak terverifikasi"
+        }
+      ],
+      "shot_ids": [
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "visualization_type": "reconstruction",
+      "caveat": "Yang terverifikasi hanya BAHWA cerita ini dituturkan (UGC, kenangan penulis, tanpa tanggal/nama). Kejadiannya TIDAK terverifikasi. VO wajib 'ada yang cerita'. Sumber menyebut 'wewe gombel'; VO memakai 'kélong wewe' versi Sunda, jadi kalimat VO dibuat umum ('anak hilang pas magrib') tanpa mengklaim nama makhluknya."
+    },
+    {
+      "id": "c13",
+      "claim": "Saat mencari anak hilang, warga di beberapa daerah (termasuk Sunda, dikonfirmasi pemilik channel; contoh terdokumentasi: Jember, Jawa Timur, Juli 2026) menabuh panci, wajan, dan tampah, dengan keyakinan makhluk halus menyembunyikan anak itu.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "owner",
+          "url": "https://claude.ai",
+          "publisher": "Pemilik channel (penutur Sunda)",
+          "title": "Konfirmasi 27 Nov 2026: tradisi nabeuh panci saat mencari anak hilang juga dikenal di Sunda",
+          "inspected": "pengetahuan penutur asli",
+          "accessed": "2026-11-27"
+        },
+        {
+          "id": "s11",
+          "accessed": "2026-11-27",
+          "url": "https://www.rctiplus.com/news/detail/nasional/5439315/tradisi-tabuh-panci-warnai-pencarian-bocah-hilang-di-jember--berakhir-pilu",
+          "publisher": "RCTI+ / iNews.id, 29 Jul 2026",
+          "title": "Tradisi Tabuh Panci Warnai Pencarian Bocah Hilang di Jember, Berakhir Pilu",
+          "inspected": "dibaca penuh via web-fetch"
+        }
+      ],
+      "shot_ids": [
+        "S08"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Kasus Jember berakhir duka (anak ditemukan meninggal di saluran irigasi) - jangan dijadikan bahan lelucon."
+    },
+    {
+      "id": "c14",
+      "claim": "Anak usia sekitar 3-6 tahun yang hilang kadang bersembunyi atau tidak merespons saat melihat pencari, karena diajari menjauhi orang asing; anak yang kabur karena takut dihukum kadang tidak menjawab saat dipanggil.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s12",
+          "accessed": "2026-11-27",
+          "url": "https://www.policemag.com/articles/how-to-investigate-lost-children",
+          "publisher": "Police Magazine, Amaury Murgado (Lt. ret.), 10 Mar 2017",
+          "title": "How to Investigate Lost Children",
+          "inspected": "dibaca penuh via web-fetch; artikel praktisi, merujuk Koester 'Lost Person Behavior'"
+        },
+        {
+          "id": "s13",
+          "accessed": "2026-11-27",
+          "url": "https://www.cbc.ca/1.7531338",
+          "publisher": "CBC (wawancara Robert Koester)",
+          "title": "Expert sheds light on difficulty of finding children missing in the woods",
+          "inspected": "GAGAL dibuka (403); isi hanya dari ringkasan pencarian"
+        }
+      ],
+      "shot_ids": [
+        "S16",
+        "S17"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Artikel praktisi polisi AS (merujuk Koester); pakai kata 'kadang'. Jangan diklaim menjelaskan semua kasus kélong wewe."
+    },
+    {
+      "id": "c15",
+      "claim": "Anak hilang sering ditemukan bersembunyi di area yang menurut orang tuanya sudah dicari; balita bisa tertidur di bawah semak tebal.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s12",
+          "accessed": "2026-11-27",
+          "url": "https://www.policemag.com/articles/how-to-investigate-lost-children",
+          "publisher": "Police Magazine, Amaury Murgado (Lt. ret.), 10 Mar 2017",
+          "title": "How to Investigate Lost Children",
+          "inspected": "dibaca penuh via web-fetch; artikel praktisi, merujuk Koester 'Lost Person Behavior'"
+        }
+      ],
+      "shot_ids": [
+        "S18"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Pengalaman praktisi, bukan statistik."
+    },
+    {
+      "id": "c16",
+      "claim": "'Jalan pulang bisa keliatan beda' saat sareupna.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s03",
+          "accessed": "2026-11-27",
+          "url": "https://www.webvision.pitt.edu/book/part-viii-psychophysics-of-vision/light-and-dark-adaptation/",
+          "publisher": "Webvision",
+          "title": "Light and Dark Adaptation (Kalloniatis M, Luu C)",
+          "inspected": "dibaca penuh via web-fetch"
+        },
+        {
+          "id": "s04",
+          "accessed": "2026-11-27",
+          "url": "https://en.wikipedia.org/wiki/Purkinje_effect",
+          "publisher": "Wikipedia (rev. oldid=1371656030)",
+          "title": "Purkinje effect",
+          "inspected": "dibaca penuh via web-fetch; sekunder"
+        }
+      ],
+      "shot_ids": [
+        "S15"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Inferensi langsung dari c06+c07+c08 (warna & ketajaman berubah). Jangan diperluas menjadi 'anak jadi tersesat karena matanya'."
+    }
+  ]
+}

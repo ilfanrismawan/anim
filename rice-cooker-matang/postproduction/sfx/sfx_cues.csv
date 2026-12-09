@@ -1,0 +1,21 @@
+stem,file,start_seconds,duration_seconds,peak_dbfs
+sfx_scene_stem,bed01_kitchen_warmth,0.0,13.96,-32
+sfx_scene_stem,bed05_boil_simmer,13.66,11.72,-28
+sfx_scene_stem,bed08_absorb_simmer,25.08,4.58,-30
+sfx_scene_stem,bed10_sensor_hum,29.46,22.29,-33
+sfx_scene_stem,bed17_kitchen_outro,53.46,15.707,-32
+sfx_scene_stem,sp02_lever_pop,6.48,0.11,-19
+sfx_scene_stem,sp04_question_plink,12.42,0.28,-23
+sfx_scene_stem,sp15_spring_release,48.26,0.11,-18
+sfx_scene_stem,sp16_relay_cut,51.6,0.11,-20
+sfx_scene_stem,sp19_lever_press,63.42,0.11,-18
+sfx_scene_stem,sp20_magnet_latch,65.59,0.11,-21
+sfx_scene_stem,sp21_keprok_clap,68.72,0.45,-13
+sfx_transition_stem,tr04_05_campur_whoosh,13.41,0.5,-24
+sfx_transition_stem,tr05_06_tarik_zoom,15.49,0.55,-21
+sfx_transition_stem,tr07_08_campur_shimmer,24.86,0.45,-25
+sfx_transition_stem,tr10_11_tarik_dive,33.23,0.55,-21
+sfx_transition_stem,tr16_17_campur_lift,53.21,0.5,-24
+sfx_transition_stem,tr18_19_campur_focus,60.52,0.45,-25
+sfx_transition_stem,tr20_21_campur_outro,67.21,0.5,-24
+bgm_calm_ambient,Calm Ambient (ducked),0.0,69.167,-18

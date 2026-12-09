@@ -1,0 +1,76 @@
+{
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224",
+      "publisher": "BMC Ecology 11:13 (2011)",
+      "title": "Hughes DP dkk. Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection (Camponotus leonardi, Thailand)",
+      "inspected": "full text dibaca via web-fetch",
+      "id": "s01",
+      "accessed": "2026-11-28"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5703306",
+      "publisher": "PNAS 114(47):12590-12595 (2017)",
+      "title": "Fredericksen MA dkk. Three-dimensional visualization and a deep-learning model reveal complex fungal parasite networks in behaviorally manipulated ants",
+      "inspected": "full text dibaca via web-fetch",
+      "id": "s02",
+      "accessed": "2026-11-28"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4136743",
+      "publisher": "PLoS ONE 9(8):e103516 (2014)",
+      "title": "Loreto RG dkk. Long-Term Disease Dynamics for a Specialized Parasite of Ant Societies: A Field Study (Brazil)",
+      "inspected": "~47% verbatim + ringkasan model untuk sisanya",
+      "id": "s03",
+      "accessed": "2026-11-28"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3030878",
+      "publisher": "Biology Letters 7(1) (2011; online Agu 2010)",
+      "title": "Hughes DP, Wappler T, Labandeira CC. Ancient death-grip leaf scars reveal ant-fungal parasitism (Messel, 47,8 Ma)",
+      "inspected": "full text dibaca via web-fetch",
+      "id": "s04",
+      "accessed": "2026-11-28"
+    },
+    {
+      "url": "https://www.sciencenews.org/article/fungi-humans-zombies-last-of-us-science",
+      "publisher": "Science News (T. H. Saey, 21 Feb 2023)",
+      "title": "Fungi don't turn humans into zombies. But The Last of Us gets some science right",
+      "inspected": "full text dibaca via web-fetch; jurnalisme sains, mengutip Casadevall, de Bekker, Chou",
+      "id": "s05",
+      "accessed": "2026-11-28"
+    },
+    {
+      "url": "https://journals.ums.ac.id/index.php/bioeksperimen/article/view/11152",
+      "publisher": "Bioeksperimen 7(2), DOI 10.23917/bioeksperimen.v7i2.11152",
+      "title": "Putra IP (IPB). Ophiocordyceps: Fungi Entomopatogen Penyebab Zombie Pada Serangga",
+      "inspected": "abstrak saja; PDF belum dibaca",
+      "id": "s06",
+      "accessed": "2026-11-28"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
+      "publisher": "Wikipedia",
+      "title": "Ophiocordyceps unilateralis",
+      "inspected": "~40 rb karakter pertama verbatim; sekunder",
+      "id": "s07",
+      "accessed": "2026-11-28"
+    },
+    {
+      "url": "https://doi.org/10.1086/603640",
+      "publisher": "American Naturalist 174(3):424-433 (2009)",
+      "title": "Andersen SB dkk. The life of a dead ant: the expression of an adaptive extended phenotype",
+      "inspected": "BELUM dibaca (fetch gagal); hanya dikutip oleh s01 & s03",
+      "id": "s08",
+      "accessed": "2026-11-28"
+    },
+    {
+      "url": "https://www.npr.org/2023/01/30/1151868673/the-last-of-us-cordyceps-zombie-fungus-real",
+      "publisher": "NPR (30 Jan 2023)",
+      "title": "The zombie fungus from 'The Last Of Us' is real - but not nearly as deadly",
+      "inspected": "BELUM dibaca (timeout); hanya ringkasan hasil pencarian",
+      "id": "s09",
+      "accessed": "2026-11-28"
+    }
+  ]
+}

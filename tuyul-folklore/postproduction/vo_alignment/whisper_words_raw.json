@@ -1,0 +1,1144 @@
+{
+ "source": "voice over.mp3",
+ "model": "faster-whisper medium int8",
+ "language": "id",
+ "duration": 82.9127,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 8.32,
+   "text": "dan sayang di tempat kami.",
+   "words": [
+    {
+     "word": "dan",
+     "start": 0.0,
+     "end": 0.44,
+     "prob": 0.0
+    },
+    {
+     "word": "sayang",
+     "start": 0.44,
+     "end": 6.94,
+     "prob": 0.356
+    },
+    {
+     "word": "di",
+     "start": 6.94,
+     "end": 7.46,
+     "prob": 0.02
+    },
+    {
+     "word": "tempat",
+     "start": 7.46,
+     "end": 7.92,
+     "prob": 0.475
+    },
+    {
+     "word": "kami.",
+     "start": 7.92,
+     "end": 8.32,
+     "prob": 0.0
+    }
+   ]
+  },
+  {
+   "start": 8.66,
+   "end": 11.1,
+   "text": "Mereka semua kata bahwa mereka sudah sekali diperlu.",
+   "words": [
+    {
+     "word": "Mereka",
+     "start": 8.66,
+     "end": 9.54,
+     "prob": 0.572
+    },
+    {
+     "word": "semua",
+     "start": 9.54,
+     "end": 9.54,
+     "prob": 0.005
+    },
+    {
+     "word": "kata",
+     "start": 9.54,
+     "end": 9.54,
+     "prob": 0.186
+    },
+    {
+     "word": "bahwa",
+     "start": 9.54,
+     "end": 11.1,
+     "prob": 0.509
+    },
+    {
+     "word": "mereka",
+     "start": 11.1,
+     "end": 11.1,
+     "prob": 0.046
+    },
+    {
+     "word": "sudah",
+     "start": 11.1,
+     "end": 11.1,
+     "prob": 0.022
+    },
+    {
+     "word": "sekali",
+     "start": 11.1,
+     "end": 11.1,
+     "prob": 0.0
+    },
+    {
+     "word": "diperlu.",
+     "start": 11.1,
+     "end": 11.1,
+     "prob": 0.068
+    }
+   ]
+  },
+  {
+   "start": 11.1,
+   "end": 12.12,
+   "text": "Sering ada orang bilang,",
+   "words": [
+    {
+     "word": "Sering",
+     "start": 11.1,
+     "end": 11.1,
+     "prob": 0.008
+    },
+    {
+     "word": "ada",
+     "start": 11.1,
+     "end": 11.38,
+     "prob": 0.106
+    },
+    {
+     "word": "orang",
+     "start": 11.38,
+     "end": 11.38,
+     "prob": 0.117
+    },
+    {
+     "word": "bilang,",
+     "start": 11.38,
+     "end": 12.12,
+     "prob": 0.015
+    }
+   ]
+  },
+  {
+   "start": 12.9,
+   "end": 13.6,
+   "text": "tapi tidak tak usah berada di tempat kami.",
+   "words": [
+    {
+     "word": "tapi",
+     "start": 12.9,
+     "end": 13.32,
+     "prob": 0.044
+    },
+    {
+     "word": "tidak",
+     "start": 13.32,
+     "end": 13.32,
+     "prob": 0.387
+    },
+    {
+     "word": "tak",
+     "start": 13.32,
+     "end": 13.32,
+     "prob": 0.0
+    },
+    {
+     "word": "usah",
+     "start": 13.32,
+     "end": 13.32,
+     "prob": 0.479
+    },
+    {
+     "word": "berada",
+     "start": 13.32,
+     "end": 13.4,
+     "prob": 0.02
+    },
+    {
+     "word": "di",
+     "start": 13.4,
+     "end": 13.6,
+     "prob": 0.867
+    },
+    {
+     "word": "tempat",
+     "start": 13.6,
+     "end": 13.6,
+     "prob": 0.592
+    },
+    {
+     "word": "kami.",
+     "start": 13.6,
+     "end": 13.6,
+     "prob": 0.532
+    }
+   ]
+  },
+  {
+   "start": 13.6,
+   "end": 15.0,
+   "text": "seperti para orang kecil bernama tyyuk,",
+   "words": [
+    {
+     "word": "seperti",
+     "start": 13.6,
+     "end": 13.6,
+     "prob": 0.004
+    },
+    {
+     "word": "para",
+     "start": 13.6,
+     "end": 13.6,
+     "prob": 0.002
+    },
+    {
+     "word": "orang",
+     "start": 13.6,
+     "end": 13.6,
+     "prob": 0.054
+    },
+    {
+     "word": "kecil",
+     "start": 13.6,
+     "end": 13.6,
+     "prob": 0.394
+    },
+    {
+     "word": "bernama",
+     "start": 13.6,
+     "end": 14.04,
+     "prob": 0.498
+    },
+    {
+     "word": "tyyuk,",
+     "start": 14.04,
+     "end": 15.0,
+     "prob": 0.012
+    }
+   ]
+  },
+  {
+   "start": 18.1,
+   "end": 19.66,
+   "text": "orang mengatakan bahwa mereka berdiri dengan",
+   "words": [
+    {
+     "word": "orang",
+     "start": 18.1,
+     "end": 18.38,
+     "prob": 0.007
+    },
+    {
+     "word": "mengatakan",
+     "start": 18.38,
+     "end": 18.38,
+     "prob": 0.429
+    },
+    {
+     "word": "bahwa",
+     "start": 18.38,
+     "end": 19.66,
+     "prob": 0.722
+    },
+    {
+     "word": "mereka",
+     "start": 19.66,
+     "end": 19.66,
+     "prob": 0.215
+    },
+    {
+     "word": "berdiri",
+     "start": 19.66,
+     "end": 19.66,
+     "prob": 0.221
+    },
+    {
+     "word": "dengan",
+     "start": 19.66,
+     "end": 19.66,
+     "prob": 0.107
+    }
+   ]
+  },
+  {
+   "start": 24.28,
+   "end": 25.26,
+   "text": "orang seperti anak mereka.",
+   "words": [
+    {
+     "word": "orang",
+     "start": 24.28,
+     "end": 25.16,
+     "prob": 0.025
+    },
+    {
+     "word": "seperti",
+     "start": 25.16,
+     "end": 25.16,
+     "prob": 0.005
+    },
+    {
+     "word": "anak",
+     "start": 25.16,
+     "end": 25.26,
+     "prob": 0.002
+    },
+    {
+     "word": "mereka.",
+     "start": 25.26,
+     "end": 25.26,
+     "prob": 0.067
+    }
+   ]
+  },
+  {
+   "start": 26.2,
+   "end": 29.58,
+   "text": "Jadi, apakah mereka seorang manusia",
+   "words": [
+    {
+     "word": "Jadi,",
+     "start": 26.2,
+     "end": 26.64,
+     "prob": 0.011
+    },
+    {
+     "word": "apakah",
+     "start": 26.64,
+     "end": 26.9,
+     "prob": 0.449
+    },
+    {
+     "word": "mereka",
+     "start": 26.9,
+     "end": 28.16,
+     "prob": 0.305
+    },
+    {
+     "word": "seorang",
+     "start": 28.16,
+     "end": 29.58,
+     "prob": 0.252
+    },
+    {
+     "word": "manusia",
+     "start": 29.58,
+     "end": 29.58,
+     "prob": 0.503
+    }
+   ]
+  },
+  {
+   "start": 29.58,
+   "end": 29.9,
+   "text": "bagaimana mereka bersama dengan orang?",
+   "words": [
+    {
+     "word": "bagaimana",
+     "start": 29.58,
+     "end": 29.58,
+     "prob": 0.327
+    },
+    {
+     "word": "mereka",
+     "start": 29.58,
+     "end": 29.58,
+     "prob": 0.02
+    },
+    {
+     "word": "bersama",
+     "start": 29.58,
+     "end": 29.58,
+     "prob": 0.186
+    },
+    {
+     "word": "dengan",
+     "start": 29.58,
+     "end": 29.58,
+     "prob": 0.035
+    },
+    {
+     "word": "orang?",
+     "start": 29.58,
+     "end": 29.9,
+     "prob": 0.428
+    }
+   ]
+  },
+  {
+   "start": 29.9,
+   "end": 33.9,
+   "text": "Lalu datang krisis besar yang membuat harga gula jatuh tajam.",
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 29.9,
+     "end": 30.96,
+     "prob": 0.681
+    },
+    {
+     "word": "datang",
+     "start": 30.96,
+     "end": 31.48,
+     "prob": 0.882
+    },
+    {
+     "word": "krisis",
+     "start": 31.48,
+     "end": 31.82,
+     "prob": 0.973
+    },
+    {
+     "word": "besar",
+     "start": 31.82,
+     "end": 32.2,
+     "prob": 0.967
+    },
+    {
+     "word": "yang",
+     "start": 32.2,
+     "end": 32.36,
+     "prob": 0.952
+    },
+    {
+     "word": "membuat",
+     "start": 32.36,
+     "end": 32.7,
+     "prob": 0.994
+    },
+    {
+     "word": "harga",
+     "start": 32.7,
+     "end": 33.06,
+     "prob": 0.994
+    },
+    {
+     "word": "gula",
+     "start": 33.06,
+     "end": 33.4,
+     "prob": 0.99
+    },
+    {
+     "word": "jatuh",
+     "start": 33.4,
+     "end": 33.84,
+     "prob": 0.992
+    },
+    {
+     "word": "tajam.",
+     "start": 33.84,
+     "end": 34.18,
+     "prob": 0.984
+    }
+   ]
+  },
+  {
+   "start": 34.86,
+   "end": 38.3,
+   "text": "Banyak pabrik tutup, dan uang di desa ikut menyusut.",
+   "words": [
+    {
+     "word": "Banyak",
+     "start": 34.86,
+     "end": 35.06,
+     "prob": 0.98
+    },
+    {
+     "word": "pabrik",
+     "start": 35.06,
+     "end": 35.38,
+     "prob": 0.96
+    },
+    {
+     "word": "tutup,",
+     "start": 35.38,
+     "end": 35.9,
+     "prob": 0.998
+    },
+    {
+     "word": "dan",
+     "start": 36.08,
+     "end": 36.28,
+     "prob": 0.981
+    },
+    {
+     "word": "uang",
+     "start": 36.28,
+     "end": 36.46,
+     "prob": 0.998
+    },
+    {
+     "word": "di",
+     "start": 36.46,
+     "end": 36.68,
+     "prob": 0.988
+    },
+    {
+     "word": "desa",
+     "start": 36.68,
+     "end": 37.08,
+     "prob": 0.991
+    },
+    {
+     "word": "ikut",
+     "start": 37.08,
+     "end": 37.4,
+     "prob": 0.979
+    },
+    {
+     "word": "menyusut.",
+     "start": 37.4,
+     "end": 38.3,
+     "prob": 0.968
+    }
+   ]
+  },
+  {
+   "start": 38.54,
+   "end": 42.78,
+   "text": "Warga bekerja keras di sawah, namun kantong mereka tetap kosong.",
+   "words": [
+    {
+     "word": "Warga",
+     "start": 38.54,
+     "end": 38.8,
+     "prob": 0.963
+    },
+    {
+     "word": "bekerja",
+     "start": 38.8,
+     "end": 39.24,
+     "prob": 0.997
+    },
+    {
+     "word": "keras",
+     "start": 39.24,
+     "end": 39.52,
+     "prob": 0.999
+    },
+    {
+     "word": "di",
+     "start": 39.52,
+     "end": 39.76,
+     "prob": 0.981
+    },
+    {
+     "word": "sawah,",
+     "start": 39.76,
+     "end": 40.28,
+     "prob": 0.97
+    },
+    {
+     "word": "namun",
+     "start": 40.46,
+     "end": 40.82,
+     "prob": 0.994
+    },
+    {
+     "word": "kantong",
+     "start": 40.82,
+     "end": 41.18,
+     "prob": 0.993
+    },
+    {
+     "word": "mereka",
+     "start": 41.18,
+     "end": 41.56,
+     "prob": 0.995
+    },
+    {
+     "word": "tetap",
+     "start": 41.56,
+     "end": 42.04,
+     "prob": 0.996
+    },
+    {
+     "word": "kosong.",
+     "start": 42.04,
+     "end": 42.78,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 43.06,
+   "end": 46.9,
+   "text": "Anehnya, ditengah susah ada beberapa orang yang mendadak kaya.",
+   "words": [
+    {
+     "word": "Anehnya,",
+     "start": 43.06,
+     "end": 43.54,
+     "prob": 0.989
+    },
+    {
+     "word": "ditengah",
+     "start": 43.88,
+     "end": 44.22,
+     "prob": 0.742
+    },
+    {
+     "word": "susah",
+     "start": 44.22,
+     "end": 44.88,
+     "prob": 0.971
+    },
+    {
+     "word": "ada",
+     "start": 44.88,
+     "end": 45.14,
+     "prob": 0.878
+    },
+    {
+     "word": "beberapa",
+     "start": 45.14,
+     "end": 45.6,
+     "prob": 0.998
+    },
+    {
+     "word": "orang",
+     "start": 45.6,
+     "end": 45.86,
+     "prob": 0.995
+    },
+    {
+     "word": "yang",
+     "start": 45.86,
+     "end": 46.0,
+     "prob": 0.985
+    },
+    {
+     "word": "mendadak",
+     "start": 46.0,
+     "end": 46.46,
+     "prob": 0.96
+    },
+    {
+     "word": "kaya.",
+     "start": 46.46,
+     "end": 46.9,
+     "prob": 0.756
+    }
+   ]
+  },
+  {
+   "start": 47.5,
+   "end": 50.9,
+   "text": "Dulu, warga desa belum melihat cara kerja harga dan pasar jauh.",
+   "words": [
+    {
+     "word": "Dulu,",
+     "start": 47.5,
+     "end": 47.94,
+     "prob": 0.996
+    },
+    {
+     "word": "warga",
+     "start": 48.14,
+     "end": 48.3,
+     "prob": 0.997
+    },
+    {
+     "word": "desa",
+     "start": 48.3,
+     "end": 48.6,
+     "prob": 0.989
+    },
+    {
+     "word": "belum",
+     "start": 48.6,
+     "end": 48.94,
+     "prob": 0.968
+    },
+    {
+     "word": "melihat",
+     "start": 48.94,
+     "end": 49.28,
+     "prob": 0.996
+    },
+    {
+     "word": "cara",
+     "start": 49.28,
+     "end": 49.54,
+     "prob": 0.994
+    },
+    {
+     "word": "kerja",
+     "start": 49.54,
+     "end": 49.88,
+     "prob": 0.996
+    },
+    {
+     "word": "harga",
+     "start": 49.88,
+     "end": 50.22,
+     "prob": 0.995
+    },
+    {
+     "word": "dan",
+     "start": 50.22,
+     "end": 50.44,
+     "prob": 0.986
+    },
+    {
+     "word": "pasar",
+     "start": 50.44,
+     "end": 50.76,
+     "prob": 0.988
+    },
+    {
+     "word": "jauh.",
+     "start": 50.76,
+     "end": 51.1,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "start": 51.8,
+   "end": 56.4,
+   "text": "Mereka melihat hasil panen dengan mata, tapi uang menghilang tanpa jejak.",
+   "words": [
+    {
+     "word": "Mereka",
+     "start": 51.8,
+     "end": 52.06,
+     "prob": 0.995
+    },
+    {
+     "word": "melihat",
+     "start": 52.06,
+     "end": 52.4,
+     "prob": 0.996
+    },
+    {
+     "word": "hasil",
+     "start": 52.4,
+     "end": 52.76,
+     "prob": 0.997
+    },
+    {
+     "word": "panen",
+     "start": 52.76,
+     "end": 53.04,
+     "prob": 0.987
+    },
+    {
+     "word": "dengan",
+     "start": 53.04,
+     "end": 53.34,
+     "prob": 0.998
+    },
+    {
+     "word": "mata,",
+     "start": 53.34,
+     "end": 53.74,
+     "prob": 0.997
+    },
+    {
+     "word": "tapi",
+     "start": 54.1,
+     "end": 54.38,
+     "prob": 0.982
+    },
+    {
+     "word": "uang",
+     "start": 54.38,
+     "end": 54.76,
+     "prob": 0.998
+    },
+    {
+     "word": "menghilang",
+     "start": 54.76,
+     "end": 55.34,
+     "prob": 0.993
+    },
+    {
+     "word": "tanpa",
+     "start": 55.34,
+     "end": 55.64,
+     "prob": 0.998
+    },
+    {
+     "word": "jejak.",
+     "start": 55.64,
+     "end": 56.4,
+     "prob": 0.922
+    }
+   ]
+  },
+  {
+   "start": 56.4,
+   "end": 61.46,
+   "text": "Soalnya, terasa nggak masuk akal. Orang membayangkan ada pencuri tak terlihat.",
+   "words": [
+    {
+     "word": "Soalnya,",
+     "start": 56.4,
+     "end": 57.12,
+     "prob": 0.723
+    },
+    {
+     "word": "terasa",
+     "start": 57.34,
+     "end": 57.52,
+     "prob": 0.99
+    },
+    {
+     "word": "nggak",
+     "start": 57.52,
+     "end": 57.68,
+     "prob": 0.455
+    },
+    {
+     "word": "masuk",
+     "start": 57.68,
+     "end": 57.98,
+     "prob": 0.999
+    },
+    {
+     "word": "akal.",
+     "start": 57.98,
+     "end": 58.64,
+     "prob": 0.999
+    },
+    {
+     "word": "Orang",
+     "start": 58.88,
+     "end": 59.08,
+     "prob": 0.988
+    },
+    {
+     "word": "membayangkan",
+     "start": 59.08,
+     "end": 59.76,
+     "prob": 0.921
+    },
+    {
+     "word": "ada",
+     "start": 59.76,
+     "end": 60.0,
+     "prob": 0.989
+    },
+    {
+     "word": "pencuri",
+     "start": 60.0,
+     "end": 60.5,
+     "prob": 0.991
+    },
+    {
+     "word": "tak",
+     "start": 60.5,
+     "end": 60.66,
+     "prob": 0.924
+    },
+    {
+     "word": "terlihat.",
+     "start": 60.66,
+     "end": 61.46,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "start": 61.8,
+   "end": 66.8,
+   "text": "Jadi, tuyul dipakai sebagai cerita untuk menjelaskan kekayaan yang terasa aneh.",
+   "words": [
+    {
+     "word": "Jadi,",
+     "start": 61.8,
+     "end": 62.28,
+     "prob": 0.99
+    },
+    {
+     "word": "tuyul",
+     "start": 62.66,
+     "end": 62.84,
+     "prob": 0.729
+    },
+    {
+     "word": "dipakai",
+     "start": 62.84,
+     "end": 63.28,
+     "prob": 0.991
+    },
+    {
+     "word": "sebagai",
+     "start": 63.28,
+     "end": 63.58,
+     "prob": 0.998
+    },
+    {
+     "word": "cerita",
+     "start": 63.58,
+     "end": 64.1,
+     "prob": 0.997
+    },
+    {
+     "word": "untuk",
+     "start": 64.1,
+     "end": 64.3,
+     "prob": 0.977
+    },
+    {
+     "word": "menjelaskan",
+     "start": 64.3,
+     "end": 64.9,
+     "prob": 0.996
+    },
+    {
+     "word": "kekayaan",
+     "start": 64.9,
+     "end": 65.52,
+     "prob": 0.98
+    },
+    {
+     "word": "yang",
+     "start": 65.52,
+     "end": 65.8,
+     "prob": 0.995
+    },
+    {
+     "word": "terasa",
+     "start": 65.8,
+     "end": 66.16,
+     "prob": 0.995
+    },
+    {
+     "word": "aneh.",
+     "start": 66.16,
+     "end": 66.8,
+     "prob": 0.993
+    }
+   ]
+  },
+  {
+   "start": 67.06,
+   "end": 71.48,
+   "text": "Cerita ini juga menyalahkan hantu, supaya warga tidak bertengkar dengan tetangga.",
+   "words": [
+    {
+     "word": "Cerita",
+     "start": 67.06,
+     "end": 67.34,
+     "prob": 0.986
+    },
+    {
+     "word": "ini",
+     "start": 67.34,
+     "end": 67.56,
+     "prob": 0.998
+    },
+    {
+     "word": "juga",
+     "start": 67.56,
+     "end": 67.78,
+     "prob": 0.986
+    },
+    {
+     "word": "menyalahkan",
+     "start": 67.78,
+     "end": 68.36,
+     "prob": 0.978
+    },
+    {
+     "word": "hantu,",
+     "start": 68.36,
+     "end": 68.86,
+     "prob": 0.996
+    },
+    {
+     "word": "supaya",
+     "start": 69.18,
+     "end": 69.38,
+     "prob": 0.995
+    },
+    {
+     "word": "warga",
+     "start": 69.38,
+     "end": 69.76,
+     "prob": 0.995
+    },
+    {
+     "word": "tidak",
+     "start": 69.76,
+     "end": 69.96,
+     "prob": 0.987
+    },
+    {
+     "word": "bertengkar",
+     "start": 69.96,
+     "end": 70.54,
+     "prob": 0.98
+    },
+    {
+     "word": "dengan",
+     "start": 70.54,
+     "end": 70.76,
+     "prob": 0.998
+    },
+    {
+     "word": "tetangga.",
+     "start": 70.76,
+     "end": 71.48,
+     "prob": 0.991
+    }
+   ]
+  },
+  {
+   "start": 71.74,
+   "end": 75.74,
+   "text": "Sekaligus mengingatkan bahwa harta yang serakah tidak membawa ketenangan.",
+   "words": [
+    {
+     "word": "Sekaligus",
+     "start": 71.74,
+     "end": 72.18,
+     "prob": 0.985
+    },
+    {
+     "word": "mengingatkan",
+     "start": 72.18,
+     "end": 72.94,
+     "prob": 0.98
+    },
+    {
+     "word": "bahwa",
+     "start": 72.94,
+     "end": 73.3,
+     "prob": 0.981
+    },
+    {
+     "word": "harta",
+     "start": 73.3,
+     "end": 73.6,
+     "prob": 0.975
+    },
+    {
+     "word": "yang",
+     "start": 73.6,
+     "end": 73.84,
+     "prob": 0.99
+    },
+    {
+     "word": "serakah",
+     "start": 73.84,
+     "end": 74.3,
+     "prob": 0.945
+    },
+    {
+     "word": "tidak",
+     "start": 74.3,
+     "end": 74.74,
+     "prob": 0.964
+    },
+    {
+     "word": "membawa",
+     "start": 74.74,
+     "end": 75.1,
+     "prob": 0.993
+    },
+    {
+     "word": "ketenangan.",
+     "start": 75.1,
+     "end": 75.74,
+     "prob": 0.962
+    }
+   ]
+  },
+  {
+   "start": 76.3,
+   "end": 82.78,
+   "text": "Jadi, saat krisis 1929 Melanda, kisah tuyul lahir dari rasa bingung terhadap uang.",
+   "words": [
+    {
+     "word": "Jadi,",
+     "start": 76.3,
+     "end": 76.6,
+     "prob": 0.995
+    },
+    {
+     "word": "saat",
+     "start": 77.0,
+     "end": 77.16,
+     "prob": 0.994
+    },
+    {
+     "word": "krisis",
+     "start": 77.16,
+     "end": 77.7,
+     "prob": 0.959
+    },
+    {
+     "word": "1929",
+     "start": 77.7,
+     "end": 79.08,
+     "prob": 0.973
+    },
+    {
+     "word": "Melanda,",
+     "start": 79.08,
+     "end": 79.84,
+     "prob": 0.846
+    },
+    {
+     "word": "kisah",
+     "start": 80.14,
+     "end": 80.38,
+     "prob": 0.973
+    },
+    {
+     "word": "tuyul",
+     "start": 80.38,
+     "end": 80.72,
+     "prob": 0.95
+    },
+    {
+     "word": "lahir",
+     "start": 80.72,
+     "end": 81.18,
+     "prob": 0.996
+    },
+    {
+     "word": "dari",
+     "start": 81.18,
+     "end": 81.4,
+     "prob": 0.994
+    },
+    {
+     "word": "rasa",
+     "start": 81.4,
+     "end": 81.68,
+     "prob": 0.997
+    },
+    {
+     "word": "bingung",
+     "start": 81.68,
+     "end": 82.1,
+     "prob": 0.999
+    },
+    {
+     "word": "terhadap",
+     "start": 82.1,
+     "end": 82.48,
+     "prob": 0.997
+    },
+    {
+     "word": "uang.",
+     "start": 82.48,
+     "end": 82.78,
+     "prob": 0.995
+    }
+   ]
+  }
+ ]
+}

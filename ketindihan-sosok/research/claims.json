@@ -1,0 +1,180 @@
+{
+  "topic": "Naha pas ketindihan sok aya sosok? (sensed presence & halusinasi saat sleep paralysis)",
+  "research_round": "Fase 0, 2026-12-02. Melanjutkan r5-c04..r5-c06 dari horror-topics/research/round5_2026-12-02/research_notes.md",
+  "narration_rule": "Tidak ada angka persentase di VO. Angka antar-studi berbeda jauh (lihat k05, k14). Mekanisme 'sistem jaga bahaya' dan 'dada berat' adalah HIPOTESIS peneliti, jadi wajib dinarasikan dengan 'para peneliti nyangka/menduga'.",
+  "claims": [
+    {
+      "id": "k01",
+      "claim": "Ketindihan (sleep paralysis) adalah keadaan tidak bisa bergerak atau bicara saat baru bangun atau mau tidur, padahal sadar.",
+      "status": "verified",
+      "reused_from": "ketindihan/research/claims.json c01",
+      "sources": [
+        {"url": "https://www.nhs.uk/conditions/sleep-paralysis/", "publisher": "NHS (UK)", "title": "Sleep paralysis", "supports": "'when you cannot move or speak as you are waking up or falling asleep'"},
+        {"url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments", "publisher": "Harvard Health Publishing", "title": "Sleep paralysis: Causes, symptoms, and treatments", "supports": "'conscious but unable to move or speak'"}
+      ],
+      "shot_ids": ["S01", "S02"],
+      "visualization_type": "exact",
+      "caveat": ""
+    },
+    {
+      "id": "k02",
+      "claim": "Saat ketindihan, otot masih 'dikunci' lemas seperti saat fase mimpi (REM), padahal kesadaran sudah bangun; keadaannya campuran antara tidur REM dan bangun.",
+      "status": "verified",
+      "reused_from": "ketindihan/research/claims.json c02, c03",
+      "sources": [
+        {"url": "https://www.dovepress.com/a-clinicianrsquos-guide-to-recurrent-isolated-sleep-paralysis-peer-reviewed-fulltext-article-NDT", "publisher": "Dove Medical Press — Neuropsychiatric Disease and Treatment 12:1761-1767", "title": "A clinician's guide to recurrent isolated sleep paralysis", "supports": "'occurs when REM-based atonia perseverates into wakefulness' (Sharpless 2016)"},
+        {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902800/", "publisher": "Cureus 16(1):e53212", "title": "Prevalence and Clinical Characteristics of Sleeping Paralysis: A Systematic Review and Meta-Analysis", "supports": "abstrak: 'a mixed state of consciousness and sleep, combining features of rapid eye movement (REM) sleep with those of wakefulness'"}
+      ],
+      "shot_ids": ["S08", "S09"],
+      "visualization_type": "conceptual",
+      "caveat": "Hefnawy 2024: 'The exact cause of SP is unknown'. Jangan klaim penyebab pemicunya pasti."
+    },
+    {
+      "id": "k03",
+      "claim": "Saat ketindihan, mata tetap bisa bergerak dan otot pernapasan tetap bekerja.",
+      "status": "verified",
+      "reused_from": "ketindihan/research/claims.json c05",
+      "sources": [
+        {"url": "https://www.sfn.org/publications/latest-news/2012/07/18/study-identifies-how-muscles-are-paralyzed-during-sleep", "publisher": "Society for Neuroscience", "title": "Study Identifies How Muscles Are Paralyzed During Sleep", "supports": "'muscles that move the eyes and those involved in breathing continue to move' (REM)"},
+        {"url": "https://www.dovepress.com/a-clinicianrsquos-guide-to-recurrent-isolated-sleep-paralysis-peer-reviewed-fulltext-article-NDT", "publisher": "Dove Medical Press — Neuropsychiatric Disease and Treatment 12:1761-1767", "title": "A clinician's guide to recurrent isolated sleep paralysis", "supports": "'Eye movements are intact'"}
+      ],
+      "shot_ids": ["S01", "S13"],
+      "visualization_type": "conceptual",
+      "caveat": "Sharpless 2016: hanya 'some control over respiration' — jangan bilang napas bisa dikendalikan penuh."
+    },
+    {
+      "id": "k04",
+      "claim": "Merasa ada 'seseorang/sesuatu' hadir di kamar (sensed presence), dada terasa ditekan, dan mendengar/melihat hal aneh termasuk pengalaman yang sering dilaporkan saat ketindihan.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://www.nhs.uk/conditions/sleep-paralysis/", "publisher": "NHS (UK)", "title": "Sleep paralysis", "supports": "'like someone is in your room', 'like something is pushing you down'"},
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/31141762/", "publisher": "Sleep Medicine 58:102-106", "title": "Clinical features of isolated sleep paralysis", "supports": "abstrak: 'Hallucinations of the presence of others were relatively common' (185 orang dengan ISP, wawancara klinis)"},
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/10487786/", "publisher": "Consciousness and Cognition 8(3):319-337", "title": "Hypnagogic and hypnopompic hallucinations during sleep paralysis: neurological and cultural construction of the night-mare", "supports": "abstrak: faktor Intruder = 'sensed presence, fear, and auditory and visual hallucinations'; faktor Incubus = 'pressure on the chest, breathing difficulties, and pain'"}
+      ],
+      "shot_ids": ["S01", "S02", "S03", "S04"],
+      "visualization_type": "illustrative",
+      "caveat": "Sosok di video adalah gambaran halusinasi, bukan makhluk nyata. Suara 'seuri/tawa' spesifik TIDAK ada di sumber; VO cukup bilang 'sora-sora aneh'."
+    },
+    {
+      "id": "k05",
+      "claim": "Tidak semua orang yang ketindihan mengalami halusinasi; menurut meta-analisis, mayoritas kasus tidak disertai halusinasi.",
+      "status": "qualified",
+      "sources": [
+        {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10902800/", "publisher": "Cureus 16(1):e53212", "title": "Prevalence and Clinical Characteristics of Sleeping Paralysis: A Systematic Review and Meta-Analysis", "supports": "abstrak: 'The majority of SP cases lacked associated hallucinations, while a noteworthy proportion experienced combined visual and auditory hallucinations.'"}
+      ],
+      "shot_ids": ["S03"],
+      "visualization_type": "exact",
+      "caveat": "Bertentangan dengan studi lain (Cheyne 1999: sekitar tiga perempat melaporkan minimal satu pengalaman halusinoid; Sharpless & Klikova 2019: sensed presence 'relatively common'). Perbedaan karena definisi, kuesioner, dan sampel; meta-analisis mencatat publication bias & I2 96-100%. Maka VO hanya bilang 'teu kabeh', tanpa angka."
+    },
+    {
+      "id": "k06",
+      "claim": "Dalam sampel klinis 185 orang, kebanyakan yang merasakan kehadiran meyakininya bukan manusia; yang melihat sosok manusia kebanyakan melihat orang asing, bukan orang yang dikenal.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/31141762/", "publisher": "Sleep Medicine 58:102-106", "title": "Clinical features of isolated sleep paralysis", "supports": "abstrak: 'the majority believed it to be a non-human presence'; 'with the majority perceiving strangers as opposed to known individuals'"}
+      ],
+      "shot_ids": ["S05"],
+      "visualization_type": "illustrative",
+      "caveat": "Satu studi (Sharpless & Klikova 2019); di VO dibingkai sebagai temuan 'hiji panalungtikan', bukan hukum umum. Angka 57,84% / 21,62% tidak dibacakan."
+    },
+    {
+      "id": "k07",
+      "claim": "Rasa 'ada yang hadir' dan rasa takut tampak sebagai pengalaman inti yang muncul bersama ketindihan dan ikut 'membangun' halusinasi lain, terutama halusinasi penglihatan.",
+      "status": "qualified",
+      "sources": [
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/10646172/", "publisher": "Journal of Sleep Research 8(4):313-317", "title": "Relations among hypnagogic and hypnopompic experiences associated with sleep paralysis", "supports": "abstrak: 'sensed presence and fear are primitive associates of sleep paralysis and contribute to the elaboration of further hallucinoid experiences, especially those involving visual experiences'"},
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/17337212/", "publisher": "Consciousness and Cognition 16(4):959-974", "title": "Paranoid delusions and threatening hallucinations: a prospective study of sleep paralysis experiences", "supports": "abstrak: hipotesis felt presence sebagai 'core experience'; 'associations among ... sensory hallucinations were largely explained by their common association with FP'"}
+      ],
+      "shot_ids": ["S06", "S11"],
+      "visualization_type": "conceptual",
+      "caveat": "Bukti dari analisis kuesioner/korelasi, bukan pengamatan otak langsung. Narasi: 'para peneliti nyangka' / 'katingalina'. Urutan 'rasa dulu, sosok kemudian' adalah penyederhanaan dari 'contribute to the elaboration'."
+    },
+    {
+      "id": "k08",
+      "claim": "Peneliti menduga sosok/kehadiran itu berasal dari sistem kewaspadaan terhadap ancaman (threat-activated vigilance) di otak yang ikut menyala saat kondisi REM, sehingga otak merasa ada bahaya di dekatnya.",
+      "status": "qualified",
+      "sources": [
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/17337212/", "publisher": "Consciousness and Cognition 16(4):959-974", "title": "Paranoid delusions and threatening hallucinations: a prospective study of sleep paralysis experiences", "supports": "abstrak: 'The findings are consistent with REM initiation of a threat activated vigilance system with pervasive effects on the SP experience'"},
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/10487786/", "publisher": "Consciousness and Cognition 8(3):319-337", "title": "Hypnagogic and hypnopompic hallucinations during sleep paralysis: neurological and cultural construction of the night-mare", "supports": "abstrak: faktor Intruder 'is conjectured to originate in a hypervigilant state initiated in the midbrain'"}
+      ],
+      "shot_ids": ["S09", "S10"],
+      "visualization_type": "illustrative",
+      "caveat": "HIPOTESIS ('consistent with', 'conjectured'). Amigdala TIDAK disebut di abstrak yang dibaca (hanya di PDF Cheyne 'situational factors' yang provenansnya tidak jelas), jadi VO tidak menyebut amigdala; cukup 'bagian otak nu tugasna jaga bahaya'. Visual 'alarm menyala' di ASSET brain = skema, bukan lokasi anatomi tepat."
+    },
+    {
+      "id": "k09",
+      "claim": "Rasa dada ditekan/berat (faktor Incubus) diduga berkaitan dengan efek 'kunci otot' REM (hiperpolarisasi saraf motorik) terhadap cara otak merasakan napas.",
+      "status": "qualified",
+      "sources": [
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/10487786/", "publisher": "Consciousness and Cognition 8(3):319-337", "title": "Hypnagogic and hypnopompic hallucinations during sleep paralysis: neurological and cultural construction of the night-mare", "supports": "abstrak: Incubus 'is attributed to effects of hyperpolarization of motoneurons on perceptions of respiration'"},
+        {"url": "https://www.dovepress.com/a-clinicianrsquos-guide-to-recurrent-isolated-sleep-paralysis-peer-reviewed-fulltext-article-NDT", "publisher": "Dove Medical Press — Neuropsychiatric Disease and Treatment 12:1761-1767", "title": "A clinician's guide to recurrent isolated sleep paralysis", "supports": "'feelings of suffocation are common'"}
+      ],
+      "shot_ids": ["S13"],
+      "visualization_type": "conceptual",
+      "caveat": "Hipotesis. VO: 'para peneliti nyangka'. Tetap tegaskan otot napas utama tetap bekerja (k03); jangan bilang 'napas berhenti'."
+    },
+    {
+      "id": "k10",
+      "claim": "Gambaran pengalaman ini sangat mirip lintas zaman dan budaya; tiap budaya memberinya nama makhluk sendiri, misalnya Karabasan di Turki dan Pandafeche di Abruzzo, Italia.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/10487786/", "publisher": "Consciousness and Cognition 8(3):319-337", "title": "Hypnagogic and hypnopompic hallucinations during sleep paralysis: neurological and cultural construction of the night-mare", "supports": "abstrak: 'Descriptions of such experiences are remarkably consistent across time and cultures'"},
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/32223530/", "publisher": "Transcultural Psychiatry 58(3):414-426", "title": "Beliefs about sleep paralysis in Turkey: Karabasan attack", "supports": "abstrak: 88% peserta menyebut 'Karabasan', 'a spirit-like creature rooted in Turkish folk tradition'"},
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/25802016/", "publisher": "Culture, Medicine, and Psychiatry 39(4):651-664", "title": "Cultural Explanations of Sleep Paralysis in Italy: The Pandafeche Attack and Associated Supernatural Beliefs", "supports": "abstrak: 'Pandafeche ... evil witch, sometimes as a ghost-like spirit or a terrifying humanoid cat'"}
+      ],
+      "shot_ids": ["S07"],
+      "visualization_type": "illustrative",
+      "caveat": "Pandafeche spesifik wilayah Abruzzo, bukan seluruh Italia; VO boleh 'di Italia' tapi teks layar sebaiknya 'Pandafeche (Italia)'. 'Eureup-eureup' = istilah Sunda untuk ketindihan (dipakai di caption video ketindihan yang sukses); bukan klaim riset. Jangan gambarkan Karabasan/Pandafeche dengan wajah monster; cukup siluet."
+    },
+    {
+      "id": "k11",
+      "claim": "Ketindihan menakutkan tapi tidak berbahaya, dan biasanya berhenti sendiri dalam beberapa detik sampai beberapa menit.",
+      "status": "verified",
+      "reused_from": "ketindihan/research/claims.json c07, c08",
+      "sources": [
+        {"url": "https://www.nhs.uk/conditions/sleep-paralysis/", "publisher": "NHS (UK)", "title": "Sleep paralysis", "supports": "'It can be scary but it's harmless.'"},
+        {"url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments", "publisher": "Harvard Health Publishing", "title": "Sleep paralysis: Causes, symptoms, and treatments", "supports": "'last from a few seconds to a few minutes. The episode usually ends on its own.'"}
+      ],
+      "shot_ids": ["S14"],
+      "visualization_type": "exact",
+      "caveat": ""
+    },
+    {
+      "id": "k12",
+      "claim": "Perlu ke dokter bila sering terjadi dan membuat takut tidur atau selalu lelah.",
+      "status": "verified",
+      "reused_from": "ketindihan/research/claims.json c11",
+      "sources": [
+        {"url": "https://www.nhs.uk/conditions/sleep-paralysis/", "publisher": "NHS (UK)", "title": "Sleep paralysis", "supports": "see a GP if 'very anxious or scared to go to sleep' or 'tired all the time'"}
+      ],
+      "shot_ids": ["S14"],
+      "visualization_type": "exact",
+      "caveat": "Kalimat keamanan, bukan CTA."
+    },
+    {
+      "id": "k13",
+      "claim": "Ketindihan lebih mungkin terjadi saat kurang tidur, jadwal tidur berantakan, stres, dan tidur telentang.",
+      "status": "verified",
+      "reused_from": "ketindihan/research/claims.json c09",
+      "sources": [
+        {"url": "https://www.harvardhealth.org/diseases-and-conditions/sleep-paralysis-causes-symptoms-and-treatments", "publisher": "Harvard Health Publishing", "title": "Sleep paralysis: Causes, symptoms, and treatments", "supports": "inadequate sleep, irregular schedule, sleeping on your back, stress"},
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/28735779/", "publisher": "Sleep Medicine Reviews 38:141-157", "title": "A systematic review of variables associated with sleep paralysis", "supports": "abstrak: tema 'stress and trauma', 'sleep problems and disorders'"}
+      ],
+      "shot_ids": [],
+      "visualization_type": "illustrative",
+      "caveat": "Cadangan, saat ini TIDAK dipakai di VO (sudah dibahas di video ketindihan pertama). Faktor risiko, bukan penyebab pasti."
+    },
+    {
+      "id": "k14",
+      "claim": "Cheyne dkk. melaporkan sekitar tiga perempat penderita ketindihan (mahasiswa) mengalami minimal satu pengalaman halusinoid, dan ±51% merasakan penyusup.",
+      "status": "qualified",
+      "sources": [
+        {"url": "https://pubmed.ncbi.nlm.nih.gov/10646172/", "publisher": "Journal of Sleep Research 8(4):313-317", "title": "Relations among hypnagogic and hypnopompic experiences associated with sleep paralysis", "supports": "abstrak: 'Approximately three-quarters of those also reported at least one hallucinoid experience' (870 mahasiswa, ±30% pernah SP)"},
+        {"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6494059", "publisher": "CNS Neuroscience & Therapeutics 15(3):220-226", "title": "The Assessment of the Phenomenology of Sleep Paralysis: The Unusual Sleep Experiences Questionnaire (USEQ)", "supports": "sekunder: 'Cheyne et al. [2] found that 75% ... reported hallucinations and 51% sensed the presence of an intruder'"}
+      ],
+      "shot_ids": [],
+      "visualization_type": "exact",
+      "caveat": "TIDAK dipakai di VO. Angka 51% hanya dari kutipan sekunder (Paradis 2009), abstrak primer tidak menyebutnya. 'Hallucinoid experience' di skala Waterloo juga mencakup rasa takut, jadi tidak setara 'halusinasi'. Bertentangan arah dengan k05."
+    }
+  ]
+}

@@ -1,0 +1,2068 @@
+{
+  "source": "voice over foto-bertiga.mp3",
+  "model": "faster-whisper small int8, ffmpeg f32le 16kHz, no prompt",
+  "language": "id",
+  "duration": 132.989,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.66,
+      "text": "Maneh lagi kerfoto bertilu sama babaturan."
+    },
+    {
+      "start": 3.0,
+      "end": 4.94,
+      "text": "Maneh teh ditengah weh, cekrek!"
+    },
+    {
+      "start": 5.44,
+      "end": 6.46,
+      "text": "Terus si jule ngomong."
+    },
+    {
+      "start": 6.8,
+      "end": 8.1,
+      "text": "Eh, manehnya hoteh."
+    },
+    {
+      "start": 8.52,
+      "end": 12.76,
+      "text": "Cenah mah, lamun foto bertilu yang ditengah teh bakal maot duluan."
+    },
+    {
+      "start": 13.32,
+      "end": 14.58,
+      "text": "Maneh langsung parnok."
+    },
+    {
+      "start": 14.88,
+      "end": 16.36,
+      "text": "Pokoknya maneh temau ditengah."
+    },
+    {
+      "start": 16.66,
+      "end": 18.66,
+      "text": "Jadi maneh teh langsung weh kabur kapingir."
+    },
+    {
+      "start": 19.0,
+      "end": 19.26,
+      "text": "Aman."
+    },
+    {
+      "start": 20.04,
+      "end": 22.2,
+      "text": "Tapi ayenya si jule yang ditengah."
+    },
+    {
+      "start": 22.32,
+      "end": 24.48,
+      "text": "Dia juga temau, pindah weh kapingir."
+    },
+    {
+      "start": 24.92,
+      "end": 27.2,
+      "text": "Jadi kalian bertilu teh rebutin dipingir."
+    },
+    {
+      "start": 27.52,
+      "end": 29.42,
+      "text": "Dorong dorongan kayak antriminyak goyeng."
+    },
+    {
+      "start": 29.42,
+      "end": 34.46,
+      "text": "Masalahnya, lamun bertiluma, pasti ada hiji yang kebagian di tengah."
+    },
+    {
+      "start": 34.56,
+      "end": 37.16,
+      "text": "Jadi maneh nambah satu dei, ambih beropat."
+    },
+    {
+      "start": 37.5,
+      "end": 41.14,
+      "text": "Beropat mah gaaya yang tengahnya. Jadi nyatih maneh ngajak ucing."
+    },
+    {
+      "start": 41.64,
+      "end": 45.48,
+      "text": "Tapi pas mau dicekrekin, ucingnya kabur, balik bertilu lagi."
+    },
+    {
+      "start": 45.98,
+      "end": 48.94,
+      "text": "Jadi maneh menyokot yang terbisa kabur, guling."
+    },
+    {
+      "start": 49.36,
+      "end": 51.74,
+      "text": "Dipakehin kaca panon, disimpen di tengah."
+    },
+    {
+      "start": 52.0,
+      "end": 54.4,
+      "text": "Kenalin, il kang guling, cekrek."
+    },
+    {
+      "start": 54.76,
+      "end": 56.48,
+      "text": "Aman, semua nyantui."
+    },
+    {
+      "start": 56.48,
+      "end": 63.46,
+      "text": "Tapi kena ha pas manih nge zoomin teh fotonya, di jandela tukangin kang guling jol weh ayah benget yang noong."
+    },
+    {
+      "start": 63.78,
+      "end": 65.06,
+      "text": "In namah shubudu!"
+    },
+    {
+      "start": 65.52,
+      "end": 70.48,
+      "text": "Ternyata indungmu, terus gak bangus. Arimarannya lagi naun-naunan foto jeng guling."
+    },
+    {
+      "start": 70.92,
+      "end": 74.38,
+      "text": "Pas dijelasin soal mitos tadi, indungmu malah keketawaan."
+    },
+    {
+      "start": 74.78,
+      "end": 78.62,
+      "text": "Itu mah mitos dari bahela, mamah juga bahela dicarekin."
+    },
+    {
+      "start": 79.12,
+      "end": 81.56,
+      "text": "Lah, berarti mitos ini ngeskolot banget."
+    },
+    {
+      "start": 81.98,
+      "end": 83.36,
+      "text": "Tapi asalnya dari timana."
+    },
+    {
+      "start": 83.36,
+      "end": 87.44,
+      "text": "Ayah yang bilang dari Vietnam. Ayah juga yang bilang dari Jepang."
+    },
+    {
+      "start": 87.76,
+      "end": 91.84,
+      "text": "Nggak ayah yang yakin. Tapi cerita di Jepang yang paling masuk akal."
+    },
+    {
+      "start": 92.26,
+      "end": 95.6,
+      "text": "Dulu, pas kamera baru ada, foto teh acara penting."
+    },
+    {
+      "start": 95.86,
+      "end": 98.42,
+      "text": "Yang didiukin di tengah teh yang paling dihormati."
+    },
+    {
+      "start": 98.8,
+      "end": 101.64,
+      "text": "Biasanya yang paling kolot atau yang disbautan."
+    },
+    {
+      "start": 101.92,
+      "end": 106.42,
+      "text": "Ayahnya pikir, di foto itu teh siapa yang paling mungkin maod duluan?"
+    },
+    {
+      "start": 107.0,
+      "end": 109.2,
+      "text": "Nyapuguh atau yang pang kolotnya."
+    },
+    {
+      "start": 109.2,
+      "end": 116.22,
+      "text": "Mungkin disitunya, lama kelilaan manusia cuman an inget yang ditengah maod duluan, alasanya mah pohok."
+    },
+    {
+      "start": 116.5,
+      "end": 118.64,
+      "text": "Alma uzu asfaru wala vivun."
+    },
+    {
+      "start": 118.9,
+      "end": 122.52,
+      "text": "Jadi bukan fotonya yang bahaya, tapi umur yang ditengahnya."
+    },
+    {
+      "start": 122.92,
+      "end": 126.12,
+      "text": "Tak dua bapak temen kamu yang sok foto bareng sama maneh."
+    },
+    {
+      "start": 126.14,
+      "end": 127.5,
+      "text": "Siapa ha yang pangkolotnya?"
+    },
+    {
+      "start": 127.84,
+      "end": 130.52,
+      "text": "Itu yang harus ditengah. Tak kicu tipusat mah."
+    },
+    {
+      "start": 130.96,
+      "end": 132.6,
+      "text": "Besok ayin harus bahas apa lagi?"
+    }
+  ],
+  "words": [
+    {
+      "word": "Maneh",
+      "start": 0.0,
+      "end": 0.36,
+      "prob": 0.491
+    },
+    {
+      "word": "lagi",
+      "start": 0.36,
+      "end": 0.72,
+      "prob": 0.983
+    },
+    {
+      "word": "kerfoto",
+      "start": 0.72,
+      "end": 1.3,
+      "prob": 0.735
+    },
+    {
+      "word": "bertilu",
+      "start": 1.3,
+      "end": 1.88,
+      "prob": 0.938
+    },
+    {
+      "word": "sama",
+      "start": 1.88,
+      "end": 2.06,
+      "prob": 0.987
+    },
+    {
+      "word": "babaturan.",
+      "start": 2.06,
+      "end": 2.66,
+      "prob": 0.815
+    },
+    {
+      "word": "Maneh",
+      "start": 3.0,
+      "end": 3.32,
+      "prob": 0.951
+    },
+    {
+      "word": "teh",
+      "start": 3.32,
+      "end": 3.42,
+      "prob": 0.157
+    },
+    {
+      "word": "ditengah",
+      "start": 3.42,
+      "end": 3.98,
+      "prob": 0.783
+    },
+    {
+      "word": "weh,",
+      "start": 3.98,
+      "end": 4.42,
+      "prob": 0.809
+    },
+    {
+      "word": "cekrek!",
+      "start": 4.48,
+      "end": 4.94,
+      "prob": 0.739
+    },
+    {
+      "word": "Terus",
+      "start": 5.44,
+      "end": 5.68,
+      "prob": 0.932
+    },
+    {
+      "word": "si",
+      "start": 5.68,
+      "end": 5.8,
+      "prob": 0.949
+    },
+    {
+      "word": "jule",
+      "start": 5.8,
+      "end": 6.0,
+      "prob": 0.718
+    },
+    {
+      "word": "ngomong.",
+      "start": 6.0,
+      "end": 6.46,
+      "prob": 0.973
+    },
+    {
+      "word": "Eh,",
+      "start": 6.8,
+      "end": 6.96,
+      "prob": 0.926
+    },
+    {
+      "word": "manehnya",
+      "start": 7.28,
+      "end": 7.68,
+      "prob": 0.636
+    },
+    {
+      "word": "hoteh.",
+      "start": 7.68,
+      "end": 8.1,
+      "prob": 0.373
+    },
+    {
+      "word": "Cenah",
+      "start": 8.52,
+      "end": 8.86,
+      "prob": 0.444
+    },
+    {
+      "word": "mah,",
+      "start": 8.86,
+      "end": 9.12,
+      "prob": 0.693
+    },
+    {
+      "word": "lamun",
+      "start": 9.46,
+      "end": 9.72,
+      "prob": 0.84
+    },
+    {
+      "word": "foto",
+      "start": 9.72,
+      "end": 9.94,
+      "prob": 0.973
+    },
+    {
+      "word": "bertilu",
+      "start": 9.94,
+      "end": 10.64,
+      "prob": 0.991
+    },
+    {
+      "word": "yang",
+      "start": 10.64,
+      "end": 11.0,
+      "prob": 0.866
+    },
+    {
+      "word": "ditengah",
+      "start": 11.0,
+      "end": 11.54,
+      "prob": 0.866
+    },
+    {
+      "word": "teh",
+      "start": 11.54,
+      "end": 11.7,
+      "prob": 0.919
+    },
+    {
+      "word": "bakal",
+      "start": 11.7,
+      "end": 12.02,
+      "prob": 0.984
+    },
+    {
+      "word": "maot",
+      "start": 12.02,
+      "end": 12.32,
+      "prob": 0.703
+    },
+    {
+      "word": "duluan.",
+      "start": 12.32,
+      "end": 12.76,
+      "prob": 0.996
+    },
+    {
+      "word": "Maneh",
+      "start": 13.32,
+      "end": 13.68,
+      "prob": 0.994
+    },
+    {
+      "word": "langsung",
+      "start": 13.68,
+      "end": 13.98,
+      "prob": 0.998
+    },
+    {
+      "word": "parnok.",
+      "start": 13.98,
+      "end": 14.58,
+      "prob": 0.542
+    },
+    {
+      "word": "Pokoknya",
+      "start": 14.88,
+      "end": 15.22,
+      "prob": 0.97
+    },
+    {
+      "word": "maneh",
+      "start": 15.22,
+      "end": 15.44,
+      "prob": 0.918
+    },
+    {
+      "word": "temau",
+      "start": 15.44,
+      "end": 15.86,
+      "prob": 0.734
+    },
+    {
+      "word": "ditengah.",
+      "start": 15.86,
+      "end": 16.36,
+      "prob": 0.875
+    },
+    {
+      "word": "Jadi",
+      "start": 16.66,
+      "end": 16.82,
+      "prob": 0.974
+    },
+    {
+      "word": "maneh",
+      "start": 16.82,
+      "end": 17.08,
+      "prob": 0.96
+    },
+    {
+      "word": "teh",
+      "start": 17.08,
+      "end": 17.18,
+      "prob": 0.979
+    },
+    {
+      "word": "langsung",
+      "start": 17.18,
+      "end": 17.56,
+      "prob": 0.998
+    },
+    {
+      "word": "weh",
+      "start": 17.56,
+      "end": 17.9,
+      "prob": 0.946
+    },
+    {
+      "word": "kabur",
+      "start": 17.9,
+      "end": 18.18,
+      "prob": 0.976
+    },
+    {
+      "word": "kapingir.",
+      "start": 18.18,
+      "end": 18.66,
+      "prob": 0.891
+    },
+    {
+      "word": "Aman.",
+      "start": 19.0,
+      "end": 19.26,
+      "prob": 0.871
+    },
+    {
+      "word": "Tapi",
+      "start": 20.04,
+      "end": 20.32,
+      "prob": 0.995
+    },
+    {
+      "word": "ayenya",
+      "start": 20.32,
+      "end": 20.8,
+      "prob": 0.699
+    },
+    {
+      "word": "si",
+      "start": 20.8,
+      "end": 20.98,
+      "prob": 0.942
+    },
+    {
+      "word": "jule",
+      "start": 20.98,
+      "end": 21.32,
+      "prob": 0.98
+    },
+    {
+      "word": "yang",
+      "start": 21.32,
+      "end": 21.52,
+      "prob": 0.95
+    },
+    {
+      "word": "ditengah.",
+      "start": 21.52,
+      "end": 22.2,
+      "prob": 0.974
+    },
+    {
+      "word": "Dia",
+      "start": 22.32,
+      "end": 22.46,
+      "prob": 0.986
+    },
+    {
+      "word": "juga",
+      "start": 22.46,
+      "end": 22.66,
+      "prob": 0.995
+    },
+    {
+      "word": "temau,",
+      "start": 22.66,
+      "end": 23.14,
+      "prob": 0.992
+    },
+    {
+      "word": "pindah",
+      "start": 23.48,
+      "end": 23.8,
+      "prob": 0.982
+    },
+    {
+      "word": "weh",
+      "start": 23.8,
+      "end": 24.0,
+      "prob": 0.971
+    },
+    {
+      "word": "kapingir.",
+      "start": 24.0,
+      "end": 24.48,
+      "prob": 0.988
+    },
+    {
+      "word": "Jadi",
+      "start": 24.92,
+      "end": 25.2,
+      "prob": 0.995
+    },
+    {
+      "word": "kalian",
+      "start": 25.2,
+      "end": 25.46,
+      "prob": 0.932
+    },
+    {
+      "word": "bertilu",
+      "start": 25.46,
+      "end": 25.96,
+      "prob": 0.988
+    },
+    {
+      "word": "teh",
+      "start": 25.96,
+      "end": 26.14,
+      "prob": 0.982
+    },
+    {
+      "word": "rebutin",
+      "start": 26.14,
+      "end": 26.7,
+      "prob": 0.8
+    },
+    {
+      "word": "dipingir.",
+      "start": 26.7,
+      "end": 27.2,
+      "prob": 0.88
+    },
+    {
+      "word": "Dorong",
+      "start": 27.52,
+      "end": 27.8,
+      "prob": 0.914
+    },
+    {
+      "word": "dorongan",
+      "start": 27.8,
+      "end": 28.34,
+      "prob": 0.863
+    },
+    {
+      "word": "kayak",
+      "start": 28.34,
+      "end": 28.5,
+      "prob": 0.768
+    },
+    {
+      "word": "antriminyak",
+      "start": 28.5,
+      "end": 29.04,
+      "prob": 0.848
+    },
+    {
+      "word": "goyeng.",
+      "start": 29.04,
+      "end": 29.42,
+      "prob": 0.811
+    },
+    {
+      "word": "Masalahnya,",
+      "start": 29.42,
+      "end": 30.56,
+      "prob": 0.845
+    },
+    {
+      "word": "lamun",
+      "start": 30.82,
+      "end": 31.14,
+      "prob": 0.742
+    },
+    {
+      "word": "bertiluma,",
+      "start": 31.14,
+      "end": 31.78,
+      "prob": 0.881
+    },
+    {
+      "word": "pasti",
+      "start": 32.0,
+      "end": 32.42,
+      "prob": 0.974
+    },
+    {
+      "word": "ada",
+      "start": 32.42,
+      "end": 32.66,
+      "prob": 0.993
+    },
+    {
+      "word": "hiji",
+      "start": 32.66,
+      "end": 33.08,
+      "prob": 0.864
+    },
+    {
+      "word": "yang",
+      "start": 33.08,
+      "end": 33.22,
+      "prob": 0.953
+    },
+    {
+      "word": "kebagian",
+      "start": 33.22,
+      "end": 33.66,
+      "prob": 0.892
+    },
+    {
+      "word": "di",
+      "start": 33.66,
+      "end": 33.86,
+      "prob": 0.842
+    },
+    {
+      "word": "tengah.",
+      "start": 33.86,
+      "end": 34.46,
+      "prob": 0.997
+    },
+    {
+      "word": "Jadi",
+      "start": 34.56,
+      "end": 34.8,
+      "prob": 0.945
+    },
+    {
+      "word": "maneh",
+      "start": 34.8,
+      "end": 35.18,
+      "prob": 0.612
+    },
+    {
+      "word": "nambah",
+      "start": 35.18,
+      "end": 35.42,
+      "prob": 0.872
+    },
+    {
+      "word": "satu",
+      "start": 35.42,
+      "end": 35.7,
+      "prob": 0.727
+    },
+    {
+      "word": "dei,",
+      "start": 35.7,
+      "end": 36.1,
+      "prob": 0.887
+    },
+    {
+      "word": "ambih",
+      "start": 36.24,
+      "end": 36.6,
+      "prob": 0.904
+    },
+    {
+      "word": "beropat.",
+      "start": 36.6,
+      "end": 37.16,
+      "prob": 0.949
+    },
+    {
+      "word": "Beropat",
+      "start": 37.5,
+      "end": 38.04,
+      "prob": 0.974
+    },
+    {
+      "word": "mah",
+      "start": 38.04,
+      "end": 38.16,
+      "prob": 0.404
+    },
+    {
+      "word": "gaaya",
+      "start": 38.16,
+      "end": 38.62,
+      "prob": 0.38
+    },
+    {
+      "word": "yang",
+      "start": 38.62,
+      "end": 38.82,
+      "prob": 0.963
+    },
+    {
+      "word": "tengahnya.",
+      "start": 38.82,
+      "end": 39.3,
+      "prob": 0.99
+    },
+    {
+      "word": "Jadi",
+      "start": 39.64,
+      "end": 39.86,
+      "prob": 0.964
+    },
+    {
+      "word": "nyatih",
+      "start": 39.86,
+      "end": 40.18,
+      "prob": 0.84
+    },
+    {
+      "word": "maneh",
+      "start": 40.18,
+      "end": 40.54,
+      "prob": 0.986
+    },
+    {
+      "word": "ngajak",
+      "start": 40.54,
+      "end": 40.82,
+      "prob": 0.961
+    },
+    {
+      "word": "ucing.",
+      "start": 40.82,
+      "end": 41.14,
+      "prob": 0.854
+    },
+    {
+      "word": "Tapi",
+      "start": 41.64,
+      "end": 41.92,
+      "prob": 0.986
+    },
+    {
+      "word": "pas",
+      "start": 41.92,
+      "end": 42.1,
+      "prob": 0.97
+    },
+    {
+      "word": "mau",
+      "start": 42.1,
+      "end": 42.24,
+      "prob": 0.992
+    },
+    {
+      "word": "dicekrekin,",
+      "start": 42.24,
+      "end": 42.94,
+      "prob": 0.766
+    },
+    {
+      "word": "ucingnya",
+      "start": 43.16,
+      "end": 43.56,
+      "prob": 0.984
+    },
+    {
+      "word": "kabur,",
+      "start": 43.56,
+      "end": 44.08,
+      "prob": 0.995
+    },
+    {
+      "word": "balik",
+      "start": 44.4,
+      "end": 44.8,
+      "prob": 0.978
+    },
+    {
+      "word": "bertilu",
+      "start": 44.8,
+      "end": 45.22,
+      "prob": 0.915
+    },
+    {
+      "word": "lagi.",
+      "start": 45.22,
+      "end": 45.48,
+      "prob": 0.995
+    },
+    {
+      "word": "Jadi",
+      "start": 45.98,
+      "end": 46.18,
+      "prob": 0.992
+    },
+    {
+      "word": "maneh",
+      "start": 46.18,
+      "end": 46.66,
+      "prob": 0.995
+    },
+    {
+      "word": "menyokot",
+      "start": 46.66,
+      "end": 47.2,
+      "prob": 0.758
+    },
+    {
+      "word": "yang",
+      "start": 47.2,
+      "end": 47.36,
+      "prob": 0.987
+    },
+    {
+      "word": "terbisa",
+      "start": 47.36,
+      "end": 47.7,
+      "prob": 0.804
+    },
+    {
+      "word": "kabur,",
+      "start": 47.7,
+      "end": 48.18,
+      "prob": 0.996
+    },
+    {
+      "word": "guling.",
+      "start": 48.56,
+      "end": 48.94,
+      "prob": 0.858
+    },
+    {
+      "word": "Dipakehin",
+      "start": 49.36,
+      "end": 49.86,
+      "prob": 0.71
+    },
+    {
+      "word": "kaca",
+      "start": 49.86,
+      "end": 50.06,
+      "prob": 0.687
+    },
+    {
+      "word": "panon,",
+      "start": 50.06,
+      "end": 50.5,
+      "prob": 0.933
+    },
+    {
+      "word": "disimpen",
+      "start": 50.76,
+      "end": 51.26,
+      "prob": 0.957
+    },
+    {
+      "word": "di",
+      "start": 51.26,
+      "end": 51.4,
+      "prob": 0.977
+    },
+    {
+      "word": "tengah.",
+      "start": 51.4,
+      "end": 51.74,
+      "prob": 0.999
+    },
+    {
+      "word": "Kenalin,",
+      "start": 52.0,
+      "end": 52.36,
+      "prob": 0.856
+    },
+    {
+      "word": "il",
+      "start": 52.78,
+      "end": 52.98,
+      "prob": 0.215
+    },
+    {
+      "word": "kang",
+      "start": 52.98,
+      "end": 53.26,
+      "prob": 0.582
+    },
+    {
+      "word": "guling,",
+      "start": 53.26,
+      "end": 53.7,
+      "prob": 0.977
+    },
+    {
+      "word": "cekrek.",
+      "start": 54.0,
+      "end": 54.4,
+      "prob": 0.845
+    },
+    {
+      "word": "Aman,",
+      "start": 54.76,
+      "end": 55.08,
+      "prob": 0.782
+    },
+    {
+      "word": "semua",
+      "start": 55.68,
+      "end": 55.98,
+      "prob": 0.797
+    },
+    {
+      "word": "nyantui.",
+      "start": 55.98,
+      "end": 56.48,
+      "prob": 0.926
+    },
+    {
+      "word": "Tapi",
+      "start": 56.48,
+      "end": 57.18,
+      "prob": 0.381
+    },
+    {
+      "word": "kena",
+      "start": 57.18,
+      "end": 57.54,
+      "prob": 0.555
+    },
+    {
+      "word": "ha",
+      "start": 57.54,
+      "end": 57.78,
+      "prob": 0.458
+    },
+    {
+      "word": "pas",
+      "start": 57.78,
+      "end": 58.0,
+      "prob": 0.876
+    },
+    {
+      "word": "manih",
+      "start": 58.0,
+      "end": 58.28,
+      "prob": 0.656
+    },
+    {
+      "word": "nge",
+      "start": 58.28,
+      "end": 58.42,
+      "prob": 0.91
+    },
+    {
+      "word": "zoomin",
+      "start": 58.42,
+      "end": 58.82,
+      "prob": 0.738
+    },
+    {
+      "word": "teh",
+      "start": 58.82,
+      "end": 59.0,
+      "prob": 0.567
+    },
+    {
+      "word": "fotonya,",
+      "start": 59.0,
+      "end": 59.5,
+      "prob": 0.971
+    },
+    {
+      "word": "di",
+      "start": 59.82,
+      "end": 60.06,
+      "prob": 0.851
+    },
+    {
+      "word": "jandela",
+      "start": 60.06,
+      "end": 60.48,
+      "prob": 0.74
+    },
+    {
+      "word": "tukangin",
+      "start": 60.48,
+      "end": 60.98,
+      "prob": 0.877
+    },
+    {
+      "word": "kang",
+      "start": 60.98,
+      "end": 61.14,
+      "prob": 0.42
+    },
+    {
+      "word": "guling",
+      "start": 61.14,
+      "end": 61.58,
+      "prob": 0.749
+    },
+    {
+      "word": "jol",
+      "start": 61.58,
+      "end": 62.14,
+      "prob": 0.445
+    },
+    {
+      "word": "weh",
+      "start": 62.14,
+      "end": 62.46,
+      "prob": 0.597
+    },
+    {
+      "word": "ayah",
+      "start": 62.46,
+      "end": 62.64,
+      "prob": 0.838
+    },
+    {
+      "word": "benget",
+      "start": 62.64,
+      "end": 62.94,
+      "prob": 0.764
+    },
+    {
+      "word": "yang",
+      "start": 62.94,
+      "end": 63.06,
+      "prob": 0.955
+    },
+    {
+      "word": "noong.",
+      "start": 63.06,
+      "end": 63.46,
+      "prob": 0.887
+    },
+    {
+      "word": "In",
+      "start": 63.78,
+      "end": 64.02,
+      "prob": 0.012
+    },
+    {
+      "word": "namah",
+      "start": 64.02,
+      "end": 64.42,
+      "prob": 0.412
+    },
+    {
+      "word": "shubudu!",
+      "start": 64.42,
+      "end": 65.06,
+      "prob": 0.599
+    },
+    {
+      "word": "Ternyata",
+      "start": 65.52,
+      "end": 66.02,
+      "prob": 0.897
+    },
+    {
+      "word": "indungmu,",
+      "start": 66.02,
+      "end": 66.96,
+      "prob": 0.856
+    },
+    {
+      "word": "terus",
+      "start": 67.36,
+      "end": 67.5,
+      "prob": 0.993
+    },
+    {
+      "word": "gak",
+      "start": 67.5,
+      "end": 67.7,
+      "prob": 0.377
+    },
+    {
+      "word": "bangus.",
+      "start": 67.7,
+      "end": 68.12,
+      "prob": 0.978
+    },
+    {
+      "word": "Arimarannya",
+      "start": 68.44,
+      "end": 68.92,
+      "prob": 0.555
+    },
+    {
+      "word": "lagi",
+      "start": 68.92,
+      "end": 69.14,
+      "prob": 0.556
+    },
+    {
+      "word": "naun",
+      "start": 69.14,
+      "end": 69.32,
+      "prob": 0.728
+    },
+    {
+      "word": "-naunan",
+      "start": 69.32,
+      "end": 69.68,
+      "prob": 0.921
+    },
+    {
+      "word": "foto",
+      "start": 69.68,
+      "end": 69.86,
+      "prob": 0.746
+    },
+    {
+      "word": "jeng",
+      "start": 69.86,
+      "end": 70.1,
+      "prob": 0.75
+    },
+    {
+      "word": "guling.",
+      "start": 70.1,
+      "end": 70.48,
+      "prob": 0.935
+    },
+    {
+      "word": "Pas",
+      "start": 70.92,
+      "end": 71.14,
+      "prob": 0.989
+    },
+    {
+      "word": "dijelasin",
+      "start": 71.14,
+      "end": 71.68,
+      "prob": 0.916
+    },
+    {
+      "word": "soal",
+      "start": 71.68,
+      "end": 71.94,
+      "prob": 0.987
+    },
+    {
+      "word": "mitos",
+      "start": 71.94,
+      "end": 72.22,
+      "prob": 0.879
+    },
+    {
+      "word": "tadi,",
+      "start": 72.22,
+      "end": 72.62,
+      "prob": 0.974
+    },
+    {
+      "word": "indungmu",
+      "start": 72.92,
+      "end": 73.38,
+      "prob": 0.961
+    },
+    {
+      "word": "malah",
+      "start": 73.38,
+      "end": 73.58,
+      "prob": 0.959
+    },
+    {
+      "word": "keketawaan.",
+      "start": 73.58,
+      "end": 74.38,
+      "prob": 0.926
+    },
+    {
+      "word": "Itu",
+      "start": 74.78,
+      "end": 75.0,
+      "prob": 0.697
+    },
+    {
+      "word": "mah",
+      "start": 75.0,
+      "end": 75.18,
+      "prob": 0.977
+    },
+    {
+      "word": "mitos",
+      "start": 75.18,
+      "end": 75.56,
+      "prob": 0.992
+    },
+    {
+      "word": "dari",
+      "start": 75.56,
+      "end": 75.76,
+      "prob": 0.986
+    },
+    {
+      "word": "bahela,",
+      "start": 75.76,
+      "end": 76.3,
+      "prob": 0.675
+    },
+    {
+      "word": "mamah",
+      "start": 76.76,
+      "end": 77.18,
+      "prob": 0.725
+    },
+    {
+      "word": "juga",
+      "start": 77.18,
+      "end": 77.36,
+      "prob": 0.515
+    },
+    {
+      "word": "bahela",
+      "start": 77.36,
+      "end": 77.9,
+      "prob": 0.952
+    },
+    {
+      "word": "dicarekin.",
+      "start": 77.9,
+      "end": 78.62,
+      "prob": 0.811
+    },
+    {
+      "word": "Lah,",
+      "start": 79.12,
+      "end": 79.26,
+      "prob": 0.858
+    },
+    {
+      "word": "berarti",
+      "start": 79.62,
+      "end": 79.98,
+      "prob": 0.98
+    },
+    {
+      "word": "mitos",
+      "start": 79.98,
+      "end": 80.36,
+      "prob": 0.989
+    },
+    {
+      "word": "ini",
+      "start": 80.36,
+      "end": 80.6,
+      "prob": 0.992
+    },
+    {
+      "word": "ngeskolot",
+      "start": 80.6,
+      "end": 81.08,
+      "prob": 0.889
+    },
+    {
+      "word": "banget.",
+      "start": 81.08,
+      "end": 81.56,
+      "prob": 0.998
+    },
+    {
+      "word": "Tapi",
+      "start": 81.98,
+      "end": 82.22,
+      "prob": 0.988
+    },
+    {
+      "word": "asalnya",
+      "start": 82.22,
+      "end": 82.62,
+      "prob": 0.977
+    },
+    {
+      "word": "dari",
+      "start": 82.62,
+      "end": 82.84,
+      "prob": 0.989
+    },
+    {
+      "word": "timana.",
+      "start": 82.84,
+      "end": 83.36,
+      "prob": 0.616
+    },
+    {
+      "word": "Ayah",
+      "start": 83.36,
+      "end": 84.16,
+      "prob": 0.56
+    },
+    {
+      "word": "yang",
+      "start": 84.16,
+      "end": 84.34,
+      "prob": 0.974
+    },
+    {
+      "word": "bilang",
+      "start": 84.34,
+      "end": 84.62,
+      "prob": 0.996
+    },
+    {
+      "word": "dari",
+      "start": 84.62,
+      "end": 84.84,
+      "prob": 0.993
+    },
+    {
+      "word": "Vietnam.",
+      "start": 84.84,
+      "end": 85.34,
+      "prob": 0.841
+    },
+    {
+      "word": "Ayah",
+      "start": 85.78,
+      "end": 85.92,
+      "prob": 0.935
+    },
+    {
+      "word": "juga",
+      "start": 85.92,
+      "end": 86.2,
+      "prob": 0.992
+    },
+    {
+      "word": "yang",
+      "start": 86.2,
+      "end": 86.46,
+      "prob": 0.828
+    },
+    {
+      "word": "bilang",
+      "start": 86.46,
+      "end": 86.72,
+      "prob": 0.992
+    },
+    {
+      "word": "dari",
+      "start": 86.72,
+      "end": 86.96,
+      "prob": 0.995
+    },
+    {
+      "word": "Jepang.",
+      "start": 86.96,
+      "end": 87.44,
+      "prob": 0.865
+    },
+    {
+      "word": "Nggak",
+      "start": 87.76,
+      "end": 87.96,
+      "prob": 0.519
+    },
+    {
+      "word": "ayah",
+      "start": 87.96,
+      "end": 88.28,
+      "prob": 0.894
+    },
+    {
+      "word": "yang",
+      "start": 88.28,
+      "end": 88.44,
+      "prob": 0.985
+    },
+    {
+      "word": "yakin.",
+      "start": 88.44,
+      "end": 88.82,
+      "prob": 0.994
+    },
+    {
+      "word": "Tapi",
+      "start": 89.2,
+      "end": 89.46,
+      "prob": 0.986
+    },
+    {
+      "word": "cerita",
+      "start": 89.46,
+      "end": 89.84,
+      "prob": 0.988
+    },
+    {
+      "word": "di",
+      "start": 89.84,
+      "end": 89.98,
+      "prob": 0.952
+    },
+    {
+      "word": "Jepang",
+      "start": 89.98,
+      "end": 90.4,
+      "prob": 0.989
+    },
+    {
+      "word": "yang",
+      "start": 90.4,
+      "end": 90.6,
+      "prob": 0.962
+    },
+    {
+      "word": "paling",
+      "start": 90.6,
+      "end": 91.08,
+      "prob": 0.975
+    },
+    {
+      "word": "masuk",
+      "start": 91.08,
+      "end": 91.34,
+      "prob": 0.95
+    },
+    {
+      "word": "akal.",
+      "start": 91.34,
+      "end": 91.84,
+      "prob": 0.993
+    },
+    {
+      "word": "Dulu,",
+      "start": 92.26,
+      "end": 92.64,
+      "prob": 0.912
+    },
+    {
+      "word": "pas",
+      "start": 92.88,
+      "end": 92.98,
+      "prob": 0.959
+    },
+    {
+      "word": "kamera",
+      "start": 92.98,
+      "end": 93.3,
+      "prob": 0.996
+    },
+    {
+      "word": "baru",
+      "start": 93.3,
+      "end": 93.52,
+      "prob": 0.996
+    },
+    {
+      "word": "ada,",
+      "start": 93.52,
+      "end": 93.88,
+      "prob": 0.997
+    },
+    {
+      "word": "foto",
+      "start": 94.24,
+      "end": 94.44,
+      "prob": 0.695
+    },
+    {
+      "word": "teh",
+      "start": 94.44,
+      "end": 94.72,
+      "prob": 0.355
+    },
+    {
+      "word": "acara",
+      "start": 94.72,
+      "end": 95.02,
+      "prob": 0.982
+    },
+    {
+      "word": "penting.",
+      "start": 95.02,
+      "end": 95.6,
+      "prob": 0.999
+    },
+    {
+      "word": "Yang",
+      "start": 95.86,
+      "end": 96.08,
+      "prob": 0.984
+    },
+    {
+      "word": "didiukin",
+      "start": 96.08,
+      "end": 96.6,
+      "prob": 0.721
+    },
+    {
+      "word": "di",
+      "start": 96.6,
+      "end": 96.72,
+      "prob": 0.934
+    },
+    {
+      "word": "tengah",
+      "start": 96.72,
+      "end": 97.0,
+      "prob": 0.993
+    },
+    {
+      "word": "teh",
+      "start": 97.0,
+      "end": 97.16,
+      "prob": 0.995
+    },
+    {
+      "word": "yang",
+      "start": 97.16,
+      "end": 97.36,
+      "prob": 0.943
+    },
+    {
+      "word": "paling",
+      "start": 97.36,
+      "end": 97.82,
+      "prob": 0.994
+    },
+    {
+      "word": "dihormati.",
+      "start": 97.82,
+      "end": 98.42,
+      "prob": 0.912
+    },
+    {
+      "word": "Biasanya",
+      "start": 98.8,
+      "end": 99.28,
+      "prob": 0.966
+    },
+    {
+      "word": "yang",
+      "start": 99.28,
+      "end": 99.52,
+      "prob": 0.773
+    },
+    {
+      "word": "paling",
+      "start": 99.52,
+      "end": 99.78,
+      "prob": 0.996
+    },
+    {
+      "word": "kolot",
+      "start": 99.78,
+      "end": 100.26,
+      "prob": 0.932
+    },
+    {
+      "word": "atau",
+      "start": 100.26,
+      "end": 100.74,
+      "prob": 0.896
+    },
+    {
+      "word": "yang",
+      "start": 100.74,
+      "end": 100.98,
+      "prob": 0.977
+    },
+    {
+      "word": "disbautan.",
+      "start": 100.98,
+      "end": 101.64,
+      "prob": 0.604
+    },
+    {
+      "word": "Ayahnya",
+      "start": 101.92,
+      "end": 102.54,
+      "prob": 0.938
+    },
+    {
+      "word": "pikir,",
+      "start": 102.54,
+      "end": 103.06,
+      "prob": 0.984
+    },
+    {
+      "word": "di",
+      "start": 103.32,
+      "end": 103.42,
+      "prob": 0.83
+    },
+    {
+      "word": "foto",
+      "start": 103.42,
+      "end": 103.64,
+      "prob": 0.994
+    },
+    {
+      "word": "itu",
+      "start": 103.64,
+      "end": 103.9,
+      "prob": 0.975
+    },
+    {
+      "word": "teh",
+      "start": 103.9,
+      "end": 104.18,
+      "prob": 0.974
+    },
+    {
+      "word": "siapa",
+      "start": 104.18,
+      "end": 104.82,
+      "prob": 0.903
+    },
+    {
+      "word": "yang",
+      "start": 104.82,
+      "end": 105.14,
+      "prob": 0.629
+    },
+    {
+      "word": "paling",
+      "start": 105.14,
+      "end": 105.46,
+      "prob": 0.971
+    },
+    {
+      "word": "mungkin",
+      "start": 105.46,
+      "end": 105.82,
+      "prob": 0.539
+    },
+    {
+      "word": "maod",
+      "start": 105.82,
+      "end": 106.06,
+      "prob": 0.646
+    },
+    {
+      "word": "duluan?",
+      "start": 106.06,
+      "end": 106.42,
+      "prob": 0.989
+    },
+    {
+      "word": "Nyapuguh",
+      "start": 107.0,
+      "end": 107.62,
+      "prob": 0.82
+    },
+    {
+      "word": "atau",
+      "start": 107.62,
+      "end": 107.86,
+      "prob": 0.39
+    },
+    {
+      "word": "yang",
+      "start": 107.86,
+      "end": 108.4,
+      "prob": 0.945
+    },
+    {
+      "word": "pang",
+      "start": 108.4,
+      "end": 108.6,
+      "prob": 0.958
+    },
+    {
+      "word": "kolotnya.",
+      "start": 108.6,
+      "end": 109.2,
+      "prob": 0.83
+    },
+    {
+      "word": "Mungkin",
+      "start": 109.2,
+      "end": 110.0,
+      "prob": 0.745
+    },
+    {
+      "word": "disitunya,",
+      "start": 110.0,
+      "end": 110.58,
+      "prob": 0.757
+    },
+    {
+      "word": "lama",
+      "start": 110.88,
+      "end": 111.08,
+      "prob": 0.823
+    },
+    {
+      "word": "kelilaan",
+      "start": 111.08,
+      "end": 111.7,
+      "prob": 0.87
+    },
+    {
+      "word": "manusia",
+      "start": 111.7,
+      "end": 112.12,
+      "prob": 0.939
+    },
+    {
+      "word": "cuman",
+      "start": 112.12,
+      "end": 112.34,
+      "prob": 0.614
+    },
+    {
+      "word": "an",
+      "start": 112.34,
+      "end": 112.52,
+      "prob": 0.322
+    },
+    {
+      "word": "inget",
+      "start": 112.52,
+      "end": 112.92,
+      "prob": 0.66
+    },
+    {
+      "word": "yang",
+      "start": 112.92,
+      "end": 113.22,
+      "prob": 0.734
+    },
+    {
+      "word": "ditengah",
+      "start": 113.22,
+      "end": 113.82,
+      "prob": 0.837
+    },
+    {
+      "word": "maod",
+      "start": 113.82,
+      "end": 114.16,
+      "prob": 0.556
+    },
+    {
+      "word": "duluan,",
+      "start": 114.16,
+      "end": 114.66,
+      "prob": 0.992
+    },
+    {
+      "word": "alasanya",
+      "start": 115.0,
+      "end": 115.48,
+      "prob": 0.768
+    },
+    {
+      "word": "mah",
+      "start": 115.48,
+      "end": 115.64,
+      "prob": 0.395
+    },
+    {
+      "word": "pohok.",
+      "start": 115.64,
+      "end": 116.22,
+      "prob": 0.748
+    },
+    {
+      "word": "Alma",
+      "start": 116.5,
+      "end": 116.72,
+      "prob": 0.018
+    },
+    {
+      "word": "uzu",
+      "start": 116.72,
+      "end": 117.2,
+      "prob": 0.633
+    },
+    {
+      "word": "asfaru",
+      "start": 117.2,
+      "end": 117.84,
+      "prob": 0.626
+    },
+    {
+      "word": "wala",
+      "start": 117.84,
+      "end": 118.08,
+      "prob": 0.555
+    },
+    {
+      "word": "vivun.",
+      "start": 118.08,
+      "end": 118.64,
+      "prob": 0.707
+    },
+    {
+      "word": "Jadi",
+      "start": 118.9,
+      "end": 119.14,
+      "prob": 0.965
+    },
+    {
+      "word": "bukan",
+      "start": 119.14,
+      "end": 119.38,
+      "prob": 0.957
+    },
+    {
+      "word": "fotonya",
+      "start": 119.38,
+      "end": 120.02,
+      "prob": 0.972
+    },
+    {
+      "word": "yang",
+      "start": 120.02,
+      "end": 120.24,
+      "prob": 0.926
+    },
+    {
+      "word": "bahaya,",
+      "start": 120.24,
+      "end": 120.68,
+      "prob": 0.989
+    },
+    {
+      "word": "tapi",
+      "start": 120.94,
+      "end": 121.18,
+      "prob": 0.994
+    },
+    {
+      "word": "umur",
+      "start": 121.18,
+      "end": 121.76,
+      "prob": 0.976
+    },
+    {
+      "word": "yang",
+      "start": 121.76,
+      "end": 121.9,
+      "prob": 0.986
+    },
+    {
+      "word": "ditengahnya.",
+      "start": 121.9,
+      "end": 122.52,
+      "prob": 0.933
+    },
+    {
+      "word": "Tak",
+      "start": 122.92,
+      "end": 123.12,
+      "prob": 0.199
+    },
+    {
+      "word": "dua",
+      "start": 123.12,
+      "end": 123.4,
+      "prob": 0.72
+    },
+    {
+      "word": "bapak",
+      "start": 123.4,
+      "end": 123.68,
+      "prob": 0.649
+    },
+    {
+      "word": "temen",
+      "start": 123.68,
+      "end": 123.86,
+      "prob": 0.976
+    },
+    {
+      "word": "kamu",
+      "start": 123.86,
+      "end": 124.2,
+      "prob": 0.976
+    },
+    {
+      "word": "yang",
+      "start": 124.2,
+      "end": 124.44,
+      "prob": 0.987
+    },
+    {
+      "word": "sok",
+      "start": 124.44,
+      "end": 124.72,
+      "prob": 0.971
+    },
+    {
+      "word": "foto",
+      "start": 124.72,
+      "end": 125.0,
+      "prob": 0.909
+    },
+    {
+      "word": "bareng",
+      "start": 125.0,
+      "end": 125.32,
+      "prob": 0.945
+    },
+    {
+      "word": "sama",
+      "start": 125.32,
+      "end": 125.46,
+      "prob": 0.983
+    },
+    {
+      "word": "maneh.",
+      "start": 125.46,
+      "end": 126.12,
+      "prob": 0.535
+    },
+    {
+      "word": "Siapa",
+      "start": 126.14,
+      "end": 126.52,
+      "prob": 0.941
+    },
+    {
+      "word": "ha",
+      "start": 126.52,
+      "end": 126.7,
+      "prob": 0.756
+    },
+    {
+      "word": "yang",
+      "start": 126.7,
+      "end": 126.88,
+      "prob": 0.724
+    },
+    {
+      "word": "pangkolotnya?",
+      "start": 126.88,
+      "end": 127.5,
+      "prob": 0.932
+    },
+    {
+      "word": "Itu",
+      "start": 127.84,
+      "end": 128.1,
+      "prob": 0.965
+    },
+    {
+      "word": "yang",
+      "start": 128.1,
+      "end": 128.32,
+      "prob": 0.997
+    },
+    {
+      "word": "harus",
+      "start": 128.32,
+      "end": 128.54,
+      "prob": 0.997
+    },
+    {
+      "word": "ditengah.",
+      "start": 128.54,
+      "end": 129.06,
+      "prob": 0.959
+    },
+    {
+      "word": "Tak",
+      "start": 129.34,
+      "end": 129.48,
+      "prob": 0.961
+    },
+    {
+      "word": "kicu",
+      "start": 129.48,
+      "end": 129.86,
+      "prob": 0.843
+    },
+    {
+      "word": "tipusat",
+      "start": 129.86,
+      "end": 130.36,
+      "prob": 0.919
+    },
+    {
+      "word": "mah.",
+      "start": 130.36,
+      "end": 130.52,
+      "prob": 0.777
+    },
+    {
+      "word": "Besok",
+      "start": 130.96,
+      "end": 131.36,
+      "prob": 0.991
+    },
+    {
+      "word": "ayin",
+      "start": 131.36,
+      "end": 131.62,
+      "prob": 0.394
+    },
+    {
+      "word": "harus",
+      "start": 131.62,
+      "end": 131.8,
+      "prob": 0.97
+    },
+    {
+      "word": "bahas",
+      "start": 131.8,
+      "end": 132.14,
+      "prob": 0.981
+    },
+    {
+      "word": "apa",
+      "start": 132.14,
+      "end": 132.3,
+      "prob": 0.967
+    },
+    {
+      "word": "lagi?",
+      "start": 132.3,
+      "end": 132.6,
+      "prob": 0.999
+    }
+  ]
+}

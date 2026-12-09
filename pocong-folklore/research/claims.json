@@ -1,0 +1,124 @@
+{
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Dalam budaya populer dan cerita seram Indonesia, pocong dikenal sebagai sosok terbungkus kain kafan putih dengan ikatan tali di bagian kepala, badan, dan kaki yang sering digambarkan bergerak dengan cara melompat.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3KfBNrHntcczYkRms7G7b06rGhLD6msgK89f26QEWUA1wzvOC05NWtoA54g0qTsDPnaHw5C51wX-7_7DuU_zVavpV-DA1MDDx8UYdKFAPylFyfg1tS5c-r3ElD8A1NDyXkQ==",
+          "publisher": "Wikipedia",
+          "title": "Pocong (Folklor & Representasi Budaya Pop)"
+        },
+        {
+          "url": "https://historia.id/kultur/articles/usai-reformasi-pocong-mendominasi-v3XyE",
+          "publisher": "Historia.id",
+          "title": "Usai Reformasi, Pocong Mendominasi"
+        }
+      ],
+      "shot_ids": ["SHOT_01", "SHOT_02", "SHOT_04"],
+      "visualization_type": "reconstruction",
+      "caveat": "Visualisasi 3D menampilkan siluet kain putih rapi tanpa wajah menyeramkan atau unsur gore agar tetap ramah anak dan sopan."
+    },
+    {
+      "id": "c02",
+      "claim": "Dalam tata cara pengurusan jenazah menurut fikih Islam, tali pengikat kain kafan dipasang agar kain tidak bergeser atau terlepas saat jenazah diangkat dan diturunkan ke liang kubur.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETZp0DIy9F_aRzbP_sQoLSKKsr6MoT6q_j6aatSlavi9f5Bi2wgE6YcJ3YOr40J7HwzbAa-DRphSRkfKAQhXTP-A5I9IinhtjGt16gZIny9TjfgcILMQ5dh1BLgU9gtpv-VzX2D_DnO8OuNSpAA1z98bLf5mnvUts8",
+          "publisher": "Muslim.or.id",
+          "title": "Hukum Melepas Tali Kafan (Ikatan Pocong) Saat Pemakaman"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUPag8j7AxrY0i6tly_hjgo6DBjnvN83LlyqqE_WVExTarC99ngiu0EyIcUqUk0Gg9EoyFZpyZDtvxtA9uxYNSSpugXtWKJEXovzLYMKOpn-9l54qvRM75LviVS9WQAqIhI_K7VV0MIkHJhmUb2luFZSb3dkdt-a3wJxmW79d599EeVSwlvWUeYR4Em-_mGsc9PerdHMp73tVEApM0g4VmBlP7UrGeR9ZItK7oIdKi1kcJAU0JB_rmyR3qnaL7WvS4HiF90XWPIdtpAg==",
+          "publisher": "WordPress / Rujukan Fikih Syafi'iyah & Hanabilah",
+          "title": "Penjelasan Fikih & Tafa'ul Melepas Ikatan Tali Kain Kafan"
+        }
+      ],
+      "shot_ids": ["SHOT_06", "SHOT_07", "SHOT_08"],
+      "visualization_type": "conceptual",
+      "caveat": "Animasi 3D menggunakan boneka peraga/manekin putih netral yang skematis sebagai alat peraga edukasi tata cara melipat dan mengikat kain, bukan menggambarkan jenazah sungguhan."
+    },
+    {
+      "id": "c03",
+      "claim": "Setelah jenazah diletakkan di liang kubur, para ulama menyunnahkan agar tali kafan dilepas sebagai bentuk adab dan simbol harapan kebaikan (tafa'ul); apabila terlewat atau lupa dilepas, penguburan tetap sah dan mitos bahwa jenazah bangkit menjadi hantu pocong tidak berdasar dalam ajaran Islam.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETZp0DIy9F_aRzbP_sQoLSKKsr6MoT6q_j6aatSlavi9f5Bi2wgE6YcJ3YOr40J7HwzbAa-DRphSRkfKAQhXTP-A5I9IinhtjGt16gZIny9TjfgcILMQ5dh1BLgU9gtpv-VzX2D_DnO8OuNSpAA1z98bLf5mnvUts8",
+          "publisher": "Muslim.or.id",
+          "title": "Hukum Melepas Tali Kafan (Ikatan Pocong) Saat Pemakaman"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUPag8j7AxrY0i6tly_hjgo6DBjnvN83LlyqqE_WVExTarC99ngiu0EyIcUqUk0Gg9EoyFZpyZDtvxtA9uxYNSSpugXtWKJEXovzLYMKOpn-9l54qvRM75LviVS9WQAqIhI_K7VV0MIkHJhmUb2luFZSb3dkdt-a3wJxmW79d599EeVSwlvWUeYR4Em-_mGsc9PerdHMp73tVEApM0g4VmBlP7UrGeR9ZItK7oIdKi1kcJAU0JB_rmyR3qnaL7WvS4HiF90XWPIdtpAg==",
+          "publisher": "WordPress / Rujukan Fikih Syafi'iyah & Hanabilah",
+          "title": "Penjelasan Fikih & Tafa'ul Melepas Ikatan Tali Kain Kafan"
+        }
+      ],
+      "shot_ids": ["SHOT_09"],
+      "visualization_type": "conceptual",
+      "caveat": "Proses pelepasan tali digambarkan bersih secara skematis pada manekin peraga di dalam kotak liang tanah ilustratif."
+    },
+    {
+      "id": "c04",
+      "claim": "Dalam tradisi lisan Jawa kuno sebelum era film modern, sosok roh berkain kafan putih dikenal dengan sebutan 'wedon' (dikaji antara lain oleh pakar budaya Jawa Suwardi Endraswara) yang dalam banyak cerita rakyat justru digambarkan melayang atau berdiri kaku, bukan melompat seperti kelinci.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPqpWaxlwbM2h6SNOppCN7JZJ1aNhtjLO_mmXDjqdAEtd-C1lgT0Yo5FVzqnWUHbDGh8SR66TKQ-_EQuL1a2OQFUfDJmyCu0VKkI1LI_HpUJNb3QgITkZNa_N5sjtLD5tziSd1UN9M1isbvEQqhw80ULU55tl7OvNE1RhXKg==",
+          "publisher": "Historia.id",
+          "title": "Usai Reformasi, Pocong Mendominasi"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3KfBNrHntcczYkRms7G7b06rGhLD6msgK89f26QEWUA1wzvOC05NWtoA54g0qTsDPnaHw5C51wX-7_7DuU_zVavpV-DA1MDDx8UYdKFAPylFyfg1tS5c-r3ElD8A1NDyXkQ==",
+          "publisher": "Wikipedia",
+          "title": "Pocong (Folklor & Representasi Budaya Pop)"
+        }
+      ],
+      "shot_ids": ["SHOT_10", "SHOT_11", "SHOT_12"],
+      "visualization_type": "reconstruction",
+      "caveat": "Cerita lisan Nusantara memiliki variasi daerah (di beberapa tempat juga disebut berguling atau memanjang tinggi); palet hangat bergaya masa lalu dipakai untuk membedakan cerita lisan lama dari film modern."
+    },
+    {
+      "id": "c05",
+      "claim": "Penggambaran pocong melompat-lompat muncul dan populer lewat film horor Indonesia: aktor yang mengenakan kostum kain kafan ketat dengan kaki terikat tidak bisa melangkah bebas sehingga harus melompat agar bisa bergerak di depan kamera, dan pasca-Reformasi 1998 hingga gelombang horor 2000-an visual ini menjadi ikon budaya pop utama.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA2WjKPC7PPOh1_jFJl1xMUiX8aRmtXqkLGkrJlPEUObYD1CMtsJXz6spWgNJcHImTHoz9AvZ6SLtx_j7M7CTVlxB3lTs8wUxkJyfSqD3A1PWTaNel_6Jh5YLEb_EMd59e2AQMbhvPX3ByuQAUS5fKwSAl26jzRt4ZCG8YKlpEwNNxmtc_Q2vDGewCUusIb1JDAmPLlZe8Rm0uxepF",
+          "publisher": "Kumparan.com",
+          "title": "Alasan Teknis Visualisasi Pocong Melompat di Film Horor"
+        },
+        {
+          "url": "https://historia.id/kultur/articles/usai-reformasi-pocong-mendominasi-v3XyE",
+          "publisher": "Historia.id",
+          "title": "Usai Reformasi, Pocong Mendominasi"
+        },
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgTHGsDsqaKMv73p9uQDrlp0zVOjG8hK5T_DehGgudkUL1xutFxTDgS48msbYZe4v52YQbmp-n5vC5zBNop0RuKNxjqZLQRSSP1b4d-kc8a68-6eOBmadXm7QXFY91OBRV_jmRwIXuqHkHSVV7rdc6mQZpWyvXQ6J2nWzzq0xI4jCG8UiF_7bXHGf7C7JfXtbDgCLIE_fML1BV-AjB",
+          "publisher": "Medcom.id",
+          "title": "Sejarah Sensor Film Pocong (2006) dan Rilis Pocong 2"
+        }
+      ],
+      "shot_ids": ["SHOT_13", "SHOT_14", "SHOT_15", "SHOT_16", "SHOT_17"],
+      "visualization_type": "illustrative",
+      "caveat": "Tampilan X-ray semi-transparan pada kostum aktor di SHOT_14 adalah alat bantu visual skematis untuk memperlihatkan keterbatasan gerak kaki terikat, bukan bahan kain tembus pandang sungguhan."
+    },
+    {
+      "id": "c06",
+      "claim": "Dalam kajian antropologi budaya Jawa (seperti pendekatan sistem simbol Clifford Geertz dan studi folklor Indonesia), kisah makhluk halus seperti pocong bekerja sebagai simbol budaya yang merefleksikan rasa takut terhadap kematian serta imajinasi sosial masyarakat, bukan bukti fisik hantu keluar dari kubur.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzDGE81DjzgT8fCMjkLcubnzwv8ArkHgR53GNsd2fGlyPWPCbEHZoceSVFzREKc2njlKJwpaMyCYOIZp2KLWZXy45PiwbTjFrIBnhOigIAeEBGa5ql7KSAvcGJS8DsOA1hnVMA9j6abXVqoJIR57WRoA4bO-zcwJ7BDdGNaM2nUq-_Hk4-E4Y62nibOG02",
+          "publisher": "Universitas Negeri Surabaya (UNESA) / Kajian Budaya",
+          "title": "Kajian Simbol Folklor & Antropologi Budaya Jawa (Suwardi Endraswara & Clifford Geertz)"
+        }
+      ],
+      "shot_ids": ["SHOT_18", "SHOT_19"],
+      "visualization_type": "reconstruction",
+      "caveat": "Pemaknaan cerita rakyat sebagai simbol sosial-budaya merupakan interpretasi antropologi, bukan fakta sejarah tentang niat penciptaan cerita secara tunggal."
+    }
+  ]
+}

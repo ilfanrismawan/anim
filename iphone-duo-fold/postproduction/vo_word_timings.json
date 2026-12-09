@@ -1,0 +1,1415 @@
+{
+ "audio": "audio/voice_over.mp3",
+ "script": "script/voiceover_id_revisi.txt",
+ "model": "medium",
+ "words": [
+  {
+   "line": 0,
+   "text": "ieu",
+   "start": 0.0,
+   "end": 0.58,
+   "source": "span_replace",
+   "needs_check": true
+  },
+  {
+   "line": 0,
+   "text": "ipon",
+   "start": 0.72,
+   "end": 1.14,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 0,
+   "text": "Duo.",
+   "start": 1.14,
+   "end": 1.56,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 0,
+   "text": "Layarnyahh",
+   "start": 2.06,
+   "end": 2.48,
+   "source": "span_replace",
+   "needs_check": true
+  },
+  {
+   "line": 0,
+   "text": "bisa",
+   "start": 2.48,
+   "end": 2.94,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 0,
+   "text": "dibuka",
+   "start": 2.94,
+   "end": 3.44,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 0,
+   "text": "dan",
+   "start": 3.44,
+   "end": 3.7,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 0,
+   "text": "dilipat",
+   "start": 3.7,
+   "end": 4.02,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 0,
+   "text": "seperti",
+   "start": 4.02,
+   "end": 4.34,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 0,
+   "text": "buku.",
+   "start": 4.34,
+   "end": 5.12,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 1,
+   "text": "Coba",
+   "start": 5.24,
+   "end": 5.46,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 1,
+   "text": "liat",
+   "start": 5.46,
+   "end": 5.66,
+   "source": "span_replace",
+   "needs_check": true
+  },
+  {
+   "line": 1,
+   "text": "bagian",
+   "start": 5.66,
+   "end": 5.98,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 1,
+   "text": "tengahnyah,",
+   "start": 5.98,
+   "end": 6.56,
+   "source": "span_replace",
+   "needs_check": true
+  },
+  {
+   "line": 1,
+   "text": "tempat",
+   "start": 6.68,
+   "end": 6.98,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 1,
+   "text": "layar",
+   "start": 6.98,
+   "end": 7.34,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 1,
+   "text": "ditekuk.",
+   "start": 7.34,
+   "end": 7.94,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 2,
+   "text": "Kenapa",
+   "start": 8.28,
+   "end": 8.58,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 2,
+   "text": "layarnya",
+   "start": 8.58,
+   "end": 8.92,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 2,
+   "text": "tidak",
+   "start": 8.92,
+   "end": 9.2,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 2,
+   "text": "pecah",
+   "start": 9.2,
+   "end": 9.54,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 2,
+   "text": "saat",
+   "start": 9.54,
+   "end": 9.72,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 2,
+   "text": "dilipat?",
+   "start": 9.72,
+   "end": 10.28,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 3,
+   "text": "INNAMMAA",
+   "start": 10.58,
+   "end": 11.344,
+   "source": "span_replace",
+   "needs_check": true
+  },
+  {
+   "line": 3,
+   "text": "SYUDUDUU!!",
+   "start": 11.344,
+   "end": 12.109,
+   "source": "span_replace",
+   "needs_check": true
+  },
+  {
+   "line": 4,
+   "text": "Rahasianyah",
+   "start": 12.109,
+   "end": 13.16,
+   "source": "span_replace",
+   "needs_check": true
+  },
+  {
+   "line": 4,
+   "text": "ada",
+   "start": 13.16,
+   "end": 13.4,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 4,
+   "text": "di",
+   "start": 13.4,
+   "end": 13.56,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 4,
+   "text": "dua",
+   "start": 13.56,
+   "end": 13.7,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 4,
+   "text": "tempat!",
+   "start": 13.7,
+   "end": 14.32,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 4,
+   "text": "Eskoli",
+   "start": 14.48,
+   "end": 15.1,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 4,
+   "text": "inaskalay!!",
+   "start": 15.1,
+   "end": 15.72,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 5,
+   "text": "1.",
+   "start": 16.02,
+   "end": 16.72,
+   "source": "span_replace",
+   "needs_check": true
+  },
+  {
+   "line": 5,
+   "text": "engsel,",
+   "start": 16.82,
+   "end": 17.2,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 5,
+   "text": "dan",
+   "start": 17.2,
+   "end": 17.8,
+   "source": "asr_match",
+   "needs_check": true
+  },
+  {
+   "line": 5,
+   "text": "2.",
+   "start": 17.8,
+   "end": 18.18,
+   "source": "span_replace",
+   "needs_check": true
+  },
+  {
+   "line": 5,
+   "text": "lapisan",
+   "start": 18.52,
+   "end": 18.84,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 5,
+   "text": "layarnya.",
+   "start": 18.84,
+   "end": 19.32,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 6,
+   "text": "Engsel",
+   "start": 19.74,
+   "end": 20.04,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 6,
+   "text": "ini",
+   "start": 20.04,
+   "end": 20.44,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 6,
+   "text": "dibuat",
+   "start": 20.44,
+   "end": 20.8,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 6,
+   "text": "dari",
+   "start": 20.8,
+   "end": 21.1,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 6,
+   "text": "lebih",
+   "start": 21.1,
+   "end": 21.46,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 6,
+   "text": "dari",
+   "start": 21.46,
+   "end": 21.78,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 6,
+   "text": "seratus",
+   "start": 21.78,
+   "end": 22.2,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 6,
+   "text": "bagian",
+   "start": 22.2,
+   "end": 22.58,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 6,
+   "text": "kecil.",
+   "start": 22.58,
+   "end": 23.0,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 7,
+   "text": "Saat",
+   "start": 23.38,
+   "end": 23.64,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 7,
+   "text": "ponsel",
+   "start": 23.64,
+   "end": 23.9,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 7,
+   "text": "terbuka,",
+   "start": 23.9,
+   "end": 24.52,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 7,
+   "text": "engsel",
+   "start": 24.78,
+   "end": 25.14,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 7,
+   "text": "menahan",
+   "start": 25.14,
+   "end": 25.62,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 7,
+   "text": "bagian",
+   "start": 25.62,
+   "end": 26.0,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 7,
+   "text": "tengah",
+   "start": 26.0,
+   "end": 26.3,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 7,
+   "text": "layar",
+   "start": 26.3,
+   "end": 26.64,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 7,
+   "text": "tetap",
+   "start": 26.64,
+   "end": 27.08,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 7,
+   "text": "rata.",
+   "start": 27.08,
+   "end": 27.74,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 8,
+   "text": "Saat",
+   "start": 27.74,
+   "end": 28.08,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 8,
+   "text": "ditutup,",
+   "start": 28.08,
+   "end": 28.74,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 8,
+   "text": "bagian-bagian",
+   "start": 28.96,
+   "end": 29.48,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 8,
+   "text": "ini",
+   "start": 29.48,
+   "end": 29.72,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 8,
+   "text": "ikut",
+   "start": 29.72,
+   "end": 30.12,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 8,
+   "text": "bergerak",
+   "start": 30.12,
+   "end": 30.46,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 8,
+   "text": "bersama.",
+   "start": 30.46,
+   "end": 31.0,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 9,
+   "text": "Ada",
+   "start": 31.48,
+   "end": 31.58,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 9,
+   "text": "juga",
+   "start": 31.58,
+   "end": 31.88,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 9,
+   "text": "magnet",
+   "start": 31.88,
+   "end": 32.24,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 9,
+   "text": "yang",
+   "start": 32.24,
+   "end": 32.44,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 9,
+   "text": "membantu",
+   "start": 32.44,
+   "end": 32.84,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 9,
+   "text": "ponsel",
+   "start": 32.84,
+   "end": 33.18,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 9,
+   "text": "menutup.",
+   "start": 33.18,
+   "end": 33.94,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 10,
+   "text": "Penutup",
+   "start": 34.1,
+   "end": 34.42,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 10,
+   "text": "engselnya",
+   "start": 34.42,
+   "end": 34.96,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 10,
+   "text": "dibuat",
+   "start": 34.96,
+   "end": 35.32,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 10,
+   "text": "dengan",
+   "start": 35.32,
+   "end": 35.62,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 10,
+   "text": "printer",
+   "start": 35.62,
+   "end": 36.0,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 10,
+   "text": "3D,",
+   "start": 36.0,
+   "end": 36.64,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 10,
+   "text": "dari",
+   "start": 36.64,
+   "end": 37.04,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 10,
+   "text": "titanium",
+   "start": 37.04,
+   "end": 37.6,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 10,
+   "text": "daur",
+   "start": 37.6,
+   "end": 37.96,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 10,
+   "text": "ulang.",
+   "start": 37.96,
+   "end": 38.5,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 11,
+   "text": "Sekarang,",
+   "start": 38.82,
+   "end": 39.32,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 11,
+   "text": "intip",
+   "start": 39.32,
+   "end": 39.7,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 11,
+   "text": "layarnya",
+   "start": 39.7,
+   "end": 40.08,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 11,
+   "text": "dari",
+   "start": 40.08,
+   "end": 40.36,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 11,
+   "text": "samping.",
+   "start": 40.36,
+   "end": 40.98,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 12,
+   "text": "Ternyata,",
+   "start": 41.14,
+   "end": 41.84,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 12,
+   "text": "layarnya",
+   "start": 42.06,
+   "end": 42.28,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 12,
+   "text": "bukan",
+   "start": 42.28,
+   "end": 42.7,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 12,
+   "text": "satu",
+   "start": 42.7,
+   "end": 42.96,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 12,
+   "text": "lembar.",
+   "start": 42.96,
+   "end": 43.6,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 12,
+   "text": "Ada",
+   "start": 43.78,
+   "end": 44.0,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 12,
+   "text": "banyak",
+   "start": 44.0,
+   "end": 44.46,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 12,
+   "text": "lapisan",
+   "start": 44.46,
+   "end": 44.86,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 12,
+   "text": "tipis.",
+   "start": 44.86,
+   "end": 45.54,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 13,
+   "text": "Paling",
+   "start": 45.66,
+   "end": 45.88,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 13,
+   "text": "bawah",
+   "start": 45.88,
+   "end": 46.36,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 13,
+   "text": "ada",
+   "start": 46.36,
+   "end": 46.58,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 13,
+   "text": "pelat",
+   "start": 46.58,
+   "end": 46.88,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 13,
+   "text": "titanium.",
+   "start": 46.88,
+   "end": 47.38,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 13,
+   "text": "Paling",
+   "start": 47.74,
+   "end": 47.96,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 13,
+   "text": "atas",
+   "start": 47.96,
+   "end": 48.4,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 13,
+   "text": "ada",
+   "start": 48.4,
+   "end": 48.64,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 13,
+   "text": "lapisan",
+   "start": 48.64,
+   "end": 49.02,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 13,
+   "text": "pelindung.",
+   "start": 49.02,
+   "end": 49.54,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "Di",
+   "start": 50.06,
+   "end": 50.24,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "atas",
+   "start": 50.24,
+   "end": 50.52,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "dan",
+   "start": 50.52,
+   "end": 50.74,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "di",
+   "start": 50.74,
+   "end": 50.92,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "bawah",
+   "start": 50.92,
+   "end": 51.16,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "panel",
+   "start": 51.16,
+   "end": 51.42,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "layar,",
+   "start": 51.42,
+   "end": 51.92,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "ada",
+   "start": 51.92,
+   "end": 52.3,
+   "source": "asr_match",
+   "needs_check": true
+  },
+  {
+   "line": 14,
+   "text": "kaca",
+   "start": 52.3,
+   "end": 52.68,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "yang",
+   "start": 52.68,
+   "end": 52.98,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "sangat",
+   "start": 52.98,
+   "end": 53.36,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 14,
+   "text": "kuat.",
+   "start": 53.36,
+   "end": 53.92,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 15,
+   "text": "Di",
+   "start": 54.1,
+   "end": 54.24,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 15,
+   "text": "antara",
+   "start": 54.24,
+   "end": 54.5,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 15,
+   "text": "lapisan,",
+   "start": 54.5,
+   "end": 55.04,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 15,
+   "text": "ada",
+   "start": 55.22,
+   "end": 55.44,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 15,
+   "text": "lem",
+   "start": 55.44,
+   "end": 55.6,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 15,
+   "text": "khusus.",
+   "start": 55.6,
+   "end": 56.24,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 16,
+   "text": "Lem",
+   "start": 56.24,
+   "end": 56.64,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 16,
+   "text": "ini",
+   "start": 56.64,
+   "end": 56.98,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 16,
+   "text": "membuat",
+   "start": 56.98,
+   "end": 57.34,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 16,
+   "text": "lapisan",
+   "start": 57.34,
+   "end": 57.82,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 16,
+   "text": "bisa",
+   "start": 57.82,
+   "end": 58.08,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 16,
+   "text": "bergeser",
+   "start": 58.08,
+   "end": 58.64,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 16,
+   "text": "sedikit",
+   "start": 58.64,
+   "end": 59.08,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 16,
+   "text": "saat",
+   "start": 59.08,
+   "end": 59.38,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 16,
+   "text": "layar",
+   "start": 59.38,
+   "end": 59.76,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 16,
+   "text": "dilipat.",
+   "start": 59.76,
+   "end": 60.4,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 17,
+   "text": "Lihat",
+   "start": 60.58,
+   "end": 60.76,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 17,
+   "text": "ujungnya.",
+   "start": 60.76,
+   "end": 61.38,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 17,
+   "text": "Tiap",
+   "start": 61.64,
+   "end": 61.86,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 17,
+   "text": "lapisan",
+   "start": 61.86,
+   "end": 62.3,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 17,
+   "text": "bergeser",
+   "start": 62.3,
+   "end": 62.9,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 17,
+   "text": "tidak",
+   "start": 62.9,
+   "end": 63.24,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 17,
+   "text": "sama",
+   "start": 63.24,
+   "end": 63.52,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 17,
+   "text": "jauh.",
+   "start": 63.52,
+   "end": 64.1,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 18,
+   "text": "Mirip",
+   "start": 64.22,
+   "end": 64.42,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 18,
+   "text": "halaman",
+   "start": 64.42,
+   "end": 64.74,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 18,
+   "text": "buku",
+   "start": 64.74,
+   "end": 64.98,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 18,
+   "text": "tebal",
+   "start": 64.98,
+   "end": 65.32,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 18,
+   "text": "yang",
+   "start": 65.32,
+   "end": 65.48,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 18,
+   "text": "ditekuk.",
+   "start": 65.48,
+   "end": 66.0,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 18,
+   "text": "Halamannya",
+   "start": 66.28,
+   "end": 66.72,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 18,
+   "text": "ikut",
+   "start": 66.72,
+   "end": 67.16,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 18,
+   "text": "bergeser.",
+   "start": 67.16,
+   "end": 67.92,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 19,
+   "text": "Karena",
+   "start": 68.2,
+   "end": 68.32,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 19,
+   "text": "bisa",
+   "start": 68.32,
+   "end": 68.58,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 19,
+   "text": "bergeser,",
+   "start": 68.58,
+   "end": 69.34,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 19,
+   "text": "layar",
+   "start": 69.62,
+   "end": 69.78,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 19,
+   "text": "tidak",
+   "start": 69.78,
+   "end": 70.08,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 19,
+   "text": "terlalu",
+   "start": 70.08,
+   "end": 70.4,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 19,
+   "text": "tegang",
+   "start": 70.4,
+   "end": 70.8,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 19,
+   "text": "saat",
+   "start": 70.8,
+   "end": 71.0,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 19,
+   "text": "ditekuk.",
+   "start": 71.0,
+   "end": 71.62,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 20,
+   "text": "Jadi,",
+   "start": 71.94,
+   "end": 72.38,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 20,
+   "text": "engsel",
+   "start": 72.66,
+   "end": 72.9,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 20,
+   "text": "dan",
+   "start": 72.9,
+   "end": 73.1,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 20,
+   "text": "lapisan",
+   "start": 73.1,
+   "end": 73.54,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 20,
+   "text": "yang",
+   "start": 73.54,
+   "end": 73.72,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 20,
+   "text": "bisa",
+   "start": 73.72,
+   "end": 73.9,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 20,
+   "text": "bergeser",
+   "start": 73.9,
+   "end": 74.46,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 20,
+   "text": "bekerja",
+   "start": 74.46,
+   "end": 75.04,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 20,
+   "text": "bersama.",
+   "start": 75.04,
+   "end": 75.72,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 21,
+   "text": "Itulah",
+   "start": 76.02,
+   "end": 76.32,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 21,
+   "text": "rahasia",
+   "start": 76.32,
+   "end": 76.74,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 21,
+   "text": "layar",
+   "start": 76.74,
+   "end": 77.12,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 21,
+   "text": "yang",
+   "start": 77.12,
+   "end": 77.34,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 21,
+   "text": "bisa",
+   "start": 77.34,
+   "end": 77.58,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 21,
+   "text": "dilipat.",
+   "start": 77.58,
+   "end": 78.12,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 22,
+   "text": "KEPROK",
+   "start": 78.32,
+   "end": 78.86,
+   "source": "asr_match",
+   "needs_check": false
+  },
+  {
+   "line": 22,
+   "text": "ATUHH!!",
+   "start": 78.86,
+   "end": 79.46,
+   "source": "span_replace",
+   "needs_check": true
+  }
+ ]
+}

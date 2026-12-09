@@ -1,0 +1,18 @@
+﻿shot_id,line,timeline_in,timeline_out,vo_src_in,vo_src_out,clip_in,clip_out,duration,text,note
+SHOT_01,1,0.0,4.265,0.0,4.265,0.0,4.265,4.265,"Pernah teu uang maraneh tabungan hilang, padahal kamar sudah dikunci?",
+SHOT_02,2,4.265,7.875,4.545,8.155,0.145,3.755,3.61,"Tiba-tiba selembar uang melayang, hilang di sudut gelap!",
+SHOT_03,3,7.875,10.295,8.355,10.775,0.105,2.525,2.42,INNAMMAA SYUDUDU,
+SHOT_04,4,10.295,13.945,11.005,14.655,0.122,3.772,3.65,"Orang sering bilang, itu ulah hantu kecil bernama tuyul.",
+SHOT_05,5,13.945,19.525,14.975,20.555,0.158,5.738,5.58,"Tapi nyaho gak kamu, cerita tuyul baru viral sejak tahun 1929?",
+SHOT_07,7,19.525,23.395,26.185,30.055,0.318,4.188,3.87,"Saat itu, desa di Jawa sedang hidup tenang dari hasil kebun.",
+SHOT_08,8,23.395,27.3,30.4,34.305,0.167,4.072,3.905,Lalu datang krisis besar yang membuat harga gula jatuh tajam.,
+SHOT_09,9,27.3,30.99,34.735,38.425,0.218,3.908,3.69,"Banyak pabrik tutup, dan uang di desa ikut menyusut.",
+SHOT_10,10,30.99,35.48,38.415,42.905,0.0,4.488,4.49,"Warga bekerja keras di sawah, namun kantong mereka tetap kosong.",
+SHOT_11,11,35.48,39.57,42.935,47.025,0.018,4.108,4.09,"Anehnya, di tengah susah, ada beberapa orang yang mendadak kaya.",
+SHOT_12,12,39.57,43.42,47.375,51.225,0.175,4.025,3.85,"Dulu, warga desa belum melihat cara kerja harga dan pasar jauh.",
+SHOT_13,13,43.42,47.74,51.675,55.995,0.225,4.545,4.32,"Mereka melihat hasil panen dengan mata, tapi uang menghilang tanpa jejak.",
+SHOT_14,14,47.74,52.97,56.355,61.585,0.188,5.418,5.23,"Soalnya, terasa nggak masuk akal, orang membayangkan ada pencuri tak terlihat.",
+SHOT_15,15,52.97,58.22,61.675,66.925,0.042,5.292,5.25,"Jadi, tuyul dipakai sebagai cerita untuk menjelaskan kekayaan yang terasa aneh.",
+SHOT_16,16,58.22,62.89,66.935,71.605,0.002,4.672,4.67,"Cerita ini juga menyalahkan hantu, supaya warga tidak bertengkar dengan tetangga.",
+SHOT_17,17,62.89,67.14,71.615,75.865,0.0,4.248,4.25,Sekaligus mengingatkan bahwa harta yang serakah tidak membawa ketenangan.,
+SHOT_18,18,67.14,73.87,76.175,82.905,0.158,6.888,6.73,"Jadi, saat krisis 1929 melanda, kisah tuyul lahir dari rasa bingung terhadap uang.",tahan frame terakhir +1.5s untuk overlay Part 2

@@ -1,0 +1,84 @@
+{
+  "shots": {
+    "S01": {
+      "status": "CLIP_EXISTS_NEEDS_MEDIA_QA",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S01.mp4"
+    },
+    "S02": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S03": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S04": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S05": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S06": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S07": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S08": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S09": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S10": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S11": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S12": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S13": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S14": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S15": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S16": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S17": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S18": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S19": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    },
+    "S20": {
+      "status": "PENDING_CAPCUT_HANDOFF",
+      "clip": ""
+    }
+  }
+}

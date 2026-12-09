@@ -1,0 +1,46 @@
+{
+  "project": "C:\\Users\\user\\AppData\\Local\\CapCut\\User Data\\Projects\\com.lveditor.draft\\Rice Cooker Matang",
+  "draft_id": "F8F164E4-471F-458D-BD7B-A635F4466200",
+  "duration_us": 69166665,
+  "duration_s": 69.167,
+  "video_segments": 21,
+  "transitions": [
+    [
+      "SHOT_04",
+      "Campur"
+    ],
+    [
+      "SHOT_05",
+      "Tarik Masuk"
+    ],
+    [
+      "SHOT_07",
+      "Campur"
+    ],
+    [
+      "SHOT_10",
+      "Tarik Masuk"
+    ],
+    [
+      "SHOT_16",
+      "Campur"
+    ],
+    [
+      "SHOT_18",
+      "Campur"
+    ],
+    [
+      "SHOT_20",
+      "Campur"
+    ]
+  ],
+  "audio_tracks": [
+    "VO",
+    "SFX_Scene",
+    "SFX_Transition",
+    "BGM_CalmAmbient"
+  ],
+  "captions": 150,
+  "vo_us": 68754250,
+  "backup_root_meta": "D:\\Anim\\rice-cooker-matang\\postproduction\\root_meta_info.backup_1795658388.json"
+}

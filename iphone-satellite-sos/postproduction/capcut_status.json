@@ -1,0 +1,113 @@
+{
+  "shots": {
+    "SHOT_01": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_01.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_02": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_02.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_03": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_03.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_04": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_04.mp4",
+      "note": "2026-11-19: 60 fps clip was broken (camera aimed at ground, pitch bug); re-rendering",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_05": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_05.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_06": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_06.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_07": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_07.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_08": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_08.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_09": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_09.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_10": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_10.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_11": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_11.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_12": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_12.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_13": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_13.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_14": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_14.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_15": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_15.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_16": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_16.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_17": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_17.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "SHOT_18": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\iphone-satellite-sos\\renders\\shots\\SHOT_18.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "round": "horror_round3_2026-11-29",
+  "audience": "Remaja & dewasa muda Indonesia, banyak Jawa Barat (paham Sunda) — dari komentar video ketindihan",
+  "rating_note": "familiarity_10 & relevancy_10 = penilaian editorial 1-10 (permintaan pemilik channel); scores = rubrik skill 1-5. Keduanya BUKAN verifikasi fakta.",
+  "excluded_already_in_project": [
+    "ketindihan",
+    "rumah-kreek",
+    "orb-foto",
+    "bulu-kuduk",
+    "bayangan-sudut-mata",
+    "semut-zombie",
+    "cermin-gelap",
+    "pipa-ketuk",
+    "wajah-colokan",
+    "infrasound",
+    "api-kuburan",
+    "uncanny-valley",
+    "sandekala-sareupna / kelong-wewe",
+    "bau-melati-malam",
+    "kucing-natap-kosong",
+    "kesurupan-massal-sekolah",
+    "dipanggil-nama-sendirian",
+    "kaget-jatuh-mau-tidur",
+    "jam-3-pagi",
+    "merasa-diawasi",
+    "tuyul",
+    "pocong",
+    "banaspati",
+    "astronaut-mikrogravitasi / rice-cooker (bukan horror)"
+  ],
+  "topics": [
+    {
+      "id": "mimpi-gigi-copot",
+      "title": "Ngimpi huntu potong = aya nu rek maot? (mimpi gigi copot)",
+      "niche": "mitos mimpi + sains tidur",
+      "relate_test": "39% responden studi pernah mengalami; mitos primbon sangat dikenal",
+      "familiarity_10": 10,
+      "relevancy_10": 10,
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 5,
+        "visualizability": 4,
+        "learning_value": 5,
+        "differentiation": 4,
+        "feasibility": 5
+      },
+      "research_status": "verified",
+      "claim_ids": [
+        "h3-c01",
+        "h3-c02",
+        "h3-c03"
+      ],
+      "sources": [
+        "h01",
+        "h02"
+      ],
+      "asset_reuse": "SET_bedroom + CHR_kid dari ketindihan; tambah rahang/gigi stylized"
+    },
+    {
+      "id": "sit-uncuing",
+      "title": "Kadenge 'sit... uncuing' pas sore: tanda aya nu maot?",
+      "niche": "folklore Sunda + biologi burung",
+      "relate_test": "Anak Jabar yang besar di kampung banyak yang pernah dengar & dinasehati",
+      "familiarity_10": 8,
+      "relevancy_10": 10,
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 4,
+        "visualizability": 5,
+        "learning_value": 5,
+        "differentiation": 5,
+        "feasibility": 3
+      },
+      "research_status": "qualified",
+      "claim_ids": [
+        "h3-c04",
+        "h3-c05"
+      ],
+      "sources": [
+        "h04",
+        "h05"
+      ],
+      "asset_reuse": "set gang kampung senja dari kelong-wewe-folklore; butuh aset burung baru"
+    },
+    {
+      "id": "telinga-berdenging",
+      "title": "Ceuli ngahiung: aya nu ngomongkeun? (telinga berdenging)",
+      "niche": "mitos tubuh + sains pendengaran",
+      "relate_test": "Universal; 10-25% orang dewasa mengalami tinnitus",
+      "familiarity_10": 9,
+      "relevancy_10": 8,
+      "scores": {
+        "curiosity": 4,
+        "familiarity": 5,
+        "visualizability": 4,
+        "learning_value": 4,
+        "differentiation": 4,
+        "feasibility": 4
+      },
+      "research_status": "qualified",
+      "claim_ids": [
+        "h3-c06",
+        "h3-c07"
+      ],
+      "sources": [
+        "h07",
+        "h08"
+      ],
+      "asset_reuse": "SET_bedroom; aset telinga/koklea baru"
+    },
+    {
+      "id": "kunang-kunang-kuku",
+      "title": "Kunang-kunang teh kuku jalma nu geus maot?",
+      "niche": "folklore Jawa/Madura + bioluminesensi",
+      "relate_test": "Mitos dikenal, tapi makin jarang orang lihat kunang-kunang",
+      "familiarity_10": 8,
+      "relevancy_10": 8,
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 3,
+        "visualizability": 5,
+        "learning_value": 5,
+        "differentiation": 5,
+        "feasibility": 4
+      },
+      "research_status": "qualified",
+      "claim_ids": [
+        "h3-c08",
+        "h3-c09"
+      ],
+      "sources": [
+        "h09",
+        "h10"
+      ],
+      "asset_reuse": "set malam/kuburan dari pocong/banaspati"
+    },
+    {
+      "id": "deja-vu",
+      "title": "Pernah ngerasa kejadian ini udah pernah? (déjà vu)",
+      "niche": "psikologi memori",
+      "relate_test": "Mayoritas orang pernah",
+      "familiarity_10": 10,
+      "relevancy_10": 7,
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 5,
+        "visualizability": 3,
+        "learning_value": 4,
+        "differentiation": 3,
+        "feasibility": 4
+      },
+      "research_status": "research_required",
+      "claim_ids": [
+        "h3-c10"
+      ],
+      "sources": [],
+      "note": "Ikatan folklore lemah; angka belum dibuka dari sumber primer"
+    },
+    {
+      "id": "anjing-melolong",
+      "title": "Anjing ngagaung tengah peuting = ningali jurig?",
+      "niche": "mitos hewan",
+      "relate_test": "Sangat familiar",
+      "familiarity_10": 9,
+      "relevancy_10": 6,
+      "scores": {
+        "curiosity": 4,
+        "familiarity": 5,
+        "visualizability": 3,
+        "learning_value": 2,
+        "differentiation": 3,
+        "feasibility": 2
+      },
+      "research_status": "research_required",
+      "claim_ids": [
+        "h3-c11"
+      ],
+      "sources": [],
+      "note": "Sains belum mapan (disputed); butuh aset anjing baru"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "round": "pocong-ketuk-panto_2026-12-04",
+  "claims": [
+    {
+      "id": "pk-c01",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "k01",
+          "url": "https://www.metrotvnews.com/read/ba4CPleB-geger-teror-pocong-resahkan-warga-bandung-barat-polisi-gencarkan-patroli",
+          "publisher": "Metro TV News, Roni Kurniawan, 25 Mei 2026",
+          "title": "Geger Teror Pocong Resahkan Warga Bandung Barat, Polisi Gencarkan Patroli",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+        },
+        {
+          "id": "k02",
+          "url": "https://www.cna.id/indonesia/viral-pocong-bersenjata-golok-bergentayangan-di-bandung-barat-warga-resah-47556",
+          "publisher": "CNA Indonesia (Mediacorp), 26 Mei 2026",
+          "title": "Viral pocong bersenjata golok 'bergentayangan' di Bandung Barat, warga resah",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+        }
+      ],
+      "visualization_type": "reconstruction",
+      "claim": "Akhir Mei 2026, beredar kabar dan video sosok berkain putih menyerupai pocong yang mengetuk/menggedor pintu dan kaca rumah warga pada malam hari di Kecamatan Padalarang dan Ngamprah (Kabupaten Bandung Barat). Kepanikan merembet sampai Cimahi.",
+      "caveat": "Dua outlet independen (Metro TV 25 Mei, CNA 26 Mei). Ini kabar yang beredar, bukan kejadian yang terbukti; narasikan 'cenah' / 'beredar video'.",
+      "topic_id": "pocong-ketuk-panto"
+    },
+    {
+      "id": "pk-c02",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "k01",
+          "url": "https://www.metrotvnews.com/read/ba4CPleB-geger-teror-pocong-resahkan-warga-bandung-barat-polisi-gencarkan-patroli",
+          "publisher": "Metro TV News, Roni Kurniawan, 25 Mei 2026",
+          "title": "Geger Teror Pocong Resahkan Warga Bandung Barat, Polisi Gencarkan Patroli",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+        },
+        {
+          "id": "k02",
+          "url": "https://www.cna.id/indonesia/viral-pocong-bersenjata-golok-bergentayangan-di-bandung-barat-warga-resah-47556",
+          "publisher": "CNA Indonesia (Mediacorp), 26 Mei 2026",
+          "title": "Viral pocong bersenjata golok 'bergentayangan' di Bandung Barat, warga resah",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "claim": "Kasi Humas Polres Cimahi Iptu Gofur Supangkat: Unit Reskrim Polsek Padalarang diterjunkan, patroli malam diperketat, tetapi laporan resmi dari warga belum ada; polisi menelusuri informasi dari media sosial.",
+      "caveat": "Jangan sebut nama/pangkat pejabat di VO; cukup 'pulisi'.",
+      "topic_id": "pocong-ketuk-panto"
+    },
+    {
+      "id": "pk-c03",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "k02",
+          "url": "https://www.cna.id/indonesia/viral-pocong-bersenjata-golok-bergentayangan-di-bandung-barat-warga-resah-47556",
+          "publisher": "CNA Indonesia (Mediacorp), 26 Mei 2026",
+          "title": "Viral pocong bersenjata golok 'bergentayangan' di Bandung Barat, warga resah",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "claim": "Informasi yang beredar (bukan pernyataan polisi) menyebut sosok itu membawa golok.",
+      "caveat": "Hanya CNA, dibingkai sebagai 'informasi yang beredar'. Tidak ada sumber polisi yang menyebut senjata. Kalau dipakai: 'cenah mah mawa bedog sagala'. Visual TANPA senjata tajam (aturan tanpa gore).",
+      "topic_id": "pocong-ketuk-panto"
+    },
+    {
+      "id": "pk-c04",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "k03",
+          "url": "https://www.inews.id/playlists/polres-cimahi-pastikan-video-viral-teror-ketuk-pintu-pocong-di-kbb-cimahi-murni-hoaks",
+          "publisher": "iNews.id, 28 Mei 2026",
+          "title": "Polres Cimahi Pastikan Video Viral Teror Ketuk Pintu Pocong di KBB-Cimahi Murni Hoaks",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+        },
+        {
+          "id": "k04",
+          "url": "https://www.rctiplus.com/news/detail/terkini/5393257/polres-cimahi-pastikan-video-viral-teror-ketuk-pintu-pocong-di-kbb-cimahi-murni-hoaks",
+          "publisher": "RCTI+ (isi = artikel iNews yang sama, BUKAN sumber independen)",
+          "title": "Polres Cimahi Pastikan Video Viral Teror Ketuk Pintu Pocong di KBB-Cimahi Murni Hoaks",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch); teks identik dengan k03"
+        },
+        {
+          "id": "k06",
+          "url": "https://www.detik.com/jabar/berita/d-8505888/polisi-sebut-teror-pocong-resahkan-warga-kbb-ulah-remaja-iseng-gunakan-ai",
+          "publisher": "detikJabar, Whisnu Pradana, 26 Mei 2026 15:46 WIB",
+          "title": "Polisi Sebut Teror Pocong Resahkan Warga KBB Ulah Remaja Iseng Gunakan AI",
+          "accessed": "2026-12-08",
+          "inspected": "full text dibaca 2026-12-08 (web-fetch); liputan sendiri, bukan salinan iNews"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "claim": "28 Mei 2026, Satreskrim Polres Cimahi (Kasatreskrim AKP Teguh Kumara) memastikan video teror pocong ketuk pintu itu murni hoaks: setelah penelusuran digital, ternyata konten fiktif buatan teknologi AI, dibuat lima remaja asal Kecamatan Ngamprah.",
+      "caveat": "Dua outlet independen: iNews (k03) + detikJabar (k06). Kutipan detik: 'teror itu merupakan hoax, karena dibuat dengan AI oleh lima remaja.' Usia remaja tidak disebut. Jangan sebut nama/pangkat pejabat di VO.",
+      "topic_id": "pocong-ketuk-panto"
+    },
+    {
+      "id": "pk-c05",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "k03",
+          "url": "https://www.inews.id/playlists/polres-cimahi-pastikan-video-viral-teror-ketuk-pintu-pocong-di-kbb-cimahi-murni-hoaks",
+          "publisher": "iNews.id, 28 Mei 2026",
+          "title": "Polres Cimahi Pastikan Video Viral Teror Ketuk Pintu Pocong di KBB-Cimahi Murni Hoaks",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+        },
+        {
+          "id": "k04",
+          "url": "https://www.rctiplus.com/news/detail/terkini/5393257/polres-cimahi-pastikan-video-viral-teror-ketuk-pintu-pocong-di-kbb-cimahi-murni-hoaks",
+          "publisher": "RCTI+ (isi = artikel iNews yang sama, BUKAN sumber independen)",
+          "title": "Polres Cimahi Pastikan Video Viral Teror Ketuk Pintu Pocong di KBB-Cimahi Murni Hoaks",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch); teks identik dengan k03"
+        },
+        {
+          "id": "k06",
+          "url": "https://www.detik.com/jabar/berita/d-8505888/polisi-sebut-teror-pocong-resahkan-warga-kbb-ulah-remaja-iseng-gunakan-ai",
+          "publisher": "detikJabar, Whisnu Pradana, 26 Mei 2026 15:46 WIB",
+          "title": "Polisi Sebut Teror Pocong Resahkan Warga KBB Ulah Remaja Iseng Gunakan AI",
+          "accessed": "2026-12-08",
+          "inspected": "full text dibaca 2026-12-08 (web-fetch); liputan sendiri, bukan salinan iNews"
+        }
+      ],
+      "visualization_type": "reconstruction",
+      "claim": "Video itu awalnya dibuat sebagai bahan candaan/prank untuk orang tua salah satu pelaku. Orang tua yang panik lalu membagikannya ke grup pesan singkat keluarga, dan video menyebar.",
+      "caveat": "Inti (prank sasarannya ortu, ortu panik lalu menyebarkan ke keluarga) dikonfirmasi iNews + detikJabar ('sasarannya orangtua dari mereka juga'; 'karena orangtua khawatir, akhirnya disebarkan lagi ke sanak saudara'). Detail 'grup pesan singkat keluarga' hanya iNews: di VO cukup 'dikirim ke keluarga/sodara'; visual UI chat generik, tanpa logo WhatsApp.",
+      "topic_id": "pocong-ketuk-panto"
+    },
+    {
+      "id": "pk-c06",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "k03",
+          "url": "https://www.inews.id/playlists/polres-cimahi-pastikan-video-viral-teror-ketuk-pintu-pocong-di-kbb-cimahi-murni-hoaks",
+          "publisher": "iNews.id, 28 Mei 2026",
+          "title": "Polres Cimahi Pastikan Video Viral Teror Ketuk Pintu Pocong di KBB-Cimahi Murni Hoaks",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch)"
+        },
+        {
+          "id": "k04",
+          "url": "https://www.rctiplus.com/news/detail/terkini/5393257/polres-cimahi-pastikan-video-viral-teror-ketuk-pintu-pocong-di-kbb-cimahi-murni-hoaks",
+          "publisher": "RCTI+ (isi = artikel iNews yang sama, BUKAN sumber independen)",
+          "title": "Polres Cimahi Pastikan Video Viral Teror Ketuk Pintu Pocong di KBB-Cimahi Murni Hoaks",
+          "accessed": "2026-12-04",
+          "inspected": "full text dibaca 2026-12-04 (web-fetch); teks identik dengan k03"
+        },
+        {
+          "id": "k06",
+          "url": "https://www.detik.com/jabar/berita/d-8505888/polisi-sebut-teror-pocong-resahkan-warga-kbb-ulah-remaja-iseng-gunakan-ai",
+          "publisher": "detikJabar, Whisnu Pradana, 26 Mei 2026 15:46 WIB",
+          "title": "Polisi Sebut Teror Pocong Resahkan Warga KBB Ulah Remaja Iseng Gunakan AI",
+          "accessed": "2026-12-08",
+          "inspected": "full text dibaca 2026-12-08 (web-fetch); liputan sendiri, bukan salinan iNews"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "claim": "Kelima remaja tidak ditahan; mereka didata dan diberi pembinaan di Mapolres Cimahi didampingi orang tua masing-masing. Polisi menyebut mereka tidak berniat memicu kepanikan publik.",
+      "caveat": "'Didata dan dibina' + ortu ikut dikonfirmasi iNews + detikJabar. Detail 'di Mapolres Cimahi' dan 'tidak berniat memicu kepanikan' hanya iNews: VO cukup 'dipanggil polisi bareng ortu, terus dibina'. Laporan PRFM (belum terbaca, 403) menyebut 'ditangkap', jadi hindari kata 'ditahan/ditangkap' maupun 'nggak ditahan'. Jangan tampilkan wajah/nama.",
+      "topic_id": "pocong-ketuk-panto"
+    },
+    {
+      "id": "pk-c07",
+      "status": "unverified",
+      "sources": [
+        {
+          "id": "k05",
+          "url": "https://www.rctiplus.com/news/detail/nasional/5390978/penampakan-pocong-viral-yang-teror-warga-jember--ternyata-hoaks-hasil-ai",
+          "publisher": "RCTI+",
+          "title": "Penampakan Pocong Viral yang Teror Warga Jember, Ternyata Hoaks Hasil AI",
+          "accessed": "2026-12-04",
+          "inspected": "judul dari hasil pencarian; full text BELUM dibuka"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "claim": "Hoaks video pocong buatan AI juga muncul di Jember sekitar periode yang sama.",
+      "caveat": "Judul saja, full text belum dibuka. Opsional untuk 1 kalimat 'lain ngan di Bandung Barat'; buang kalau tidak sempat dicek.",
+      "topic_id": "pocong-ketuk-panto"
+    }
+  ]
+}

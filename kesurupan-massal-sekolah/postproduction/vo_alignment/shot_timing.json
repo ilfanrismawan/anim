@@ -1,0 +1,216 @@
+{
+ "fps": 30,
+ "audio_duration": 69.956,
+ "total_frames": 2099,
+ "shots": [
+  {
+   "id": "S01",
+   "speech_start": 0.0,
+   "speech_end": 1.46,
+   "text": "Maneh, pernah nggak ngalamin?",
+   "cut_in": 0.0,
+   "cut_out": 1.67,
+   "start_frame": 1,
+   "end_frame": 50,
+   "duration_s": 1.667
+  },
+  {
+   "id": "S02",
+   "speech_start": 1.88,
+   "speech_end": 4.84,
+   "text": "Lagi belajar, tiba-tiba ada yang ngejerit di kelas.",
+   "cut_in": 1.67,
+   "cut_out": 4.95,
+   "start_frame": 51,
+   "end_frame": 148,
+   "duration_s": 3.267
+  },
+  {
+   "id": "S03",
+   "speech_start": 5.06,
+   "speech_end": 10.16,
+   "text": "Terus, hiji, dua, tilu… sakelas ikut nangis sama ngejerit.",
+   "cut_in": 4.95,
+   "cut_out": 10.19,
+   "start_frame": 149,
+   "end_frame": 306,
+   "duration_s": 5.267
+  },
+  {
+   "id": "S04",
+   "speech_start": 10.22,
+   "speech_end": 12.2,
+   "text": "INNAMMAA SYUDUDUU!!",
+   "cut_in": 10.19,
+   "cut_out": 12.44,
+   "start_frame": 307,
+   "end_frame": 373,
+   "duration_s": 2.233
+  },
+  {
+   "id": "S05",
+   "speech_start": 12.68,
+   "speech_end": 18.76,
+   "text": "Kesurupan massal kayak gini sering kejadian di sekolah. Di berita, paling sering pas lagi belajar di kelas.",
+   "cut_in": 12.44,
+   "cut_out": 18.95,
+   "start_frame": 374,
+   "end_frame": 568,
+   "duration_s": 6.5
+  },
+  {
+   "id": "S06",
+   "speech_start": 19.14,
+   "speech_end": 23.78,
+   "text": "Kenapah bisa nular sakelas, secepet itu? Min aina li an a'rif?",
+   "cut_in": 18.95,
+   "cut_out": 23.9,
+   "start_frame": 569,
+   "end_frame": 717,
+   "duration_s": 4.967
+  },
+  {
+   "id": "S07",
+   "speech_start": 24.02,
+   "speech_end": 26.86,
+   "text": "Soal goib, itu urusan kepercayaan masing-masing.",
+   "cut_in": 23.9,
+   "cut_out": 27.06,
+   "start_frame": 718,
+   "end_frame": 812,
+   "duration_s": 3.167
+  },
+  {
+   "id": "S08",
+   "speech_start": 27.26,
+   "speech_end": 31.5,
+   "text": "Tapi ilmuwan nemu satu hal: rasa takut juga bisa nular.",
+   "cut_in": 27.06,
+   "cut_out": 31.62,
+   "start_frame": 813,
+   "end_frame": 949,
+   "duration_s": 4.567
+  },
+  {
+   "id": "S09",
+   "speech_start": 31.74,
+   "speech_end": 33.94,
+   "text": "Biasanya mulai dari satu murid dulu.",
+   "cut_in": 31.62,
+   "cut_out": 34.08,
+   "start_frame": 950,
+   "end_frame": 1022,
+   "duration_s": 2.433
+  },
+  {
+   "id": "S10",
+   "speech_start": 34.22,
+   "speech_end": 36.66,
+   "text": "Temen-temennya ngeliat, sama ngedenger jeritannya.",
+   "cut_in": 34.08,
+   "cut_out": 36.83,
+   "start_frame": 1023,
+   "end_frame": 1105,
+   "duration_s": 2.767
+  },
+  {
+   "id": "S11",
+   "speech_start": 37.0,
+   "speech_end": 41.3,
+   "text": "Otak urang téh otomatis niru ekspresi orang di sekitar, tanpa sadar.",
+   "cut_in": 36.83,
+   "cut_out": 41.4,
+   "start_frame": 1106,
+   "end_frame": 1242,
+   "duration_s": 4.567
+  },
+  {
+   "id": "S12",
+   "speech_start": 41.5,
+   "speech_end": 44.88,
+   "text": "Jadi rasa takutnya pindah, dari satu orang ke orang lain,",
+   "cut_in": 41.4,
+   "cut_out": 44.88,
+   "start_frame": 1243,
+   "end_frame": 1346,
+   "duration_s": 3.467
+  },
+  {
+   "id": "S13",
+   "speech_start": 44.88,
+   "speech_end": 46.66,
+   "text": "lewat mata sama ceuli.",
+   "cut_in": 44.88,
+   "cut_out": 46.73,
+   "start_frame": 1347,
+   "end_frame": 1402,
+   "duration_s": 1.867
+  },
+  {
+   "id": "S14",
+   "speech_start": 46.8,
+   "speech_end": 49.3,
+   "text": "Malah yang lagi nolongin juga kadang ikut kebawa.",
+   "cut_in": 46.73,
+   "cut_out": 49.45,
+   "start_frame": 1403,
+   "end_frame": 1484,
+   "duration_s": 2.733
+  },
+  {
+   "id": "S15",
+   "speech_start": 49.6,
+   "speech_end": 54.66,
+   "text": "Dan rasanya beneran: pusing, sesek, sampai pingsan. Bukan pura-pura.",
+   "cut_in": 49.45,
+   "cut_out": 54.66,
+   "start_frame": 1485,
+   "end_frame": 1640,
+   "duration_s": 5.2
+  },
+  {
+   "id": "S16",
+   "speech_start": 54.66,
+   "speech_end": 58.1,
+   "text": "Kata dokter, yang paling ngebantu: pisahin dulu,",
+   "cut_in": 54.66,
+   "cut_out": 58.18,
+   "start_frame": 1641,
+   "end_frame": 1745,
+   "duration_s": 3.5
+  },
+  {
+   "id": "S17",
+   "speech_start": 58.26,
+   "speech_end": 60.7,
+   "text": "bawa ke tempat yang tenang, terus tenangin.",
+   "cut_in": 58.18,
+   "cut_out": 60.85,
+   "start_frame": 1746,
+   "end_frame": 1826,
+   "duration_s": 2.7
+  },
+  {
+   "id": "S18",
+   "speech_start": 61.0,
+   "speech_end": 65.26,
+   "text": "Jadi, kalau ada temen maneh kesurupan, jangan direkam, jangan ditonton.",
+   "cut_in": 60.85,
+   "cut_out": 65.57,
+   "start_frame": 1827,
+   "end_frame": 1967,
+   "duration_s": 4.7
+  },
+  {
+   "id": "S19",
+   "speech_start": 65.88,
+   "speech_end": 69.44,
+   "text": "Tenangin, terus panggil guru. Mun bisa mah, béré duit saratus.",
+   "cut_in": 65.57,
+   "cut_out": 69.956,
+   "start_frame": 1968,
+   "end_frame": 2099,
+   "duration_s": 4.4
+  }
+ ]
+}

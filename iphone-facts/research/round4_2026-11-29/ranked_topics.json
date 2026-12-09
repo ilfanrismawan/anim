@@ -1,0 +1,62 @@
+{
+  "rubric_weights": {
+    "curiosity": 0.23,
+    "familiarity": 0.17,
+    "visualizability": 0.22,
+    "learning_value": 0.2,
+    "differentiation": 0.1,
+    "feasibility": 0.08
+  },
+  "ranked_topics": [
+    {
+      "id": "aksesori-tidak-didukung",
+      "title": "Muncul 'Aksesori ini mungkin tidak didukung': kenapa iPhone nolak kabel?",
+      "score_out_of_5": 4.9,
+      "research_status": "qualified",
+      "production_ready": true
+    },
+    {
+      "id": "cairan-terdeteksi-usbc",
+      "title": "'Cairan terdeteksi di konektor USB-C': kok HP tahu lubang casnya basah?",
+      "score_out_of_5": 4.53,
+      "research_status": "qualified",
+      "production_ready": true
+    },
+    {
+      "id": "riwayat-komponen-layar",
+      "title": "Abis ganti LCD, True Tone hilang & muncul 'Komponen tidak dikenal'",
+      "score_out_of_5": 4.47,
+      "research_status": "qualified",
+      "production_ready": true
+    },
+    {
+      "id": "panorama-hantu",
+      "title": "Foto panorama 'hantu': kepala hilang atau badan jadi dobel",
+      "score_out_of_5": 4.45,
+      "research_status": "qualified",
+      "production_ready": true
+    },
+    {
+      "id": "titik-hijau-foto-malam",
+      "title": "Titik hijau misterius di foto malam: hantu atau lensa?",
+      "score_out_of_5": 4.35,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "garis-hijau-layar",
+      "title": "Garis hijau vertikal di layar iPhone",
+      "score_out_of_5": 3.8,
+      "research_status": "research_required",
+      "production_ready": false
+    },
+    {
+      "id": "sinyal-iphone",
+      "title": "Kenapa sinyal iPhone sering dicap jelek?",
+      "score_out_of_5": 3.77,
+      "research_status": "research_required",
+      "production_ready": false
+    }
+  ],
+  "warning": "Editorial scores do not verify factual claims or source authenticity."
+}

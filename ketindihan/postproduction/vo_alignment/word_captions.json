@@ -1,0 +1,1524 @@
+{
+ "source": "voice over ketindihan.mp3",
+ "method": "faster-whisper medium int8, word_timestamps; script-matched 155/167 words",
+ "manual_review": "pending listen-check",
+ "flagged_words": [
+  "Kamu@0.0s (replaced:Maneh)",
+  "Matamu@2.12s (interpolated)",
+  "badanmu@4.4s (replaced:badan)",
+  "tidak@4.9s (replaced:itu)",
+  "suaramu@7.12s (interpolated)",
+  "tidak@8.7s (interpolated)",
+  "tidak@31.26s (interpolated)",
+  "ikut@31.44s (interpolated)",
+  "tidak@59.76s (replaced:ga)",
+  "hilang@61.44s (replaced:ilang)",
+  "telentang.@70.06s (replaced:teletang.)",
+  "otakmu@78.58s (interpolated)"
+ ],
+ "words": [
+  {
+   "start": 0.0,
+   "end": 0.52,
+   "text": "Kamu",
+   "line": 1,
+   "part": 0,
+   "prob": 0.674,
+   "status": "replaced:Maneh"
+  },
+  {
+   "start": 0.52,
+   "end": 1.16,
+   "text": "terbangun",
+   "line": 1,
+   "part": 0,
+   "prob": 0.963,
+   "status": "matched"
+  },
+  {
+   "start": 1.16,
+   "end": 1.48,
+   "text": "tengah",
+   "line": 1,
+   "part": 0,
+   "prob": 0.988,
+   "status": "matched"
+  },
+  {
+   "start": 1.48,
+   "end": 2.12,
+   "text": "malam.",
+   "line": 1,
+   "part": 0,
+   "prob": 0.989,
+   "status": "matched"
+  },
+  {
+   "start": 2.12,
+   "end": 2.74,
+   "text": "Matamu",
+   "line": 1,
+   "part": 1,
+   "prob": 0.0,
+   "status": "interpolated"
+  },
+  {
+   "start": 2.74,
+   "end": 3.74,
+   "text": "terbuka.",
+   "line": 1,
+   "part": 1,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 4.0,
+   "end": 4.4,
+   "text": "Tapi",
+   "line": 2,
+   "part": 0,
+   "prob": 0.92,
+   "status": "matched"
+  },
+  {
+   "start": 4.4,
+   "end": 4.9,
+   "text": "badanmu",
+   "line": 2,
+   "part": 0,
+   "prob": 0.625,
+   "status": "replaced:badan"
+  },
+  {
+   "start": 4.9,
+   "end": 5.04,
+   "text": "tidak",
+   "line": 2,
+   "part": 0,
+   "prob": 0.29,
+   "status": "replaced:itu"
+  },
+  {
+   "start": 5.04,
+   "end": 5.28,
+   "text": "bisa",
+   "line": 2,
+   "part": 0,
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 5.28,
+   "end": 6.16,
+   "text": "bergerak.",
+   "line": 2,
+   "part": 0,
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 6.3,
+   "end": 6.5,
+   "text": "Mau",
+   "line": 3,
+   "part": 0,
+   "prob": 0.971,
+   "status": "matched"
+  },
+  {
+   "start": 6.5,
+   "end": 7.12,
+   "text": "teriak,",
+   "line": 3,
+   "part": 0,
+   "prob": 0.988,
+   "status": "matched"
+  },
+  {
+   "start": 7.12,
+   "end": 8.7,
+   "text": "suaramu",
+   "line": 3,
+   "part": 0,
+   "prob": 0.0,
+   "status": "interpolated"
+  },
+  {
+   "start": 8.7,
+   "end": 10.28,
+   "text": "tidak",
+   "line": 3,
+   "part": 0,
+   "prob": 0.0,
+   "status": "interpolated"
+  },
+  {
+   "start": 10.28,
+   "end": 10.84,
+   "text": "keluar.",
+   "line": 3,
+   "part": 0,
+   "prob": 0.991,
+   "status": "matched"
+  },
+  {
+   "start": 11.5,
+   "end": 12.12,
+   "text": "Rasanya",
+   "line": 4,
+   "part": 0,
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 12.12,
+   "end": 12.62,
+   "text": "ada",
+   "line": 4,
+   "part": 0,
+   "prob": 0.936,
+   "status": "matched"
+  },
+  {
+   "start": 12.62,
+   "end": 13.12,
+   "text": "sosok",
+   "line": 4,
+   "part": 0,
+   "prob": 0.986,
+   "status": "matched"
+  },
+  {
+   "start": 13.12,
+   "end": 13.3,
+   "text": "di",
+   "line": 4,
+   "part": 0,
+   "prob": 0.976,
+   "status": "matched"
+  },
+  {
+   "start": 13.3,
+   "end": 13.54,
+   "text": "pojok",
+   "line": 4,
+   "part": 0,
+   "prob": 0.989,
+   "status": "matched"
+  },
+  {
+   "start": 13.54,
+   "end": 14.3,
+   "text": "kamar.",
+   "line": 4,
+   "part": 0,
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 14.54,
+   "end": 15.02,
+   "text": "Dadamu",
+   "line": 4,
+   "part": 1,
+   "prob": 0.951,
+   "status": "matched"
+  },
+  {
+   "start": 15.02,
+   "end": 15.32,
+   "text": "terasa",
+   "line": 4,
+   "part": 1,
+   "prob": 0.357,
+   "status": "matched"
+  },
+  {
+   "start": 15.32,
+   "end": 16.0,
+   "text": "berat,",
+   "line": 4,
+   "part": 1,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 17.06,
+   "end": 17.26,
+   "text": "seperti",
+   "line": 4,
+   "part": 1,
+   "prob": 0.939,
+   "status": "matched"
+  },
+  {
+   "start": 17.26,
+   "end": 18.1,
+   "text": "ditindih.",
+   "line": 4,
+   "part": 1,
+   "prob": 0.772,
+   "status": "matched"
+  },
+  {
+   "start": 18.58,
+   "end": 18.8,
+   "text": "Banyak",
+   "line": 5,
+   "part": 0,
+   "prob": 0.988,
+   "status": "matched"
+  },
+  {
+   "start": 18.8,
+   "end": 19.08,
+   "text": "orang",
+   "line": 5,
+   "part": 0,
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 19.08,
+   "end": 19.8,
+   "text": "menyebutnya",
+   "line": 5,
+   "part": 0,
+   "prob": 0.984,
+   "status": "matched"
+  },
+  {
+   "start": 19.8,
+   "end": 20.94,
+   "text": "ketindihan.",
+   "line": 5,
+   "part": 0,
+   "prob": 0.797,
+   "status": "matched"
+  },
+  {
+   "start": 21.24,
+   "end": 21.66,
+   "text": "Dulu,",
+   "line": 5,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 21.94,
+   "end": 22.12,
+   "text": "orang",
+   "line": 5,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 22.12,
+   "end": 22.48,
+   "text": "mengira",
+   "line": 5,
+   "part": 0,
+   "prob": 0.991,
+   "status": "matched"
+  },
+  {
+   "start": 22.48,
+   "end": 22.74,
+   "text": "itu",
+   "line": 5,
+   "part": 0,
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 22.74,
+   "end": 23.1,
+   "text": "makhluk",
+   "line": 5,
+   "part": 0,
+   "prob": 0.837,
+   "status": "matched"
+  },
+  {
+   "start": 23.1,
+   "end": 23.62,
+   "text": "gaib.",
+   "line": 5,
+   "part": 0,
+   "prob": 0.982,
+   "status": "matched"
+  },
+  {
+   "start": 23.94,
+   "end": 24.66,
+   "text": "Padahal,",
+   "line": 6,
+   "part": 0,
+   "prob": 0.992,
+   "status": "matched"
+  },
+  {
+   "start": 24.9,
+   "end": 25.08,
+   "text": "semua",
+   "line": 6,
+   "part": 0,
+   "prob": 0.989,
+   "status": "matched"
+  },
+  {
+   "start": 25.08,
+   "end": 25.38,
+   "text": "ini",
+   "line": 6,
+   "part": 0,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 25.38,
+   "end": 25.92,
+   "text": "terjadi",
+   "line": 6,
+   "part": 0,
+   "prob": 0.393,
+   "status": "matched"
+  },
+  {
+   "start": 25.92,
+   "end": 26.12,
+   "text": "di",
+   "line": 6,
+   "part": 0,
+   "prob": 0.729,
+   "status": "matched"
+  },
+  {
+   "start": 26.12,
+   "end": 26.32,
+   "text": "dalam",
+   "line": 6,
+   "part": 0,
+   "prob": 0.978,
+   "status": "matched"
+  },
+  {
+   "start": 26.32,
+   "end": 26.82,
+   "text": "kepalamu",
+   "line": 6,
+   "part": 0,
+   "prob": 0.936,
+   "status": "matched"
+  },
+  {
+   "start": 26.82,
+   "end": 27.36,
+   "text": "sendiri.",
+   "line": 6,
+   "part": 0,
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 27.36,
+   "end": 28.24,
+   "text": "Waktu",
+   "line": 7,
+   "part": 0,
+   "prob": 0.612,
+   "status": "matched"
+  },
+  {
+   "start": 28.24,
+   "end": 28.6,
+   "text": "tidur",
+   "line": 7,
+   "part": 0,
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 28.6,
+   "end": 29.14,
+   "text": "nyenyak,",
+   "line": 7,
+   "part": 0,
+   "prob": 0.808,
+   "status": "matched"
+  },
+  {
+   "start": 29.26,
+   "end": 29.42,
+   "text": "kita",
+   "line": 7,
+   "part": 0,
+   "prob": 0.985,
+   "status": "matched"
+  },
+  {
+   "start": 29.42,
+   "end": 30.46,
+   "text": "bermimpi.",
+   "line": 7,
+   "part": 0,
+   "prob": 0.98,
+   "status": "matched"
+  },
+  {
+   "start": 30.64,
+   "end": 30.92,
+   "text": "Supaya",
+   "line": 8,
+   "part": 0,
+   "prob": 0.989,
+   "status": "matched"
+  },
+  {
+   "start": 30.92,
+   "end": 31.26,
+   "text": "badan",
+   "line": 8,
+   "part": 0,
+   "prob": 0.99,
+   "status": "matched"
+  },
+  {
+   "start": 31.26,
+   "end": 31.44,
+   "text": "tidak",
+   "line": 8,
+   "part": 0,
+   "prob": 0.0,
+   "status": "interpolated"
+  },
+  {
+   "start": 31.44,
+   "end": 31.62,
+   "text": "ikut",
+   "line": 8,
+   "part": 0,
+   "prob": 0.0,
+   "status": "interpolated"
+  },
+  {
+   "start": 31.62,
+   "end": 31.94,
+   "text": "lari",
+   "line": 8,
+   "part": 0,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 31.94,
+   "end": 32.12,
+   "text": "saat",
+   "line": 8,
+   "part": 0,
+   "prob": 0.987,
+   "status": "matched"
+  },
+  {
+   "start": 32.12,
+   "end": 33.0,
+   "text": "bermimpi,",
+   "line": 8,
+   "part": 0,
+   "prob": 0.989,
+   "status": "matched"
+  },
+  {
+   "start": 33.28,
+   "end": 33.44,
+   "text": "otak",
+   "line": 8,
+   "part": 0,
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 33.44,
+   "end": 33.82,
+   "text": "membuat",
+   "line": 8,
+   "part": 0,
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 33.82,
+   "end": 34.1,
+   "text": "otot",
+   "line": 8,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 34.1,
+   "end": 34.42,
+   "text": "kita",
+   "line": 8,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 34.42,
+   "end": 34.86,
+   "text": "lemas",
+   "line": 8,
+   "part": 0,
+   "prob": 0.988,
+   "status": "matched"
+  },
+  {
+   "start": 34.86,
+   "end": 35.54,
+   "text": "sebentar.",
+   "line": 8,
+   "part": 0,
+   "prob": 0.983,
+   "status": "matched"
+  },
+  {
+   "start": 35.8,
+   "end": 35.96,
+   "text": "Dari",
+   "line": 9,
+   "part": 0,
+   "prob": 0.988,
+   "status": "matched"
+  },
+  {
+   "start": 35.96,
+   "end": 36.26,
+   "text": "batang",
+   "line": 9,
+   "part": 0,
+   "prob": 0.991,
+   "status": "matched"
+  },
+  {
+   "start": 36.26,
+   "end": 36.78,
+   "text": "otak,",
+   "line": 9,
+   "part": 0,
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 36.88,
+   "end": 37.18,
+   "text": "dikirim",
+   "line": 9,
+   "part": 0,
+   "prob": 0.984,
+   "status": "matched"
+  },
+  {
+   "start": 37.18,
+   "end": 37.56,
+   "text": "pesan",
+   "line": 9,
+   "part": 0,
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 37.56,
+   "end": 38.02,
+   "text": "penahan",
+   "line": 9,
+   "part": 0,
+   "prob": 0.884,
+   "status": "matched"
+  },
+  {
+   "start": 38.02,
+   "end": 38.24,
+   "text": "ke",
+   "line": 9,
+   "part": 1,
+   "prob": 0.928,
+   "status": "matched"
+  },
+  {
+   "start": 38.24,
+   "end": 38.56,
+   "text": "saraf",
+   "line": 9,
+   "part": 1,
+   "prob": 0.465,
+   "status": "matched"
+  },
+  {
+   "start": 38.56,
+   "end": 38.92,
+   "text": "penggerak",
+   "line": 9,
+   "part": 1,
+   "prob": 0.972,
+   "status": "matched"
+  },
+  {
+   "start": 38.92,
+   "end": 39.54,
+   "text": "otot:",
+   "line": 9,
+   "part": 1,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 39.66,
+   "end": 39.88,
+   "text": "\"diam",
+   "line": 9,
+   "part": 1,
+   "prob": 0.565,
+   "status": "matched"
+  },
+  {
+   "start": 39.88,
+   "end": 40.18,
+   "text": "dulu,",
+   "line": 9,
+   "part": 1,
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 40.4,
+   "end": 40.5,
+   "text": "ya.\"",
+   "line": 9,
+   "part": 1,
+   "prob": 0.928,
+   "status": "matched"
+  },
+  {
+   "start": 41.08,
+   "end": 41.72,
+   "text": "Biasanya,",
+   "line": 10,
+   "part": 0,
+   "prob": 0.978,
+   "status": "matched"
+  },
+  {
+   "start": 41.86,
+   "end": 41.98,
+   "text": "saat",
+   "line": 10,
+   "part": 0,
+   "prob": 0.983,
+   "status": "matched"
+  },
+  {
+   "start": 41.98,
+   "end": 42.3,
+   "text": "kita",
+   "line": 10,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 42.3,
+   "end": 42.78,
+   "text": "bangun,",
+   "line": 10,
+   "part": 0,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 42.92,
+   "end": 43.22,
+   "text": "penahan",
+   "line": 10,
+   "part": 0,
+   "prob": 0.978,
+   "status": "matched"
+  },
+  {
+   "start": 43.22,
+   "end": 43.56,
+   "text": "itu",
+   "line": 10,
+   "part": 0,
+   "prob": 0.991,
+   "status": "matched"
+  },
+  {
+   "start": 43.56,
+   "end": 43.94,
+   "text": "langsung",
+   "line": 10,
+   "part": 0,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 43.94,
+   "end": 44.38,
+   "text": "lepas.",
+   "line": 10,
+   "part": 0,
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 44.76,
+   "end": 44.98,
+   "text": "Tapi",
+   "line": 11,
+   "part": 0,
+   "prob": 0.99,
+   "status": "matched"
+  },
+  {
+   "start": 44.98,
+   "end": 45.58,
+   "text": "kadang,",
+   "line": 11,
+   "part": 0,
+   "prob": 0.964,
+   "status": "matched"
+  },
+  {
+   "start": 45.8,
+   "end": 46.12,
+   "text": "pikiran",
+   "line": 11,
+   "part": 0,
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 46.12,
+   "end": 46.36,
+   "text": "sudah",
+   "line": 11,
+   "part": 0,
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 46.36,
+   "end": 46.66,
+   "text": "bangun",
+   "line": 11,
+   "part": 0,
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 46.66,
+   "end": 47.04,
+   "text": "duluan,",
+   "line": 11,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 47.42,
+   "end": 47.8,
+   "text": "otot",
+   "line": 11,
+   "part": 0,
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 47.8,
+   "end": 48.06,
+   "text": "masih",
+   "line": 11,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 48.06,
+   "end": 48.68,
+   "text": "tertahan.",
+   "line": 11,
+   "part": 0,
+   "prob": 0.478,
+   "status": "matched"
+  },
+  {
+   "start": 49.14,
+   "end": 49.62,
+   "text": "Matamu",
+   "line": 12,
+   "part": 0,
+   "prob": 0.96,
+   "status": "matched"
+  },
+  {
+   "start": 49.62,
+   "end": 49.84,
+   "text": "tetap",
+   "line": 12,
+   "part": 0,
+   "prob": 0.506,
+   "status": "matched"
+  },
+  {
+   "start": 49.84,
+   "end": 50.06,
+   "text": "bisa",
+   "line": 12,
+   "part": 0,
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 50.06,
+   "end": 50.6,
+   "text": "melirik.",
+   "line": 12,
+   "part": 0,
+   "prob": 0.971,
+   "status": "matched"
+  },
+  {
+   "start": 50.92,
+   "end": 51.18,
+   "text": "Otot",
+   "line": 12,
+   "part": 0,
+   "prob": 0.989,
+   "status": "matched"
+  },
+  {
+   "start": 51.18,
+   "end": 51.72,
+   "text": "napasmu",
+   "line": 12,
+   "part": 0,
+   "prob": 0.655,
+   "status": "matched"
+  },
+  {
+   "start": 51.72,
+   "end": 51.92,
+   "text": "juga",
+   "line": 12,
+   "part": 0,
+   "prob": 0.973,
+   "status": "matched"
+  },
+  {
+   "start": 51.92,
+   "end": 52.24,
+   "text": "tetap",
+   "line": 12,
+   "part": 0,
+   "prob": 0.534,
+   "status": "matched"
+  },
+  {
+   "start": 52.24,
+   "end": 52.72,
+   "text": "bekerja.",
+   "line": 12,
+   "part": 0,
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 52.72,
+   "end": 53.56,
+   "text": "Otak",
+   "line": 13,
+   "part": 0,
+   "prob": 0.775,
+   "status": "matched"
+  },
+  {
+   "start": 53.56,
+   "end": 53.74,
+   "text": "yang",
+   "line": 13,
+   "part": 0,
+   "prob": 0.983,
+   "status": "matched"
+  },
+  {
+   "start": 53.74,
+   "end": 53.98,
+   "text": "masih",
+   "line": 13,
+   "part": 0,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 53.98,
+   "end": 54.38,
+   "text": "setengah",
+   "line": 13,
+   "part": 0,
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 54.38,
+   "end": 54.98,
+   "text": "bermimpi",
+   "line": 13,
+   "part": 0,
+   "prob": 0.978,
+   "status": "matched"
+  },
+  {
+   "start": 54.98,
+   "end": 55.46,
+   "text": "membuat",
+   "line": 13,
+   "part": 0,
+   "prob": 0.933,
+   "status": "matched"
+  },
+  {
+   "start": 55.46,
+   "end": 55.72,
+   "text": "rasa",
+   "line": 13,
+   "part": 0,
+   "prob": 0.977,
+   "status": "matched"
+  },
+  {
+   "start": 55.72,
+   "end": 56.14,
+   "text": "berat",
+   "line": 13,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 56.14,
+   "end": 56.42,
+   "text": "dan",
+   "line": 13,
+   "part": 0,
+   "prob": 0.963,
+   "status": "matched"
+  },
+  {
+   "start": 56.42,
+   "end": 56.96,
+   "text": "bayangan",
+   "line": 13,
+   "part": 0,
+   "prob": 0.99,
+   "status": "matched"
+  },
+  {
+   "start": 56.96,
+   "end": 57.32,
+   "text": "yang",
+   "line": 13,
+   "part": 0,
+   "prob": 0.992,
+   "status": "matched"
+  },
+  {
+   "start": 57.32,
+   "end": 57.62,
+   "text": "terasa",
+   "line": 13,
+   "part": 0,
+   "prob": 0.991,
+   "status": "matched"
+  },
+  {
+   "start": 57.62,
+   "end": 57.92,
+   "text": "nyata.",
+   "line": 13,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 58.64,
+   "end": 58.78,
+   "text": "Kabar",
+   "line": 14,
+   "part": 0,
+   "prob": 0.887,
+   "status": "matched"
+  },
+  {
+   "start": 58.78,
+   "end": 59.36,
+   "text": "baiknya,",
+   "line": 14,
+   "part": 0,
+   "prob": 0.97,
+   "status": "matched"
+  },
+  {
+   "start": 59.54,
+   "end": 59.76,
+   "text": "ini",
+   "line": 14,
+   "part": 0,
+   "prob": 0.985,
+   "status": "matched"
+  },
+  {
+   "start": 59.76,
+   "end": 59.92,
+   "text": "tidak",
+   "line": 14,
+   "part": 0,
+   "prob": 0.086,
+   "status": "replaced:ga"
+  },
+  {
+   "start": 59.92,
+   "end": 60.68,
+   "text": "berbahaya.",
+   "line": 14,
+   "part": 0,
+   "prob": 0.992,
+   "status": "matched"
+  },
+  {
+   "start": 60.96,
+   "end": 61.44,
+   "text": "Biasanya",
+   "line": 14,
+   "part": 0,
+   "prob": 0.98,
+   "status": "matched"
+  },
+  {
+   "start": 61.44,
+   "end": 61.78,
+   "text": "hilang",
+   "line": 14,
+   "part": 0,
+   "prob": 0.907,
+   "status": "replaced:ilang"
+  },
+  {
+   "start": 61.78,
+   "end": 62.22,
+   "text": "sendiri,",
+   "line": 14,
+   "part": 0,
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 62.38,
+   "end": 62.62,
+   "text": "dalam",
+   "line": 14,
+   "part": 0,
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 62.62,
+   "end": 63.08,
+   "text": "beberapa",
+   "line": 14,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 63.08,
+   "end": 63.46,
+   "text": "detik",
+   "line": 14,
+   "part": 0,
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 63.46,
+   "end": 63.9,
+   "text": "sampai",
+   "line": 14,
+   "part": 0,
+   "prob": 0.919,
+   "status": "matched"
+  },
+  {
+   "start": 63.9,
+   "end": 64.36,
+   "text": "beberapa",
+   "line": 14,
+   "part": 0,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 64.36,
+   "end": 64.96,
+   "text": "menit.",
+   "line": 14,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 65.12,
+   "end": 65.66,
+   "text": "Ketindihan",
+   "line": 15,
+   "part": 0,
+   "prob": 0.959,
+   "status": "matched"
+  },
+  {
+   "start": 65.66,
+   "end": 65.92,
+   "text": "lebih",
+   "line": 15,
+   "part": 0,
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 65.92,
+   "end": 66.16,
+   "text": "sering",
+   "line": 15,
+   "part": 0,
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 66.16,
+   "end": 66.58,
+   "text": "datang",
+   "line": 15,
+   "part": 0,
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 66.58,
+   "end": 66.8,
+   "text": "kalau",
+   "line": 15,
+   "part": 0,
+   "prob": 0.861,
+   "status": "matched"
+  },
+  {
+   "start": 66.8,
+   "end": 67.04,
+   "text": "kita",
+   "line": 15,
+   "part": 0,
+   "prob": 0.992,
+   "status": "matched"
+  },
+  {
+   "start": 67.04,
+   "end": 67.34,
+   "text": "kurang",
+   "line": 15,
+   "part": 0,
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 67.34,
+   "end": 67.88,
+   "text": "tidur,",
+   "line": 15,
+   "part": 0,
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 68.1,
+   "end": 68.24,
+   "text": "jam",
+   "line": 15,
+   "part": 0,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 68.24,
+   "end": 68.54,
+   "text": "tidur",
+   "line": 15,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 68.54,
+   "end": 69.22,
+   "text": "berantakan,",
+   "line": 15,
+   "part": 0,
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 69.58,
+   "end": 69.7,
+   "text": "atau",
+   "line": 15,
+   "part": 0,
+   "prob": 0.994,
+   "status": "matched"
+  },
+  {
+   "start": 69.7,
+   "end": 70.06,
+   "text": "tidur",
+   "line": 15,
+   "part": 0,
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 70.06,
+   "end": 70.6,
+   "text": "telentang.",
+   "line": 15,
+   "part": 0,
+   "prob": 0.792,
+   "status": "replaced:teletang."
+  },
+  {
+   "start": 71.02,
+   "end": 71.26,
+   "text": "Kalau",
+   "line": 16,
+   "part": 0,
+   "prob": 0.954,
+   "status": "matched"
+  },
+  {
+   "start": 71.26,
+   "end": 71.5,
+   "text": "sering",
+   "line": 16,
+   "part": 0,
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 71.5,
+   "end": 71.96,
+   "text": "terjadi",
+   "line": 16,
+   "part": 0,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 71.96,
+   "end": 72.16,
+   "text": "dan",
+   "line": 16,
+   "part": 0,
+   "prob": 0.987,
+   "status": "matched"
+  },
+  {
+   "start": 72.16,
+   "end": 72.4,
+   "text": "bikin",
+   "line": 16,
+   "part": 0,
+   "prob": 0.996,
+   "status": "matched"
+  },
+  {
+   "start": 72.4,
+   "end": 72.68,
+   "text": "takut",
+   "line": 16,
+   "part": 0,
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 72.68,
+   "end": 73.18,
+   "text": "tidur,",
+   "line": 16,
+   "part": 0,
+   "prob": 0.998,
+   "status": "matched"
+  },
+  {
+   "start": 73.32,
+   "end": 73.78,
+   "text": "ceritakan",
+   "line": 16,
+   "part": 0,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 73.78,
+   "end": 73.96,
+   "text": "ke",
+   "line": 16,
+   "part": 0,
+   "prob": 0.997,
+   "status": "matched"
+  },
+  {
+   "start": 73.96,
+   "end": 74.22,
+   "text": "orang",
+   "line": 16,
+   "part": 0,
+   "prob": 0.999,
+   "status": "matched"
+  },
+  {
+   "start": 74.22,
+   "end": 74.44,
+   "text": "tua",
+   "line": 16,
+   "part": 0,
+   "prob": 0.937,
+   "status": "matched"
+  },
+  {
+   "start": 74.44,
+   "end": 74.72,
+   "text": "atau",
+   "line": 16,
+   "part": 0,
+   "prob": 0.986,
+   "status": "matched"
+  },
+  {
+   "start": 74.72,
+   "end": 75.48,
+   "text": "dokter.",
+   "line": 16,
+   "part": 0,
+   "prob": 0.847,
+   "status": "matched"
+  },
+  {
+   "start": 75.74,
+   "end": 76.12,
+   "text": "Jadi,",
+   "line": 17,
+   "part": 0,
+   "prob": 0.9,
+   "status": "matched"
+  },
+  {
+   "start": 76.34,
+   "end": 76.54,
+   "text": "yang",
+   "line": 17,
+   "part": 0,
+   "prob": 0.98,
+   "status": "matched"
+  },
+  {
+   "start": 76.54,
+   "end": 77.14,
+   "text": "menindihmu",
+   "line": 17,
+   "part": 0,
+   "prob": 0.967,
+   "status": "matched"
+  },
+  {
+   "start": 77.14,
+   "end": 77.42,
+   "text": "bukan",
+   "line": 17,
+   "part": 0,
+   "prob": 0.993,
+   "status": "matched"
+  },
+  {
+   "start": 77.42,
+   "end": 77.96,
+   "text": "hantu.",
+   "line": 17,
+   "part": 0,
+   "prob": 0.995,
+   "status": "matched"
+  },
+  {
+   "start": 78.34,
+   "end": 78.58,
+   "text": "Itu",
+   "line": 17,
+   "part": 0,
+   "prob": 0.989,
+   "status": "matched"
+  },
+  {
+   "start": 78.58,
+   "end": 79.38,
+   "text": "otakmu",
+   "line": 17,
+   "part": 0,
+   "prob": 0.0,
+   "status": "interpolated"
+  },
+  {
+   "start": 79.38,
+   "end": 79.5,
+   "text": "yang",
+   "line": 17,
+   "part": 0,
+   "prob": 0.987,
+   "status": "matched"
+  },
+  {
+   "start": 79.5,
+   "end": 79.7,
+   "text": "belum",
+   "line": 17,
+   "part": 0,
+   "prob": 0.973,
+   "status": "matched"
+  },
+  {
+   "start": 79.7,
+   "end": 80.04,
+   "text": "selesai",
+   "line": 17,
+   "part": 0,
+   "prob": 1.0,
+   "status": "matched"
+  },
+  {
+   "start": 80.04,
+   "end": 80.54,
+   "text": "bangun.",
+   "line": 17,
+   "part": 0,
+   "prob": 0.995,
+   "status": "matched"
+  }
+ ]
+}

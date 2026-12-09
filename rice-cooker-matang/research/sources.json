@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "publisher": "Google Patents (Tokyo Shibaura Electric Co / Toshiba)",
+      "title": "US4315138A - Electric rice cooker",
+      "url": "https://patents.google.com/patent/US4315138",
+      "author": "Yoshiyuki Miwa",
+      "date": "1982-02-09 (published); priority 1979-05-21",
+      "type": "patent (primary, design-level)",
+      "inspected": "2026-11-20, page text read",
+      "key_points": [
+        "Sensor with permanent magnet + magnetic member that loses permeability at a set temperature, example 130 C",
+        "Sensor urged into contact with kettle bottom",
+        "Bottom stays about 100 C while water remains; rises suddenly once water absorbed or evaporated",
+        "Magnetic attraction vanishes at about 130 C bottom temperature; lever returned by spring",
+        "Separate warming heater, lid heater and thermostat for keep-warm"
+      ]
+    },
+    {
+      "id": "S2",
+      "publisher": "Google Patents (Tokyo Shibaura Electric Co / Toshiba)",
+      "title": "US4234783A - Electric rice cookers",
+      "url": "https://patents.google.com/patent/US4234783",
+      "author": "Terutaka Aoshima",
+      "date": "1980-11-18 (published); priority 1978-06-16",
+      "type": "patent (primary, design-level)",
+      "inspected": "2026-11-20, page text read",
+      "key_points": [
+        "Permanent magnet attracted to magnetic member against a coil spring",
+        "Magnetic member loses magnetic property at its magnetic transition point, a temperature higher than 100 C",
+        "Coil spring then moves holding member down",
+        "Kettle bottom held at about 100 C while boiling",
+        "Operating member pushed down to restart"
+      ]
+    },
+    {
+      "id": "S3",
+      "publisher": "Wikipedia",
+      "title": "Rice cooker",
+      "url": "https://en.wikipedia.org/wiki/Rice_cooker",
+      "type": "tertiary encyclopedia",
+      "inspected": "2026-11-20, History and Principle sections read",
+      "key_points": [
+        "Basic cooker: body, inner container, heating element, thermostat",
+        "Water stays at boiling point; when absorbed, temperature rises and trips thermostat",
+        "Simpler models switch off; others keep warm around 65 C",
+        "Toshiba ER-4 (1955/1956) first automatic household electric rice cooker"
+      ]
+    }
+  ]
+}

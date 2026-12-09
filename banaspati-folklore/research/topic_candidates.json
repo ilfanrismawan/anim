@@ -1,0 +1,115 @@
+{
+  "audience": "Penonton umum TikTok/Reels (Indonesia), bahasa sederhana setara anak sekitar 7 tahun; seram tapi edukatif dan tanpa gore",
+  "niche": "horror-folklore (hantu lokal & cerita rakyat seram Nusantara dijelaskan sains dan antropologi)",
+  "topics": [
+    {
+      "id": "banaspati",
+      "title": "Banaspati: Kenapa Ada Bola Api Terbang di Rawa & Kuburan?",
+      "niche": "horror-folklore-physics",
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 4,
+        "visualizability": 5,
+        "learning_value": 5,
+        "differentiation": 5,
+        "feasibility": 4
+      },
+      "research_status": "verified",
+      "sources": [
+        "https://doi.org/10.1073/pnas.2521255122",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Y6v72r5hWEfyTtflaElXCSg34flYPSOeb4DGEPcXAG0hyaFocmxqMIcQhm84f2rqxU7hG3xszSOSRW922byZPTe6MYbrwz3jYJABcrIeA6rSwiiW05D5XeJbhTM="
+      ],
+      "mechanism": "Folklor hantu api Banaspati bertemu penjelasan sains gas metana rawa + temuan PNAS 2025 soal percikan listrik mikro antar-gelembung (microlightning) + ilusi optik autokinesis di kegelapan."
+    },
+    {
+      "id": "genderuwo-beringin",
+      "title": "Kenapa Pohon Beringin Besar Dibilang Ada Genderuwo? Rahasia Nenek Moyang Jaga Air",
+      "niche": "horror-folklore-ecology",
+      "scores": {
+        "curiosity": 4,
+        "familiarity": 5,
+        "visualizability": 5,
+        "learning_value": 5,
+        "differentiation": 4,
+        "feasibility": 4
+      },
+      "research_status": "verified",
+      "sources": [
+        "http://jantra.kemdikbud.go.id/index.php/jantra/article/view/166"
+      ],
+      "mechanism": "Mistifikasi penunggu pohon beringin berfungsi sebagai aturan adat pelindung pohon penyerap air tanah dan mata air (sendang) desa."
+    },
+    {
+      "id": "pocong",
+      "title": "Kenapa Pocong Digambarkan Melompat? Asal-Usul Wedon & Mitos Tali Kafan",
+      "niche": "horror-folklore-history",
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 5,
+        "visualizability": 4,
+        "learning_value": 4,
+        "differentiation": 4,
+        "feasibility": 4
+      },
+      "research_status": "verified",
+      "sources": [
+        "https://historia.id/kultur/articles/usai-reformasi-pocong-mendominasi-v3XyE"
+      ],
+      "mechanism": "Sinkretisme tradisi tali kafan Islam (yang sunnah dilepas sebagai adab, bukan pemicu hantu) dengan roh wedon Jawa yang dulu melayang lalu berubah melompat lewat film horor."
+    },
+    {
+      "id": "wewe-gombel",
+      "title": "Wewe Gombel: Hantu Penculik Anak atau Aturan Keselamatan Magrib?",
+      "niche": "horror-folklore-anthropology",
+      "scores": {
+        "curiosity": 4,
+        "familiarity": 5,
+        "visualizability": 4,
+        "learning_value": 4,
+        "differentiation": 4,
+        "feasibility": 4
+      },
+      "research_status": "qualified",
+      "sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoWLSbCoocDN4F2pX7dw0_F4LBbKmomBdWjq9rMFKLFTxOTrmtWdwNG_RHA3QNvkk0L-FOM0RkAiHm3Klyk9IsC5OyI4v2bWoy4jW3ZD0zYNkCz_kDFzI7OUD1B584"
+      ],
+      "mechanism": "Mitos pedagogis untuk menjaga anak pulang sebelum gelap dari bahaya hutan/hewan liar sekaligus kritik sosial terhadap orang tua yang menelantarkan anak."
+    },
+    {
+      "id": "tuyul",
+      "title": "Tuyul: Kenapa Cerita Hantu Pencuri Uang Ini Populer Saat Krisis 1929?",
+      "niche": "horror-folklore-history",
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 5,
+        "visualizability": 3,
+        "learning_value": 4,
+        "differentiation": 4,
+        "feasibility": 4
+      },
+      "research_status": "qualified",
+      "sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrKK-P-qRCdV8JJgvcRtn2cfuiuYvwsf0BWx-630AacYAgrSxfDEqzFQ4kOZVbMlSAUlSCltDY7eVyBmc0u6RV9HvfzZmYfpH4gJZST6MXsyWi-Z_caw2E"
+      ],
+      "mechanism": "Respons kultural masyarakat agraris Jawa saat Great Depression 1929 dalam memahami uang modern dan ketimpangan kekayaan mendadak."
+    },
+    {
+      "id": "kuyang-leak",
+      "title": "Kuyang & Leak: Asal-Usul Cerita Makhluk Malam di Nusantara",
+      "niche": "horror-folklore-anthropology",
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 4,
+        "visualizability": 3,
+        "learning_value": 4,
+        "differentiation": 4,
+        "feasibility": 3
+      },
+      "research_status": "qualified",
+      "sources": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQR0wggfa8rT3v01aMTS9DLZzmRk5jyDp0WWqkslYnBX6ARVGw_m1VuGeUI0av9Vq4yN7ml4ZtbWZEJ2m6cV8bvkWfQIpDWlfelKd5rQWet1r842N6bQ8cHCk="
+      ],
+      "mechanism": "Folklor lintas Asia Tenggara yang berfungsi menjelaskan kematian ibu/bayi di masa pra-medis modern serta menjaga ibu hamil dan bayi tetap di dalam rumah."
+    }
+  ]
+}

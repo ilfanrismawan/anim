@@ -1,0 +1,14 @@
+{
+  "topics": [
+    {
+      "title": "Bagaimana rice cooker tahu nasinya sudah matang?",
+      "niche": "benda rumah / fisika sehari-hari",
+      "status": "qualified",
+      "selected": true,
+      "hook": "Rice cooker tidak bisa melihat nasi. Ia hanya 'merasakan' kapan airnya habis.",
+      "why_3d": "Cutaway dasar panci + sensor magnet, fly-through gelembung air, X-ray tuas dan pegas.",
+      "evidence": ["C1", "C2", "C3", "C4", "C5"]
+    }
+  ],
+  "note": "Dipilih user 2026-11-20 dari daftar niche bebas. Klaim inti diverifikasi/qualified dari paten Toshiba + Wikipedia."
+}

@@ -1,0 +1,1112 @@
+{
+ "source": "voice over ketindihan.mp3",
+ "model": "faster-whisper medium int8",
+ "language": "id",
+ "duration": 80.770625,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 7.12,
+   "text": "Maneh terbangun tengah malam, mata Maneh terbuka, tapi badan itu bisa bergerak. Mau teriak,",
+   "words": [
+    {
+     "word": "Maneh",
+     "start": 0.0,
+     "end": 0.52,
+     "prob": 0.674
+    },
+    {
+     "word": "terbangun",
+     "start": 0.52,
+     "end": 1.16,
+     "prob": 0.963
+    },
+    {
+     "word": "tengah",
+     "start": 1.16,
+     "end": 1.48,
+     "prob": 0.988
+    },
+    {
+     "word": "malam,",
+     "start": 1.48,
+     "end": 2.12,
+     "prob": 0.989
+    },
+    {
+     "word": "mata",
+     "start": 2.3,
+     "end": 2.5,
+     "prob": 0.984
+    },
+    {
+     "word": "Maneh",
+     "start": 2.5,
+     "end": 2.74,
+     "prob": 0.892
+    },
+    {
+     "word": "terbuka,",
+     "start": 2.74,
+     "end": 3.74,
+     "prob": 0.998
+    },
+    {
+     "word": "tapi",
+     "start": 4.0,
+     "end": 4.4,
+     "prob": 0.92
+    },
+    {
+     "word": "badan",
+     "start": 4.4,
+     "end": 4.9,
+     "prob": 0.625
+    },
+    {
+     "word": "itu",
+     "start": 4.9,
+     "end": 5.04,
+     "prob": 0.29
+    },
+    {
+     "word": "bisa",
+     "start": 5.04,
+     "end": 5.28,
+     "prob": 0.993
+    },
+    {
+     "word": "bergerak.",
+     "start": 5.28,
+     "end": 6.16,
+     "prob": 0.999
+    },
+    {
+     "word": "Mau",
+     "start": 6.3,
+     "end": 6.5,
+     "prob": 0.971
+    },
+    {
+     "word": "teriak,",
+     "start": 6.5,
+     "end": 7.12,
+     "prob": 0.988
+    }
+   ]
+  },
+  {
+   "start": 8.4,
+   "end": 18.1,
+   "text": "Innamashududu! Suara Maneh gak keluar, rasanya ada sosok di pojok kamar. Dadamu terasa berat, seperti ditindih.",
+   "words": [
+    {
+     "word": "Innamashududu!",
+     "start": 8.4,
+     "end": 9.12,
+     "prob": 0.456
+    },
+    {
+     "word": "Suara",
+     "start": 9.6,
+     "end": 9.84,
+     "prob": 0.988
+    },
+    {
+     "word": "Maneh",
+     "start": 9.84,
+     "end": 10.14,
+     "prob": 0.993
+    },
+    {
+     "word": "gak",
+     "start": 10.14,
+     "end": 10.28,
+     "prob": 0.452
+    },
+    {
+     "word": "keluar,",
+     "start": 10.28,
+     "end": 10.84,
+     "prob": 0.991
+    },
+    {
+     "word": "rasanya",
+     "start": 11.5,
+     "end": 12.12,
+     "prob": 0.994
+    },
+    {
+     "word": "ada",
+     "start": 12.12,
+     "end": 12.62,
+     "prob": 0.936
+    },
+    {
+     "word": "sosok",
+     "start": 12.62,
+     "end": 13.12,
+     "prob": 0.986
+    },
+    {
+     "word": "di",
+     "start": 13.12,
+     "end": 13.3,
+     "prob": 0.976
+    },
+    {
+     "word": "pojok",
+     "start": 13.3,
+     "end": 13.54,
+     "prob": 0.989
+    },
+    {
+     "word": "kamar.",
+     "start": 13.54,
+     "end": 14.3,
+     "prob": 0.996
+    },
+    {
+     "word": "Dadamu",
+     "start": 14.54,
+     "end": 15.02,
+     "prob": 0.951
+    },
+    {
+     "word": "terasa",
+     "start": 15.02,
+     "end": 15.32,
+     "prob": 0.357
+    },
+    {
+     "word": "berat,",
+     "start": 15.32,
+     "end": 16.0,
+     "prob": 0.997
+    },
+    {
+     "word": "seperti",
+     "start": 17.06,
+     "end": 17.26,
+     "prob": 0.939
+    },
+    {
+     "word": "ditindih.",
+     "start": 17.26,
+     "end": 18.1,
+     "prob": 0.772
+    }
+   ]
+  },
+  {
+   "start": 18.58,
+   "end": 27.36,
+   "text": "Banyak orang menyebutnya ketindihan. Dulu, orang mengira itu makhluk gaib. Padahal, semua ini terjadi di dalam kepalamu sendiri.",
+   "words": [
+    {
+     "word": "Banyak",
+     "start": 18.58,
+     "end": 18.8,
+     "prob": 0.988
+    },
+    {
+     "word": "orang",
+     "start": 18.8,
+     "end": 19.08,
+     "prob": 0.999
+    },
+    {
+     "word": "menyebutnya",
+     "start": 19.08,
+     "end": 19.8,
+     "prob": 0.984
+    },
+    {
+     "word": "ketindihan.",
+     "start": 19.8,
+     "end": 20.94,
+     "prob": 0.797
+    },
+    {
+     "word": "Dulu,",
+     "start": 21.24,
+     "end": 21.66,
+     "prob": 0.998
+    },
+    {
+     "word": "orang",
+     "start": 21.94,
+     "end": 22.12,
+     "prob": 0.998
+    },
+    {
+     "word": "mengira",
+     "start": 22.12,
+     "end": 22.48,
+     "prob": 0.991
+    },
+    {
+     "word": "itu",
+     "start": 22.48,
+     "end": 22.74,
+     "prob": 0.995
+    },
+    {
+     "word": "makhluk",
+     "start": 22.74,
+     "end": 23.1,
+     "prob": 0.837
+    },
+    {
+     "word": "gaib.",
+     "start": 23.1,
+     "end": 23.62,
+     "prob": 0.982
+    },
+    {
+     "word": "Padahal,",
+     "start": 23.94,
+     "end": 24.66,
+     "prob": 0.992
+    },
+    {
+     "word": "semua",
+     "start": 24.9,
+     "end": 25.08,
+     "prob": 0.989
+    },
+    {
+     "word": "ini",
+     "start": 25.08,
+     "end": 25.38,
+     "prob": 0.997
+    },
+    {
+     "word": "terjadi",
+     "start": 25.38,
+     "end": 25.92,
+     "prob": 0.393
+    },
+    {
+     "word": "di",
+     "start": 25.92,
+     "end": 26.12,
+     "prob": 0.729
+    },
+    {
+     "word": "dalam",
+     "start": 26.12,
+     "end": 26.32,
+     "prob": 0.978
+    },
+    {
+     "word": "kepalamu",
+     "start": 26.32,
+     "end": 26.82,
+     "prob": 0.936
+    },
+    {
+     "word": "sendiri.",
+     "start": 26.82,
+     "end": 27.36,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 27.36,
+   "end": 35.54,
+   "text": "Waktu tidur nyenyak, kita bermimpi. Supaya badan teikut lari saat bermimpi, otak membuat otot kita lemas sebentar.",
+   "words": [
+    {
+     "word": "Waktu",
+     "start": 27.36,
+     "end": 28.24,
+     "prob": 0.612
+    },
+    {
+     "word": "tidur",
+     "start": 28.24,
+     "end": 28.6,
+     "prob": 0.993
+    },
+    {
+     "word": "nyenyak,",
+     "start": 28.6,
+     "end": 29.14,
+     "prob": 0.808
+    },
+    {
+     "word": "kita",
+     "start": 29.26,
+     "end": 29.42,
+     "prob": 0.985
+    },
+    {
+     "word": "bermimpi.",
+     "start": 29.42,
+     "end": 30.46,
+     "prob": 0.98
+    },
+    {
+     "word": "Supaya",
+     "start": 30.64,
+     "end": 30.92,
+     "prob": 0.989
+    },
+    {
+     "word": "badan",
+     "start": 30.92,
+     "end": 31.26,
+     "prob": 0.99
+    },
+    {
+     "word": "teikut",
+     "start": 31.26,
+     "end": 31.62,
+     "prob": 0.628
+    },
+    {
+     "word": "lari",
+     "start": 31.62,
+     "end": 31.94,
+     "prob": 0.997
+    },
+    {
+     "word": "saat",
+     "start": 31.94,
+     "end": 32.12,
+     "prob": 0.987
+    },
+    {
+     "word": "bermimpi,",
+     "start": 32.12,
+     "end": 33.0,
+     "prob": 0.989
+    },
+    {
+     "word": "otak",
+     "start": 33.28,
+     "end": 33.44,
+     "prob": 0.993
+    },
+    {
+     "word": "membuat",
+     "start": 33.44,
+     "end": 33.82,
+     "prob": 0.994
+    },
+    {
+     "word": "otot",
+     "start": 33.82,
+     "end": 34.1,
+     "prob": 0.998
+    },
+    {
+     "word": "kita",
+     "start": 34.1,
+     "end": 34.42,
+     "prob": 0.998
+    },
+    {
+     "word": "lemas",
+     "start": 34.42,
+     "end": 34.86,
+     "prob": 0.988
+    },
+    {
+     "word": "sebentar.",
+     "start": 34.86,
+     "end": 35.54,
+     "prob": 0.983
+    }
+   ]
+  },
+  {
+   "start": 35.8,
+   "end": 39.54,
+   "text": "Dari batang otak, dikirim pesan penahan ke saraf penggerak otot.",
+   "words": [
+    {
+     "word": "Dari",
+     "start": 35.8,
+     "end": 35.96,
+     "prob": 0.988
+    },
+    {
+     "word": "batang",
+     "start": 35.96,
+     "end": 36.26,
+     "prob": 0.991
+    },
+    {
+     "word": "otak,",
+     "start": 36.26,
+     "end": 36.78,
+     "prob": 0.999
+    },
+    {
+     "word": "dikirim",
+     "start": 36.88,
+     "end": 37.18,
+     "prob": 0.984
+    },
+    {
+     "word": "pesan",
+     "start": 37.18,
+     "end": 37.56,
+     "prob": 0.996
+    },
+    {
+     "word": "penahan",
+     "start": 37.56,
+     "end": 38.02,
+     "prob": 0.884
+    },
+    {
+     "word": "ke",
+     "start": 38.02,
+     "end": 38.24,
+     "prob": 0.928
+    },
+    {
+     "word": "saraf",
+     "start": 38.24,
+     "end": 38.56,
+     "prob": 0.465
+    },
+    {
+     "word": "penggerak",
+     "start": 38.56,
+     "end": 38.92,
+     "prob": 0.972
+    },
+    {
+     "word": "otot.",
+     "start": 38.92,
+     "end": 39.54,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "start": 39.66,
+   "end": 44.38,
+   "text": "Diam dulu, ya. Biasanya, saat kita bangun, penahan itu langsung lepas.",
+   "words": [
+    {
+     "word": "Diam",
+     "start": 39.66,
+     "end": 39.88,
+     "prob": 0.565
+    },
+    {
+     "word": "dulu,",
+     "start": 39.88,
+     "end": 40.18,
+     "prob": 0.993
+    },
+    {
+     "word": "ya.",
+     "start": 40.4,
+     "end": 40.5,
+     "prob": 0.928
+    },
+    {
+     "word": "Biasanya,",
+     "start": 41.08,
+     "end": 41.72,
+     "prob": 0.978
+    },
+    {
+     "word": "saat",
+     "start": 41.86,
+     "end": 41.98,
+     "prob": 0.983
+    },
+    {
+     "word": "kita",
+     "start": 41.98,
+     "end": 42.3,
+     "prob": 0.998
+    },
+    {
+     "word": "bangun,",
+     "start": 42.3,
+     "end": 42.78,
+     "prob": 0.997
+    },
+    {
+     "word": "penahan",
+     "start": 42.92,
+     "end": 43.22,
+     "prob": 0.978
+    },
+    {
+     "word": "itu",
+     "start": 43.22,
+     "end": 43.56,
+     "prob": 0.991
+    },
+    {
+     "word": "langsung",
+     "start": 43.56,
+     "end": 43.94,
+     "prob": 0.997
+    },
+    {
+     "word": "lepas.",
+     "start": 43.94,
+     "end": 44.38,
+     "prob": 0.996
+    }
+   ]
+  },
+  {
+   "start": 44.76,
+   "end": 52.72,
+   "text": "Tapi kadang, pikiran sudah bangun duluan, otot masih tertahan. Matamu tetap bisa melirik. Otot napasmu juga tetap bekerja.",
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 44.76,
+     "end": 44.98,
+     "prob": 0.99
+    },
+    {
+     "word": "kadang,",
+     "start": 44.98,
+     "end": 45.58,
+     "prob": 0.964
+    },
+    {
+     "word": "pikiran",
+     "start": 45.8,
+     "end": 46.12,
+     "prob": 0.993
+    },
+    {
+     "word": "sudah",
+     "start": 46.12,
+     "end": 46.36,
+     "prob": 0.993
+    },
+    {
+     "word": "bangun",
+     "start": 46.36,
+     "end": 46.66,
+     "prob": 0.996
+    },
+    {
+     "word": "duluan,",
+     "start": 46.66,
+     "end": 47.04,
+     "prob": 0.998
+    },
+    {
+     "word": "otot",
+     "start": 47.42,
+     "end": 47.8,
+     "prob": 0.996
+    },
+    {
+     "word": "masih",
+     "start": 47.8,
+     "end": 48.06,
+     "prob": 0.998
+    },
+    {
+     "word": "tertahan.",
+     "start": 48.06,
+     "end": 48.68,
+     "prob": 0.478
+    },
+    {
+     "word": "Matamu",
+     "start": 49.14,
+     "end": 49.62,
+     "prob": 0.96
+    },
+    {
+     "word": "tetap",
+     "start": 49.62,
+     "end": 49.84,
+     "prob": 0.506
+    },
+    {
+     "word": "bisa",
+     "start": 49.84,
+     "end": 50.06,
+     "prob": 0.995
+    },
+    {
+     "word": "melirik.",
+     "start": 50.06,
+     "end": 50.6,
+     "prob": 0.971
+    },
+    {
+     "word": "Otot",
+     "start": 50.92,
+     "end": 51.18,
+     "prob": 0.989
+    },
+    {
+     "word": "napasmu",
+     "start": 51.18,
+     "end": 51.72,
+     "prob": 0.655
+    },
+    {
+     "word": "juga",
+     "start": 51.72,
+     "end": 51.92,
+     "prob": 0.973
+    },
+    {
+     "word": "tetap",
+     "start": 51.92,
+     "end": 52.24,
+     "prob": 0.534
+    },
+    {
+     "word": "bekerja.",
+     "start": 52.24,
+     "end": 52.72,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 52.72,
+   "end": 57.72,
+   "text": "Otak yang masih setengah bermimpi membuat rasa berat dan bayangan yang terasa nyata.",
+   "words": [
+    {
+     "word": "Otak",
+     "start": 52.72,
+     "end": 53.56,
+     "prob": 0.775
+    },
+    {
+     "word": "yang",
+     "start": 53.56,
+     "end": 53.74,
+     "prob": 0.983
+    },
+    {
+     "word": "masih",
+     "start": 53.74,
+     "end": 53.98,
+     "prob": 0.997
+    },
+    {
+     "word": "setengah",
+     "start": 53.98,
+     "end": 54.38,
+     "prob": 0.995
+    },
+    {
+     "word": "bermimpi",
+     "start": 54.38,
+     "end": 54.98,
+     "prob": 0.978
+    },
+    {
+     "word": "membuat",
+     "start": 54.98,
+     "end": 55.46,
+     "prob": 0.933
+    },
+    {
+     "word": "rasa",
+     "start": 55.46,
+     "end": 55.72,
+     "prob": 0.977
+    },
+    {
+     "word": "berat",
+     "start": 55.72,
+     "end": 56.14,
+     "prob": 0.998
+    },
+    {
+     "word": "dan",
+     "start": 56.14,
+     "end": 56.42,
+     "prob": 0.963
+    },
+    {
+     "word": "bayangan",
+     "start": 56.42,
+     "end": 56.96,
+     "prob": 0.99
+    },
+    {
+     "word": "yang",
+     "start": 56.96,
+     "end": 57.32,
+     "prob": 0.992
+    },
+    {
+     "word": "terasa",
+     "start": 57.32,
+     "end": 57.62,
+     "prob": 0.991
+    },
+    {
+     "word": "nyata.",
+     "start": 57.62,
+     "end": 57.92,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "start": 58.64,
+   "end": 64.96,
+   "text": "Kabar baiknya, ini ga berbahaya. Biasanya ilang sendiri, dalam beberapa detik sampai beberapa menit.",
+   "words": [
+    {
+     "word": "Kabar",
+     "start": 58.64,
+     "end": 58.78,
+     "prob": 0.887
+    },
+    {
+     "word": "baiknya,",
+     "start": 58.78,
+     "end": 59.36,
+     "prob": 0.97
+    },
+    {
+     "word": "ini",
+     "start": 59.54,
+     "end": 59.76,
+     "prob": 0.985
+    },
+    {
+     "word": "ga",
+     "start": 59.76,
+     "end": 59.92,
+     "prob": 0.086
+    },
+    {
+     "word": "berbahaya.",
+     "start": 59.92,
+     "end": 60.68,
+     "prob": 0.992
+    },
+    {
+     "word": "Biasanya",
+     "start": 60.96,
+     "end": 61.44,
+     "prob": 0.98
+    },
+    {
+     "word": "ilang",
+     "start": 61.44,
+     "end": 61.78,
+     "prob": 0.907
+    },
+    {
+     "word": "sendiri,",
+     "start": 61.78,
+     "end": 62.22,
+     "prob": 0.996
+    },
+    {
+     "word": "dalam",
+     "start": 62.38,
+     "end": 62.62,
+     "prob": 0.993
+    },
+    {
+     "word": "beberapa",
+     "start": 62.62,
+     "end": 63.08,
+     "prob": 0.998
+    },
+    {
+     "word": "detik",
+     "start": 63.08,
+     "end": 63.46,
+     "prob": 0.999
+    },
+    {
+     "word": "sampai",
+     "start": 63.46,
+     "end": 63.9,
+     "prob": 0.919
+    },
+    {
+     "word": "beberapa",
+     "start": 63.9,
+     "end": 64.36,
+     "prob": 0.997
+    },
+    {
+     "word": "menit.",
+     "start": 64.36,
+     "end": 64.96,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "start": 65.12,
+   "end": 70.6,
+   "text": "Ketindihan lebih sering datang kalau kita kurang tidur, jam tidur berantakan, atau tidur teletang.",
+   "words": [
+    {
+     "word": "Ketindihan",
+     "start": 65.12,
+     "end": 65.66,
+     "prob": 0.959
+    },
+    {
+     "word": "lebih",
+     "start": 65.66,
+     "end": 65.92,
+     "prob": 0.994
+    },
+    {
+     "word": "sering",
+     "start": 65.92,
+     "end": 66.16,
+     "prob": 0.996
+    },
+    {
+     "word": "datang",
+     "start": 66.16,
+     "end": 66.58,
+     "prob": 0.994
+    },
+    {
+     "word": "kalau",
+     "start": 66.58,
+     "end": 66.8,
+     "prob": 0.861
+    },
+    {
+     "word": "kita",
+     "start": 66.8,
+     "end": 67.04,
+     "prob": 0.992
+    },
+    {
+     "word": "kurang",
+     "start": 67.04,
+     "end": 67.34,
+     "prob": 0.999
+    },
+    {
+     "word": "tidur,",
+     "start": 67.34,
+     "end": 67.88,
+     "prob": 0.999
+    },
+    {
+     "word": "jam",
+     "start": 68.1,
+     "end": 68.24,
+     "prob": 0.997
+    },
+    {
+     "word": "tidur",
+     "start": 68.24,
+     "end": 68.54,
+     "prob": 0.998
+    },
+    {
+     "word": "berantakan,",
+     "start": 68.54,
+     "end": 69.22,
+     "prob": 0.994
+    },
+    {
+     "word": "atau",
+     "start": 69.58,
+     "end": 69.7,
+     "prob": 0.994
+    },
+    {
+     "word": "tidur",
+     "start": 69.7,
+     "end": 70.06,
+     "prob": 0.996
+    },
+    {
+     "word": "teletang.",
+     "start": 70.06,
+     "end": 70.6,
+     "prob": 0.792
+    }
+   ]
+  },
+  {
+   "start": 71.02,
+   "end": 75.48,
+   "text": "Kalau sering terjadi dan bikin takut tidur, ceritakan ke orang tua atau dokter.",
+   "words": [
+    {
+     "word": "Kalau",
+     "start": 71.02,
+     "end": 71.26,
+     "prob": 0.954
+    },
+    {
+     "word": "sering",
+     "start": 71.26,
+     "end": 71.5,
+     "prob": 0.999
+    },
+    {
+     "word": "terjadi",
+     "start": 71.5,
+     "end": 71.96,
+     "prob": 0.997
+    },
+    {
+     "word": "dan",
+     "start": 71.96,
+     "end": 72.16,
+     "prob": 0.987
+    },
+    {
+     "word": "bikin",
+     "start": 72.16,
+     "end": 72.4,
+     "prob": 0.996
+    },
+    {
+     "word": "takut",
+     "start": 72.4,
+     "end": 72.68,
+     "prob": 0.995
+    },
+    {
+     "word": "tidur,",
+     "start": 72.68,
+     "end": 73.18,
+     "prob": 0.998
+    },
+    {
+     "word": "ceritakan",
+     "start": 73.32,
+     "end": 73.78,
+     "prob": 0.997
+    },
+    {
+     "word": "ke",
+     "start": 73.78,
+     "end": 73.96,
+     "prob": 0.997
+    },
+    {
+     "word": "orang",
+     "start": 73.96,
+     "end": 74.22,
+     "prob": 0.999
+    },
+    {
+     "word": "tua",
+     "start": 74.22,
+     "end": 74.44,
+     "prob": 0.937
+    },
+    {
+     "word": "atau",
+     "start": 74.44,
+     "end": 74.72,
+     "prob": 0.986
+    },
+    {
+     "word": "dokter.",
+     "start": 74.72,
+     "end": 75.48,
+     "prob": 0.847
+    }
+   ]
+  },
+  {
+   "start": 75.74,
+   "end": 80.54,
+   "text": "Jadi, yang menindihmu bukan hantu. Itu otak Maneh yang belum selesai bangun.",
+   "words": [
+    {
+     "word": "Jadi,",
+     "start": 75.74,
+     "end": 76.12,
+     "prob": 0.9
+    },
+    {
+     "word": "yang",
+     "start": 76.34,
+     "end": 76.54,
+     "prob": 0.98
+    },
+    {
+     "word": "menindihmu",
+     "start": 76.54,
+     "end": 77.14,
+     "prob": 0.967
+    },
+    {
+     "word": "bukan",
+     "start": 77.14,
+     "end": 77.42,
+     "prob": 0.993
+    },
+    {
+     "word": "hantu.",
+     "start": 77.42,
+     "end": 77.96,
+     "prob": 0.995
+    },
+    {
+     "word": "Itu",
+     "start": 78.34,
+     "end": 78.58,
+     "prob": 0.989
+    },
+    {
+     "word": "otak",
+     "start": 78.58,
+     "end": 78.96,
+     "prob": 0.997
+    },
+    {
+     "word": "Maneh",
+     "start": 78.96,
+     "end": 79.38,
+     "prob": 0.65
+    },
+    {
+     "word": "yang",
+     "start": 79.38,
+     "end": 79.5,
+     "prob": 0.987
+    },
+    {
+     "word": "belum",
+     "start": 79.5,
+     "end": 79.7,
+     "prob": 0.973
+    },
+    {
+     "word": "selesai",
+     "start": 79.7,
+     "end": 80.04,
+     "prob": 1.0
+    },
+    {
+     "word": "bangun.",
+     "start": 80.04,
+     "end": 80.54,
+     "prob": 0.995
+    }
+   ]
+  }
+ ]
+}

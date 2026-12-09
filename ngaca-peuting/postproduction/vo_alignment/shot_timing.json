@@ -1,0 +1,239 @@
+{
+ "fps": 60,
+ "audio": "vo_ngaca.mp3",
+ "audio_duration": 85.969,
+ "total_frames": 5158,
+ "shots": [
+  {
+   "id": "SHOT_01",
+   "speech_start": 0.0,
+   "speech_end": 3.7,
+   "text": "Maneh pasti pernah dicarekin: ulah ngaca peuting!",
+   "cut_in": 0.0,
+   "cut_out": 3.83,
+   "start_frame": 1,
+   "end_frame": 230,
+   "duration_s": 3.833
+  },
+  {
+   "id": "SHOT_02",
+   "speech_start": 3.96,
+   "speech_end": 9.82,
+   "text": "Cenah takut jiwa maneh nyangkut di jero cermin. Atau aya nu nyarupaan beungeut maneh.",
+   "cut_in": 3.83,
+   "cut_out": 9.88,
+   "start_frame": 231,
+   "end_frame": 593,
+   "duration_s": 6.05
+  },
+  {
+   "id": "SHOT_03A",
+   "speech_start": 9.94,
+   "speech_end": 13.2,
+   "text": "Tah, tahun 2010 aya ilmuwan yang nguji.",
+   "cut_in": 9.88,
+   "cut_out": 13.44,
+   "start_frame": 594,
+   "end_frame": 806,
+   "duration_s": 3.55
+  },
+  {
+   "id": "SHOT_03B",
+   "speech_start": 13.68,
+   "speech_end": 19.54,
+   "text": "50 orang disuruh ngaca 10 menit. Di kamar poek, lampunya cuma 25 watt.",
+   "cut_in": 13.44,
+   "cut_out": 19.76,
+   "start_frame": 807,
+   "end_frame": 1186,
+   "duration_s": 6.333
+  },
+  {
+   "id": "SHOT_04",
+   "speech_start": 19.98,
+   "speech_end": 24.28,
+   "text": "Hasilnya? Kurang dari 1 menit, kebanyakannya mimiti ngeliat muka lain.",
+   "cut_in": 19.76,
+   "cut_out": 24.53,
+   "start_frame": 1187,
+   "end_frame": 1472,
+   "duration_s": 4.767
+  },
+  {
+   "id": "SHOT_05",
+   "speech_start": 24.78,
+   "speech_end": 26.68,
+   "text": "Ada yang beungeutna robah gede banget.",
+   "cut_in": 24.53,
+   "cut_out": 26.85,
+   "start_frame": 1473,
+   "end_frame": 1611,
+   "duration_s": 2.317
+  },
+  {
+   "id": "SHOT_06",
+   "speech_start": 27.02,
+   "speech_end": 28.5,
+   "text": "Ada yang ngeliat muka kolotna.",
+   "cut_in": 26.85,
+   "cut_out": 28.5,
+   "start_frame": 1612,
+   "end_frame": 1710,
+   "duration_s": 1.65
+  },
+  {
+   "id": "SHOT_07",
+   "speech_start": 28.5,
+   "speech_end": 30.3,
+   "text": "Nenek-nenek, anak kecil,",
+   "cut_in": 28.5,
+   "cut_out": 30.4,
+   "start_frame": 1711,
+   "end_frame": 1824,
+   "duration_s": 1.9
+  },
+  {
+   "id": "SHOT_08",
+   "speech_start": 30.5,
+   "speech_end": 32.5,
+   "text": "ucing, babi, singa,",
+   "cut_in": 30.4,
+   "cut_out": 32.67,
+   "start_frame": 1825,
+   "end_frame": 1960,
+   "duration_s": 2.267
+  },
+  {
+   "id": "SHOT_09",
+   "speech_start": 32.84,
+   "speech_end": 34.48,
+   "text": "anjing, goblok, bangsat,",
+   "cut_in": 32.67,
+   "cut_out": 34.55,
+   "start_frame": 1961,
+   "end_frame": 2073,
+   "duration_s": 1.883
+  },
+  {
+   "id": "SHOT_10",
+   "speech_start": 34.62,
+   "speech_end": 37.947,
+   "text": "nepika mahluk kayak monster! INNAMAA SYUDUDUU!!",
+   "cut_in": 34.55,
+   "cut_out": 37.947,
+   "start_frame": 2074,
+   "end_frame": 2277,
+   "duration_s": 3.4
+  },
+  {
+   "id": "SHOT_11",
+   "speech_start": 37.947,
+   "speech_end": 44.1,
+   "text": "Kabeh 50 orang ngerasa beungeut sendiri jadi kayak orang lain. Ada yang sampai sieun banget.",
+   "cut_in": 37.947,
+   "cut_out": 44.35,
+   "start_frame": 2278,
+   "end_frame": 2661,
+   "duration_s": 6.4
+  },
+  {
+   "id": "SHOT_12",
+   "speech_start": 44.6,
+   "speech_end": 51.22,
+   "text": "Kenapa bisa gitu? Cenah para ahli, kemungkinan saraf mata maneh teh capek lamun natap kelamaan teuing.",
+   "cut_in": 44.35,
+   "cut_out": 51.44,
+   "start_frame": 2662,
+   "end_frame": 3086,
+   "duration_s": 7.083
+  },
+  {
+   "id": "SHOT_13",
+   "speech_start": 51.66,
+   "speech_end": 53.66,
+   "text": "Detail muka lalaunan luntur.",
+   "cut_in": 51.44,
+   "cut_out": 53.72,
+   "start_frame": 3087,
+   "end_frame": 3223,
+   "duration_s": 2.283
+  },
+  {
+   "id": "SHOT_14",
+   "speech_start": 53.78,
+   "speech_end": 59.62,
+   "text": "Terus otak maneh ngegambar sendiri, pake apa yang aya di ingetan sama ketakutan maneh.",
+   "cut_in": 53.72,
+   "cut_out": 59.62,
+   "start_frame": 3224,
+   "end_frame": 3577,
+   "duration_s": 5.9
+  },
+  {
+   "id": "SHOT_15",
+   "speech_start": 59.62,
+   "speech_end": 62.26,
+   "text": "Aina al-miftaahu yaa akhii?",
+   "cut_in": 59.62,
+   "cut_out": 62.26,
+   "start_frame": 3578,
+   "end_frame": 3736,
+   "duration_s": 2.65
+  },
+  {
+   "id": "SHOT_16",
+   "speech_start": 62.26,
+   "speech_end": 68.54,
+   "text": "Sama ini teh bukan kekuatan cermin. Dua manusia yang silih tatap mata di kamar gelap, oge bisa ngalamin.",
+   "cut_in": 62.26,
+   "cut_out": 68.74,
+   "start_frame": 3737,
+   "end_frame": 4124,
+   "duration_s": 6.467
+  },
+  {
+   "id": "SHOT_17",
+   "speech_start": 68.94,
+   "speech_end": 72.86,
+   "text": "Coba tag babaturan kamu yang wani saling tatap semenit sama maneh.",
+   "cut_in": 68.74,
+   "cut_out": 72.93,
+   "start_frame": 4125,
+   "end_frame": 4376,
+   "duration_s": 4.2
+  },
+  {
+   "id": "SHOT_18A",
+   "speech_start": 73.0,
+   "speech_end": 77.26,
+   "text": "Jadi, kalau beungeut maneh berubah pas ngaca malem-malem, eta lain jurig.",
+   "cut_in": 72.93,
+   "cut_out": 77.4,
+   "start_frame": 4377,
+   "end_frame": 4644,
+   "duration_s": 4.467
+  },
+  {
+   "id": "SHOT_18B",
+   "speech_start": 77.54,
+   "speech_end": 80.08,
+   "text": "Eta otak maneh nu keur ngeusian nu leungit.",
+   "cut_in": 77.4,
+   "cut_out": 80.15,
+   "start_frame": 4645,
+   "end_frame": 4809,
+   "duration_s": 2.75
+  },
+  {
+   "id": "SHOT_18C",
+   "speech_start": 80.22,
+   "speech_end": 85.7,
+   "text": "Tapi mamah kamu aya benernya oge. Geus peuting mah sare, lain ngaca, kontol!",
+   "cut_in": 80.15,
+   "cut_out": 85.969,
+   "start_frame": 4810,
+   "end_frame": 5158,
+   "duration_s": 5.817
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "fps": 60,
+ "note": "derived from shot_plan.json for 60 fps final clips",
+ "shots": [
+  {
+   "id": "SHOT_01"
+  },
+  {
+   "id": "SHOT_02"
+  },
+  {
+   "id": "SHOT_03"
+  },
+  {
+   "id": "SHOT_04"
+  },
+  {
+   "id": "SHOT_05"
+  },
+  {
+   "id": "SHOT_06"
+  },
+  {
+   "id": "SHOT_07"
+  },
+  {
+   "id": "SHOT_08"
+  },
+  {
+   "id": "SHOT_09"
+  },
+  {
+   "id": "SHOT_10"
+  },
+  {
+   "id": "SHOT_11"
+  },
+  {
+   "id": "SHOT_12"
+  },
+  {
+   "id": "SHOT_13"
+  },
+  {
+   "id": "SHOT_14"
+  },
+  {
+   "id": "SHOT_15"
+  },
+  {
+   "id": "SHOT_16"
+  },
+  {
+   "id": "SHOT_17"
+  },
+  {
+   "id": "SHOT_18"
+  }
+ ]
+}

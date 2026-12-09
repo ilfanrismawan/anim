@@ -1,0 +1,365 @@
+{
+  "round": "round2_2026-11-27",
+  "claims": [
+    {
+      "id": "r2-c01",
+      "topic_id": "sandekala-sareupna",
+      "claim": "Dalam kepercayaan Sunda, sandekala dipercaya sebagai makhluk halus yang muncul saat senja (sareupna); anak dilarang keluar/main menjelang magrib ('bisi dirawu sandekala').",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s01",
+          "url": "https://www.merahputih.com/post/read/mengenal-mitos-sandekala",
+          "publisher": "MerahPutih",
+          "title": "Mengenal Mitos Sandekala (mengutip Ensiklopedi Sunda, Ajip Rosidi)",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        },
+        {
+          "id": "s02",
+          "url": "https://ejournal.insuriponorogo.ac.id/index.php/muharrik/article/view/553",
+          "publisher": "Muharrik: Jurnal Dakwah dan Sosial (2021)",
+          "title": "Sakralisasi mitos larangan keluar rumah saat magrib dalam film Sandekala",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        },
+        {
+          "id": "s03",
+          "url": "https://journal.unj.ac.id/unj/index.php/aksis/article/download/12152/7333",
+          "publisher": "AKSIS: Jurnal Pendidikan Bahasa dan Sastra Indonesia (2019)",
+          "title": "Mitos sandekala dalam novel Senjakala (Risa Saraswati)",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "illustrative",
+      "caveat": "Ini kepercayaan budaya, bukan fakta keberadaan makhluk. Narasikan sebagai 'kata orang tua dulu'."
+    },
+    {
+      "id": "r2-c02",
+      "topic_id": "sandekala-sareupna",
+      "claim": "Saat cahaya meredup (senja/mesopik), sel batang (rod) ikut bekerja bersama sel kerucut: warna tampak lebih pucat, merah menggelap lebih dulu, biru-hijau relatif lebih terang (efek Purkinje).",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s04",
+          "url": "https://en.wikipedia.org/wiki/Purkinje_effect",
+          "publisher": "Wikipedia",
+          "title": "Purkinje effect (titik awal; ganti ke sumber primer)",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        },
+        {
+          "id": "s05",
+          "url": "https://www.nature.com/articles/262601a0.pdf",
+          "publisher": "Nature (1976)",
+          "title": "Rod-cone mechanism underlying the Purkinje shift",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Ganti Wikipedia dengan buku ajar/ulasan primer sebelum naskah dikunci."
+    },
+    {
+      "id": "r2-c03",
+      "topic_id": "sandekala-sareupna",
+      "claim": "Larangan main saat senja kemungkinan berfungsi sebagai aturan keselamatan untuk anak (pamali sebagai cara menanamkan aturan).",
+      "status": "disputed",
+      "sources": [
+        {
+          "id": "s03",
+          "url": "https://journal.unj.ac.id/unj/index.php/aksis/article/download/12152/7333",
+          "publisher": "AKSIS: Jurnal Pendidikan Bahasa dan Sastra Indonesia (2019)",
+          "title": "Mitos sandekala dalam novel Senjakala (Risa Saraswati)",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "illustrative",
+      "caveat": "Ditolak 2026-11-27: MerahPutih (dibaca penuh) menyebut fungsi pamali waktu & ketidakseimbangan alam, bukan keselamatan. Lihat kelong-wewe-folklore/research/claims.json c10."
+    },
+    {
+      "id": "r2-c04",
+      "topic_id": "bau-melati-malam",
+      "claim": "Wangi melati sering dikaitkan dengan hal mistis/kuntilanak di Jawa; menurut budayawan UI, asosiasi ini berakar dari tradisi spiritual Jawa dan diperkuat film horor Suzzanna.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s06",
+          "url": "https://www.cnnindonesia.com/gaya-hidup/20161031185939-277-169204/misteri-wangi-melati-yang-mistis",
+          "publisher": "CNN Indonesia",
+          "title": "Misteri Wangi Melati yang Mistis",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        },
+        {
+          "id": "s07",
+          "url": "https://www.cnnindonesia.com/teknologi/20230222142559-199-916418/pakar-ungkap-asal-usul-kuntilanak-dan-alasannya-jadi-teror-abadi",
+          "publisher": "CNN Indonesia",
+          "title": "Pakar Ungkap Asal-usul Kuntilanak (mengutip Timo Duile)",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "illustrative",
+      "caveat": "Sumber jurnalistik yang mengutip pakar; cari sumber akademik bila memungkinkan."
+    },
+    {
+      "id": "r2-c05",
+      "topic_id": "bau-melati-malam",
+      "claim": "Bunga sedap malam (Polianthes tuberosa) mengeluarkan wangi secara berirama dan puncaknya di malam hari.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s08",
+          "url": "https://dx.doi.org/10.1093/pcp/pcx143",
+          "publisher": "Plant and Cell Physiology (Maiti & Mitra)",
+          "title": "Floral scent emission in Polianthes tuberosa: rhythmic, nocturnal peak",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Cek full text untuk jam puncak; jangan sebut angka yang belum dibaca."
+    },
+    {
+      "id": "r2-c06",
+      "topic_id": "bau-melati-malam",
+      "claim": "Senyawa wangi melati (Jasminum sambac) seperti linalool mendominasi wangi malam hari; sebagian gen pembentuk wangi di kelopak paling aktif di malam hari.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s09",
+          "url": "https://www.mdpi.com/2311-7524/12/1/10/html",
+          "publisher": "MDPI Horticulturae",
+          "title": "Terpene synthases behind nocturnal floral volatiles of Jasminum sambac",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Bukti berupa komposisi & ekspresi gen, bukan kurva total emisi. Hubungan ke penyerbuk ngengat perlu sumber tambahan."
+    },
+    {
+      "id": "r2-c07",
+      "topic_id": "kesurupan-massal-sekolah",
+      "claim": "Dalam psikologi, gejala yang menyebar dalam satu kelompok tanpa penyebab fisik dikenal sebagai mass psychogenic illness (histeria massal); sekolah adalah lokasi yang sering tercatat.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s10",
+          "url": "https://www.aafp.org/afp/2000/1215/p2649.html",
+          "publisher": "American Family Physician (Jones, 2000)",
+          "title": "Mass Psychogenic Illness: Role of the Individual Physician",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        },
+        {
+          "id": "s11",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3536509",
+          "publisher": "Journal of the Royal Society of Medicine (Bartholomew, Wessely, Rubin)",
+          "title": "Mass psychogenic illness and the social network",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        },
+        {
+          "id": "s13",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8829737",
+          "publisher": "PMC",
+          "title": "Meta-analysis of mass hysteria attack rates in children and adolescents",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Jangan menyatakan setiap kesurupan pasti MPI; hormati penjelasan agama."
+    },
+    {
+      "id": "r2-c08",
+      "topic_id": "kesurupan-massal-sekolah",
+      "claim": "Kelompok yang paling sering terdampak adalah remaja/anak, kelompok yang sedang stres, dan lebih sering perempuan.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s10",
+          "url": "https://www.aafp.org/afp/2000/1215/p2649.html",
+          "publisher": "American Family Physician (Jones, 2000)",
+          "title": "Mass Psychogenic Illness: Role of the Individual Physician",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        },
+        {
+          "id": "s13",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8829737",
+          "publisher": "PMC",
+          "title": "Meta-analysis of mass hysteria attack rates in children and adolescents",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Jangan memakai angka '99% perempuan' (kutipan psikolog di media populer, bukan data)."
+    },
+    {
+      "id": "r2-c09",
+      "topic_id": "kesurupan-massal-sekolah",
+      "claim": "Studi kasus SMA di Jakarta-Tangerang menafsirkan kesurupan massal sebagai penularan emosi (emotional contagion) dengan nuansa keyakinan supernatural.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s12",
+          "url": "https://journal.uinsgd.ac.id/index.php/psy/article/view/7940",
+          "publisher": "Psympathic: Jurnal Ilmiah Psikologi (Hamzah, 2021)",
+          "title": "Kesurupan Massal di Sekolah Menengah: Kerasukan Roh Jahat atau Emotional Contagion?",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Studi kualitatif 17 informan; jangan digeneralisasi."
+    },
+    {
+      "id": "r2-c10",
+      "topic_id": "kucing-natap-kosong",
+      "claim": "Kucing bisa mendengar nada jauh lebih tinggi dari manusia (Heffner & Heffner 1985: sampai ~85 kHz pada 70 dB SPL; manusia ~20 kHz).",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s14",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/4066516/",
+          "publisher": "Hearing Research (Heffner & Heffner, 1985)",
+          "title": "Hearing range of the domestic cat",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        },
+        {
+          "id": "s15",
+          "url": "https://lsu.edu/deafness/HearingRange.html",
+          "publisher": "Louisiana State University (Strain)",
+          "title": "How Well Do Dogs and Other Animals Hear?",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Angka beda antar studi (64 vs 85 kHz). Di VO cukup 'jauh lebih tinggi dari telinga kita'."
+    },
+    {
+      "id": "r2-c11",
+      "topic_id": "kucing-natap-kosong",
+      "claim": "Kucing punya tapetum lucidum (lapisan pemantul di mata) yang membantu melihat di cahaya redup.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s16",
+          "url": "https://en.wikipedia.org/wiki/Tapetum_lucidum",
+          "publisher": "Wikipedia",
+          "title": "Tapetum lucidum (titik awal; ganti ke sumber primer)",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Ganti Wikipedia dengan sumber primer; angka '6x lebih peka' TIDAK terverifikasi, jangan dipakai."
+    },
+    {
+      "id": "r2-c12",
+      "topic_id": "dipanggil-nama-sendirian",
+      "claim": "Mendengar suara/nama dipanggil saat hendak tidur atau baru bangun (halusinasi hipnagogik/hipnopompik) dilaporkan juga oleh orang sehat dan biasanya singkat.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s17",
+          "url": "https://api.philpapers.org/rec/JONAPS",
+          "publisher": "Jones, Fernyhough & Laroi (2010)",
+          "title": "A phenomenological survey of auditory verbal hallucinations in the hypnagogic and hypnopompic states",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        },
+        {
+          "id": "s18",
+          "url": "https://orbi.uliege.be/bitstream/2268/291501/1/Bless%20et%20al%202021%20in%20the%20twillight%20zone.pdf",
+          "publisher": "Bless et al. (2021)",
+          "title": "In the twilight zone: hypnagogic/hypnopompic hallucinations in the general population",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        },
+        {
+          "id": "s19",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10078162/",
+          "publisher": "Journal of Sleep Research (PMC)",
+          "title": "Review table of sleep-related hallucinations in healthy samples",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Angka 60-70% di situs kesehatan TIDAK punya sumber primer; jangan dipakai."
+    },
+    {
+      "id": "r2-c13",
+      "topic_id": "dipanggil-nama-sendirian",
+      "claim": "Kepercayaan lokal: jangan menyahut bila dipanggil di malam hari/tempat sepi.",
+      "status": "unverified",
+      "sources": [],
+      "shot_ids": [],
+      "visualization_type": "illustrative",
+      "caveat": "Belum ada sumber folklor; cari sebelum dipakai."
+    },
+    {
+      "id": "r2-c14",
+      "topic_id": "kaget-jatuh-mau-tidur",
+      "claim": "Hypnic jerk (sentakan saat mulai tertidur) dialami sekitar 60-70% orang, semua umur dan jenis kelamin.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s20",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28007358/",
+          "publisher": "Sleep Medicine (2016)",
+          "title": "Hypnic jerks: prevalence 60-70% in the general population",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Klaim 'tidak berbahaya' perlu dicek di full text."
+    },
+    {
+      "id": "r2-c15",
+      "topic_id": "jam-3-pagi",
+      "claim": "Fase tidur REM (fase mimpi) makin panjang menjelang pagi; tidur dalam lebih banyak di awal malam.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s21",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK19956/",
+          "publisher": "NCBI Bookshelf (Institute of Medicine)",
+          "title": "Sleep Physiology - REM increases across the night",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Aman."
+    },
+    {
+      "id": "r2-c16",
+      "topic_id": "jam-3-pagi",
+      "claim": "Terbangun singkat di antara siklus tidur adalah hal normal; jam 3 sering diingat karena jatuh di antara siklus.",
+      "status": "unverified",
+      "sources": [],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Butuh sumber kedokteran tidur. Mitos 'jam 3 = jam setan' juga butuh sumber folklor."
+    },
+    {
+      "id": "r2-c17",
+      "topic_id": "merasa-diawasi",
+      "claim": "Saat arah tatapan wajah tidak jelas, orang cenderung menilai tatapan itu mengarah ke dirinya.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s22",
+          "url": "https://qmro.qmul.ac.uk/xmlui/handle/123456789/10956",
+          "publisher": "Current Biology (Mareschal, Calder & Clifford, 2013)",
+          "title": "Humans Have an Expectation That Gaze Is Directed Toward Them",
+          "inspected": "ringkasan hasil pencarian 2026-11-27; full text BELUM dibuka"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Studi tentang wajah yang terlihat, BUKAN tentang 'merasa diliatin dari belakang'. Jangan diperluas."
+    }
+  ]
+}

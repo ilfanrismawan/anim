@@ -1,0 +1,1148 @@
+{
+ "source": "voice over.mp3",
+ "model": "faster-whisper medium int8",
+ "language": "id",
+ "duration": 78.524,
+ "words": [
+  {
+   "word": "nge",
+   "start": 0.0,
+   "end": 0.3,
+   "prob": 0.202
+  },
+  {
+   "word": "-sareupna.",
+   "start": 0.3,
+   "end": 1.04,
+   "prob": 0.462
+  },
+  {
+   "word": "Maneh",
+   "start": 1.2,
+   "end": 1.5,
+   "prob": 0.683
+  },
+  {
+   "word": "masih",
+   "start": 1.5,
+   "end": 1.68,
+   "prob": 0.949
+  },
+  {
+   "word": "ulin",
+   "start": 1.68,
+   "end": 2.0,
+   "prob": 0.587
+  },
+  {
+   "word": "di",
+   "start": 2.0,
+   "end": 2.2,
+   "prob": 0.58
+  },
+  {
+   "word": "luar,",
+   "start": 2.2,
+   "end": 2.68,
+   "prob": 0.995
+  },
+  {
+   "word": "ulah",
+   "start": 2.92,
+   "end": 3.1,
+   "prob": 0.81
+  },
+  {
+   "word": "ke",
+   "start": 3.1,
+   "end": 3.26,
+   "prob": 0.26
+  },
+  {
+   "word": "luar",
+   "start": 3.26,
+   "end": 3.5,
+   "prob": 0.992
+  },
+  {
+   "word": "pas",
+   "start": 3.5,
+   "end": 3.66,
+   "prob": 0.981
+  },
+  {
+   "word": "magrib,",
+   "start": 3.66,
+   "end": 4.12,
+   "prob": 0.679
+  },
+  {
+   "word": "pamali!",
+   "start": 4.32,
+   "end": 4.84,
+   "prob": 0.937
+  },
+  {
+   "word": "Bisa",
+   "start": 5.06,
+   "end": 5.28,
+   "prob": 0.743
+  },
+  {
+   "word": "diculik",
+   "start": 5.28,
+   "end": 5.76,
+   "prob": 0.952
+  },
+  {
+   "word": "kelong",
+   "start": 5.76,
+   "end": 6.02,
+   "prob": 0.314
+  },
+  {
+   "word": "wewe!",
+   "start": 6.02,
+   "end": 6.34,
+   "prob": 0.917
+  },
+  {
+   "word": "Inama",
+   "start": 6.82,
+   "end": 7.42,
+   "prob": 0.535
+  },
+  {
+   "word": "syududu!",
+   "start": 7.42,
+   "end": 8.2,
+   "prob": 0.67
+  },
+  {
+   "word": "Kata",
+   "start": 8.54,
+   "end": 8.76,
+   "prob": 0.824
+  },
+  {
+   "word": "orang",
+   "start": 8.76,
+   "end": 9.0,
+   "prob": 0.976
+  },
+  {
+   "word": "Sunda",
+   "start": 9.0,
+   "end": 9.4,
+   "prob": 0.816
+  },
+  {
+   "word": "Bahela,",
+   "start": 9.4,
+   "end": 9.96,
+   "prob": 0.696
+  },
+  {
+   "word": "kelong",
+   "start": 10.2,
+   "end": 10.54,
+   "prob": 0.734
+  },
+  {
+   "word": "wewe",
+   "start": 10.54,
+   "end": 10.84,
+   "prob": 0.995
+  },
+  {
+   "word": "suka",
+   "start": 10.84,
+   "end": 11.14,
+   "prob": 0.991
+  },
+  {
+   "word": "nyulik",
+   "start": 11.14,
+   "end": 11.5,
+   "prob": 0.974
+  },
+  {
+   "word": "anak",
+   "start": 11.5,
+   "end": 11.78,
+   "prob": 0.992
+  },
+  {
+   "word": "yang",
+   "start": 11.78,
+   "end": 12.02,
+   "prob": 0.978
+  },
+  {
+   "word": "masih",
+   "start": 12.02,
+   "end": 12.28,
+   "prob": 0.998
+  },
+  {
+   "word": "main",
+   "start": 12.28,
+   "end": 12.54,
+   "prob": 0.955
+  },
+  {
+   "word": "pas",
+   "start": 12.54,
+   "end": 12.76,
+   "prob": 0.995
+  },
+  {
+   "word": "sarepna.",
+   "start": 12.76,
+   "end": 13.48,
+   "prob": 0.755
+  },
+  {
+   "word": "Katanya,",
+   "start": 14.02,
+   "end": 14.62,
+   "prob": 0.984
+  },
+  {
+   "word": "anaknya",
+   "start": 14.96,
+   "end": 15.24,
+   "prob": 0.976
+  },
+  {
+   "word": "disembunyiin",
+   "start": 15.24,
+   "end": 15.98,
+   "prob": 0.817
+  },
+  {
+   "word": "di",
+   "start": 15.98,
+   "end": 16.14,
+   "prob": 0.995
+  },
+  {
+   "word": "atas",
+   "start": 16.14,
+   "end": 16.28,
+   "prob": 0.852
+  },
+  {
+   "word": "pohon",
+   "start": 16.28,
+   "end": 16.54,
+   "prob": 0.994
+  },
+  {
+   "word": "kawung.",
+   "start": 16.54,
+   "end": 17.4,
+   "prob": 0.955
+  },
+  {
+   "word": "Ada",
+   "start": 17.58,
+   "end": 17.74,
+   "prob": 0.987
+  },
+  {
+   "word": "yang",
+   "start": 17.74,
+   "end": 17.92,
+   "prob": 0.997
+  },
+  {
+   "word": "cerita,",
+   "start": 17.92,
+   "end": 18.54,
+   "prob": 0.996
+  },
+  {
+   "word": "di",
+   "start": 18.72,
+   "end": 18.82,
+   "prob": 0.993
+  },
+  {
+   "word": "kampungna",
+   "start": 18.82,
+   "end": 19.32,
+   "prob": 0.915
+  },
+  {
+   "word": "pernah",
+   "start": 19.32,
+   "end": 19.62,
+   "prob": 0.991
+  },
+  {
+   "word": "ada",
+   "start": 19.62,
+   "end": 19.9,
+   "prob": 0.997
+  },
+  {
+   "word": "anak",
+   "start": 19.9,
+   "end": 20.14,
+   "prob": 0.992
+  },
+  {
+   "word": "hilang",
+   "start": 20.14,
+   "end": 20.54,
+   "prob": 0.997
+  },
+  {
+   "word": "pas",
+   "start": 20.54,
+   "end": 20.76,
+   "prob": 0.999
+  },
+  {
+   "word": "magrib.",
+   "start": 20.76,
+   "end": 21.32,
+   "prob": 0.976
+  },
+  {
+   "word": "Warga",
+   "start": 21.7,
+   "end": 22.02,
+   "prob": 0.904
+  },
+  {
+   "word": "nyari",
+   "start": 22.02,
+   "end": 22.58,
+   "prob": 0.98
+  },
+  {
+   "word": "semalaman,",
+   "start": 22.58,
+   "end": 23.18,
+   "prob": 0.796
+  },
+  {
+   "word": "sambil",
+   "start": 23.38,
+   "end": 23.66,
+   "prob": 0.997
+  },
+  {
+   "word": "nabeuh",
+   "start": 23.66,
+   "end": 24.04,
+   "prob": 0.327
+  },
+  {
+   "word": "panci",
+   "start": 24.04,
+   "end": 24.34,
+   "prob": 0.961
+  },
+  {
+   "word": "sama",
+   "start": 24.34,
+   "end": 24.6,
+   "prob": 0.968
+  },
+  {
+   "word": "tampah.",
+   "start": 24.6,
+   "end": 25.38,
+   "prob": 0.959
+  },
+  {
+   "word": "Besok",
+   "start": 25.38,
+   "end": 25.8,
+   "prob": 0.895
+  },
+  {
+   "word": "pagina,",
+   "start": 25.8,
+   "end": 26.38,
+   "prob": 0.745
+  },
+  {
+   "word": "anak",
+   "start": 26.7,
+   "end": 26.78,
+   "prob": 0.913
+  },
+  {
+   "word": "etatnya",
+   "start": 26.78,
+   "end": 27.16,
+   "prob": 0.682
+  },
+  {
+   "word": "ketemu",
+   "start": 27.16,
+   "end": 27.84,
+   "prob": 0.995
+  },
+  {
+   "word": "di",
+   "start": 27.84,
+   "end": 28.16,
+   "prob": 0.821
+  },
+  {
+   "word": "bawah",
+   "start": 28.16,
+   "end": 28.38,
+   "prob": 0.996
+  },
+  {
+   "word": "pohon",
+   "start": 28.38,
+   "end": 28.68,
+   "prob": 0.983
+  },
+  {
+   "word": "pisang",
+   "start": 28.68,
+   "end": 29.0,
+   "prob": 0.998
+  },
+  {
+   "word": "deket",
+   "start": 29.0,
+   "end": 29.28,
+   "prob": 0.82
+  },
+  {
+   "word": "kuburan.",
+   "start": 29.28,
+   "end": 29.88,
+   "prob": 0.987
+  },
+  {
+   "word": "Kenapa",
+   "start": 30.3,
+   "end": 30.68,
+   "prob": 0.956
+  },
+  {
+   "word": "ceritanya",
+   "start": 30.68,
+   "end": 31.18,
+   "prob": 0.989
+  },
+  {
+   "word": "hampir",
+   "start": 31.18,
+   "end": 31.52,
+   "prob": 0.996
+  },
+  {
+   "word": "selalu",
+   "start": 31.52,
+   "end": 31.9,
+   "prob": 0.998
+  },
+  {
+   "word": "pas",
+   "start": 31.9,
+   "end": 32.08,
+   "prob": 0.761
+  },
+  {
+   "word": "sarepna?",
+   "start": 32.08,
+   "end": 32.6,
+   "prob": 0.559
+  },
+  {
+   "word": "Dan",
+   "start": 32.96,
+   "end": 33.18,
+   "prob": 0.859
+  },
+  {
+   "word": "kenapa",
+   "start": 33.18,
+   "end": 33.68,
+   "prob": 0.991
+  },
+  {
+   "word": "ketemunya",
+   "start": 33.68,
+   "end": 34.16,
+   "prob": 0.982
+  },
+  {
+   "word": "di",
+   "start": 34.16,
+   "end": 34.34,
+   "prob": 0.682
+  },
+  {
+   "word": "tempat",
+   "start": 34.34,
+   "end": 34.62,
+   "prob": 0.999
+  },
+  {
+   "word": "aneh?",
+   "start": 34.62,
+   "end": 34.94,
+   "prob": 0.99
+  },
+  {
+   "word": "Cek",
+   "start": 35.38,
+   "end": 35.62,
+   "prob": 0.913
+  },
+  {
+   "word": "beja,",
+   "start": 35.62,
+   "end": 36.04,
+   "prob": 0.941
+  },
+  {
+   "word": "di",
+   "start": 36.38,
+   "end": 36.48,
+   "prob": 0.934
+  },
+  {
+   "word": "mata",
+   "start": 36.48,
+   "end": 36.76,
+   "prob": 0.999
+  },
+  {
+   "word": "ada",
+   "start": 36.76,
+   "end": 37.0,
+   "prob": 0.998
+  },
+  {
+   "word": "sel",
+   "start": 37.0,
+   "end": 37.22,
+   "prob": 0.957
+  },
+  {
+   "word": "kerucut",
+   "start": 37.22,
+   "end": 37.7,
+   "prob": 0.981
+  },
+  {
+   "word": "buat",
+   "start": 37.7,
+   "end": 37.9,
+   "prob": 0.969
+  },
+  {
+   "word": "liat",
+   "start": 37.9,
+   "end": 38.14,
+   "prob": 0.793
+  },
+  {
+   "word": "warna,",
+   "start": 38.14,
+   "end": 38.72,
+   "prob": 0.987
+  },
+  {
+   "word": "dan",
+   "start": 38.86,
+   "end": 38.98,
+   "prob": 0.989
+  },
+  {
+   "word": "sel",
+   "start": 38.98,
+   "end": 39.2,
+   "prob": 0.999
+  },
+  {
+   "word": "batang",
+   "start": 39.2,
+   "end": 39.64,
+   "prob": 0.994
+  },
+  {
+   "word": "buat",
+   "start": 39.64,
+   "end": 39.86,
+   "prob": 0.988
+  },
+  {
+   "word": "liat",
+   "start": 39.86,
+   "end": 40.12,
+   "prob": 0.999
+  },
+  {
+   "word": "pas",
+   "start": 40.12,
+   "end": 40.3,
+   "prob": 0.998
+  },
+  {
+   "word": "gelap.",
+   "start": 40.3,
+   "end": 40.96,
+   "prob": 0.999
+  },
+  {
+   "word": "Pas",
+   "start": 41.14,
+   "end": 41.28,
+   "prob": 0.987
+  },
+  {
+   "word": "senja,",
+   "start": 41.28,
+   "end": 41.82,
+   "prob": 0.958
+  },
+  {
+   "word": "dua",
+   "start": 42.04,
+   "end": 42.16,
+   "prob": 0.985
+  },
+  {
+   "word": "-duanya",
+   "start": 42.16,
+   "end": 42.4,
+   "prob": 0.978
+  },
+  {
+   "word": "kerja",
+   "start": 42.4,
+   "end": 42.78,
+   "prob": 0.998
+  },
+  {
+   "word": "bareng,",
+   "start": 42.78,
+   "end": 43.28,
+   "prob": 0.999
+  },
+  {
+   "word": "siga",
+   "start": 43.46,
+   "end": 43.76,
+   "prob": 0.463
+  },
+  {
+   "word": "ganti",
+   "start": 43.76,
+   "end": 44.1,
+   "prob": 0.981
+  },
+  {
+   "word": "sif.",
+   "start": 44.1,
+   "end": 44.44,
+   "prob": 0.666
+  },
+  {
+   "word": "Warna",
+   "start": 44.8,
+   "end": 45.12,
+   "prob": 0.965
+  },
+  {
+   "word": "merah",
+   "start": 45.12,
+   "end": 45.48,
+   "prob": 0.998
+  },
+  {
+   "word": "jadi",
+   "start": 45.48,
+   "end": 45.68,
+   "prob": 0.972
+  },
+  {
+   "word": "gelap",
+   "start": 45.68,
+   "end": 45.98,
+   "prob": 0.999
+  },
+  {
+   "word": "duluan,",
+   "start": 45.98,
+   "end": 46.42,
+   "prob": 0.998
+  },
+  {
+   "word": "lama",
+   "start": 46.8,
+   "end": 46.98,
+   "prob": 0.96
+  },
+  {
+   "word": "-lama",
+   "start": 46.98,
+   "end": 47.22,
+   "prob": 0.986
+  },
+  {
+   "word": "warna",
+   "start": 47.22,
+   "end": 47.56,
+   "prob": 0.951
+  },
+  {
+   "word": "memudar,",
+   "start": 47.56,
+   "end": 48.22,
+   "prob": 0.987
+  },
+  {
+   "word": "dan",
+   "start": 48.42,
+   "end": 48.52,
+   "prob": 0.996
+  },
+  {
+   "word": "bentuk",
+   "start": 48.52,
+   "end": 48.92,
+   "prob": 0.991
+  },
+  {
+   "word": "jadi",
+   "start": 48.92,
+   "end": 49.12,
+   "prob": 0.993
+  },
+  {
+   "word": "samar.",
+   "start": 49.12,
+   "end": 49.7,
+   "prob": 0.987
+  },
+  {
+   "word": "Jadi",
+   "start": 50.04,
+   "end": 50.22,
+   "prob": 0.992
+  },
+  {
+   "word": "pas",
+   "start": 50.22,
+   "end": 50.42,
+   "prob": 0.973
+  },
+  {
+   "word": "sarepna,",
+   "start": 50.42,
+   "end": 51.04,
+   "prob": 0.981
+  },
+  {
+   "word": "jalan",
+   "start": 51.36,
+   "end": 51.52,
+   "prob": 0.981
+  },
+  {
+   "word": "pulang",
+   "start": 51.52,
+   "end": 51.8,
+   "prob": 0.997
+  },
+  {
+   "word": "bisa",
+   "start": 51.8,
+   "end": 52.08,
+   "prob": 0.991
+  },
+  {
+   "word": "kelihatan",
+   "start": 52.08,
+   "end": 52.64,
+   "prob": 0.911
+  },
+  {
+   "word": "beda",
+   "start": 52.64,
+   "end": 53.06,
+   "prob": 0.986
+  },
+  {
+   "word": "banget.",
+   "start": 53.06,
+   "end": 53.28,
+   "prob": 0.994
+  },
+  {
+   "word": "Kata",
+   "start": 53.28,
+   "end": 53.94,
+   "prob": 0.839
+  },
+  {
+   "word": "ahli",
+   "start": 53.94,
+   "end": 54.16,
+   "prob": 0.969
+  },
+  {
+   "word": "pencarian",
+   "start": 54.16,
+   "end": 54.64,
+   "prob": 0.958
+  },
+  {
+   "word": "orang",
+   "start": 54.64,
+   "end": 54.82,
+   "prob": 0.977
+  },
+  {
+   "word": "hilang,",
+   "start": 54.82,
+   "end": 55.5,
+   "prob": 0.995
+  },
+  {
+   "word": "anak",
+   "start": 55.78,
+   "end": 55.78,
+   "prob": 0.974
+  },
+  {
+   "word": "kecil",
+   "start": 55.78,
+   "end": 56.12,
+   "prob": 0.994
+  },
+  {
+   "word": "yang",
+   "start": 56.12,
+   "end": 56.26,
+   "prob": 0.988
+  },
+  {
+   "word": "tersesat",
+   "start": 56.26,
+   "end": 56.78,
+   "prob": 0.992
+  },
+  {
+   "word": "kadang",
+   "start": 56.78,
+   "end": 57.14,
+   "prob": 0.967
+  },
+  {
+   "word": "malah",
+   "start": 57.14,
+   "end": 57.4,
+   "prob": 0.994
+  },
+  {
+   "word": "mumpet.",
+   "start": 57.4,
+   "end": 58.04,
+   "prob": 0.956
+  },
+  {
+   "word": "Takut",
+   "start": 58.22,
+   "end": 58.58,
+   "prob": 0.987
+  },
+  {
+   "word": "sama",
+   "start": 58.58,
+   "end": 58.84,
+   "prob": 0.961
+  },
+  {
+   "word": "orang",
+   "start": 58.84,
+   "end": 59.0,
+   "prob": 0.998
+  },
+  {
+   "word": "asing,",
+   "start": 59.0,
+   "end": 59.5,
+   "prob": 0.996
+  },
+  {
+   "word": "atau",
+   "start": 59.74,
+   "end": 59.84,
+   "prob": 0.983
+  },
+  {
+   "word": "takut",
+   "start": 59.84,
+   "end": 60.12,
+   "prob": 0.995
+  },
+  {
+   "word": "dimarahin,",
+   "start": 60.12,
+   "end": 60.9,
+   "prob": 0.907
+  },
+  {
+   "word": "jadi",
+   "start": 61.06,
+   "end": 61.22,
+   "prob": 0.977
+  },
+  {
+   "word": "diem",
+   "start": 61.22,
+   "end": 61.64,
+   "prob": 0.854
+  },
+  {
+   "word": "aja",
+   "start": 61.64,
+   "end": 61.86,
+   "prob": 0.918
+  },
+  {
+   "word": "pas",
+   "start": 61.86,
+   "end": 62.08,
+   "prob": 0.986
+  },
+  {
+   "word": "namanya",
+   "start": 62.08,
+   "end": 62.38,
+   "prob": 0.981
+  },
+  {
+   "word": "dipanggil.",
+   "start": 62.38,
+   "end": 63.16,
+   "prob": 0.98
+  },
+  {
+   "word": "Itu",
+   "start": 63.48,
+   "end": 63.6,
+   "prob": 0.98
+  },
+  {
+   "word": "sebab",
+   "start": 63.6,
+   "end": 64.0,
+   "prob": 0.973
+  },
+  {
+   "word": "ayah",
+   "start": 64.0,
+   "end": 64.76,
+   "prob": 0.735
+  },
+  {
+   "word": "anak",
+   "start": 64.76,
+   "end": 64.96,
+   "prob": 0.939
+  },
+  {
+   "word": "yang",
+   "start": 64.96,
+   "end": 65.16,
+   "prob": 0.975
+  },
+  {
+   "word": "ketemu",
+   "start": 65.16,
+   "end": 65.48,
+   "prob": 0.98
+  },
+  {
+   "word": "di",
+   "start": 65.48,
+   "end": 65.66,
+   "prob": 0.625
+  },
+  {
+   "word": "tempat",
+   "start": 65.66,
+   "end": 66.04,
+   "prob": 0.999
+  },
+  {
+   "word": "cek",
+   "start": 66.04,
+   "end": 66.3,
+   "prob": 0.801
+  },
+  {
+   "word": "katanya",
+   "start": 66.3,
+   "end": 66.68,
+   "prob": 0.979
+  },
+  {
+   "word": "udah",
+   "start": 66.68,
+   "end": 66.9,
+   "prob": 0.849
+  },
+  {
+   "word": "dicari.",
+   "start": 66.9,
+   "end": 67.5,
+   "prob": 0.953
+  },
+  {
+   "word": "Makanya",
+   "start": 68.14,
+   "end": 68.74,
+   "prob": 0.981
+  },
+  {
+   "word": "pas",
+   "start": 68.74,
+   "end": 69.06,
+   "prob": 0.901
+  },
+  {
+   "word": "sarepnya,",
+   "start": 69.06,
+   "end": 69.86,
+   "prob": 0.733
+  },
+  {
+   "word": "dunia",
+   "start": 69.88,
+   "end": 70.3,
+   "prob": 0.993
+  },
+  {
+   "word": "terasa",
+   "start": 70.3,
+   "end": 70.62,
+   "prob": 0.986
+  },
+  {
+   "word": "beda,",
+   "start": 70.62,
+   "end": 71.36,
+   "prob": 0.99
+  },
+  {
+   "word": "dan",
+   "start": 71.58,
+   "end": 71.72,
+   "prob": 0.988
+  },
+  {
+   "word": "sedikit",
+   "start": 71.72,
+   "end": 72.28,
+   "prob": 0.998
+  },
+  {
+   "word": "menyeramkan.",
+   "start": 72.28,
+   "end": 73.06,
+   "prob": 0.982
+  },
+  {
+   "word": "Jadi,",
+   "start": 73.46,
+   "end": 73.86,
+   "prob": 0.97
+  },
+  {
+   "word": "kalau",
+   "start": 74.06,
+   "end": 74.12,
+   "prob": 0.504
+  },
+  {
+   "word": "dipanggil",
+   "start": 74.12,
+   "end": 74.54,
+   "prob": 0.993
+  },
+  {
+   "word": "pulang",
+   "start": 74.54,
+   "end": 74.88,
+   "prob": 0.965
+  },
+  {
+   "word": "pas",
+   "start": 74.88,
+   "end": 75.12,
+   "prob": 0.996
+  },
+  {
+   "word": "sarepna,",
+   "start": 75.12,
+   "end": 75.72,
+   "prob": 0.684
+  },
+  {
+   "word": "balik",
+   "start": 76.02,
+   "end": 76.3,
+   "prob": 0.908
+  },
+  {
+   "word": "weh!",
+   "start": 76.3,
+   "end": 76.8,
+   "prob": 0.883
+  },
+  {
+   "word": "Mata",
+   "start": 76.94,
+   "end": 77.16,
+   "prob": 0.75
+  },
+  {
+   "word": "maneh",
+   "start": 77.16,
+   "end": 77.48,
+   "prob": 0.709
+  },
+  {
+   "word": "OG",
+   "start": 77.48,
+   "end": 77.66,
+   "prob": 0.392
+  },
+  {
+   "word": "ker",
+   "start": 77.66,
+   "end": 77.86,
+   "prob": 0.547
+  },
+  {
+   "word": "ganti",
+   "start": 77.86,
+   "end": 78.1,
+   "prob": 0.669
+  },
+  {
+   "word": "sif!",
+   "start": 78.1,
+   "end": 78.32,
+   "prob": 0.69
+  }
+ ]
+}

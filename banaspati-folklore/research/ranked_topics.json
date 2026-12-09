@@ -1,0 +1,55 @@
+{
+  "rubric_weights": {
+    "curiosity": 0.23,
+    "familiarity": 0.17,
+    "visualizability": 0.22,
+    "learning_value": 0.2,
+    "differentiation": 0.1,
+    "feasibility": 0.08
+  },
+  "ranked_topics": [
+    {
+      "id": "banaspati",
+      "title": "Banaspati: Kenapa Ada Bola Api Terbang di Rawa & Kuburan?",
+      "score_out_of_5": 4.75,
+      "research_status": "verified",
+      "production_ready": true
+    },
+    {
+      "id": "genderuwo-beringin",
+      "title": "Kenapa Pohon Beringin Besar Dibilang Ada Genderuwo? Rahasia Nenek Moyang Jaga Air",
+      "score_out_of_5": 4.59,
+      "research_status": "verified",
+      "production_ready": true
+    },
+    {
+      "id": "pocong",
+      "title": "Kenapa Pocong Digambarkan Melompat? Asal-Usul Wedon & Mitos Tali Kafan",
+      "score_out_of_5": 4.4,
+      "research_status": "verified",
+      "production_ready": true
+    },
+    {
+      "id": "tuyul",
+      "title": "Tuyul: Kenapa Cerita Hantu Pencuri Uang Ini Populer Saat Krisis 1929?",
+      "score_out_of_5": 4.18,
+      "research_status": "qualified",
+      "production_ready": true
+    },
+    {
+      "id": "wewe-gombel",
+      "title": "Wewe Gombel: Hantu Penculik Anak atau Aturan Keselamatan Magrib?",
+      "score_out_of_5": 4.17,
+      "research_status": "qualified",
+      "production_ready": true
+    },
+    {
+      "id": "kuyang-leak",
+      "title": "Kuyang & Leak: Asal-Usul Cerita Makhluk Malam di Nusantara",
+      "score_out_of_5": 3.93,
+      "research_status": "qualified",
+      "production_ready": true
+    }
+  ],
+  "warning": "Editorial scores do not verify factual claims or source authenticity."
+}

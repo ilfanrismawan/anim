@@ -1,0 +1,84 @@
+{
+  "sources": [
+    {
+      "id": "i01",
+      "url": "https://support.apple.com/en-us/101565",
+      "publisher": "Apple Support",
+      "title": "If an 'Accessory may not be supported' alert appears on your Apple device",
+      "accessed": "2026-11-29",
+      "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+    },
+    {
+      "id": "i02",
+      "url": "https://support.apple.com/guide/security/sec70a4f377d/web",
+      "publisher": "Apple Platform Security",
+      "title": "Verifying accessories for Apple devices and services",
+      "accessed": "2026-11-29",
+      "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+    },
+    {
+      "id": "i03",
+      "url": "https://support.apple.com/en-us/103256",
+      "publisher": "Apple Support",
+      "title": "About genuine iPhone displays",
+      "accessed": "2026-11-29",
+      "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+    },
+    {
+      "id": "i04",
+      "url": "https://www.ifixit.com/Answers/View/784185/Auto+Brightness+and+True+tone+not+working+after+display+swap",
+      "publisher": "iFixit Answers",
+      "title": "Auto Brightness and True tone not working after display swap",
+      "accessed": "2026-11-29",
+      "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka (forum/anekdot)"
+    },
+    {
+      "id": "i05",
+      "url": "https://support.apple.com/en-us/102643",
+      "publisher": "Apple Support",
+      "title": "If you see a liquid-detection alert on your iPhone",
+      "accessed": "2026-11-29",
+      "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+    },
+    {
+      "id": "i06",
+      "url": "https://www.ifixit.com/Wiki/Liquid_Detected_in_Lightning_Connector",
+      "publisher": "iFixit Wiki",
+      "title": "Liquid Detected in Lightning Connector",
+      "accessed": "2026-11-29",
+      "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka (dugaan pihak ketiga)"
+    },
+    {
+      "id": "i07",
+      "url": "https://discussions.apple.com/docs/DOC-250004327",
+      "publisher": "Apple Community (pengguna, bukan Apple)",
+      "title": "iPhone Camera Lens Flare and Reflections",
+      "accessed": "2026-11-29",
+      "inspected": "dicoba dibuka 2026-11-29 tapi GAGAL dimuat; isi hanya dari ringkasan pencarian (redirect ke beranda Apple)"
+    },
+    {
+      "id": "i08",
+      "url": "https://9to5mac.com/2023/12/02/heres-whats-actually-going-on-in-that-viral-glitch-in-the-matrix-iphone-mirror-picture/",
+      "publisher": "9to5Mac",
+      "title": "Here's what's actually going on in that viral 'glitch in the matrix' iPhone mirror picture",
+      "accessed": "2026-11-29",
+      "inspected": "full text dibaca 2026-11-29 (web-fetch)"
+    },
+    {
+      "id": "i09",
+      "url": "https://9to5mac.com/2025/09/24/why-iphone-17-pro-doesnt-have-apples-new-c1x-modem/",
+      "publisher": "9to5Mac",
+      "title": "Why iPhone 17 Pro doesn't have Apple's new C1X modem",
+      "accessed": "2026-11-29",
+      "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+    },
+    {
+      "id": "i10",
+      "url": "https://www.macrumors.com/2025/09/19/iphone-17-pro-max-qualcomm-snapdragon-x80",
+      "publisher": "MacRumors",
+      "title": "iPhone 17 Pro Max Teardown Reveals Qualcomm's Snapdragon X80 Modem",
+      "accessed": "2026-11-29",
+      "inspected": "ringkasan hasil pencarian 2026-11-29; full text BELUM dibuka"
+    }
+  ]
+}

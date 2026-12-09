@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Pack one or more projects for a vast.ai render run (run locally in Git Bash from D:\Anim).
+#   bash tools/vast_render/make_bundle.sh ngaca-peuting anneliese-michel hypnic-jerk ...
+# -> exports/vast_bundle_<YYYYmmdd_HHMM>.tar  with  vast_render/ + <project>/<scenes|shots>/shot_*.blend
+# Every scene is re-saved through Blender into a staging copy with external textures packed
+# (sources untouched). Only the shot scenes travel; assets/, qa/, previews/ stay home.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+[ $# -gt 0 ] || { echo "usage: bash tools/vast_render/make_bundle.sh <project> [...]"; exit 2; }
+B="${BLENDER:-$(ls -d "/c/Program Files/Blender Foundation/Blender 5.2/blender.exe" 2>/dev/null)}"
+stamp=$(date +%Y%m%d_%H%M); out="exports/vast_bundle_${stamp}.tar"
+stage="exports/_vast_stage_${stamp}"; mkdir -p "$stage/vast_render"
+cp tools/vast_render/{render_shot.py,run_vast.sh,README_VAST.md} "$stage/vast_render/"
+pairs=()
+for p in "$@"; do
+  sd="scenes"; ls "$p"/$sd/shot_*.blend >/dev/null 2>&1 || sd="shots"
+  ls "$p"/$sd/shot_*.blend >/dev/null 2>&1 || { echo "no $p/scenes|shots/shot_*.blend"; exit 1; }
+  for f in "$p"/$sd/shot_*.blend; do pairs+=("$(pwd -W)/$f" "$(pwd -W)/$stage/$f"); done
+  mkdir -p "$stage/$p"; [ -f "$p/render_config.json" ] && cp "$p/render_config.json" "$stage/$p/" 2>/dev/null || true
+  echo "$p: $(ls "$p"/$sd/shot_*.blend | wc -l) shots ($sd/)"
+done
+"$B" -b --factory-startup --python tools/vast_render/pack_scenes.py -- "${pairs[@]}" 2>&1 | grep -E "^(PACKED|COPIED|MISSING)|Error" \
+  | tee "$stage/pack_report.txt"
+if grep -q "^MISSING" "$stage/pack_report.txt"; then echo "STOP: missing external files (see above)"; exit 1; fi
+tar -cf "$out" -C "$stage" .
+rm -rf "$stage"
+echo "WROTE $out ($(du -h "$out" | cut -f1))"

@@ -1,0 +1,902 @@
+{
+ "source": "voice over.mp3",
+ "model": "faster-whisper medium int8",
+ "language": "id",
+ "duration": 60.918,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.92,
+   "text": "Bayangin, awak dirimu leumpang sendiri, tapi bukan maneh yang ngatur."
+  },
+  {
+   "start": 5.32,
+   "end": 11.14,
+   "text": "Ini kejadian kisah nyata, di hutan tropis, ke semut. Pelakunya jamur kecil."
+  },
+  {
+   "start": 11.34,
+   "end": 14.86,
+   "text": "Jamurnya masuk ke badan semut. Semutnya ninggalin sarang."
+  },
+  {
+   "start": 15.08,
+   "end": 18.02,
+   "text": "Jalan sendirian, sempoyongan terus jatuh."
+  },
+  {
+   "start": 18.14,
+   "end": 21.34,
+   "text": "Tapi dia bangun lagi, dan manjat tanaman kecil."
+  },
+  {
+   "start": 21.52,
+   "end": 24.42,
+   "text": "Kingginya kira-kira sepanjang penggaris dari tanah."
+  },
+  {
+   "start": 24.52,
+   "end": 27.84,
+   "text": "Pas tengah hari, dia gigit tulang daun dibawah daun."
+  },
+  {
+   "start": 27.84,
+   "end": 30.44,
+   "text": "Rahangnya kekunci, gak bisa lepas lagi."
+  },
+  {
+   "start": 30.7,
+   "end": 32.8,
+   "text": "Ilmuwan ngintip ke dalam badan semutnya."
+  },
+  {
+   "start": 33.18,
+   "end": 36.48,
+   "text": "Jamurnya nyebar di otot, kayak jaring yang meluk ototnya."
+  },
+  {
+   "start": 36.7,
+   "end": 39.18,
+   "text": "Tapi di otaknya, jamurnya gak ada."
+  },
+  {
+   "start": 39.62,
+   "end": 40.94,
+   "text": "INNAMMAA SYUDUDUU"
+  },
+  {
+   "start": 40.94,
+   "end": 43.78,
+   "text": "Jadi jamurnya kayaknya ngatur dari otot."
+  },
+  {
+   "start": 44.02,
+   "end": 45.92,
+   "text": "Caranya, ilmuwan masih nyari tahu."
+  },
+  {
+   "start": 46.24,
+   "end": 48.5,
+   "text": "Beberapa jam kemudian, semutnya mati."
+  },
+  {
+   "start": 48.66,
+   "end": 51.34,
+   "text": "Dari belakang kepalanya, tumbuh tangkai jamur."
+  },
+  {
+   "start": 51.64,
+   "end": 53.06,
+   "text": "Spora jatuh ke tanah."
+  },
+  {
+   "start": 53.16,
+   "end": 54.88,
+   "text": "Pas di jalan, semut-semut lain."
+  },
+  {
+   "start": 54.88,
+   "end": 58.06,
+   "text": "Tenang, jamurnya ngancocok sama sirem."
+  },
+  {
+   "start": 58.26,
+   "end": 60.74,
+   "text": "Tapi semut dibawah sana baru mulai jalan."
+  }
+ ],
+ "words": [
+  {
+   "word": "Bayangin,",
+   "start": 0.0,
+   "end": 1.08,
+   "prob": 0.88
+  },
+  {
+   "word": "awak",
+   "start": 1.2,
+   "end": 1.48,
+   "prob": 0.434
+  },
+  {
+   "word": "dirimu",
+   "start": 1.48,
+   "end": 1.94,
+   "prob": 0.881
+  },
+  {
+   "word": "leumpang",
+   "start": 1.94,
+   "end": 2.5,
+   "prob": 0.336
+  },
+  {
+   "word": "sendiri,",
+   "start": 2.5,
+   "end": 3.02,
+   "prob": 0.997
+  },
+  {
+   "word": "tapi",
+   "start": 3.42,
+   "end": 3.58,
+   "prob": 0.942
+  },
+  {
+   "word": "bukan",
+   "start": 3.58,
+   "end": 3.88,
+   "prob": 0.979
+  },
+  {
+   "word": "maneh",
+   "start": 3.88,
+   "end": 4.32,
+   "prob": 0.613
+  },
+  {
+   "word": "yang",
+   "start": 4.32,
+   "end": 4.46,
+   "prob": 0.974
+  },
+  {
+   "word": "ngatur.",
+   "start": 4.46,
+   "end": 4.92,
+   "prob": 0.832
+  },
+  {
+   "word": "Ini",
+   "start": 5.32,
+   "end": 5.64,
+   "prob": 0.95
+  },
+  {
+   "word": "kejadian",
+   "start": 5.64,
+   "end": 6.16,
+   "prob": 0.998
+  },
+  {
+   "word": "kisah",
+   "start": 6.16,
+   "end": 6.64,
+   "prob": 0.992
+  },
+  {
+   "word": "nyata,",
+   "start": 6.64,
+   "end": 7.22,
+   "prob": 0.992
+  },
+  {
+   "word": "di",
+   "start": 7.42,
+   "end": 7.54,
+   "prob": 0.99
+  },
+  {
+   "word": "hutan",
+   "start": 7.54,
+   "end": 7.78,
+   "prob": 0.964
+  },
+  {
+   "word": "tropis,",
+   "start": 7.78,
+   "end": 8.42,
+   "prob": 0.987
+  },
+  {
+   "word": "ke",
+   "start": 8.64,
+   "end": 8.78,
+   "prob": 0.6
+  },
+  {
+   "word": "semut.",
+   "start": 8.78,
+   "end": 9.28,
+   "prob": 0.938
+  },
+  {
+   "word": "Pelakunya",
+   "start": 9.42,
+   "end": 10.08,
+   "prob": 0.987
+  },
+  {
+   "word": "jamur",
+   "start": 10.08,
+   "end": 10.52,
+   "prob": 0.832
+  },
+  {
+   "word": "kecil.",
+   "start": 10.52,
+   "end": 11.14,
+   "prob": 0.995
+  },
+  {
+   "word": "Jamurnya",
+   "start": 11.34,
+   "end": 11.88,
+   "prob": 0.978
+  },
+  {
+   "word": "masuk",
+   "start": 11.88,
+   "end": 12.26,
+   "prob": 0.997
+  },
+  {
+   "word": "ke",
+   "start": 12.26,
+   "end": 12.4,
+   "prob": 0.996
+  },
+  {
+   "word": "badan",
+   "start": 12.4,
+   "end": 12.68,
+   "prob": 0.972
+  },
+  {
+   "word": "semut.",
+   "start": 12.68,
+   "end": 13.12,
+   "prob": 0.993
+  },
+  {
+   "word": "Semutnya",
+   "start": 13.28,
+   "end": 13.8,
+   "prob": 0.993
+  },
+  {
+   "word": "ninggalin",
+   "start": 13.8,
+   "end": 14.34,
+   "prob": 0.98
+  },
+  {
+   "word": "sarang.",
+   "start": 14.34,
+   "end": 14.86,
+   "prob": 0.983
+  },
+  {
+   "word": "Jalan",
+   "start": 15.08,
+   "end": 15.38,
+   "prob": 0.995
+  },
+  {
+   "word": "sendirian,",
+   "start": 15.38,
+   "end": 16.14,
+   "prob": 0.986
+  },
+  {
+   "word": "sempoyongan",
+   "start": 16.38,
+   "end": 17.04,
+   "prob": 0.829
+  },
+  {
+   "word": "terus",
+   "start": 17.04,
+   "end": 17.4,
+   "prob": 0.892
+  },
+  {
+   "word": "jatuh.",
+   "start": 17.4,
+   "end": 18.02,
+   "prob": 0.995
+  },
+  {
+   "word": "Tapi",
+   "start": 18.14,
+   "end": 18.52,
+   "prob": 0.989
+  },
+  {
+   "word": "dia",
+   "start": 18.52,
+   "end": 18.84,
+   "prob": 0.899
+  },
+  {
+   "word": "bangun",
+   "start": 18.84,
+   "end": 19.24,
+   "prob": 0.997
+  },
+  {
+   "word": "lagi,",
+   "start": 19.24,
+   "end": 19.58,
+   "prob": 0.999
+  },
+  {
+   "word": "dan",
+   "start": 19.9,
+   "end": 20.12,
+   "prob": 0.994
+  },
+  {
+   "word": "manjat",
+   "start": 20.12,
+   "end": 20.48,
+   "prob": 0.982
+  },
+  {
+   "word": "tanaman",
+   "start": 20.48,
+   "end": 20.86,
+   "prob": 0.994
+  },
+  {
+   "word": "kecil.",
+   "start": 20.86,
+   "end": 21.34,
+   "prob": 0.999
+  },
+  {
+   "word": "Kingginya",
+   "start": 21.52,
+   "end": 22.04,
+   "prob": 0.869
+  },
+  {
+   "word": "kira",
+   "start": 22.04,
+   "end": 22.34,
+   "prob": 0.997
+  },
+  {
+   "word": "-kira",
+   "start": 22.34,
+   "end": 22.58,
+   "prob": 0.978
+  },
+  {
+   "word": "sepanjang",
+   "start": 22.58,
+   "end": 23.2,
+   "prob": 0.996
+  },
+  {
+   "word": "penggaris",
+   "start": 23.2,
+   "end": 23.72,
+   "prob": 0.952
+  },
+  {
+   "word": "dari",
+   "start": 23.72,
+   "end": 23.94,
+   "prob": 0.995
+  },
+  {
+   "word": "tanah.",
+   "start": 23.94,
+   "end": 24.42,
+   "prob": 0.998
+  },
+  {
+   "word": "Pas",
+   "start": 24.52,
+   "end": 24.7,
+   "prob": 0.941
+  },
+  {
+   "word": "tengah",
+   "start": 24.7,
+   "end": 25.06,
+   "prob": 0.973
+  },
+  {
+   "word": "hari,",
+   "start": 25.06,
+   "end": 25.4,
+   "prob": 0.997
+  },
+  {
+   "word": "dia",
+   "start": 25.66,
+   "end": 25.9,
+   "prob": 0.994
+  },
+  {
+   "word": "gigit",
+   "start": 25.9,
+   "end": 26.34,
+   "prob": 0.992
+  },
+  {
+   "word": "tulang",
+   "start": 26.34,
+   "end": 26.68,
+   "prob": 0.979
+  },
+  {
+   "word": "daun",
+   "start": 26.68,
+   "end": 26.92,
+   "prob": 0.998
+  },
+  {
+   "word": "dibawah",
+   "start": 26.92,
+   "end": 27.42,
+   "prob": 0.816
+  },
+  {
+   "word": "daun.",
+   "start": 27.42,
+   "end": 27.84,
+   "prob": 0.999
+  },
+  {
+   "word": "Rahangnya",
+   "start": 27.84,
+   "end": 28.52,
+   "prob": 0.784
+  },
+  {
+   "word": "kekunci,",
+   "start": 28.52,
+   "end": 29.12,
+   "prob": 0.713
+  },
+  {
+   "word": "gak",
+   "start": 29.32,
+   "end": 29.46,
+   "prob": 0.514
+  },
+  {
+   "word": "bisa",
+   "start": 29.46,
+   "end": 29.66,
+   "prob": 0.995
+  },
+  {
+   "word": "lepas",
+   "start": 29.66,
+   "end": 30.02,
+   "prob": 0.996
+  },
+  {
+   "word": "lagi.",
+   "start": 30.02,
+   "end": 30.44,
+   "prob": 1.0
+  },
+  {
+   "word": "Ilmuwan",
+   "start": 30.7,
+   "end": 31.14,
+   "prob": 0.821
+  },
+  {
+   "word": "ngintip",
+   "start": 31.14,
+   "end": 31.64,
+   "prob": 0.938
+  },
+  {
+   "word": "ke",
+   "start": 31.64,
+   "end": 31.78,
+   "prob": 0.863
+  },
+  {
+   "word": "dalam",
+   "start": 31.78,
+   "end": 31.98,
+   "prob": 0.97
+  },
+  {
+   "word": "badan",
+   "start": 31.98,
+   "end": 32.26,
+   "prob": 0.991
+  },
+  {
+   "word": "semutnya.",
+   "start": 32.26,
+   "end": 32.8,
+   "prob": 0.856
+  },
+  {
+   "word": "Jamurnya",
+   "start": 33.18,
+   "end": 33.58,
+   "prob": 0.944
+  },
+  {
+   "word": "nyebar",
+   "start": 33.58,
+   "end": 34.0,
+   "prob": 0.972
+  },
+  {
+   "word": "di",
+   "start": 34.0,
+   "end": 34.22,
+   "prob": 0.994
+  },
+  {
+   "word": "otot,",
+   "start": 34.22,
+   "end": 34.54,
+   "prob": 0.726
+  },
+  {
+   "word": "kayak",
+   "start": 34.76,
+   "end": 34.96,
+   "prob": 0.735
+  },
+  {
+   "word": "jaring",
+   "start": 34.96,
+   "end": 35.4,
+   "prob": 0.995
+  },
+  {
+   "word": "yang",
+   "start": 35.4,
+   "end": 35.64,
+   "prob": 0.975
+  },
+  {
+   "word": "meluk",
+   "start": 35.64,
+   "end": 35.94,
+   "prob": 0.987
+  },
+  {
+   "word": "ototnya.",
+   "start": 35.94,
+   "end": 36.48,
+   "prob": 0.992
+  },
+  {
+   "word": "Tapi",
+   "start": 36.7,
+   "end": 36.92,
+   "prob": 0.993
+  },
+  {
+   "word": "di",
+   "start": 36.92,
+   "end": 37.12,
+   "prob": 0.982
+  },
+  {
+   "word": "otaknya,",
+   "start": 37.12,
+   "end": 37.92,
+   "prob": 0.953
+  },
+  {
+   "word": "jamurnya",
+   "start": 38.1,
+   "end": 38.46,
+   "prob": 0.98
+  },
+  {
+   "word": "gak",
+   "start": 38.46,
+   "end": 38.74,
+   "prob": 0.81
+  },
+  {
+   "word": "ada.",
+   "start": 38.74,
+   "end": 39.18,
+   "prob": 0.999
+  },
+  {
+   "word": "INNAMMAA",
+   "start": 39.62,
+   "end": 40.26,
+   "prob": 0.143
+  },
+  {
+   "word": "SYUDUDUU",
+   "start": 40.26,
+   "end": 40.94,
+   "prob": 0.382
+  },
+  {
+   "word": "Jadi",
+   "start": 40.94,
+   "end": 41.44,
+   "prob": 0.002
+  },
+  {
+   "word": "jamurnya",
+   "start": 41.44,
+   "end": 42.08,
+   "prob": 0.93
+  },
+  {
+   "word": "kayaknya",
+   "start": 42.08,
+   "end": 42.54,
+   "prob": 0.978
+  },
+  {
+   "word": "ngatur",
+   "start": 42.54,
+   "end": 42.94,
+   "prob": 0.936
+  },
+  {
+   "word": "dari",
+   "start": 42.94,
+   "end": 43.2,
+   "prob": 0.996
+  },
+  {
+   "word": "otot.",
+   "start": 43.2,
+   "end": 43.78,
+   "prob": 0.999
+  },
+  {
+   "word": "Caranya,",
+   "start": 44.02,
+   "end": 44.42,
+   "prob": 0.983
+  },
+  {
+   "word": "ilmuwan",
+   "start": 44.76,
+   "end": 45.08,
+   "prob": 0.976
+  },
+  {
+   "word": "masih",
+   "start": 45.08,
+   "end": 45.32,
+   "prob": 0.997
+  },
+  {
+   "word": "nyari",
+   "start": 45.32,
+   "end": 45.62,
+   "prob": 0.993
+  },
+  {
+   "word": "tahu.",
+   "start": 45.62,
+   "end": 45.92,
+   "prob": 0.823
+  },
+  {
+   "word": "Beberapa",
+   "start": 46.24,
+   "end": 46.6,
+   "prob": 0.998
+  },
+  {
+   "word": "jam",
+   "start": 46.6,
+   "end": 46.76,
+   "prob": 0.999
+  },
+  {
+   "word": "kemudian,",
+   "start": 46.76,
+   "end": 47.36,
+   "prob": 0.999
+  },
+  {
+   "word": "semutnya",
+   "start": 47.58,
+   "end": 47.96,
+   "prob": 0.992
+  },
+  {
+   "word": "mati.",
+   "start": 47.96,
+   "end": 48.5,
+   "prob": 0.995
+  },
+  {
+   "word": "Dari",
+   "start": 48.66,
+   "end": 48.94,
+   "prob": 0.987
+  },
+  {
+   "word": "belakang",
+   "start": 48.94,
+   "end": 49.24,
+   "prob": 0.998
+  },
+  {
+   "word": "kepalanya,",
+   "start": 49.24,
+   "end": 49.88,
+   "prob": 0.875
+  },
+  {
+   "word": "tumbuh",
+   "start": 50.26,
+   "end": 50.52,
+   "prob": 0.986
+  },
+  {
+   "word": "tangkai",
+   "start": 50.52,
+   "end": 50.84,
+   "prob": 0.831
+  },
+  {
+   "word": "jamur.",
+   "start": 50.84,
+   "end": 51.34,
+   "prob": 0.989
+  },
+  {
+   "word": "Spora",
+   "start": 51.64,
+   "end": 52.0,
+   "prob": 0.931
+  },
+  {
+   "word": "jatuh",
+   "start": 52.0,
+   "end": 52.48,
+   "prob": 0.984
+  },
+  {
+   "word": "ke",
+   "start": 52.48,
+   "end": 52.66,
+   "prob": 0.993
+  },
+  {
+   "word": "tanah.",
+   "start": 52.66,
+   "end": 53.06,
+   "prob": 0.996
+  },
+  {
+   "word": "Pas",
+   "start": 53.16,
+   "end": 53.34,
+   "prob": 0.986
+  },
+  {
+   "word": "di",
+   "start": 53.34,
+   "end": 53.58,
+   "prob": 0.948
+  },
+  {
+   "word": "jalan,",
+   "start": 53.58,
+   "end": 53.92,
+   "prob": 0.927
+  },
+  {
+   "word": "semut",
+   "start": 54.1,
+   "end": 54.28,
+   "prob": 0.988
+  },
+  {
+   "word": "-semut",
+   "start": 54.28,
+   "end": 54.54,
+   "prob": 0.889
+  },
+  {
+   "word": "lain.",
+   "start": 54.54,
+   "end": 54.88,
+   "prob": 0.997
+  },
+  {
+   "word": "Tenang,",
+   "start": 54.88,
+   "end": 55.98,
+   "prob": 0.872
+  },
+  {
+   "word": "jamurnya",
+   "start": 56.22,
+   "end": 56.62,
+   "prob": 0.913
+  },
+  {
+   "word": "ngancocok",
+   "start": 56.62,
+   "end": 57.3,
+   "prob": 0.796
+  },
+  {
+   "word": "sama",
+   "start": 57.3,
+   "end": 57.56,
+   "prob": 0.99
+  },
+  {
+   "word": "sirem.",
+   "start": 57.56,
+   "end": 58.06,
+   "prob": 0.587
+  },
+  {
+   "word": "Tapi",
+   "start": 58.26,
+   "end": 58.48,
+   "prob": 0.979
+  },
+  {
+   "word": "semut",
+   "start": 58.48,
+   "end": 58.8,
+   "prob": 0.898
+  },
+  {
+   "word": "dibawah",
+   "start": 58.8,
+   "end": 59.16,
+   "prob": 0.871
+  },
+  {
+   "word": "sana",
+   "start": 59.16,
+   "end": 59.54,
+   "prob": 0.999
+  },
+  {
+   "word": "baru",
+   "start": 59.54,
+   "end": 60.06,
+   "prob": 0.78
+  },
+  {
+   "word": "mulai",
+   "start": 60.06,
+   "end": 60.44,
+   "prob": 0.996
+  },
+  {
+   "word": "jalan.",
+   "start": 60.44,
+   "end": 60.74,
+   "prob": 0.996
+  }
+ ]
+}

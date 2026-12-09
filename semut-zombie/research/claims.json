@@ -1,0 +1,408 @@
+{
+  "topic": "semut-zombie",
+  "revision": 1,
+  "date": "2026-11-28",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Jamur Ophiocordyceps unilateralis s.l. adalah kelompok jamur yang menjadi parasit semut kayu/carpenter ant (suku Camponotini), terutama di hutan tropis.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224",
+          "publisher": "BMC Ecology 11:13 (2011)",
+          "title": "Hughes DP dkk. Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection (Camponotus leonardi, Thailand)",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5703306",
+          "publisher": "PNAS 114(47):12590-12595 (2017)",
+          "title": "Fredericksen MA dkk. Three-dimensional visualization and a deep-learning model reveal complex fungal parasite networks in behaviorally manipulated ants",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s02",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
+          "publisher": "Wikipedia",
+          "title": "Ophiocordyceps unilateralis",
+          "inspected": "~40 rb karakter pertama verbatim; sekunder",
+          "id": "s07",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S03"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Sebenarnya kompleks banyak spesies; tiap spesies jamur biasanya khusus satu jenis semut."
+    },
+    {
+      "id": "c02",
+      "claim": "Semut yang terinfeksi turun dari sarang di kanopi ke tanaman bawah, berjalan sendirian secara acak ('jalan orang mabuk'), dan kejang berulang sampai jatuh, lalu memanjat lagi tanaman kecil.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224",
+          "publisher": "BMC Ecology 11:13 (2011)",
+          "title": "Hughes DP dkk. Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection (Camponotus leonardi, Thailand)",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S01",
+        "S04",
+        "S05"
+      ],
+      "visualization_type": "reconstruction",
+      "caveat": "Diamati pada Camponotus leonardi di Thailand; perilaku spesies lain bisa beda."
+    },
+    {
+      "id": "c03",
+      "claim": "Semut menggigit tulang daun utama di permukaan BAWAH daun, sekitar 25 cm dari tanah (98% di urat daun utama/sekunder).",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224",
+          "publisher": "BMC Ecology 11:13 (2011)",
+          "title": "Hughes DP dkk. Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection (Camponotus leonardi, Thailand)",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S06",
+        "S07"
+      ],
+      "visualization_type": "reconstruction",
+      "caveat": "Angka 25 +/- 3 cm dari lokasi studi Thailand."
+    },
+    {
+      "id": "c04",
+      "claim": "Waktu menggigit serempak sekitar tengah hari (matahari dekat titik tertinggi).",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224",
+          "publisher": "BMC Ecology 11:13 (2011)",
+          "title": "Hughes DP dkk. Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection (Camponotus leonardi, Thailand)",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S07"
+      ],
+      "visualization_type": "reconstruction",
+      "caveat": "Studi lapangan Thailand, Sep 2007."
+    },
+    {
+      "id": "c05",
+      "claim": "Otot rahang semut rusak (atrofi) sehingga gigitannya terkunci ('lock-jaw'); semut tetap menempel di daun setelah mati. Semut bisa masih hidup sampai ~6 jam setelah menggigit.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224",
+          "publisher": "BMC Ecology 11:13 (2011)",
+          "title": "Hughes DP dkk. Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection (Camponotus leonardi, Thailand)",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S08",
+        "S13"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Waktu kematian persis tidak bisa ditentukan; '6 jam' adalah batas yang teramati."
+    },
+    {
+      "id": "c06",
+      "claim": "Sel jamur tersebar di seluruh tubuh semut, masuk ke dalam serat otot dan saling tersambung membentuk jaringan yang melilit otot; TIDAK ditemukan sel jamur di dalam otak.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5703306",
+          "publisher": "PNAS 114(47):12590-12595 (2017)",
+          "title": "Fredericksen MA dkk. Three-dimensional visualization and a deep-learning model reveal complex fungal parasite networks in behaviorally manipulated ants",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s02",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S09",
+        "S10",
+        "S11"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Studi lab C. castaneus (South Carolina); otak diperiksa n=3. Sel jamur berkumpul tepat di luar otak."
+    },
+    {
+      "id": "c07",
+      "claim": "Para peneliti menafsirkan kendali perilaku terjadi 'dari pinggir' (lewat otot/periferal), otak tampak dibiarkan utuh; bisa juga lewat zat kimia. Mekanisme pastinya masih diteliti.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5703306",
+          "publisher": "PNAS 114(47):12590-12595 (2017)",
+          "title": "Fredericksen MA dkk. Three-dimensional visualization and a deep-learning model reveal complex fungal parasite networks in behaviorally manipulated ants",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s02",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S12"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Ini tafsiran, bukan mekanisme terbukti. Naskah wajib bilang 'ilmuwan masih nyari tau'. Jangan bilang 'otak tidak berpengaruh sama sekali'."
+    },
+    {
+      "id": "c08",
+      "claim": "Setelah semut mati, benang jamur keluar dari sambungan tubuh dalam 2-3 hari, lalu tangkai jamur tumbuh dari belakang kepala.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224",
+          "publisher": "BMC Ecology 11:13 (2011)",
+          "title": "Hughes DP dkk. Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection (Camponotus leonardi, Thailand)",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S13"
+      ],
+      "visualization_type": "reconstruction",
+      "caveat": "Stroma tumbuh 7-10 hari setelah mati (s03 mengutip s08, belum dibaca langsung). Naskah cukup bilang 'beberapa hari kemudian'."
+    },
+    {
+      "id": "c09",
+      "claim": "Spora ditembakkan ke lantai hutan tepat di bawah bangkai semut.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4136743",
+          "publisher": "PLoS ONE 9(8):e103516 (2014)",
+          "title": "Loreto RG dkk. Long-Term Disease Dynamics for a Specialized Parasite of Ant Societies: A Field Study (Brazil)",
+          "inspected": "~47% verbatim + ringkasan model untuk sisanya",
+          "id": "s03",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S14"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Spora tidak 'hujan' merata; arahnya ke bawah bangkai."
+    },
+    {
+      "id": "c10",
+      "claim": "Ketinggian ~25 cm dipilih karena kelembapan dan suhunya cocok; di lantai hutan atau kanopi yang kering jamur gagal tumbuh.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3118224",
+          "publisher": "BMC Ecology 11:13 (2011)",
+          "title": "Hughes DP dkk. Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection (Camponotus leonardi, Thailand)",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4136743",
+          "publisher": "PLoS ONE 9(8):e103516 (2014)",
+          "title": "Loreto RG dkk. Long-Term Disease Dynamics for a Specialized Parasite of Ant Societies: A Field Study (Brazil)",
+          "inspected": "~47% verbatim + ringkasan model untuk sisanya",
+          "id": "s03",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://doi.org/10.1086/603640",
+          "publisher": "American Naturalist 174(3):424-433 (2009)",
+          "title": "Andersen SB dkk. The life of a dead ant: the expression of an adaptive extended phenotype",
+          "inspected": "BELUM dibaca (fetch gagal); hanya dikutip oleh s01 & s03",
+          "id": "s08",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Bukti eksperimennya di Andersen 2009 (s08) yang belum dibaca langsung; hanya dikutip s01/s03."
+    },
+    {
+      "id": "c11",
+      "claim": "Bekas gigitan 'death grip' serupa ditemukan di fosil daun berumur ~48 juta tahun dari Messel, Jerman (29 bekas gigitan di 11 urat daun).",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3030878",
+          "publisher": "Biology Letters 7(1) (2011; online Agu 2010)",
+          "title": "Hughes DP, Wappler T, Labandeira CC. Ancient death-grip leaf scars reveal ant-fungal parasitism (Messel, 47,8 Ma)",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s04",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "PART2"
+      ],
+      "visualization_type": "reconstruction",
+      "caveat": "Atribusi lewat kemiripan dengan bekas modern; tidak ada fosil semut/jamurnya. Cocok untuk Part 2."
+    },
+    {
+      "id": "c12",
+      "claim": "Koloni semut tidak punah; infeksi bersifat kronis. Bangkai banyak ditemukan di sekitar sarang, dan jalur semut adalah tempat calon korban berikutnya lewat.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4136743",
+          "publisher": "PLoS ONE 9(8):e103516 (2014)",
+          "title": "Loreto RG dkk. Long-Term Disease Dynamics for a Specialized Parasite of Ant Societies: A Field Study (Brazil)",
+          "inspected": "~47% verbatim + ringkasan model untuk sisanya",
+          "id": "s03",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S14",
+        "S15"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Studi Brazil (O. camponoti-rufipedis). Kata 'kuburan/graveyard' tidak dipakai di paper."
+    },
+    {
+      "id": "c13",
+      "claim": "Para ahli menilai jamur ini tidak bisa menginfeksi manusia: tiap spesies sangat khusus ke inangnya, dan sebagian besar jamur tidak tahan suhu tubuh manusia (37 C).",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://www.sciencenews.org/article/fungi-humans-zombies-last-of-us-science",
+          "publisher": "Science News (T. H. Saey, 21 Feb 2023)",
+          "title": "Fungi don't turn humans into zombies. But The Last of Us gets some science right",
+          "inspected": "full text dibaca via web-fetch; jurnalisme sains, mengutip Casadevall, de Bekker, Chou",
+          "id": "s05",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.npr.org/2023/01/30/1151868673/the-last-of-us-cordyceps-zombie-fungus-real",
+          "publisher": "NPR (30 Jan 2023)",
+          "title": "The zombie fungus from 'The Last Of Us' is real - but not nearly as deadly",
+          "inspected": "BELUM dibaca (timeout); hanya ringkasan hasil pencarian",
+          "id": "s09",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S16"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Opini ahli dalam jurnalisme sains, bukan uji langsung. Ucapkan 'jamur ini cuma cocok sama semut', jangan '100% mustahil'."
+    },
+    {
+      "id": "c14",
+      "claim": "Ophiocordyceps ada di hutan tropis seluruh dunia, tapi publikasi dari Indonesia masih jarang.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://journals.ums.ac.id/index.php/bioeksperimen/article/view/11152",
+          "publisher": "Bioeksperimen 7(2), DOI 10.23917/bioeksperimen.v7i2.11152",
+          "title": "Putra IP (IPB). Ophiocordyceps: Fungi Entomopatogen Penyebab Zombie Pada Serangga",
+          "inspected": "abstrak saja; PDF belum dibaca",
+          "id": "s06",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
+          "publisher": "Wikipedia",
+          "title": "Ophiocordyceps unilateralis",
+          "inspected": "~40 rb karakter pertama verbatim; sekunder",
+          "id": "s07",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "illustrative",
+      "caveat": "Belum ada sumber yang menyebut lokasi temuan spesifik di Indonesia. JANGAN bilang 'ada di hutan Kalimantan' dll."
+    },
+    {
+      "id": "c15",
+      "claim": "Proses dari infeksi sampai mati berlangsung 4-10 hari.",
+      "status": "unverified",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
+          "publisher": "Wikipedia",
+          "title": "Ophiocordyceps unilateralis",
+          "inspected": "~40 rb karakter pertama verbatim; sekunder",
+          "id": "s07",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Hanya Wikipedia, tanpa sumber primer dibaca. Jangan dipakai di naskah."
+    },
+    {
+      "id": "c16",
+      "claim": "Semut sehat membawa semut terinfeksi jauh dari koloni.",
+      "status": "unverified",
+      "sources": [],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Hanya muncul di ringkasan model halaman Wikipedia. s03 hanya mencatat bangkai dalam sarang lab hilang/dipindahkan (9 dari 14). Jangan dipakai."
+    },
+    {
+      "id": "c17",
+      "claim": "MITOS: 'jamur zombie menguasai otak semut'.",
+      "status": "disputed",
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5703306",
+          "publisher": "PNAS 114(47):12590-12595 (2017)",
+          "title": "Fredericksen MA dkk. Three-dimensional visualization and a deep-learning model reveal complex fungal parasite networks in behaviorally manipulated ants",
+          "inspected": "full text dibaca via web-fetch",
+          "id": "s02",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S10"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Dibantah s02: jamur tidak masuk otak. Dipakai sebagai twist naskah."
+    },
+    {
+      "id": "c18",
+      "claim": "Cara spora masuk ke tubuh semut (menempel lalu menembus kulit luar).",
+      "status": "unverified",
+      "sources": [],
+      "shot_ids": [
+        "S03"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Belum ada sumber dibaca yang menjelaskan rute masuk. Visual S03 harus konseptual; naskah cukup 'jamurnya masuk ke badan semut'."
+    },
+    {
+      "id": "c19",
+      "claim": "Bantalan penghasil spora (ascoma) menempel di sisi tangkai jamur.",
+      "status": "unverified",
+      "sources": [],
+      "shot_ids": [
+        "S13",
+        "S14"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Hanya visual di CHR_ant_dead_stalk (fungus_ascoma), TIDAK dinarasikan. Verifikasi dengan sumber taksonomi sebelum disebut di VO/teks."
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "topic": "bulu-kuduk",
+  "revision": 1,
+  "researched": "2026-11-28",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Banyak orang Indonesia percaya merinding / bulu kuduk berdiri adalah tanda ada makhluk halus di dekat kita.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://www.klikdokter.com/info-sehat/kesehatan-umum/merinding-tanda-ada-hantu-benarkah",
+          "publisher": "KlikDokter (dr. Dyan Mega Inderawati, 19 Jan 2017)",
+          "title": "Merinding Tanda Ada Hantu, Benarkah?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s05",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.cnbcindonesia.com/lifestyle/20260731191109-33-755608/merinding-bikin-bulu-kuduk-berdiri-tanda-ada-sinyal-gaib",
+          "publisher": "CNBC Indonesia (Wiji Nur Hayat, 1 Agu 2026; mengutip dr. Yeni Quinta Mondiani, neurolog, IPB University)",
+          "title": "Merinding Bikin Bulu Kuduk Berdiri, Tanda Ada Sinyal Gaib?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s06",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S01",
+        "S02"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Kepercayaan populer, bukan fakta keberadaan. Jangan mengejek sisi agama (azan/doa saat merasa diganggu)."
+    },
+    {
+      "id": "c02",
+      "claim": "Bulu kuduk berdiri (piloereksi, 'kulit angsa') terjadi karena otot super kecil di pangkal tiap rambut (arrector pili) mengerut, menarik folikel dan rambut jadi tegak, sehingga kulit di sekitarnya membentuk bintil.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.harvardhealth.org/blog/wondering-about-goosebumps-of-course-you-are-2020080320688",
+          "publisher": "Harvard Health Publishing (Robert H. Shmerling, MD, 2 Okt 2020)",
+          "title": "Wondering about goosebumps? Of course you are",
+          "inspected": "dibaca penuh via web-fetch (redirect dari health.harvard.edu)",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Goose_bumps",
+          "publisher": "Wikipedia (rev. oldid=1381910468, 25 Okt 2026; ada banner 'needs more reliable medical references')",
+          "title": "Goose bumps",
+          "inspected": "dibaca penuh via web-fetch; sekunder",
+          "id": "s04",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.klikdokter.com/info-sehat/kesehatan-umum/merinding-tanda-ada-hantu-benarkah",
+          "publisher": "KlikDokter (dr. Dyan Mega Inderawati, 19 Jan 2017)",
+          "title": "Merinding Tanda Ada Hantu, Benarkah?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s05",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://inet.detik.com/science/d-7978811/ini-sebab-manusia-merinding-saat-dingin-atau-takut",
+          "publisher": "detikInet (Rachmatunnisa, 24 Jun 2025; mengutip Harvard Medical School & Scientific American)",
+          "title": "Ini Sebab Manusia Merinding Saat Dingin atau Takut",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s07",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Satu otot bisa terhubung ke beberapa folikel (Wikipedia, Torkamani dkk. 2014); visual boleh disederhanakan 1 otot : 1 rambut."
+    },
+    {
+      "id": "c03",
+      "claim": "Otot itu tidak diperintah dengan sengaja; ia dikendalikan saraf simpatik, yaitu sistem 'siaga / lawan-atau-kabur' tubuh.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.harvardhealth.org/blog/wondering-about-goosebumps-of-course-you-are-2020080320688",
+          "publisher": "Harvard Health Publishing (Robert H. Shmerling, MD, 2 Okt 2020)",
+          "title": "Wondering about goosebumps? Of course you are",
+          "inspected": "dibaca penuh via web-fetch (redirect dari health.harvard.edu)",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Goose_bumps",
+          "publisher": "Wikipedia (rev. oldid=1381910468, 25 Okt 2026; ada banner 'needs more reliable medical references')",
+          "title": "Goose bumps",
+          "inspected": "dibaca penuh via web-fetch; sekunder",
+          "id": "s04",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://inet.detik.com/science/d-7978811/ini-sebab-manusia-merinding-saat-dingin-atau-takut",
+          "publisher": "detikInet (Rachmatunnisa, 24 Jun 2025; mengutip Harvard Medical School & Scientific American)",
+          "title": "Ini Sebab Manusia Merinding Saat Dingin atau Takut",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s07",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S04",
+        "S05"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Ada sebagian kecil orang yang bisa merinding sengaja (c10, unverified) - jangan bilang 'tidak ada yang bisa'."
+    },
+    {
+      "id": "c04",
+      "claim": "Saat takut, otak (amigdala) membunyikan 'alarm', tubuh masuk mode siaga dan adrenalin keluar; sinyal ini ikut membuat otot bulu kuduk mengerut.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://www.klikdokter.com/info-sehat/kesehatan-umum/merinding-tanda-ada-hantu-benarkah",
+          "publisher": "KlikDokter (dr. Dyan Mega Inderawati, 19 Jan 2017)",
+          "title": "Merinding Tanda Ada Hantu, Benarkah?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s05",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.cnbcindonesia.com/lifestyle/20260731191109-33-755608/merinding-bikin-bulu-kuduk-berdiri-tanda-ada-sinyal-gaib",
+          "publisher": "CNBC Indonesia (Wiji Nur Hayat, 1 Agu 2026; mengutip dr. Yeni Quinta Mondiani, neurolog, IPB University)",
+          "title": "Merinding Bikin Bulu Kuduk Berdiri, Tanda Ada Sinyal Gaib?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s06",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://inet.detik.com/science/d-7978811/ini-sebab-manusia-merinding-saat-dingin-atau-takut",
+          "publisher": "detikInet (Rachmatunnisa, 24 Jun 2025; mengutip Harvard Medical School & Scientific American)",
+          "title": "Ini Sebab Manusia Merinding Saat Dingin atau Takut",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s07",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S03",
+        "S04"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Sumber populer menyebut adrenalin; secara fisiologi saraf simpatik melepas norepinefrin langsung ke otot (s03 ringkasan). VO cukup 'sinyal siaga / adrenalin', jangan sebut nama zat yang spesifik sebagai satu-satunya pemicu."
+    },
+    {
+      "id": "c05",
+      "claim": "Pemicu merinding paling umum justru dingin; selain itu takut, kaget, kagum, bangga, dan musik atau momen yang menyentuh.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.harvardhealth.org/blog/wondering-about-goosebumps-of-course-you-are-2020080320688",
+          "publisher": "Harvard Health Publishing (Robert H. Shmerling, MD, 2 Okt 2020)",
+          "title": "Wondering about goosebumps? Of course you are",
+          "inspected": "dibaca penuh via web-fetch (redirect dari health.harvard.edu)",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Goose_bumps",
+          "publisher": "Wikipedia (rev. oldid=1381910468, 25 Okt 2026; ada banner 'needs more reliable medical references')",
+          "title": "Goose bumps",
+          "inspected": "dibaca penuh via web-fetch; sekunder",
+          "id": "s04",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://inet.detik.com/science/d-7978811/ini-sebab-manusia-merinding-saat-dingin-atau-takut",
+          "publisher": "detikInet (Rachmatunnisa, 24 Jun 2025; mengutip Harvard Medical School & Scientific American)",
+          "title": "Ini Sebab Manusia Merinding Saat Dingin atau Takut",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s07",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S09",
+        "S10"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Harvard Health: 'most commonly' setelah kena dingin."
+    },
+    {
+      "id": "c06",
+      "claim": "Pada hewan berbulu, bulu yang berdiri menjebak lapisan udara di dekat kulit sehingga badan lebih hangat.",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.harvardhealth.org/blog/wondering-about-goosebumps-of-course-you-are-2020080320688",
+          "publisher": "Harvard Health Publishing (Robert H. Shmerling, MD, 2 Okt 2020)",
+          "title": "Wondering about goosebumps? Of course you are",
+          "inspected": "dibaca penuh via web-fetch (redirect dari health.harvard.edu)",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Goose_bumps",
+          "publisher": "Wikipedia (rev. oldid=1381910468, 25 Okt 2026; ada banner 'needs more reliable medical references')",
+          "title": "Goose bumps",
+          "inspected": "dibaca penuh via web-fetch; sekunder",
+          "id": "s04",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.klikdokter.com/info-sehat/kesehatan-umum/merinding-tanda-ada-hantu-benarkah",
+          "publisher": "KlikDokter (dr. Dyan Mega Inderawati, 19 Jan 2017)",
+          "title": "Merinding Tanda Ada Hantu, Benarkah?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s05",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S11"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Harvard: fungsi panas ini lebih penting untuk hewan berbulu daripada manusia."
+    },
+    {
+      "id": "c07",
+      "claim": "Hewan yang terancam mengembangkan bulunya supaya terlihat lebih besar dan lebih galak (contoh: kucing ketakutan, simpanse; landak menegakkan durinya).",
+      "status": "verified",
+      "sources": [
+        {
+          "url": "https://www.harvardhealth.org/blog/wondering-about-goosebumps-of-course-you-are-2020080320688",
+          "publisher": "Harvard Health Publishing (Robert H. Shmerling, MD, 2 Okt 2020)",
+          "title": "Wondering about goosebumps? Of course you are",
+          "inspected": "dibaca penuh via web-fetch (redirect dari health.harvard.edu)",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Goose_bumps",
+          "publisher": "Wikipedia (rev. oldid=1381910468, 25 Okt 2026; ada banner 'needs more reliable medical references')",
+          "title": "Goose bumps",
+          "inspected": "dibaca penuh via web-fetch; sekunder",
+          "id": "s04",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://inet.detik.com/science/d-7978811/ini-sebab-manusia-merinding-saat-dingin-atau-takut",
+          "publisher": "detikInet (Rachmatunnisa, 24 Jun 2025; mengutip Harvard Medical School & Scientific American)",
+          "title": "Ini Sebab Manusia Merinding Saat Dingin atau Takut",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s07",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S12",
+        "S13"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Kucing di Wikipedia tanpa sitasi, tapi Harvard menyebut hewan terancam secara umum; simpanse (Muller & Mitani 2005) dan landak (Chapman & Roze 1997) bersitasi."
+    },
+    {
+      "id": "c08",
+      "claim": "Pada manusia yang bulunya tipis, merinding hampir tidak berguna untuk menghangatkan atau menakuti musuh; banyak ilmuwan menganggapnya sisa refleks dari nenek moyang berbulu.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://www.harvardhealth.org/blog/wondering-about-goosebumps-of-course-you-are-2020080320688",
+          "publisher": "Harvard Health Publishing (Robert H. Shmerling, MD, 2 Okt 2020)",
+          "title": "Wondering about goosebumps? Of course you are",
+          "inspected": "dibaca penuh via web-fetch (redirect dari health.harvard.edu)",
+          "id": "s01",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Goose_bumps",
+          "publisher": "Wikipedia (rev. oldid=1381910468, 25 Okt 2026; ada banner 'needs more reliable medical references')",
+          "title": "Goose bumps",
+          "inspected": "dibaca penuh via web-fetch; sekunder",
+          "id": "s04",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.klikdokter.com/info-sehat/kesehatan-umum/merinding-tanda-ada-hantu-benarkah",
+          "publisher": "KlikDokter (dr. Dyan Mega Inderawati, 19 Jan 2017)",
+          "title": "Merinding Tanda Ada Hantu, Benarkah?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s05",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.cnbcindonesia.com/lifestyle/20260731191109-33-755608/merinding-bikin-bulu-kuduk-berdiri-tanda-ada-sinyal-gaib",
+          "publisher": "CNBC Indonesia (Wiji Nur Hayat, 1 Agu 2026; mengutip dr. Yeni Quinta Mondiani, neurolog, IPB University)",
+          "title": "Merinding Bikin Bulu Kuduk Berdiri, Tanda Ada Sinyal Gaib?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s06",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S14",
+        "S15"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Harvard: 'not clear how important' pada manusia; Wikipedia: 'some consider' vestigial (Darwin 1872). Klaim 'akan hilang beberapa abad lagi' itu spekulasi - jangan dinarasikan."
+    },
+    {
+      "id": "c09",
+      "claim": "Pada tikus (mencit), saraf dan otot yang sama yang membuat merinding juga mengatur sel punca folikel; kalau kedinginan lama, saraf makin aktif dan rambut baru tumbuh.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://news.harvard.edu/gazette/?p=309236",
+          "publisher": "Harvard Gazette (Jessica Lau, HSCRB, 20 Jul 2020)",
+          "title": "Getting to the bottom of goosebumps (berita tentang Shwartz dkk. 2020, Cell)",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s02",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32679029/",
+          "publisher": "Cell 2020 (Shwartz Y, Gonzalez-Celeiro M, ... Hsu YC); PMID 32679029, PMC7540726",
+          "title": "Cell Types Promoting Goosebumps Form a Niche to Regulate Hair Follicle Stem Cells",
+          "inspected": "ringkasan hasil pencarian saja; PubMed (cookie gate) & PMC (reCAPTCHA) gagal dibuka",
+          "id": "s03",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "conceptual",
+      "caveat": "Hanya pada mencit (Shwartz dkk. 2020, Cell). Jangan klaim berlaku untuk manusia atau sebagai obat botak. Full text belum terbaca (reCAPTCHA); dasar: berita Harvard Gazette dibaca penuh. Tidak dinarasikan: tanpa Part 2 (keputusan pemilik channel 28 Nov 2026)."
+    },
+    {
+      "id": "c10",
+      "claim": "Sebagian kecil orang bisa merinding dengan sengaja (voluntary piloerection).",
+      "status": "unverified",
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goose_bumps",
+          "publisher": "Wikipedia (rev. oldid=1381910468, 25 Okt 2026; ada banner 'needs more reliable medical references')",
+          "title": "Goose bumps",
+          "inspected": "dibaca penuh via web-fetch; sekunder",
+          "id": "s04",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://doi.org/10.7717/peerj.5292",
+          "publisher": "PeerJ 6:e5292 (Heathers, Fayn, Silvia, Tiliopoulos, Goodwin, 30 Jul 2018)",
+          "title": "The voluntary control of piloerection",
+          "inspected": "TIDAK dibaca: peerj.com 403, PMC6071615 reCAPTCHA; hanya lewat kutipan Wikipedia",
+          "id": "s08",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "illustrative",
+      "caveat": "Sumber primer belum terbaca. JANGAN dinarasikan."
+    },
+    {
+      "id": "c11",
+      "claim": "Merinding di tempat gelap / sepi bisa muncul karena otak menangkap petunjuk samar (suara, cahaya, suhu, bau, ingatan) lalu bersiaga.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://www.cnbcindonesia.com/lifestyle/20260731191109-33-755608/merinding-bikin-bulu-kuduk-berdiri-tanda-ada-sinyal-gaib",
+          "publisher": "CNBC Indonesia (Wiji Nur Hayat, 1 Agu 2026; mengutip dr. Yeni Quinta Mondiani, neurolog, IPB University)",
+          "title": "Merinding Bikin Bulu Kuduk Berdiri, Tanda Ada Sinyal Gaib?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s06",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S03",
+        "S18"
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Satu sumber (neurolog dikutip CNBC dari situs IPB). Wikipedia: laporan merinding pribadi tidak selalu cocok dengan piloereksi yang terukur (McPhetres dkk. 2024). Narasi cukup 'otak nganggap aya bahaya'."
+    },
+    {
+      "id": "c12",
+      "claim": "Tidak ada bukti medis bahwa merinding berarti ada hantu; merinding adalah refleks tubuh yang normal.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://www.klikdokter.com/info-sehat/kesehatan-umum/merinding-tanda-ada-hantu-benarkah",
+          "publisher": "KlikDokter (dr. Dyan Mega Inderawati, 19 Jan 2017)",
+          "title": "Merinding Tanda Ada Hantu, Benarkah?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s05",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://www.cnbcindonesia.com/lifestyle/20260731191109-33-755608/merinding-bikin-bulu-kuduk-berdiri-tanda-ada-sinyal-gaib",
+          "publisher": "CNBC Indonesia (Wiji Nur Hayat, 1 Agu 2026; mengutip dr. Yeni Quinta Mondiani, neurolog, IPB University)",
+          "title": "Merinding Bikin Bulu Kuduk Berdiri, Tanda Ada Sinyal Gaib?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s06",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [
+        "S19",
+        "S20"
+      ],
+      "visualization_type": "illustrative",
+      "caveat": "Naskah tidak menyangkal keyakinan gaib; cukup bilang yang ngangkat bulu kuduk adalah badan sendiri."
+    },
+    {
+      "id": "c13",
+      "claim": "Merinding berulang tanpa pemicu jelas, terutama disertai pusing, jantung berdebar, atau sakit kepala mendadak, perlu dicek ke dokter.",
+      "status": "qualified",
+      "sources": [
+        {
+          "url": "https://www.cnbcindonesia.com/lifestyle/20260731191109-33-755608/merinding-bikin-bulu-kuduk-berdiri-tanda-ada-sinyal-gaib",
+          "publisher": "CNBC Indonesia (Wiji Nur Hayat, 1 Agu 2026; mengutip dr. Yeni Quinta Mondiani, neurolog, IPB University)",
+          "title": "Merinding Bikin Bulu Kuduk Berdiri, Tanda Ada Sinyal Gaib?",
+          "inspected": "dibaca penuh via web-fetch",
+          "id": "s06",
+          "accessed": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Goose_bumps",
+          "publisher": "Wikipedia (rev. oldid=1381910468, 25 Okt 2026; ada banner 'needs more reliable medical references')",
+          "title": "Goose bumps",
+          "inspected": "dibaca penuh via web-fetch; sekunder",
+          "id": "s04",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "shot_ids": [],
+      "visualization_type": "illustrative",
+      "caveat": "Tidak dinarasikan di video utama; boleh di caption/komentar disematkan."
+    }
+  ]
+}

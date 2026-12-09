@@ -1,0 +1,68 @@
+{
+  "audience": "Penonton umum Indonesia, bahasa setara anak 7 tahun",
+  "accessed": "2026-11-18",
+  "note": "Round 3. Dicek tidak tumpang tindih dengan produksi (wireless charging, layar sentuh, cas semalaman/80%, holder motor, crash detection, camera control, port cetak 3D, quad pixel, vapor chamber, iPhone Duo) maupun kandidat round 1, round 2 dan T01-T30. Status 'partially_verified' = sumber resmi/sekunder sudah dilihat dari hasil pencarian; halaman lengkap masih harus dibaca sebelum naskah dikunci.",
+  "topics": [
+    {
+      "id": "tetraprism",
+      "title": "Lensa zoom 5x iPhone 'dilipat' di dalam badan setipis 8 mm",
+      "hook": "Cahaya memantul 4 kali di dalam prisma sebelum sampai ke sensor",
+      "mechanism_3d": "Fly-through mengikuti satu berkas cahaya: masuk lensa, memantul 4x di tetraprism, sampai sensor yang bergeser untuk stabilisasi",
+      "scores": {"surprise": 5, "visual_3d": 5, "evidence": 4, "simplicity": 4, "asset_reuse": 3},
+      "status": "partially_verified",
+      "sources": [
+        "https://www.engadget.com/apple-used-tetraprisms-to-cram-a-120mm-lens-into-the-iphone-15-pro-max-195545915.html",
+        "https://www.slashgear.com/1393908/iphone-15-pro-max-telephoto-lens-explained"
+      ],
+      "todo": "Konfirmasi dengan Apple newsroom iPhone 15 Pro (Sept 2023); jangan klaim jumlah pantulan pasti tanpa sumber Apple."
+    },
+    {
+      "id": "satelit-sos",
+      "title": "iPhone bisa kirim pesan ke satelit tanpa sinyal sama sekali",
+      "hook": "Satelitnya bergerak sangat cepat, jadi iPhone menuntunmu menunjuk ke arah langit yang tepat",
+      "mechanism_3d": "Pullback multi-skala dari pendaki di gunung ke orbit; layar diegetik menunjukkan arah satelit; pesan kecil dipadatkan",
+      "scores": {"surprise": 5, "visual_3d": 5, "evidence": 5, "simplicity": 4, "asset_reuse": 3},
+      "status": "partially_verified",
+      "sources": [
+        "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/",
+        "https://support.apple.com/en-euro/101573",
+        "https://support.apple.com/en-tm/105097"
+      ],
+      "todo": "Cek ketersediaan di Indonesia (kemungkinan belum tersedia) dan sebutkan di naskah; jangan klaim ukuran pesan tanpa sumber."
+    },
+    {
+      "id": "layar-1hz",
+      "title": "Layar iPhone Pro bisa melambat sampai 1 kali gambar per detik",
+      "hook": "Saat scroll layar menggambar 120x per detik, saat diam cuma 1x supaya hemat baterai",
+      "mechanism_3d": "Time-freeze: frame layar dibekukan dan dihitung; perbandingan 120 lembar vs 1 lembar per detik",
+      "scores": {"surprise": 4, "visual_3d": 4, "evidence": 5, "simplicity": 4, "asset_reuse": 4},
+      "status": "partially_verified",
+      "sources": [
+        "https://www.apple.com/au/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/"
+      ],
+      "todo": "Penjelasan LTPO (transistor oksida) harus dari sumber teknis; boleh disederhanakan sebagai metafora."
+    },
+    {
+      "id": "isolasi-suara",
+      "title": "Kenapa suaramu tetap jelas di telepon walau di pinggir jalan ramai?",
+      "hook": "Beberapa mikrofon + chip memisahkan suaramu dari bunyi klakson",
+      "mechanism_3d": "Gelombang suara warna berbeda masuk ke mikrofon; filter memisahkan gelombang suara manusia; bisa memakai aset jalan Indonesia",
+      "scores": {"surprise": 3, "visual_3d": 4, "evidence": 3, "simplicity": 5, "asset_reuse": 5},
+      "status": "research_required",
+      "sources": [
+        "https://macrumors.com/how-to/enable-voice-isolation-cellular-phone-calls"
+      ],
+      "todo": "Butuh sumber Apple (Panduan Pengguna iPhone: mode mikrofon). Jumlah dan posisi mikrofon jangan ditebak."
+    },
+    {
+      "id": "sensor-jarak",
+      "title": "Kenapa layar mati sendiri saat HP ditempel ke telinga?",
+      "hook": "Ada 'mata' tak terlihat di atas layar yang memancarkan cahaya inframerah",
+      "mechanism_3d": "X-ray reveal ke area Dynamic Island; berkas inframerah memantul dari pipi; layar padam",
+      "scores": {"surprise": 4, "visual_3d": 4, "evidence": 3, "simplicity": 5, "asset_reuse": 4},
+      "status": "research_required",
+      "sources": [],
+      "todo": "Cari sumber Apple / teardown yang menyebut proximity sensor dan prinsip inframerahnya."
+    }
+  ]
+}

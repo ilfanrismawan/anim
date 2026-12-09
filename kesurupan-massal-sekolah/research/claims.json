@@ -1,0 +1,282 @@
+{
+  "topic": "kesurupan-massal-sekolah",
+  "revision": 1,
+  "updated": "2026-11-28",
+  "note": "Diturunkan dari horror-topics/research/round2_2026-11-27 (r2-c07..c09). Full text keempat sumber dibuka 28 Nov 2026. Video ini TIDAK menyangkal penjelasan agama/gaib; hanya menjelaskan kenapa gejala bisa menyebar.",
+  "claims": [
+    {
+      "id": "k01",
+      "claim": "Gejala yang menyebar dalam satu kelompok tanpa penyebab penyakit fisik disebut mass psychogenic illness (MPI, histeria massal). Sekolah adalah lokasi yang paling sering tercatat: sekitar separuh laporan 1973-1993 terjadi di sekolah.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "s10",
+          "url": "https://www.aafp.org/afp/2000/1215/p2649.html",
+          "publisher": "American Family Physician 2000;62(12):2649-2653",
+          "title": "Mass Psychogenic Illness: Role of the Individual Physician",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "bagian 'Recognition of the Phenomenon' (definisi; sekolah ~separuh, pabrik 29%, kota/desa 10%)"
+        }
+      ],
+      "vo_use": "\"Kesurupan massal kayak gini sering kejadian di sekolah.\"",
+      "caveat": "Angka 1973-1993 adalah data lama dan internasional; di VO cukup 'sering'.",
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "k02",
+      "claim": "Dalam analisis berita kesurupan di sekolah Indonesia, kejadian pertama paling sering muncul saat proses belajar di kelas (59,7%), lalu upacara bendera Senin pagi (14,9%), ujian (9%), pengajian (6%), lain-lain (10,4%).",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "s12",
+          "url": "https://journal.uinsgd.ac.id/index.php/psy/article/view/7940",
+          "publisher": "Psympathic: Jurnal Ilmiah Psikologi 8(2):215-230 (Des 2021)",
+          "title": "Kesurupan Massal di Sekolah Menengah: Kerasukan Roh Jahat atau Emotional Contagion?",
+          "inspected": "PDF full text diekstrak dengan pdftotext dan dibaca hal. 215-226, 28 Nov 2026",
+          "accessed": "2026-11-28",
+          "locator": "hal. 219, 'Hasil Penelitian', Tabel 2 (dari dokumen berita)"
+        }
+      ],
+      "vo_use": "\"Di berita, paling sering pas lagi belajar di kelas.\" | teks Part 2: upacara",
+      "caveat": "Persentase dari dokumen berita yang dikumpulkan penulis, bukan survei nasional. Jangan sebut angka persennya di VO.",
+      "visualization_type": "illustrative"
+    },
+    {
+      "id": "k03",
+      "claim": "Wabah biasanya diawali satu orang yang pertama kali bergejala (index case / 'siswa pencetus').",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "s10",
+          "url": "https://www.aafp.org/afp/2000/1215/p2649.html",
+          "publisher": "American Family Physician 2000;62(12):2649-2653",
+          "title": "Mass Psychogenic Illness: Role of the Individual Physician",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "'Recognition of the Phenomenon': sering menyusul sakitnya 'index case'"
+        },
+        {
+          "id": "s12",
+          "url": "https://journal.uinsgd.ac.id/index.php/psy/article/view/7940",
+          "publisher": "Psympathic: Jurnal Ilmiah Psikologi 8(2):215-230 (Des 2021)",
+          "title": "Kesurupan Massal di Sekolah Menengah: Kerasukan Roh Jahat atau Emotional Contagion?",
+          "inspected": "PDF full text diekstrak dengan pdftotext dan dibaca hal. 215-226, 28 Nov 2026",
+          "accessed": "2026-11-28",
+          "locator": "hal. 219-220, kategori 'Stimulus Emosional'"
+        }
+      ],
+      "vo_use": "\"Biasanya mulai dari satu murid dulu.\"",
+      "caveat": "'Biasanya', bukan 'selalu'.",
+      "visualization_type": "reconstruction"
+    },
+    {
+      "id": "k04",
+      "claim": "Gejala menyebar lewat penglihatan dan pendengaran: orang yang melihat atau mendengar orang lain bergejala lalu ikut bergejala (line-of-sight transmission).",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "s10",
+          "url": "https://www.aafp.org/afp/2000/1215/p2649.html",
+          "publisher": "American Family Physician 2000;62(12):2649-2653",
+          "title": "Mass Psychogenic Illness: Role of the Individual Physician",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "'Recognition of the Phenomenon': line-of-sight, isyarat audiovisual"
+        },
+        {
+          "id": "s11",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3536509",
+          "publisher": "Journal of the Royal Society of Medicine 2012;105(12):509-512",
+          "title": "Mass psychogenic illness and the social network: is it changing the pattern of outbreaks?",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "isi utama: menyebar lewat penglihatan dan suara"
+        },
+        {
+          "id": "s12",
+          "url": "https://journal.uinsgd.ac.id/index.php/psy/article/view/7940",
+          "publisher": "Psympathic: Jurnal Ilmiah Psikologi 8(2):215-230 (Des 2021)",
+          "title": "Kesurupan Massal di Sekolah Menengah: Kerasukan Roh Jahat atau Emotional Contagion?",
+          "inspected": "PDF full text diekstrak dengan pdftotext dan dibaca hal. 215-226, 28 Nov 2026",
+          "accessed": "2026-11-28",
+          "locator": "hal. 221, kategori 'Sugestibilitas': penangkapan ekspresi lewat visual dan auditori"
+        }
+      ],
+      "vo_use": "\"Temen-temennya ngeliat, sama ngedenger jeritannya.\" / \"lewat mata sama ceuli\"",
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "k05",
+      "claim": "Studi kasus SMP di Jakarta-Tangerang menafsirkan kesurupan massal sebagai emotional contagion: emosi orang lain 'tertangkap' otomatis dan tanpa sadar, dengan meniru dan menyamakan ekspresi wajah, suara, dan gerakan tubuh, dalam nuansa keyakinan supernatural.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s12",
+          "url": "https://journal.uinsgd.ac.id/index.php/psy/article/view/7940",
+          "publisher": "Psympathic: Jurnal Ilmiah Psikologi 8(2):215-230 (Des 2021)",
+          "title": "Kesurupan Massal di Sekolah Menengah: Kerasukan Roh Jahat atau Emotional Contagion?",
+          "inspected": "PDF full text diekstrak dengan pdftotext dan dibaca hal. 215-226, 28 Nov 2026",
+          "accessed": "2026-11-28",
+          "locator": "hal. 224-225, 'Selective coding' / core category; merujuk Hatfield dkk. 1993"
+        }
+      ],
+      "vo_use": "\"Otak urang téh otomatis niru ekspresi orang di sekitar, tanpa sadar.\"",
+      "caveat": "Studi kualitatif 17 informan + 31 video berita, satu sekolah. Ditulis sebagai 'ilmuwan nemu', bukan hukum umum. Jangan menyebut 'mirror neuron' (tidak ada di sumber).",
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "k06",
+      "claim": "Siswa yang menolong, mendampingi, atau menenangkan teman yang kesurupan kadang ikut tertular.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s12",
+          "url": "https://journal.uinsgd.ac.id/index.php/psy/article/view/7940",
+          "publisher": "Psympathic: Jurnal Ilmiah Psikologi 8(2):215-230 (Des 2021)",
+          "title": "Kesurupan Massal di Sekolah Menengah: Kerasukan Roh Jahat atau Emotional Contagion?",
+          "inspected": "PDF full text diekstrak dengan pdftotext dan dibaca hal. 215-226, 28 Nov 2026",
+          "accessed": "2026-11-28",
+          "locator": "hal. 222, kategori 'Mimicry' (kutipan informan AS dan AB)"
+        }
+      ],
+      "vo_use": "\"Malah yang lagi nolongin juga kadang ikut kebawa.\"",
+      "caveat": "Dari kesaksian informan; pakai 'kadang'.",
+      "visualization_type": "reconstruction"
+    },
+    {
+      "id": "k07",
+      "claim": "Gejalanya nyata, bukan pura-pura dan bukan sekadar 'di pikiran'. Gejala umum: sakit kepala, pusing, mual, sesak/napas cepat, lemas, sampai pingsan (lebih jarang).",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "s10",
+          "url": "https://www.aafp.org/afp/2000/1215/p2649.html",
+          "publisher": "American Family Physician 2000;62(12):2649-2653",
+          "title": "Mass Psychogenic Illness: Role of the Individual Physician",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "kotak ringkasan ('real symptoms'); Tabel 1 (9 wabah, 1.571 orang: sakit kepala 67%, pusing 46%, sesak 19%, pingsan 4%)"
+        },
+        {
+          "id": "s11",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3536509",
+          "publisher": "Journal of the Royal Society of Medicine 2012;105(12):509-512",
+          "title": "Mass psychogenic illness and the social network: is it changing the pattern of outbreaks?",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "tipe 'anxiety hysteria' dan 'motor hysteria' (termasuk menangis dan trance)"
+        }
+      ],
+      "vo_use": "\"Dan rasanya beneran: pusing, sesak, sampai pingsan. Bukan pura-pura.\"",
+      "caveat": "Jangan klaim pingsan itu umum; cukup 'sampai pingsan' sebagai ujung terparah.",
+      "visualization_type": "illustrative"
+    },
+    {
+      "id": "k08",
+      "claim": "Yang membantu wabah berhenti: menenangkan, memisahkan yang bergejala, dan membawa mereka menjauh dari lokasi; kebanyakan cepat pulih setelah dipindahkan.",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "s10",
+          "url": "https://www.aafp.org/afp/2000/1215/p2649.html",
+          "publisher": "American Family Physician 2000;62(12):2649-2653",
+          "title": "Mass Psychogenic Illness: Role of the Individual Physician",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "'Response to an Outbreak' + Tabel 3 (reassurance terapi utama; pisahkan; pulih setelah keluar lokasi)"
+        },
+        {
+          "id": "s11",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3536509",
+          "publisher": "Journal of the Royal Society of Medicine 2012;105(12):509-512",
+          "title": "Mass psychogenic illness and the social network: is it changing the pattern of outbreaks?",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "'Conclusion': reassurance, pisahkan korban, jauhkan dari lingkungan sekolah sampai gejala hilang"
+        },
+        {
+          "id": "s12",
+          "url": "https://journal.uinsgd.ac.id/index.php/psy/article/view/7940",
+          "publisher": "Psympathic: Jurnal Ilmiah Psikologi 8(2):215-230 (Des 2021)",
+          "title": "Kesurupan Massal di Sekolah Menengah: Kerasukan Roh Jahat atau Emotional Contagion?",
+          "inspected": "PDF full text diekstrak dengan pdftotext dan dibaca hal. 215-226, 28 Nov 2026",
+          "accessed": "2026-11-28",
+          "locator": "hal. 219: guru memindahkan siswa ke lokasi lain dan menenangkan"
+        }
+      ],
+      "vo_use": "\"Kata dokter, yang paling ngebantu: pisahin dulu, bawa ke tempat yang tenang, terus tenangin.\"",
+      "visualization_type": "reconstruction"
+    },
+    {
+      "id": "k09",
+      "claim": "Liputan media dan kerumunan memperparah wabah; sumber menyarankan meminimalkan paparan media, dan pada kasus Leroy (AS) pasien membaik cepat setelah liputan berhenti. Video yang beredar di media sosial diduga ikut menyebarkan.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "s10",
+          "url": "https://www.aafp.org/afp/2000/1215/p2649.html",
+          "publisher": "American Family Physician 2000;62(12):2649-2653",
+          "title": "Mass Psychogenic Illness: Role of the Individual Physician",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "'Recognition': media sering memperparah; Tabel 3: minimalkan paparan media dan petugas darurat"
+        },
+        {
+          "id": "s11",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3536509",
+          "publisher": "Journal of the Royal Society of Medicine 2012;105(12):509-512",
+          "title": "Mass psychogenic illness and the social network: is it changing the pattern of outbreaks?",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "isi utama + 'Conclusion': video Facebook/YouTube, membaik setelah liputan berhenti"
+        }
+      ],
+      "vo_use": "\"jangan direkam, jangan ditonton\"",
+      "caveat": "'Jangan direkam' adalah saran turunan (inferensi wajar dari sumber), bukan kutipan langsung. Pengaruh media sosial masih diperdebatkan menurut s11.",
+      "visualization_type": "illustrative"
+    },
+    {
+      "id": "k10",
+      "claim": "Anak perempuan lebih sering terdampak. Meta-analisis 28 studi anak dan remaja: tingkat serangan anak perempuan 8,5% vs laki-laki 4,0% (sekitar 2,4 kali).",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "s13",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8829737",
+          "publisher": "Journal of International Medical Research 2021;49(12)",
+          "title": "Meta-analysis of mass hysteria attack rates in children and adolescents",
+          "inspected": "Abstract, Methods, Results, awal Discussion dibaca langsung; bagian Limitations/Conclusion hanya ringkasan",
+          "accessed": "2026-11-28",
+          "locator": "Results, paragraf 2 (RR 2,43; CI 1,70-3,46)"
+        },
+        {
+          "id": "s10",
+          "url": "https://www.aafp.org/afp/2000/1215/p2649.html",
+          "publisher": "American Family Physician 2000;62(12):2649-2653",
+          "title": "Mass Psychogenic Illness: Role of the Individual Physician",
+          "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)",
+          "accessed": "2026-11-28",
+          "locator": "Tabel 2: perempuan lebih sering"
+        }
+      ],
+      "vo_use": "TIDAK dipakai di VO (menghindari kesan menyalahkan siswi). Boleh untuk menjawab komentar.",
+      "caveat": "JANGAN pakai angka '99% perempuan'. Heterogenitas meta-analisis sangat tinggi (I² 99%); studinya kebanyakan dari Tiongkok.",
+      "visualization_type": "conceptual"
+    }
+  ],
+  "rejected": [
+    {
+      "claim": "99% korban kesurupan massal perempuan",
+      "reason": "kutipan media populer, bukan data"
+    },
+    {
+      "claim": "Semua kesurupan pasti histeria / tidak ada yang gaib",
+      "reason": "di luar jangkauan sains yang bisa diverifikasi; melanggar aturan sensitif"
+    },
+    {
+      "claim": "Neuron cermin (mirror neuron) penyebab kesurupan menular",
+      "reason": "tidak ada di sumber yang dibuka"
+    }
+  ]
+}

@@ -1,0 +1,932 @@
+{
+ "source": "voice over.mp3",
+ "model": "faster-whisper medium int8",
+ "language": "id",
+ "duration": 72.2024,
+ "segments": [
+  {
+   "start": 24.42,
+   "end": 27.26,
+   "text": "...apalagi kebiasaan yang berfungsi dengan barat yang mengekalkan api yang panas dan mengumpulkan k congratulate.",
+   "words": [
+    {
+     "word": "...apalagi",
+     "start": 24.42,
+     "end": 25.22,
+     "prob": 0.235
+    },
+    {
+     "word": "kebiasaan",
+     "start": 25.22,
+     "end": 26.02,
+     "prob": 0.192
+    },
+    {
+     "word": "yang",
+     "start": 26.02,
+     "end": 26.02,
+     "prob": 0.084
+    },
+    {
+     "word": "berfungsi",
+     "start": 26.02,
+     "end": 26.68,
+     "prob": 0.498
+    },
+    {
+     "word": "dengan",
+     "start": 26.68,
+     "end": 26.68,
+     "prob": 0.061
+    },
+    {
+     "word": "barat",
+     "start": 26.68,
+     "end": 26.68,
+     "prob": 0.023
+    },
+    {
+     "word": "yang",
+     "start": 26.68,
+     "end": 26.68,
+     "prob": 0.084
+    },
+    {
+     "word": "mengekalkan",
+     "start": 26.68,
+     "end": 26.68,
+     "prob": 0.386
+    },
+    {
+     "word": "api",
+     "start": 26.68,
+     "end": 26.68,
+     "prob": 0.323
+    },
+    {
+     "word": "yang",
+     "start": 26.68,
+     "end": 26.68,
+     "prob": 0.067
+    },
+    {
+     "word": "panas",
+     "start": 26.68,
+     "end": 26.72,
+     "prob": 0.328
+    },
+    {
+     "word": "dan",
+     "start": 26.72,
+     "end": 26.72,
+     "prob": 0.075
+    },
+    {
+     "word": "mengumpulkan",
+     "start": 26.72,
+     "end": 26.72,
+     "prob": 0.405
+    },
+    {
+     "word": "k",
+     "start": 26.72,
+     "end": 26.72,
+     "prob": 0.026
+    },
+    {
+     "word": "congratulate.",
+     "start": 26.72,
+     "end": 27.26,
+     "prob": 0.0
+    }
+   ]
+  },
+  {
+   "start": 27.26,
+   "end": 28.48,
+   "text": "Yang mana, api ini akan mengharapkan haban dan api tersebut.",
+   "words": [
+    {
+     "word": "Yang",
+     "start": 27.26,
+     "end": 27.28,
+     "prob": 0.005
+    },
+    {
+     "word": "mana,",
+     "start": 27.28,
+     "end": 27.32,
+     "prob": 0.024
+    },
+    {
+     "word": "api",
+     "start": 27.32,
+     "end": 27.32,
+     "prob": 0.278
+    },
+    {
+     "word": "ini",
+     "start": 27.32,
+     "end": 27.68,
+     "prob": 0.088
+    },
+    {
+     "word": "akan",
+     "start": 27.68,
+     "end": 27.68,
+     "prob": 0.011
+    },
+    {
+     "word": "mengharapkan",
+     "start": 27.68,
+     "end": 28.48,
+     "prob": 0.354
+    },
+    {
+     "word": "haban",
+     "start": 28.48,
+     "end": 28.48,
+     "prob": 0.021
+    },
+    {
+     "word": "dan",
+     "start": 28.48,
+     "end": 28.48,
+     "prob": 0.071
+    },
+    {
+     "word": "api",
+     "start": 28.48,
+     "end": 28.48,
+     "prob": 0.476
+    },
+    {
+     "word": "tersebut.",
+     "start": 28.48,
+     "end": 28.48,
+     "prob": 0.474
+    }
+   ]
+  },
+  {
+   "start": 28.48,
+   "end": 29.66,
+   "text": "Yang mana, api ini akan mengacau api yang melayan kepada penjaga hutan.",
+   "words": [
+    {
+     "word": "Yang",
+     "start": 28.48,
+     "end": 28.88,
+     "prob": 0.018
+    },
+    {
+     "word": "mana,",
+     "start": 28.88,
+     "end": 28.88,
+     "prob": 0.813
+    },
+    {
+     "word": "api",
+     "start": 28.88,
+     "end": 28.88,
+     "prob": 0.77
+    },
+    {
+     "word": "ini",
+     "start": 28.88,
+     "end": 28.88,
+     "prob": 0.857
+    },
+    {
+     "word": "akan",
+     "start": 28.88,
+     "end": 28.88,
+     "prob": 0.843
+    },
+    {
+     "word": "mengacau",
+     "start": 28.88,
+     "end": 29.5,
+     "prob": 0.36
+    },
+    {
+     "word": "api",
+     "start": 29.5,
+     "end": 29.64,
+     "prob": 0.514
+    },
+    {
+     "word": "yang",
+     "start": 29.64,
+     "end": 29.64,
+     "prob": 0.357
+    },
+    {
+     "word": "melayan",
+     "start": 29.64,
+     "end": 29.64,
+     "prob": 0.013
+    },
+    {
+     "word": "kepada",
+     "start": 29.64,
+     "end": 29.64,
+     "prob": 0.001
+    },
+    {
+     "word": "penjaga",
+     "start": 29.64,
+     "end": 29.66,
+     "prob": 0.337
+    },
+    {
+     "word": "hutan.",
+     "start": 29.66,
+     "end": 29.66,
+     "prob": 0.666
+    }
+   ]
+  },
+  {
+   "start": 29.66,
+   "end": 35.34,
+   "text": "banyak gelembung gas rawa. Anehnya, gas ini sangat sulit menyala di udara yang dingin.",
+   "words": [
+    {
+     "word": "banyak",
+     "start": 29.66,
+     "end": 29.98,
+     "prob": 0.048
+    },
+    {
+     "word": "gelembung",
+     "start": 29.98,
+     "end": 30.4,
+     "prob": 0.939
+    },
+    {
+     "word": "gas",
+     "start": 30.4,
+     "end": 30.6,
+     "prob": 0.935
+    },
+    {
+     "word": "rawa.",
+     "start": 30.6,
+     "end": 31.3,
+     "prob": 0.92
+    },
+    {
+     "word": "Anehnya,",
+     "start": 31.54,
+     "end": 32.26,
+     "prob": 0.974
+    },
+    {
+     "word": "gas",
+     "start": 32.46,
+     "end": 32.6,
+     "prob": 0.979
+    },
+    {
+     "word": "ini",
+     "start": 32.6,
+     "end": 32.96,
+     "prob": 0.996
+    },
+    {
+     "word": "sangat",
+     "start": 32.96,
+     "end": 33.44,
+     "prob": 0.994
+    },
+    {
+     "word": "sulit",
+     "start": 33.44,
+     "end": 33.7,
+     "prob": 0.9
+    },
+    {
+     "word": "menyala",
+     "start": 33.7,
+     "end": 34.08,
+     "prob": 0.92
+    },
+    {
+     "word": "di",
+     "start": 34.08,
+     "end": 34.26,
+     "prob": 0.991
+    },
+    {
+     "word": "udara",
+     "start": 34.26,
+     "end": 34.56,
+     "prob": 0.995
+    },
+    {
+     "word": "yang",
+     "start": 34.56,
+     "end": 34.74,
+     "prob": 0.998
+    },
+    {
+     "word": "dingin.",
+     "start": 34.74,
+     "end": 35.34,
+     "prob": 0.993
+    }
+   ]
+  },
+  {
+   "start": 35.46,
+   "end": 42.16,
+   "text": "Lalu, siapa yang menyelut apinya? Ilmuwan menemukan gelembung sangat kecil di air membawa muatan listrik.",
+   "words": [
+    {
+     "word": "Lalu,",
+     "start": 35.46,
+     "end": 35.88,
+     "prob": 0.985
+    },
+    {
+     "word": "siapa",
+     "start": 36.12,
+     "end": 36.44,
+     "prob": 0.992
+    },
+    {
+     "word": "yang",
+     "start": 36.44,
+     "end": 36.62,
+     "prob": 0.986
+    },
+    {
+     "word": "menyelut",
+     "start": 36.62,
+     "end": 36.94,
+     "prob": 0.807
+    },
+    {
+     "word": "apinya?",
+     "start": 36.94,
+     "end": 37.36,
+     "prob": 0.966
+    },
+    {
+     "word": "Ilmuwan",
+     "start": 37.82,
+     "end": 38.3,
+     "prob": 0.918
+    },
+    {
+     "word": "menemukan",
+     "start": 38.3,
+     "end": 38.78,
+     "prob": 0.997
+    },
+    {
+     "word": "gelembung",
+     "start": 38.78,
+     "end": 39.34,
+     "prob": 0.994
+    },
+    {
+     "word": "sangat",
+     "start": 39.34,
+     "end": 39.82,
+     "prob": 0.979
+    },
+    {
+     "word": "kecil",
+     "start": 39.82,
+     "end": 40.14,
+     "prob": 0.999
+    },
+    {
+     "word": "di",
+     "start": 40.14,
+     "end": 40.34,
+     "prob": 0.995
+    },
+    {
+     "word": "air",
+     "start": 40.34,
+     "end": 40.62,
+     "prob": 0.987
+    },
+    {
+     "word": "membawa",
+     "start": 40.62,
+     "end": 41.18,
+     "prob": 0.957
+    },
+    {
+     "word": "muatan",
+     "start": 41.18,
+     "end": 41.54,
+     "prob": 0.97
+    },
+    {
+     "word": "listrik.",
+     "start": 41.54,
+     "end": 42.16,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "start": 42.3,
+   "end": 46.36,
+   "text": "Saat berdekatan, muncul petir mungil yang langsung menyalakan gas itu.",
+   "words": [
+    {
+     "word": "Saat",
+     "start": 42.3,
+     "end": 42.56,
+     "prob": 0.993
+    },
+    {
+     "word": "berdekatan,",
+     "start": 42.56,
+     "end": 43.3,
+     "prob": 0.995
+    },
+    {
+     "word": "muncul",
+     "start": 43.7,
+     "end": 43.92,
+     "prob": 0.995
+    },
+    {
+     "word": "petir",
+     "start": 43.92,
+     "end": 44.28,
+     "prob": 0.992
+    },
+    {
+     "word": "mungil",
+     "start": 44.28,
+     "end": 44.64,
+     "prob": 0.972
+    },
+    {
+     "word": "yang",
+     "start": 44.64,
+     "end": 44.92,
+     "prob": 0.993
+    },
+    {
+     "word": "langsung",
+     "start": 44.92,
+     "end": 45.34,
+     "prob": 0.993
+    },
+    {
+     "word": "menyalakan",
+     "start": 45.34,
+     "end": 45.8,
+     "prob": 0.884
+    },
+    {
+     "word": "gas",
+     "start": 45.8,
+     "end": 46.02,
+     "prob": 0.998
+    },
+    {
+     "word": "itu.",
+     "start": 46.02,
+     "end": 46.36,
+     "prob": 0.996
+    }
+   ]
+  },
+  {
+   "start": 46.88,
+   "end": 50.4,
+   "text": "Jadilah api dingin berwarna biru yang mengambang di atas air.",
+   "words": [
+    {
+     "word": "Jadilah",
+     "start": 46.88,
+     "end": 47.24,
+     "prob": 0.973
+    },
+    {
+     "word": "api",
+     "start": 47.24,
+     "end": 47.6,
+     "prob": 0.997
+    },
+    {
+     "word": "dingin",
+     "start": 47.6,
+     "end": 47.9,
+     "prob": 0.994
+    },
+    {
+     "word": "berwarna",
+     "start": 47.9,
+     "end": 48.42,
+     "prob": 0.995
+    },
+    {
+     "word": "biru",
+     "start": 48.42,
+     "end": 48.8,
+     "prob": 0.999
+    },
+    {
+     "word": "yang",
+     "start": 48.8,
+     "end": 49.0,
+     "prob": 0.983
+    },
+    {
+     "word": "mengambang",
+     "start": 49.0,
+     "end": 49.66,
+     "prob": 0.976
+    },
+    {
+     "word": "di",
+     "start": 49.66,
+     "end": 49.86,
+     "prob": 0.999
+    },
+    {
+     "word": "atas",
+     "start": 49.86,
+     "end": 50.08,
+     "prob": 0.777
+    },
+    {
+     "word": "air.",
+     "start": 50.08,
+     "end": 50.4,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "start": 50.82,
+   "end": 54.18,
+   "text": "Angin malam membuat cahaya redup itu bergoyang kesana kemari.",
+   "words": [
+    {
+     "word": "Angin",
+     "start": 50.82,
+     "end": 51.06,
+     "prob": 0.963
+    },
+    {
+     "word": "malam",
+     "start": 51.06,
+     "end": 51.42,
+     "prob": 0.997
+    },
+    {
+     "word": "membuat",
+     "start": 51.42,
+     "end": 51.8,
+     "prob": 0.987
+    },
+    {
+     "word": "cahaya",
+     "start": 51.8,
+     "end": 52.14,
+     "prob": 0.993
+    },
+    {
+     "word": "redup",
+     "start": 52.14,
+     "end": 52.42,
+     "prob": 0.696
+    },
+    {
+     "word": "itu",
+     "start": 52.42,
+     "end": 52.7,
+     "prob": 0.996
+    },
+    {
+     "word": "bergoyang",
+     "start": 52.7,
+     "end": 53.38,
+     "prob": 0.952
+    },
+    {
+     "word": "kesana",
+     "start": 53.38,
+     "end": 53.74,
+     "prob": 0.744
+    },
+    {
+     "word": "kemari.",
+     "start": 53.74,
+     "end": 54.18,
+     "prob": 0.84
+    }
+   ]
+  },
+  {
+   "start": 54.56,
+   "end": 58.66,
+   "text": "Di gelap gulita tanpa patokan benda, mata kita mudah tertipu.",
+   "words": [
+    {
+     "word": "Di",
+     "start": 54.56,
+     "end": 54.7,
+     "prob": 0.858
+    },
+    {
+     "word": "gelap",
+     "start": 54.7,
+     "end": 54.96,
+     "prob": 0.986
+    },
+    {
+     "word": "gulita",
+     "start": 54.96,
+     "end": 55.4,
+     "prob": 0.904
+    },
+    {
+     "word": "tanpa",
+     "start": 55.4,
+     "end": 55.78,
+     "prob": 0.989
+    },
+    {
+     "word": "patokan",
+     "start": 55.78,
+     "end": 56.24,
+     "prob": 0.987
+    },
+    {
+     "word": "benda,",
+     "start": 56.24,
+     "end": 56.82,
+     "prob": 0.989
+    },
+    {
+     "word": "mata",
+     "start": 57.06,
+     "end": 57.18,
+     "prob": 0.993
+    },
+    {
+     "word": "kita",
+     "start": 57.18,
+     "end": 57.54,
+     "prob": 0.999
+    },
+    {
+     "word": "mudah",
+     "start": 57.54,
+     "end": 57.96,
+     "prob": 0.998
+    },
+    {
+     "word": "tertipu.",
+     "start": 57.96,
+     "end": 58.66,
+     "prob": 0.996
+    }
+   ]
+  },
+  {
+   "start": 58.66,
+   "end": 62.12,
+   "text": "Cahaya kecil itu terasa seperti bola api yang mengejar kita.",
+   "words": [
+    {
+     "word": "Cahaya",
+     "start": 58.66,
+     "end": 59.14,
+     "prob": 0.854
+    },
+    {
+     "word": "kecil",
+     "start": 59.14,
+     "end": 59.46,
+     "prob": 0.999
+    },
+    {
+     "word": "itu",
+     "start": 59.46,
+     "end": 59.8,
+     "prob": 0.973
+    },
+    {
+     "word": "terasa",
+     "start": 59.8,
+     "end": 60.12,
+     "prob": 0.986
+    },
+    {
+     "word": "seperti",
+     "start": 60.12,
+     "end": 60.5,
+     "prob": 0.984
+    },
+    {
+     "word": "bola",
+     "start": 60.5,
+     "end": 60.76,
+     "prob": 0.998
+    },
+    {
+     "word": "api",
+     "start": 60.76,
+     "end": 61.18,
+     "prob": 0.998
+    },
+    {
+     "word": "yang",
+     "start": 61.18,
+     "end": 61.32,
+     "prob": 0.99
+    },
+    {
+     "word": "mengejar",
+     "start": 61.32,
+     "end": 61.6,
+     "prob": 0.993
+    },
+    {
+     "word": "kita.",
+     "start": 61.6,
+     "end": 62.12,
+     "prob": 0.997
+    }
+   ]
+  },
+  {
+   "start": 62.4,
+   "end": 66.52,
+   "text": "Bola api di rawa itu muncul dari listrik mungil atau cahaya alam lain.",
+   "words": [
+    {
+     "word": "Bola",
+     "start": 62.4,
+     "end": 62.56,
+     "prob": 0.992
+    },
+    {
+     "word": "api",
+     "start": 62.56,
+     "end": 62.82,
+     "prob": 0.996
+    },
+    {
+     "word": "di",
+     "start": 62.82,
+     "end": 62.96,
+     "prob": 0.762
+    },
+    {
+     "word": "rawa",
+     "start": 62.96,
+     "end": 63.28,
+     "prob": 0.937
+    },
+    {
+     "word": "itu",
+     "start": 63.28,
+     "end": 63.56,
+     "prob": 0.991
+    },
+    {
+     "word": "muncul",
+     "start": 63.56,
+     "end": 64.02,
+     "prob": 0.983
+    },
+    {
+     "word": "dari",
+     "start": 64.02,
+     "end": 64.28,
+     "prob": 0.996
+    },
+    {
+     "word": "listrik",
+     "start": 64.28,
+     "end": 64.66,
+     "prob": 0.989
+    },
+    {
+     "word": "mungil",
+     "start": 64.66,
+     "end": 65.08,
+     "prob": 0.95
+    },
+    {
+     "word": "atau",
+     "start": 65.08,
+     "end": 65.58,
+     "prob": 0.956
+    },
+    {
+     "word": "cahaya",
+     "start": 65.58,
+     "end": 65.96,
+     "prob": 0.995
+    },
+    {
+     "word": "alam",
+     "start": 65.96,
+     "end": 66.22,
+     "prob": 0.996
+    },
+    {
+     "word": "lain.",
+     "start": 66.22,
+     "end": 66.52,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "start": 67.02,
+   "end": 71.98,
+   "text": "Kesimpulannya, banyak cerita hantu dulu lahir karena orang belum tahu rahasia alamnya.",
+   "words": [
+    {
+     "word": "Kesimpulannya,",
+     "start": 67.02,
+     "end": 67.66,
+     "prob": 0.99
+    },
+    {
+     "word": "banyak",
+     "start": 68.2,
+     "end": 68.28,
+     "prob": 0.993
+    },
+    {
+     "word": "cerita",
+     "start": 68.28,
+     "end": 68.7,
+     "prob": 0.971
+    },
+    {
+     "word": "hantu",
+     "start": 68.7,
+     "end": 68.96,
+     "prob": 0.987
+    },
+    {
+     "word": "dulu",
+     "start": 68.96,
+     "end": 69.28,
+     "prob": 0.963
+    },
+    {
+     "word": "lahir",
+     "start": 69.28,
+     "end": 69.82,
+     "prob": 0.996
+    },
+    {
+     "word": "karena",
+     "start": 69.82,
+     "end": 70.14,
+     "prob": 0.985
+    },
+    {
+     "word": "orang",
+     "start": 70.14,
+     "end": 70.4,
+     "prob": 0.992
+    },
+    {
+     "word": "belum",
+     "start": 70.4,
+     "end": 70.76,
+     "prob": 0.991
+    },
+    {
+     "word": "tahu",
+     "start": 70.76,
+     "end": 71.12,
+     "prob": 0.955
+    },
+    {
+     "word": "rahasia",
+     "start": 71.12,
+     "end": 71.54,
+     "prob": 0.96
+    },
+    {
+     "word": "alamnya.",
+     "start": 71.54,
+     "end": 71.98,
+     "prob": 0.986
+    }
+   ]
+  }
+ ]
+}

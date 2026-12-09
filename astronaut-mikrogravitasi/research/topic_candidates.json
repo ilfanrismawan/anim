@@ -1,0 +1,23 @@
+{
+  "topics": [
+    {
+      "id": "microgravity-orbit",
+      "title": "Kenapa astronot tampak melayang jika gravitasi masih ada?",
+      "niche": "fisika antariksa",
+      "scores": {
+        "curiosity": 5,
+        "familiarity": 4,
+        "visualizability": 5,
+        "learning_value": 5,
+        "differentiation": 4,
+        "feasibility": 5
+      },
+      "research_status": "verified",
+      "sources": [
+        "NASA-1",
+        "NASA-2",
+        "NASA-3"
+      ]
+    }
+  ]
+}

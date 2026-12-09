@@ -1,0 +1,133 @@
+{
+  "fps": 30,
+  "shots": 18,
+  "duration_seconds": 68.9,
+  "word_captions_generated": true,
+  "captions_generated": true,
+  "ready_shot": "SHOT_18",
+  "word_captions_file": "postproduction/word_captions_audio.srt",
+  "captions_file": "postproduction/captions_audio.srt",
+  "word_timing_source": "faster-whisper medium on audio/voice_over.mp3, aligned to script/voiceover_id_revisi.txt (144/159 direct matches; 19 flagged, see VO_TIMING_REPORT.md)",
+  "deprecated": {
+    "postproduction/word_captions.srt": "evenly divided timings, not from audio; do not use",
+    "postproduction/captions.srt": "shot-slot timings, not from audio; do not use",
+    "renders/final_iphone_crash_detection.mp4": "assembled with FFmpeg and burnt-in subtitles; not a valid deliverable under the CapCut-only rule"
+  },
+  "shot_replacements": {
+    "SHOT_09": "renders/shot_09_v2.mp4",
+    "SHOT_15": "renders/shot_15_v2.mp4",
+    "SHOT_18": "renders/shot_18_v2.mp4",
+    "SHOT_13": "renders/shot_13_v2.mp4",
+    "SHOT_03": "renders/shot_03_v2.mp4",
+    "SHOT_11": "renders/shot_11_v2.mp4"
+  },
+  "capcut_assembly": {
+    "date": "2026-11-14",
+    "project": "CapCut web 202611121436 (editor id 0D168C77-70AC-45B1-8095-E30B0C13D4AB)",
+    "performed_by": "Claude via the built-in browser, on the user's request; files uploaded by the user from postproduction/capcut_upload",
+    "done": [
+      "removed the 3 stacked FFmpeg-assembled video clips and the 3 duplicate VO tracks from the timeline",
+      "main track: 18 separate shot clips in order 01..18 (v2 for 03, 09, 11, 13, 15, 18), total 01:08:27 frames = 68.9 s",
+      "audio track: 00_voice_over.mp3 from 00:00",
+      "caption track: word_captions_audio.srt (159 word cues, audio-derived), first 'ipon' 00:00, last 'BRUHH!!' ~68.34-68.86 s"
+    ],
+    "verified": "timeline total 01:08:27; clip names checked one by one while inserting; caption list first/last cues checked",
+    "not_done": [
+      "BGM with ducking",
+      "caption styling",
+      "listening check of the 19 flagged words",
+      "export",
+      "listening check of the SFX/VO balance"
+    ],
+    "user_visual_confirmation": false,
+    "sfx_added": [
+      {
+        "shot": "01",
+        "t": 0.0,
+        "sfx": "Car engine noise (outside the car)"
+      },
+      {
+        "shot": "02",
+        "t": 5.9,
+        "sfx": "Impact thud"
+      },
+      {
+        "shot": "03",
+        "t": 7.4,
+        "sfx": "Alarm clock, beep, electronic sound"
+      },
+      {
+        "shot": "05",
+        "t": 12.9,
+        "sfx": "Simple Whoosh sound"
+      },
+      {
+        "shot": "06",
+        "t": 18.6,
+        "sfx": "Impact thud"
+      },
+      {
+        "shot": "07",
+        "t": 21.3,
+        "sfx": "Car race brake / tire squeal sound 5"
+      },
+      {
+        "shot": "08",
+        "t": 26.5,
+        "sfx": "Woosh"
+      },
+      {
+        "shot": "09",
+        "t": 32.8,
+        "sfx": "Pop!"
+      },
+      {
+        "shot": "10",
+        "t": 35.9,
+        "sfx": "puff"
+      },
+      {
+        "shot": "11",
+        "t": 41.2,
+        "sfx": "Impact thud"
+      },
+      {
+        "shot": "12",
+        "t": 41.9,
+        "sfx": "Beep (short)"
+      },
+      {
+        "shot": "13",
+        "t": 46.5,
+        "sfx": "Rising power up"
+      },
+      {
+        "shot": "14",
+        "t": 48.3,
+        "sfx": "Environmental noise, hum noise (Boon) - trimmed to end 52.6"
+      },
+      {
+        "shot": "15",
+        "t": 54.5,
+        "sfx": "Alarm clock, beep, electronic sound (same as shot 03)"
+      },
+      {
+        "shot": "16",
+        "t": 56.6,
+        "sfx": "Dial tone from the purululu handset - trimmed to end 60.6"
+      },
+      {
+        "shot": "17",
+        "t": 60.6,
+        "sfx": "Road with few cars (ambience) - trimmed to end 63.6"
+      },
+      {
+        "shot": "18",
+        "t": 67.7,
+        "sfx": "Decision / choice / stationery / click (ends ~68.7)"
+      }
+    ],
+    "sfx_notes": "Shot 04 intentionally silent (cue sheet). All SFX from the CapCut sound-effect library, default volume; transitions kept as hard cuts per cue sheet; project length unchanged at 01:08:27.",
+    "sfx_volume": "All 17 SFX set to -10 dB in the CapCut Dasar panel and re-read after reselecting each clip (2026-11-14); VO confirmed at 0 dB; project length still 01:08:27."
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "accessed": "2026-11-18",
+  "claims": [
+    {
+      "id": "sos-01",
+      "claim": "Emergency SOS via satellite tersedia di iPhone 14 atau lebih baru (semua model) dan dipakai untuk mengirim teks ke layanan darurat saat tidak ada jangkauan seluler maupun Wi-Fi.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://support.apple.com/en-us/101573", "publisher": "Apple Support", "title": "Use Emergency SOS via satellite on your iPhone"}
+      ],
+      "shot_ids": ["SHOT_02", "SHOT_03"],
+      "visualization_type": "illustrative",
+      "caveat": "Apple menyarankan coba telepon nomor darurat lokal dulu; teks satelit dipakai kalau panggilan tidak tersambung."
+    },
+    {
+      "id": "sos-02",
+      "claim": "iPhone bisa terhubung langsung ke satelit melalui komponen khusus rancangan Apple yang terintegrasi dengan perangkat lunak, tanpa antena besar.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/", "publisher": "Apple Newsroom", "title": "Emergency SOS via satellite available today on the iPhone 14 lineup in the US and Canada"},
+        {"url": "https://www.apple.com/newsroom/2022/09/apple-introduces-iphone-14-and-iphone-14-plus/", "publisher": "Apple Newsroom", "title": "Apple introduces iPhone 14 and iPhone 14 Plus"}
+      ],
+      "shot_ids": ["SHOT_04"],
+      "visualization_type": "conceptual",
+      "caveat": "Letak dan bentuk antena di dalam iPhone TIDAK dipublikasikan. Jangan animasikan antena atau chip spesifik."
+    },
+    {
+      "id": "sos-03",
+      "claim": "Satelit bergerak cepat, bandwidth-nya rendah, dan letaknya ratusan mil dari Bumi, sehingga pesan pendek pun bisa butuh beberapa menit.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://support.apple.com/en-us/105097", "publisher": "Apple Support", "title": "Connect to a satellite with your iPhone"},
+        {"url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/", "publisher": "Apple Newsroom", "title": "Emergency SOS via satellite available today on the iPhone 14 lineup in the US and Canada"}
+      ],
+      "shot_ids": ["SHOT_05", "SHOT_06", "SHOT_11"],
+      "visualization_type": "illustrative",
+      "caveat": "Jarak, orbit, kecepatan, jumlah dan bentuk satelit TIDAK disebut Apple. Satelit dimodelkan generik; jarak tidak sesuai skala."
+    },
+    {
+      "id": "sos-04",
+      "claim": "Layar iPhone menuntun pengguna ke mana mengarahkan iPhone, termasuk instruksi belok kiri/kanan atau berpindah untuk menghindari sinyal terhalang.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://support.apple.com/en-us/105097", "publisher": "Apple Support", "title": "Connect to a satellite with your iPhone"}
+      ],
+      "shot_ids": ["SHOT_07"],
+      "visualization_type": "illustrative",
+      "caveat": "UI di layar adalah rekaan bergaya, bukan tiruan persis UI Apple."
+    },
+    {
+      "id": "sos-05",
+      "claim": "Pegang iPhone dengan wajar; tidak perlu mengangkat lengan, tetapi jangan di saku atau tas. Harus di luar ruangan dengan pandangan jelas ke langit dan cakrawala.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://support.apple.com/en-us/105097", "publisher": "Apple Support", "title": "Connect to a satellite with your iPhone"}
+      ],
+      "shot_ids": ["SHOT_08", "SHOT_09"],
+      "visualization_type": "illustrative",
+      "caveat": ""
+    },
+    {
+      "id": "sos-06",
+      "claim": "Pohon berdaun ringan bisa memperlambat koneksi; daun lebat, bukit/gunung, ngarai dan bangunan tinggi bisa memblokirnya.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://support.apple.com/en-us/105097", "publisher": "Apple Support", "title": "Connect to a satellite with your iPhone"}
+      ],
+      "shot_ids": ["SHOT_10"],
+      "visualization_type": "illustrative",
+      "caveat": "Garis sinyal adalah metafora; gelombang radio tidak terlihat."
+    },
+    {
+      "id": "sos-07",
+      "claim": "Kuesioner singkat dijawab dengan beberapa ketukan sederhana.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://support.apple.com/en-us/101573", "publisher": "Apple Support", "title": "Use Emergency SOS via satellite on your iPhone"},
+        {"url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/", "publisher": "Apple Newsroom", "title": "Emergency SOS via satellite available today on the iPhone 14 lineup in the US and Canada"}
+      ],
+      "shot_ids": ["SHOT_12"],
+      "visualization_type": "illustrative",
+      "caveat": "Isi pertanyaan tidak ditiru persis."
+    },
+    {
+      "id": "sos-08",
+      "claim": "Apple mengembangkan algoritma kompresi teks yang mengurangi ukuran rata-rata pesan sebanyak 3 kali.",
+      "status": "qualified",
+      "sources": [
+        {"url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/", "publisher": "Apple Newsroom", "title": "Emergency SOS via satellite available today on the iPhone 14 lineup in the US and Canada"}
+      ],
+      "shot_ids": ["SHOT_13"],
+      "visualization_type": "illustrative",
+      "caveat": "Klaim peluncuran 2022; halaman bantuan saat ini tidak menyebut kompresi. Ucapkan 'rata-rata', bukan 'selalu'. Visual blok mengecil adalah metafora."
+    },
+    {
+      "id": "sos-09",
+      "claim": "Pesan menyertakan jawaban kuesioner, lokasi termasuk ketinggian, sisa baterai iPhone, dan Medical ID jika diaktifkan.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://support.apple.com/en-us/101573", "publisher": "Apple Support", "title": "Use Emergency SOS via satellite on your iPhone"},
+        {"url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/", "publisher": "Apple Newsroom", "title": "Emergency SOS via satellite available today on the iPhone 14 lineup in the US and Canada"}
+      ],
+      "shot_ids": ["SHOT_14"],
+      "visualization_type": "illustrative",
+      "caveat": "Pesan dikirim terenkripsi dan didekripsi Apple untuk diteruskan."
+    },
+    {
+      "id": "sos-10",
+      "claim": "Pesan diteruskan lewat satelit ke petugas darurat yang menerima teks, atau ke pusat relay berisi spesialis terlatih Apple yang menelepon bantuan atas nama pengguna.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://www.apple.com/newsroom/2022/11/emergency-sos-via-satellite-available-today-on-iphone-14-lineup/", "publisher": "Apple Newsroom", "title": "Emergency SOS via satellite available today on the iPhone 14 lineup in the US and Canada"}
+      ],
+      "shot_ids": ["SHOT_15"],
+      "visualization_type": "illustrative",
+      "caveat": "Jalur satelit → stasiun bumi tidak dijelaskan Apple di halaman yang dibaca; jangan tampilkan stasiun bumi sebagai fakta."
+    },
+    {
+      "id": "sos-11",
+      "claim": "Dalam kondisi ideal pesan bisa butuh 30 detik atau lebih; di bawah pohon atau kondisi tertentu bisa sampai beberapa menit.",
+      "status": "verified",
+      "sources": [
+        {"url": "https://support.apple.com/en-us/105097", "publisher": "Apple Support", "title": "Connect to a satellite with your iPhone"}
+      ],
+      "shot_ids": ["SHOT_16"],
+      "visualization_type": "illustrative",
+      "caveat": "Newsroom 2022 menyebut 'as little as 15 seconds'; pakai angka halaman bantuan terbaru (30 detik atau lebih)."
+    },
+    {
+      "id": "sos-12",
+      "claim": "Indonesia tidak termasuk daftar negara tempat Emergency SOS via satellite tersedia (per halaman Apple Support US, diakses 18 Nov 2026).",
+      "status": "qualified",
+      "sources": [
+        {"url": "https://support.apple.com/en-us/101573", "publisher": "Apple Support", "title": "Use Emergency SOS via satellite on your iPhone"}
+      ],
+      "shot_ids": ["SHOT_17"],
+      "visualization_type": "illustrative",
+      "caveat": "Cek ulang daftar negara tepat sebelum upload. Ketersediaan bergantung regulasi dan persetujuan pemerintah."
+    }
+  ]
+}

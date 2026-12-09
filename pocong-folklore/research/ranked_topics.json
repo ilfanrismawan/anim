@@ -1,0 +1,29 @@
+{
+  "rubric_weights": {
+    "curiosity": 0.23,
+    "familiarity": 0.17,
+    "visualizability": 0.22,
+    "learning_value": 0.2,
+    "differentiation": 0.1,
+    "feasibility": 0.08
+  },
+  "ranked_topics": [
+    {
+      "id": "banaspati",
+      "title": "Banaspati: Kenapa Ada Bola Api Terbang di Rawa & Kuburan?",
+      "score_out_of_5": 4.75,
+      "research_status": "verified",
+      "production_ready": true,
+      "episode_note": "Episode 1 (d:\\Anim\\banaspati-folklore)"
+    },
+    {
+      "id": "pocong",
+      "title": "Kenapa Pocong Digambarkan Melompat? Asal-Usul Wedon & Mitos Tali Kafan",
+      "score_out_of_5": 4.4,
+      "research_status": "verified",
+      "production_ready": true,
+      "episode_note": "Episode aktif saat ini (d:\\Anim\\pocong-folklore)"
+    }
+  ],
+  "warning": "Editorial scores do not verify factual claims or source authenticity."
+}

@@ -1,0 +1,1366 @@
+{
+ "audio": "voice over iphone satellite sos.mp3",
+ "duration": 72.751,
+ "words": [
+  {
+   "word": "Bayangin,",
+   "start": 0.0,
+   "end": 0.94,
+   "prob": 0.87,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "kamu",
+   "start": 1.08,
+   "end": 1.3,
+   "prob": 0.916,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "tersesat",
+   "start": 1.3,
+   "end": 1.84,
+   "prob": 0.987,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "di",
+   "start": 1.84,
+   "end": 2.02,
+   "prob": 0.986,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "gunung,",
+   "start": 2.02,
+   "end": 2.64,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "kamu",
+   "start": 2.9,
+   "end": 3.04,
+   "prob": 0.974,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "mau",
+   "start": 3.04,
+   "end": 3.2,
+   "prob": 0.982,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "minta",
+   "start": 3.2,
+   "end": 3.48,
+   "prob": 0.994,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "tolong,",
+   "start": 3.48,
+   "end": 4.04,
+   "prob": 0.993,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Asko",
+   "start": 4.32,
+   "end": 4.7,
+   "prob": 0.196,
+   "shout": true,
+   "review": true
+  },
+  {
+   "word": "li",
+   "start": 4.7,
+   "end": 4.88,
+   "prob": 0.26,
+   "shout": true,
+   "review": true
+  },
+  {
+   "word": "inna",
+   "start": 4.88,
+   "end": 5.26,
+   "prob": 0.77,
+   "shout": true,
+   "review": false
+  },
+  {
+   "word": "skalai!",
+   "start": 5.26,
+   "end": 5.86,
+   "prob": 0.646,
+   "shout": true,
+   "review": false
+  },
+  {
+   "word": "Tapi",
+   "start": 6.16,
+   "end": 6.46,
+   "prob": 0.875,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "tidak",
+   "start": 6.46,
+   "end": 6.78,
+   "prob": 0.965,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "ada",
+   "start": 6.78,
+   "end": 7.04,
+   "prob": 0.991,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sinyal",
+   "start": 7.04,
+   "end": 7.52,
+   "prob": 0.985,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sama",
+   "start": 7.52,
+   "end": 7.86,
+   "prob": 0.993,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sekali.",
+   "start": 7.86,
+   "end": 8.16,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Inna",
+   "start": 8.6,
+   "end": 8.86,
+   "prob": 0.84,
+   "shout": true,
+   "review": false
+  },
+  {
+   "word": "ma",
+   "start": 8.86,
+   "end": 9.04,
+   "prob": 0.429,
+   "shout": true,
+   "review": true
+  },
+  {
+   "word": "sududu!",
+   "start": 9.04,
+   "end": 9.88,
+   "prob": 0.596,
+   "shout": true,
+   "review": false
+  },
+  {
+   "word": "Ternyata,",
+   "start": 10.48,
+   "end": 11.08,
+   "prob": 0.995,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "iPhone",
+   "start": 11.3,
+   "end": 11.52,
+   "prob": 0.712,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "14",
+   "start": 11.52,
+   "end": 12.04,
+   "prob": 0.624,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "dan",
+   "start": 12.04,
+   "end": 12.28,
+   "prob": 0.978,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "yang",
+   "start": 12.28,
+   "end": 12.44,
+   "prob": 0.993,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "lebih",
+   "start": 12.44,
+   "end": 12.74,
+   "prob": 0.984,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "baru",
+   "start": 12.74,
+   "end": 13.1,
+   "prob": 0.991,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "masih",
+   "start": 13.1,
+   "end": 13.56,
+   "prob": 0.826,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "bisa",
+   "start": 13.56,
+   "end": 13.96,
+   "prob": 0.998,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "mengirim",
+   "start": 13.96,
+   "end": 14.26,
+   "prob": 0.992,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "pesan.",
+   "start": 14.26,
+   "end": 14.92,
+   "prob": 0.995,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Bukan",
+   "start": 15.06,
+   "end": 15.36,
+   "prob": 0.989,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "ke",
+   "start": 15.36,
+   "end": 15.5,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "menara",
+   "start": 15.5,
+   "end": 15.82,
+   "prob": 0.758,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "HP,",
+   "start": 15.82,
+   "end": 16.24,
+   "prob": 0.603,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "tapi",
+   "start": 16.66,
+   "end": 16.9,
+   "prob": 0.991,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "langsung",
+   "start": 16.9,
+   "end": 17.38,
+   "prob": 0.998,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "ke",
+   "start": 17.38,
+   "end": 17.58,
+   "prob": 0.984,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "satelit",
+   "start": 17.58,
+   "end": 17.94,
+   "prob": 0.911,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "di",
+   "start": 17.94,
+   "end": 18.1,
+   "prob": 0.891,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "luar",
+   "start": 18.1,
+   "end": 18.32,
+   "prob": 0.999,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "angkasa.",
+   "start": 18.32,
+   "end": 18.92,
+   "prob": 0.988,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Satelit",
+   "start": 19.2,
+   "end": 19.78,
+   "prob": 0.567,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "itu",
+   "start": 19.78,
+   "end": 20.16,
+   "prob": 0.961,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sangat",
+   "start": 20.16,
+   "end": 20.7,
+   "prob": 0.946,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "jauh",
+   "start": 20.7,
+   "end": 21.04,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "di",
+   "start": 21.04,
+   "end": 21.16,
+   "prob": 0.994,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "atas",
+   "start": 21.16,
+   "end": 21.38,
+   "prob": 0.87,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "bumi.",
+   "start": 21.38,
+   "end": 21.88,
+   "prob": 0.87,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Dan",
+   "start": 22.08,
+   "end": 22.16,
+   "prob": 0.921,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "ia",
+   "start": 22.16,
+   "end": 22.4,
+   "prob": 0.931,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "bergerak",
+   "start": 22.4,
+   "end": 22.92,
+   "prob": 0.999,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sangat",
+   "start": 22.92,
+   "end": 23.3,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "cepat.",
+   "start": 23.3,
+   "end": 23.92,
+   "prob": 0.99,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Jadi",
+   "start": 24.14,
+   "end": 24.58,
+   "prob": 0.979,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "iPhone",
+   "start": 24.58,
+   "end": 24.98,
+   "prob": 0.021,
+   "shout": false,
+   "review": true
+  },
+  {
+   "word": "menunjukkan",
+   "start": 24.98,
+   "end": 25.62,
+   "prob": 0.882,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "arah.",
+   "start": 25.62,
+   "end": 26.24,
+   "prob": 0.998,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Geser",
+   "start": 26.3,
+   "end": 26.58,
+   "prob": 0.655,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "ke",
+   "start": 26.58,
+   "end": 26.76,
+   "prob": 0.995,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "kiri",
+   "start": 26.76,
+   "end": 26.9,
+   "prob": 0.985,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sedikit.",
+   "start": 26.9,
+   "end": 27.66,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Ya,",
+   "start": 27.92,
+   "end": 28.12,
+   "prob": 0.641,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "disitu.",
+   "start": 28.24,
+   "end": 28.68,
+   "prob": 0.784,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Pegang",
+   "start": 28.96,
+   "end": 29.26,
+   "prob": 0.967,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "aja",
+   "start": 29.26,
+   "end": 29.62,
+   "prob": 0.911,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "kayak",
+   "start": 29.62,
+   "end": 29.74,
+   "prob": 0.722,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "biasa.",
+   "start": 29.74,
+   "end": 29.98,
+   "prob": 0.987,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Gak",
+   "start": 29.98,
+   "end": 30.7,
+   "prob": 0.513,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "perlu",
+   "start": 30.7,
+   "end": 30.98,
+   "prob": 0.978,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "diangkat",
+   "start": 30.98,
+   "end": 31.28,
+   "prob": 0.904,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "tinggi,",
+   "start": 31.28,
+   "end": 32.04,
+   "prob": 0.978,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "tapi",
+   "start": 32.22,
+   "end": 32.6,
+   "prob": 0.944,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "maneh",
+   "start": 32.6,
+   "end": 32.86,
+   "prob": 0.553,
+   "shout": false,
+   "review": true
+  },
+  {
+   "word": "harus",
+   "start": 32.86,
+   "end": 33.1,
+   "prob": 0.993,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "di",
+   "start": 33.1,
+   "end": 33.26,
+   "prob": 0.85,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "tempat",
+   "start": 33.26,
+   "end": 33.54,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "terbuka.",
+   "start": 33.54,
+   "end": 34.22,
+   "prob": 0.999,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Langit",
+   "start": 34.4,
+   "end": 34.8,
+   "prob": 0.938,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "terlihat",
+   "start": 34.8,
+   "end": 35.18,
+   "prob": 0.998,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "jelas.",
+   "start": 35.18,
+   "end": 35.82,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Pohon",
+   "start": 36.0,
+   "end": 36.26,
+   "prob": 0.969,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "lebat,",
+   "start": 36.26,
+   "end": 36.82,
+   "prob": 0.926,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "bukit,",
+   "start": 37.06,
+   "end": 37.5,
+   "prob": 0.965,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "dan",
+   "start": 37.74,
+   "end": 37.86,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "gedung",
+   "start": 37.86,
+   "end": 38.16,
+   "prob": 0.998,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "tinggi",
+   "start": 38.16,
+   "end": 38.62,
+   "prob": 0.999,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "bisa",
+   "start": 38.62,
+   "end": 39.0,
+   "prob": 0.95,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "menghalangi.",
+   "start": 39.0,
+   "end": 39.62,
+   "prob": 0.987,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Jalan",
+   "start": 39.9,
+   "end": 40.16,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "ke",
+   "start": 40.16,
+   "end": 40.34,
+   "prob": 0.986,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "satelit",
+   "start": 40.34,
+   "end": 40.72,
+   "prob": 0.892,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "itu",
+   "start": 40.72,
+   "end": 41.02,
+   "prob": 0.988,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sempit.",
+   "start": 41.02,
+   "end": 41.64,
+   "prob": 0.988,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Hanya",
+   "start": 41.76,
+   "end": 42.0,
+   "prob": 0.994,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "pesan",
+   "start": 42.0,
+   "end": 42.3,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "kecil",
+   "start": 42.3,
+   "end": 42.74,
+   "prob": 0.991,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "yang",
+   "start": 42.74,
+   "end": 42.94,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "muat.",
+   "start": 42.94,
+   "end": 43.34,
+   "prob": 0.961,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Jadi",
+   "start": 43.56,
+   "end": 43.88,
+   "prob": 0.969,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "iPhone",
+   "start": 43.88,
+   "end": 44.42,
+   "prob": 0.478,
+   "shout": false,
+   "review": true
+  },
+  {
+   "word": "memberi",
+   "start": 44.42,
+   "end": 44.78,
+   "prob": 0.998,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "pertanyaan",
+   "start": 44.78,
+   "end": 45.3,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "singkat.",
+   "start": 45.3,
+   "end": 45.78,
+   "prob": 0.998,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Kamu",
+   "start": 45.94,
+   "end": 46.18,
+   "prob": 0.993,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "cukup",
+   "start": 46.18,
+   "end": 46.5,
+   "prob": 0.999,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "mengetuk",
+   "start": 46.5,
+   "end": 46.94,
+   "prob": 0.896,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "jawabannya.",
+   "start": 46.94,
+   "end": 47.56,
+   "prob": 0.992,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Lalu",
+   "start": 47.96,
+   "end": 48.22,
+   "prob": 0.992,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "pesan",
+   "start": 48.22,
+   "end": 48.56,
+   "prob": 0.938,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "maneh",
+   "start": 48.56,
+   "end": 48.82,
+   "prob": 0.99,
+   "shout": false,
+   "review": true
+  },
+  {
+   "word": "diperkecil.",
+   "start": 48.82,
+   "end": 49.68,
+   "prob": 0.96,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Rata",
+   "start": 49.94,
+   "end": 50.1,
+   "prob": 0.995,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "-rata",
+   "start": 50.1,
+   "end": 50.42,
+   "prob": 0.985,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "jadi",
+   "start": 50.42,
+   "end": 50.7,
+   "prob": 0.957,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "3",
+   "start": 50.7,
+   "end": 51.08,
+   "prob": 0.595,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "kali",
+   "start": 51.08,
+   "end": 51.42,
+   "prob": 0.739,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "lebih",
+   "start": 51.42,
+   "end": 51.66,
+   "prob": 0.985,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "kecil.",
+   "start": 51.66,
+   "end": 52.08,
+   "prob": 1.0,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Pesan",
+   "start": 52.3,
+   "end": 52.64,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "itu",
+   "start": 52.64,
+   "end": 52.88,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "juga",
+   "start": 52.88,
+   "end": 53.14,
+   "prob": 0.962,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "membawa",
+   "start": 53.14,
+   "end": 53.48,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "lokasi",
+   "start": 53.48,
+   "end": 53.9,
+   "prob": 0.99,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "maneh,",
+   "start": 53.9,
+   "end": 54.48,
+   "prob": 0.991,
+   "shout": false,
+   "review": true
+  },
+  {
+   "word": "ketinggian,",
+   "start": 54.58,
+   "end": 55.26,
+   "prob": 0.944,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "dan",
+   "start": 55.5,
+   "end": 55.64,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sisa",
+   "start": 55.64,
+   "end": 55.9,
+   "prob": 0.982,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "baterai.",
+   "start": 55.9,
+   "end": 56.44,
+   "prob": 0.893,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Lewat",
+   "start": 56.44,
+   "end": 56.9,
+   "prob": 0.944,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "satelit,",
+   "start": 56.9,
+   "end": 57.48,
+   "prob": 0.887,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "pesanmu",
+   "start": 57.66,
+   "end": 58.1,
+   "prob": 0.928,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sampai",
+   "start": 58.1,
+   "end": 58.52,
+   "prob": 0.992,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "ke",
+   "start": 58.52,
+   "end": 58.7,
+   "prob": 0.936,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "petugas",
+   "start": 58.7,
+   "end": 59.22,
+   "prob": 0.994,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "yang",
+   "start": 59.22,
+   "end": 59.4,
+   "prob": 0.987,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "bisa",
+   "start": 59.4,
+   "end": 59.74,
+   "prob": 0.992,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "memanggil",
+   "start": 59.74,
+   "end": 60.12,
+   "prob": 0.979,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "bantuan.",
+   "start": 60.12,
+   "end": 60.62,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Ini",
+   "start": 61.0,
+   "end": 61.1,
+   "prob": 0.957,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "butuh",
+   "start": 61.1,
+   "end": 61.48,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "waktu.",
+   "start": 61.48,
+   "end": 61.98,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Bisa",
+   "start": 62.32,
+   "end": 62.52,
+   "prob": 0.994,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "setengah",
+   "start": 62.52,
+   "end": 62.9,
+   "prob": 0.992,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "menit,",
+   "start": 62.9,
+   "end": 63.38,
+   "prob": 0.995,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "bisa",
+   "start": 63.5,
+   "end": 63.68,
+   "prob": 0.994,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "juga",
+   "start": 63.68,
+   "end": 64.02,
+   "prob": 0.999,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "beberapa",
+   "start": 64.02,
+   "end": 64.42,
+   "prob": 0.995,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "menit.",
+   "start": 64.42,
+   "end": 64.88,
+   "prob": 0.998,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Sayangnya",
+   "start": 65.18,
+   "end": 65.82,
+   "prob": 0.995,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "fitur",
+   "start": 65.82,
+   "end": 66.24,
+   "prob": 0.728,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "ini",
+   "start": 66.24,
+   "end": 66.46,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "belum",
+   "start": 66.46,
+   "end": 66.8,
+   "prob": 0.992,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "ada",
+   "start": 66.8,
+   "end": 67.18,
+   "prob": 0.998,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "di",
+   "start": 67.18,
+   "end": 67.38,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Indonesia.",
+   "start": 67.38,
+   "end": 67.82,
+   "prob": 0.997,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "Tapi",
+   "start": 68.14,
+   "end": 68.44,
+   "prob": 0.989,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "di",
+   "start": 68.44,
+   "end": 68.64,
+   "prob": 0.854,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "negara",
+   "start": 68.64,
+   "end": 68.96,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "yang",
+   "start": 68.96,
+   "end": 69.14,
+   "prob": 0.994,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sudah",
+   "start": 69.14,
+   "end": 69.34,
+   "prob": 0.995,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "bisa,",
+   "start": 69.34,
+   "end": 69.78,
+   "prob": 0.998,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "satelit",
+   "start": 70.1,
+   "end": 70.42,
+   "prob": 0.991,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "sejauh",
+   "start": 70.42,
+   "end": 70.94,
+   "prob": 0.995,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "itu",
+   "start": 70.94,
+   "end": 71.3,
+   "prob": 0.996,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "bisa",
+   "start": 71.3,
+   "end": 71.78,
+   "prob": 0.969,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "jadi",
+   "start": 71.78,
+   "end": 71.98,
+   "prob": 0.964,
+   "shout": false,
+   "review": false
+  },
+  {
+   "word": "penolongmu.",
+   "start": 71.98,
+   "end": 72.54,
+   "prob": 0.993,
+   "shout": false,
+   "review": false
+  }
+ ]
+}

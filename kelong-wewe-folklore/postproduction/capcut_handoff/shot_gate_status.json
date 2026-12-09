@@ -1,0 +1,122 @@
+{
+  "shots": {
+    "S01": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S01.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S02": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S02.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S03": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S03.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S04": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S04.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S05": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S05.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S06": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S06.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S07": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S07.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S08": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S08.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S09": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S09.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S10": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S10.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S11": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S11.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S12": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S12.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S13": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S13.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S14": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S14.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S15": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S15.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S16": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S16.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S17": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S17.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S18": {
+      "status": "PLANNED",
+      "clip": null
+    },
+    "S19": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S19.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    },
+    "S20": {
+      "status": "WAITING_FOR_CAPCUT_IMPORT",
+      "clip": "D:\\Anim\\kelong-wewe-folklore\\postproduction\\capcut_handoff\\clips\\S20.mp4",
+      "technical_media_verified": true,
+      "visual_qa_user_confirmation": false
+    }
+  }
+}

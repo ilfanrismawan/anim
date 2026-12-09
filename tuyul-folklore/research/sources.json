@@ -1,0 +1,64 @@
+{
+  "topic": "Tuyul: Kenapa Cerita Hantu Pencuri Uang Ini Populer Saat Krisis 1929?",
+  "sources": [
+    {
+      "id": "src-boomgaard-illicit",
+      "title": "Illicit Riches: Economic Development and Changing Attitudes towards Money and Wealth as Reflected in Javanese Popular Belief",
+      "authors": "Peter Boomgaard",
+      "publisher": "ResearchGate / Historical Study",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoVgWTZD9ToMhfesvaWYqA6M45wLttMRbvUYu3BA2afvCGOcBlClYEVqjpS5M9zjIz2jvxEouNxgk9sPBJWqvTg-dW1Dx22N9u5Ml5zFVkdZPY5c-0qDobyuVERkR_oEKwg5HkbFNarG4BFeK2jrimxKkPvTsiv3nUY_3b",
+      "access_date": "2026-11-26",
+      "notes": "Traces late-19th-century setan gundul precursors and notes explicit written reference to tuyul by G.W.J. Drewes (1929) alongside monetization in colonial Java."
+    },
+    {
+      "id": "src-geertz-mojokuto",
+      "title": "The Religion of Java / Agama Jawa (klasifikasi makhluk halus dan tuyul di Mojokuto)",
+      "authors": "Clifford Geertz (dibahas Historia.id)",
+      "publisher": "Historia.id",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcb60dGt-B__Kvekf3tWCXzZ0g6VLSudKm5fGIU-LDFbN_MREb5llV2vaxyBtJyg0p9GqqlrNwuHFO7CDy-CAblASJnwT7dc5O-dl2DFZbtCNfosBBb1DmzNOE54UUXfn9s-2RGKog2oRJmOk6Qkc=",
+      "access_date": "2026-11-26",
+      "notes": "Fieldwork in Mojokuto (Pare, East Java, 1952-1954) documenting Javanese spirit taxonomy (memedi, lelembut, tuyul) and rumors linking sudden merchant wealth to tuyul."
+    },
+    {
+      "id": "src-onghokham-tirto",
+      "title": "Analisis Sejarah Sosial Ong Hok Ham tentang Mitos Tuyul dan Ketimpangan Ekonomi",
+      "authors": "Ong Hok Ham (diulas Tirto.id)",
+      "publisher": "Tirto.id",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELvVUnJSkyGeqGjuFmcT133ZbbKkmdqObkmIy8MGqcCBI2zSOSCtqb_YvEG972kZPDBVR8vj0IhQehIugKbscjWec-6Djq-CivOYAtjh_C650moiVwhbXVLIViBJ0dllQ6V0CX7_c7BHRfXqqT96cuswguI-zm9W2vsCZma8K6obU=",
+      "access_date": "2026-11-26",
+      "notes": "Explains tuyul beliefs as cultural critique and rationalization of sudden wealth inequality in agrarian Javanese society confronting modern trade and money."
+    },
+    {
+      "id": "src-wiki-tuyul",
+      "title": "Tuyul",
+      "publisher": "Wikipedia Bahasa Indonesia",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEziwEzbKGImSjU-tMJhtxem-3_jr7WpFkl2FeJsOH-55-hFaBpymN_3A_FCZSF2nvx1cyRauU7e95QuM6BcmYxJq4VERBMkPfDYSjEYl_ggi0k2YZY5mNL",
+      "access_date": "2026-11-26",
+      "notes": "Overview of Javanese folklore description of tuyul and historical notes linking its surge in 1929 with colonial economic crisis."
+    },
+    {
+      "id": "src-brill-depression",
+      "title": "Great Depression Impact on Colonial Java Economy & Money Supply",
+      "publisher": "Brill",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmqEv6fzw9ZohPqiSKPee3Vhl4ACtS1DE4Y4XPlp8UB0aJ-IuP4m-ueKttS9c4t_ppJRUak308x6kMfkrMRIzqPabc3Ki8H3HtOGUeUmvFMoT3Vq6_DJ-5JuLyCDQFAJ22D5AwsNhN9BsU-mZ6Ag==",
+      "access_date": "2026-11-26",
+      "notes": "Documents collapse of Java sugar exports, rigid Dutch gold-standard deflation, and currency circulation shrinking from ~542M guilders (1925-1929) to ~284M guilders."
+    },
+    {
+      "id": "src-ump-sugar-crisis",
+      "title": "Dampak Depresi Besar 1929 pada Industri Gula dan Buruh di Jawa",
+      "publisher": "Universitas Muhammadiyah Purwokerto (Repository)",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGZHKvb4WGRu_1u2yoSBwRuEK7n-q7hsloxMdeF_1R6xB_nyM56G3xyM1neehMNZEXQBuuK5cwtyFG3UMtHq7XZxboB0bdTGJsqU2eCZlP_iJzrxIp4jtXj46WioMRWKVgvtBBkf1MQUzY0TTfx6w=",
+      "access_date": "2026-11-26",
+      "notes": "Records wholesale sugar price drop from ~14.25 guilders per quintal (1929) to ~3.46 guilders (1934) and major workforce/wage reductions at Java sugar mills."
+    },
+    {
+      "id": "src-republika-1929",
+      "title": "Catatan Tahun 1929 tentang Kepanikan Pencurian dan Folklor Tuyul di Jawa",
+      "publisher": "Republika.co.id",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-4JLJ0kW8Mm13yt1NimtTI_gpF8CKokhkWUWnfLHGXD7M3uUEZnR2VNCJugeaLAVUlMMni1ycjXhyHphO0jiVngo2R61Yrsnr54_W0kZM5S7TO8wAZt1PwGAzIUrmF2YROjUu_7xNHvj0tzRCVZPl08WpfJyqhtb3jl3jJbLqwhhCls_lEnxaGZyalMRO4WWEGrISkqH1FHTOyYjhElS5V00PjiuY59ht-A==",
+      "access_date": "2026-11-26",
+      "notes": "Cites 1929 Sundanese-Pegon text Al-Adawiyatu al-Syafiyatu by K.H. Ahmad Sanusi reflecting theft anxiety during the 1929 economic downturn."
+    }
+  ]
+}

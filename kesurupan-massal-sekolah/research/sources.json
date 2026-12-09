@@ -1,0 +1,43 @@
+{
+  "sources": [
+    {
+      "id": "s10",
+      "url": "https://www.aafp.org/afp/2000/1215/p2649.html",
+      "publisher": "American Family Physician 2000;62(12):2649-2653",
+      "authors": "Jones TF",
+      "title": "Mass Psychogenic Illness: Role of the Individual Physician",
+      "accessed": "2026-11-28",
+      "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)"
+    },
+    {
+      "id": "s11",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3536509",
+      "publisher": "Journal of the Royal Society of Medicine 2012;105(12):509-512",
+      "authors": "Bartholomew RE, Wessely S, Rubin GJ",
+      "title": "Mass psychogenic illness and the social network: is it changing the pattern of outbreaks?",
+      "accessed": "2026-11-28",
+      "inspected": "full text dibaca 28 Nov 2026 (web-fetch, HTTP 200)"
+    },
+    {
+      "id": "s12",
+      "url": "https://journal.uinsgd.ac.id/index.php/psy/article/view/7940",
+      "pdf": "https://journal.uinsgd.ac.id/index.php/psy/article/view/7940/6638",
+      "doi": "10.15575/psy.v8i2.7940",
+      "publisher": "Psympathic: Jurnal Ilmiah Psikologi 8(2):215-230 (Des 2021)",
+      "authors": "Hamzah I",
+      "title": "Kesurupan Massal di Sekolah Menengah: Kerasukan Roh Jahat atau Emotional Contagion?",
+      "accessed": "2026-11-28",
+      "inspected": "PDF full text diekstrak dengan pdftotext dan dibaca hal. 215-226, 28 Nov 2026"
+    },
+    {
+      "id": "s13",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8829737",
+      "doi": "10.1177/03000605211039812",
+      "publisher": "Journal of International Medical Research 2021;49(12)",
+      "authors": "Zhao G, Cheng Q, Dong X, Xie L",
+      "title": "Meta-analysis of mass hysteria attack rates in children and adolescents",
+      "accessed": "2026-11-28",
+      "inspected": "Abstract, Methods, Results, awal Discussion dibaca langsung; bagian Limitations/Conclusion hanya ringkasan"
+    }
+  ]
+}

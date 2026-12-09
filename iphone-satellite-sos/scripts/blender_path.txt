@@ -1,0 +1,1 @@
+BLENDER=/c/Users/user/AppData/Local/Programs/Blender/blender-5.2.3-windows-x64/blender.exe

@@ -1,0 +1,278 @@
+[
+ {
+  "word": "Bayangin,",
+  "start": 0.0,
+  "end": 0.94,
+  "prob": 0.87
+ },
+ {
+  "word": "kamu",
+  "start": 1.08,
+  "end": 1.3,
+  "prob": 0.916
+ },
+ {
+  "word": "tersesat",
+  "start": 1.3,
+  "end": 1.84,
+  "prob": 0.987
+ },
+ {
+  "word": "di",
+  "start": 1.84,
+  "end": 2.02,
+  "prob": 0.986
+ },
+ {
+  "word": "gunung,",
+  "start": 2.02,
+  "end": 2.64,
+  "prob": 0.997
+ },
+ {
+  "word": "kamu",
+  "start": 2.9,
+  "end": 3.04,
+  "prob": 0.974
+ },
+ {
+  "word": "mau",
+  "start": 3.04,
+  "end": 3.2,
+  "prob": 0.982
+ },
+ {
+  "word": "minta",
+  "start": 3.2,
+  "end": 3.48,
+  "prob": 0.994
+ },
+ {
+  "word": "tolong,",
+  "start": 3.48,
+  "end": 4.04,
+  "prob": 0.993
+ },
+ {
+  "word": "Asko",
+  "start": 4.32,
+  "end": 4.7,
+  "prob": 0.196
+ },
+ {
+  "word": "li",
+  "start": 4.7,
+  "end": 4.88,
+  "prob": 0.26
+ },
+ {
+  "word": "inna",
+  "start": 4.88,
+  "end": 5.26,
+  "prob": 0.77
+ },
+ {
+  "word": "skalai!",
+  "start": 5.26,
+  "end": 5.86,
+  "prob": 0.646
+ },
+ {
+  "word": "Tapi",
+  "start": 6.16,
+  "end": 6.46,
+  "prob": 0.875
+ },
+ {
+  "word": "tidak",
+  "start": 6.46,
+  "end": 6.78,
+  "prob": 0.965
+ },
+ {
+  "word": "ada",
+  "start": 6.78,
+  "end": 7.04,
+  "prob": 0.991
+ },
+ {
+  "word": "sinyal",
+  "start": 7.04,
+  "end": 7.52,
+  "prob": 0.985
+ },
+ {
+  "word": "sama",
+  "start": 7.52,
+  "end": 7.86,
+  "prob": 0.993
+ },
+ {
+  "word": "sekali.",
+  "start": 7.86,
+  "end": 8.16,
+  "prob": 0.997
+ },
+ {
+  "word": "Inna",
+  "start": 8.6,
+  "end": 8.86,
+  "prob": 0.84
+ },
+ {
+  "word": "ma",
+  "start": 8.86,
+  "end": 9.04,
+  "prob": 0.429
+ },
+ {
+  "word": "sududu!",
+  "start": 9.04,
+  "end": 9.88,
+  "prob": 0.596
+ },
+ {
+  "word": "Ternyata,",
+  "start": 10.48,
+  "end": 11.08,
+  "prob": 0.995
+ },
+ {
+  "word": "Ipon",
+  "start": 11.3,
+  "end": 11.52,
+  "prob": 0.712
+ },
+ {
+  "word": "14",
+  "start": 11.52,
+  "end": 12.04,
+  "prob": 0.624
+ },
+ {
+  "word": "dan",
+  "start": 12.04,
+  "end": 12.28,
+  "prob": 0.978
+ },
+ {
+  "word": "yang",
+  "start": 12.28,
+  "end": 12.44,
+  "prob": 0.993
+ },
+ {
+  "word": "lebih",
+  "start": 12.44,
+  "end": 12.74,
+  "prob": 0.984
+ },
+ {
+  "word": "baru",
+  "start": 12.74,
+  "end": 13.1,
+  "prob": 0.991
+ },
+ {
+  "word": "masih",
+  "start": 13.1,
+  "end": 13.56,
+  "prob": 0.826
+ },
+ {
+  "word": "bisa",
+  "start": 13.56,
+  "end": 13.96,
+  "prob": 0.998
+ },
+ {
+  "word": "mengirim",
+  "start": 13.96,
+  "end": 14.26,
+  "prob": 0.992
+ },
+ {
+  "word": "pesan.",
+  "start": 14.26,
+  "end": 14.92,
+  "prob": 0.995
+ },
+ {
+  "word": "Bukan",
+  "start": 15.06,
+  "end": 15.36,
+  "prob": 0.989
+ },
+ {
+  "word": "ke",
+  "start": 15.36,
+  "end": 15.5,
+  "prob": 0.996
+ },
+ {
+  "word": "menara",
+  "start": 15.5,
+  "end": 15.82,
+  "prob": 0.758
+ },
+ {
+  "word": "HP,",
+  "start": 15.82,
+  "end": 16.24,
+  "prob": 0.603
+ },
+ {
+  "word": "tapi",
+  "start": 16.66,
+  "end": 16.9,
+  "prob": 0.991
+ },
+ {
+  "word": "langsung",
+  "start": 16.9,
+  "end": 17.38,
+  "prob": 0.998
+ },
+ {
+  "word": "ke",
+  "start": 17.38,
+  "end": 17.58,
+  "prob": 0.984
+ },
+ {
+  "word": "satelit",
+  "start": 17.58,
+  "end": 17.94,
+  "prob": 0.911
+ },
+ {
+  "word": "di",
+  "start": 17.94,
+  "end": 18.1,
+  "prob": 0.891
+ },
+ {
+  "word": "luar",
+  "start": 18.1,
+  "end": 18.32,
+  "prob": 0.999
+ },
+ {
+  "word": "angkasa.",
+  "start": 18.32,
+  "end": 18.92,
+  "prob": 0.988
+ },
+ {
+  "word": "Satelit",
+  "start": 19.36,
+  "end": 19.8,
+  "prob": 0.888
+ },
+ {
+  "word": "itu...",
+  "start": 19.8,
+  "end": 19.98,
+  "prob": 0.672
+ }
+]

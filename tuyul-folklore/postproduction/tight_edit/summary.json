@@ -1,0 +1,11 @@
+{
+ "original_s": 82.9167,
+ "tight_speech_s": 73.87,
+ "with_tail_hold_s": 75.37,
+ "saved_s": 9.047,
+ "dropped_lines": [
+  6
+ ],
+ "max_gap_s": 0.25,
+ "caption_words": 167
+}

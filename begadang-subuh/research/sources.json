@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "id": "s01",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2018.00303/full",
+      "publisher": "Frontiers in Psychiatry 9:303 (2018)",
+      "title": "Waters, Chiu, Atkinson & Blom — Severe Sleep Deprivation Causes Hallucinations and a Gradual Progression Toward Psychosis With Increasing Time Awake",
+      "accessed": "2026-12-09",
+      "inspected": "full text dibaca 2026-12-09 (web-fetch)"
+    },
+    {
+      "id": "s02",
+      "url": "https://walkerlab.berkeley.edu/reprints/Yoo-Walker_CurrBiol_2007.pdf",
+      "publisher": "Current Biology 17(20):R877–R878 (2007)",
+      "title": "Yoo, Gujar, Hu, Jolesz & Walker — The human emotional brain without sleep: a prefrontal amygdala disconnect",
+      "accessed": "2026-12-09",
+      "inspected": "full text dibaca 2026-12-09 (PDF reprint Walker lab). Rilis pers UC Berkeley 2007 juga ada, tapi memakai bahasa lebih dramatis ('shuts down the prefrontal cortex')"
+    },
+    {
+      "id": "s03",
+      "url": "https://www.sleepfoundation.org/how-sleep-works/microsleep",
+      "publisher": "Sleep Foundation",
+      "title": "Microsleep",
+      "accessed": "2026-12-09",
+      "inspected": "ringkasan hasil pencarian; full text BELUM dibuka"
+    },
+    {
+      "id": "s04",
+      "url": "https://www.nimh.nih.gov/news/science-news/2011/tired-neurons-caught-nodding-off-in-sleep-deprived-rats",
+      "publisher": "NIMH (2011)",
+      "title": "Tired neurons caught nodding off in sleep-deprived rats (Vyazovskiy dkk. 2011, Nature)",
+      "accessed": "2026-12-09",
+      "inspected": "ringkasan hasil pencarian; studi tikus"
+    },
+    {
+      "id": "s05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27250809/",
+      "publisher": "Journal of Clinical Sleep Medicine (2016)",
+      "title": "Paruthi dkk. — Recommended Amount of Sleep for Pediatric Populations: AASM Consensus Statement",
+      "accessed": "2026-12-09",
+      "inspected": "abstrak via ringkasan pencarian"
+    },
+    {
+      "id": "s06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25193149/",
+      "publisher": "Sleep Medicine Reviews 21:50–58 (2015)",
+      "title": "Hale & Guan — Screen time and sleep among school-aged children and adolescents",
+      "accessed": "2026-12-09",
+      "inspected": "abstrak via ringkasan pencarian; full text BELUM dibuka"
+    }
+  ]
+}

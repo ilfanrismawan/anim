@@ -1,0 +1,1081 @@
+{
+ "model": "medium",
+ "language": "id",
+ "duration": 79.647375,
+ "words": [
+  {
+   "text": "Iye,",
+   "start": 0.0,
+   "end": 0.58,
+   "prob": 0.041
+  },
+  {
+   "text": "ipon",
+   "start": 0.72,
+   "end": 1.14,
+   "prob": 0.62
+  },
+  {
+   "text": "duo.",
+   "start": 1.14,
+   "end": 1.56,
+   "prob": 0.739
+  },
+  {
+   "text": "Layarnya",
+   "start": 2.06,
+   "end": 2.48,
+   "prob": 0.969
+  },
+  {
+   "text": "bisa",
+   "start": 2.48,
+   "end": 2.94,
+   "prob": 0.961
+  },
+  {
+   "text": "dibuka",
+   "start": 2.94,
+   "end": 3.44,
+   "prob": 0.985
+  },
+  {
+   "text": "dan",
+   "start": 3.44,
+   "end": 3.7,
+   "prob": 0.96
+  },
+  {
+   "text": "dilipat",
+   "start": 3.7,
+   "end": 4.02,
+   "prob": 0.976
+  },
+  {
+   "text": "seperti",
+   "start": 4.02,
+   "end": 4.34,
+   "prob": 0.986
+  },
+  {
+   "text": "buku.",
+   "start": 4.34,
+   "end": 5.12,
+   "prob": 0.991
+  },
+  {
+   "text": "Coba",
+   "start": 5.24,
+   "end": 5.46,
+   "prob": 0.921
+  },
+  {
+   "text": "lihat",
+   "start": 5.46,
+   "end": 5.66,
+   "prob": 0.91
+  },
+  {
+   "text": "bagian",
+   "start": 5.66,
+   "end": 5.98,
+   "prob": 0.995
+  },
+  {
+   "text": "tengahnya.",
+   "start": 5.98,
+   "end": 6.56,
+   "prob": 0.998
+  },
+  {
+   "text": "Tempat",
+   "start": 6.68,
+   "end": 6.98,
+   "prob": 0.969
+  },
+  {
+   "text": "layar",
+   "start": 6.98,
+   "end": 7.34,
+   "prob": 0.98
+  },
+  {
+   "text": "ditekuk.",
+   "start": 7.34,
+   "end": 7.94,
+   "prob": 0.904
+  },
+  {
+   "text": "Kenapa",
+   "start": 8.28,
+   "end": 8.58,
+   "prob": 0.994
+  },
+  {
+   "text": "layarnya",
+   "start": 8.58,
+   "end": 8.92,
+   "prob": 0.982
+  },
+  {
+   "text": "tidak",
+   "start": 8.92,
+   "end": 9.2,
+   "prob": 0.993
+  },
+  {
+   "text": "pecah",
+   "start": 9.2,
+   "end": 9.54,
+   "prob": 0.996
+  },
+  {
+   "text": "saat",
+   "start": 9.54,
+   "end": 9.72,
+   "prob": 0.983
+  },
+  {
+   "text": "dilipat?",
+   "start": 9.72,
+   "end": 10.28,
+   "prob": 0.993
+  },
+  {
+   "text": "IN",
+   "start": 10.58,
+   "end": 10.72,
+   "prob": 0.008
+  },
+  {
+   "text": "NAMA",
+   "start": 10.72,
+   "end": 11.18,
+   "prob": 0.749
+  },
+  {
+   "text": "SU",
+   "start": 11.18,
+   "end": 11.4,
+   "prob": 0.657
+  },
+  {
+   "text": "DUDU!",
+   "start": 11.4,
+   "end": 12.14,
+   "prob": 0.875
+  },
+  {
+   "text": "Rahasianya",
+   "start": 12.46,
+   "end": 13.16,
+   "prob": 0.975
+  },
+  {
+   "text": "ada",
+   "start": 13.16,
+   "end": 13.4,
+   "prob": 0.962
+  },
+  {
+   "text": "di",
+   "start": 13.4,
+   "end": 13.56,
+   "prob": 0.985
+  },
+  {
+   "text": "dua",
+   "start": 13.56,
+   "end": 13.7,
+   "prob": 0.682
+  },
+  {
+   "text": "tempat.",
+   "start": 13.7,
+   "end": 14.32,
+   "prob": 0.997
+  },
+  {
+   "text": "ESKOLI",
+   "start": 14.48,
+   "end": 15.1,
+   "prob": 0.621
+  },
+  {
+   "text": "INASKALAY!",
+   "start": 15.1,
+   "end": 15.72,
+   "prob": 0.553
+  },
+  {
+   "text": "Satu,",
+   "start": 16.02,
+   "end": 16.72,
+   "prob": 0.768
+  },
+  {
+   "text": "engsel",
+   "start": 16.82,
+   "end": 17.2,
+   "prob": 0.892
+  },
+  {
+   "text": "dan",
+   "start": 17.2,
+   "end": 17.8,
+   "prob": 0.369
+  },
+  {
+   "text": "dua,",
+   "start": 17.8,
+   "end": 18.18,
+   "prob": 0.985
+  },
+  {
+   "text": "lapisan",
+   "start": 18.52,
+   "end": 18.84,
+   "prob": 0.998
+  },
+  {
+   "text": "layarnya.",
+   "start": 18.84,
+   "end": 19.32,
+   "prob": 0.989
+  },
+  {
+   "text": "Engsel",
+   "start": 19.74,
+   "end": 20.04,
+   "prob": 0.976
+  },
+  {
+   "text": "ini",
+   "start": 20.04,
+   "end": 20.44,
+   "prob": 0.988
+  },
+  {
+   "text": "dibuat",
+   "start": 20.44,
+   "end": 20.8,
+   "prob": 0.993
+  },
+  {
+   "text": "dari",
+   "start": 20.8,
+   "end": 21.1,
+   "prob": 0.954
+  },
+  {
+   "text": "lebih",
+   "start": 21.1,
+   "end": 21.46,
+   "prob": 0.998
+  },
+  {
+   "text": "dari",
+   "start": 21.46,
+   "end": 21.78,
+   "prob": 0.988
+  },
+  {
+   "text": "seratus",
+   "start": 21.78,
+   "end": 22.2,
+   "prob": 0.898
+  },
+  {
+   "text": "bagian",
+   "start": 22.2,
+   "end": 22.58,
+   "prob": 0.999
+  },
+  {
+   "text": "kecil.",
+   "start": 22.58,
+   "end": 23.0,
+   "prob": 0.999
+  },
+  {
+   "text": "Saat",
+   "start": 23.38,
+   "end": 23.64,
+   "prob": 0.988
+  },
+  {
+   "text": "ponsel",
+   "start": 23.64,
+   "end": 23.9,
+   "prob": 0.967
+  },
+  {
+   "text": "terbuka,",
+   "start": 23.9,
+   "end": 24.52,
+   "prob": 0.999
+  },
+  {
+   "text": "engsel",
+   "start": 24.78,
+   "end": 25.14,
+   "prob": 0.987
+  },
+  {
+   "text": "menahan",
+   "start": 25.14,
+   "end": 25.62,
+   "prob": 0.989
+  },
+  {
+   "text": "bagian",
+   "start": 25.62,
+   "end": 26.0,
+   "prob": 0.996
+  },
+  {
+   "text": "tengah",
+   "start": 26.0,
+   "end": 26.3,
+   "prob": 0.999
+  },
+  {
+   "text": "layar",
+   "start": 26.3,
+   "end": 26.64,
+   "prob": 0.983
+  },
+  {
+   "text": "tetap",
+   "start": 26.64,
+   "end": 27.08,
+   "prob": 0.989
+  },
+  {
+   "text": "rata.",
+   "start": 27.08,
+   "end": 27.74,
+   "prob": 0.999
+  },
+  {
+   "text": "Saat",
+   "start": 27.74,
+   "end": 28.08,
+   "prob": 0.755
+  },
+  {
+   "text": "ditutup,",
+   "start": 28.08,
+   "end": 28.74,
+   "prob": 0.978
+  },
+  {
+   "text": "bagian",
+   "start": 28.96,
+   "end": 29.12,
+   "prob": 0.995
+  },
+  {
+   "text": "-bagian",
+   "start": 29.12,
+   "end": 29.48,
+   "prob": 0.967
+  },
+  {
+   "text": "ini",
+   "start": 29.48,
+   "end": 29.72,
+   "prob": 0.991
+  },
+  {
+   "text": "ikut",
+   "start": 29.72,
+   "end": 30.12,
+   "prob": 0.981
+  },
+  {
+   "text": "bergerak",
+   "start": 30.12,
+   "end": 30.46,
+   "prob": 0.999
+  },
+  {
+   "text": "bersama.",
+   "start": 30.46,
+   "end": 31.0,
+   "prob": 0.993
+  },
+  {
+   "text": "Ada",
+   "start": 31.48,
+   "end": 31.58,
+   "prob": 0.988
+  },
+  {
+   "text": "juga",
+   "start": 31.58,
+   "end": 31.88,
+   "prob": 0.991
+  },
+  {
+   "text": "magnet",
+   "start": 31.88,
+   "end": 32.24,
+   "prob": 0.996
+  },
+  {
+   "text": "yang",
+   "start": 32.24,
+   "end": 32.44,
+   "prob": 0.969
+  },
+  {
+   "text": "membantu",
+   "start": 32.44,
+   "end": 32.84,
+   "prob": 0.996
+  },
+  {
+   "text": "ponsel",
+   "start": 32.84,
+   "end": 33.18,
+   "prob": 0.986
+  },
+  {
+   "text": "menutup.",
+   "start": 33.18,
+   "end": 33.94,
+   "prob": 0.994
+  },
+  {
+   "text": "Penutup",
+   "start": 34.1,
+   "end": 34.42,
+   "prob": 0.992
+  },
+  {
+   "text": "engselnya",
+   "start": 34.42,
+   "end": 34.96,
+   "prob": 0.649
+  },
+  {
+   "text": "dibuat",
+   "start": 34.96,
+   "end": 35.32,
+   "prob": 0.992
+  },
+  {
+   "text": "dengan",
+   "start": 35.32,
+   "end": 35.62,
+   "prob": 0.99
+  },
+  {
+   "text": "printer",
+   "start": 35.62,
+   "end": 36.0,
+   "prob": 0.953
+  },
+  {
+   "text": "3D",
+   "start": 36.0,
+   "end": 36.64,
+   "prob": 0.98
+  },
+  {
+   "text": "dari",
+   "start": 36.64,
+   "end": 37.04,
+   "prob": 0.836
+  },
+  {
+   "text": "titanium",
+   "start": 37.04,
+   "end": 37.6,
+   "prob": 0.799
+  },
+  {
+   "text": "daur",
+   "start": 37.6,
+   "end": 37.96,
+   "prob": 0.824
+  },
+  {
+   "text": "ulang.",
+   "start": 37.96,
+   "end": 38.5,
+   "prob": 0.954
+  },
+  {
+   "text": "Sekarang",
+   "start": 38.82,
+   "end": 39.32,
+   "prob": 0.994
+  },
+  {
+   "text": "intip",
+   "start": 39.32,
+   "end": 39.7,
+   "prob": 0.833
+  },
+  {
+   "text": "layarnya",
+   "start": 39.7,
+   "end": 40.08,
+   "prob": 0.985
+  },
+  {
+   "text": "dari",
+   "start": 40.08,
+   "end": 40.36,
+   "prob": 0.995
+  },
+  {
+   "text": "samping.",
+   "start": 40.36,
+   "end": 40.98,
+   "prob": 0.997
+  },
+  {
+   "text": "Ternyata,",
+   "start": 41.14,
+   "end": 41.84,
+   "prob": 0.996
+  },
+  {
+   "text": "layarnya",
+   "start": 42.06,
+   "end": 42.28,
+   "prob": 0.993
+  },
+  {
+   "text": "bukan",
+   "start": 42.28,
+   "end": 42.7,
+   "prob": 0.986
+  },
+  {
+   "text": "satu",
+   "start": 42.7,
+   "end": 42.96,
+   "prob": 0.958
+  },
+  {
+   "text": "lembar.",
+   "start": 42.96,
+   "end": 43.6,
+   "prob": 0.984
+  },
+  {
+   "text": "Ada",
+   "start": 43.78,
+   "end": 44.0,
+   "prob": 0.99
+  },
+  {
+   "text": "banyak",
+   "start": 44.0,
+   "end": 44.46,
+   "prob": 0.999
+  },
+  {
+   "text": "lapisan",
+   "start": 44.46,
+   "end": 44.86,
+   "prob": 0.999
+  },
+  {
+   "text": "tipis.",
+   "start": 44.86,
+   "end": 45.54,
+   "prob": 0.999
+  },
+  {
+   "text": "Paling",
+   "start": 45.66,
+   "end": 45.88,
+   "prob": 0.992
+  },
+  {
+   "text": "bawah",
+   "start": 45.88,
+   "end": 46.36,
+   "prob": 0.999
+  },
+  {
+   "text": "ada",
+   "start": 46.36,
+   "end": 46.58,
+   "prob": 0.846
+  },
+  {
+   "text": "pelat",
+   "start": 46.58,
+   "end": 46.88,
+   "prob": 0.985
+  },
+  {
+   "text": "titanium.",
+   "start": 46.88,
+   "end": 47.38,
+   "prob": 0.972
+  },
+  {
+   "text": "Paling",
+   "start": 47.74,
+   "end": 47.96,
+   "prob": 0.998
+  },
+  {
+   "text": "atas",
+   "start": 47.96,
+   "end": 48.4,
+   "prob": 0.998
+  },
+  {
+   "text": "ada",
+   "start": 48.4,
+   "end": 48.64,
+   "prob": 0.852
+  },
+  {
+   "text": "lapisan",
+   "start": 48.64,
+   "end": 49.02,
+   "prob": 0.999
+  },
+  {
+   "text": "pelindung.",
+   "start": 49.02,
+   "end": 49.54,
+   "prob": 0.97
+  },
+  {
+   "text": "Di",
+   "start": 50.06,
+   "end": 50.24,
+   "prob": 0.959
+  },
+  {
+   "text": "atas",
+   "start": 50.24,
+   "end": 50.52,
+   "prob": 0.975
+  },
+  {
+   "text": "dan",
+   "start": 50.52,
+   "end": 50.74,
+   "prob": 0.997
+  },
+  {
+   "text": "di",
+   "start": 50.74,
+   "end": 50.92,
+   "prob": 0.588
+  },
+  {
+   "text": "bawah",
+   "start": 50.92,
+   "end": 51.16,
+   "prob": 0.999
+  },
+  {
+   "text": "panel",
+   "start": 51.16,
+   "end": 51.42,
+   "prob": 0.979
+  },
+  {
+   "text": "layar",
+   "start": 51.42,
+   "end": 51.92,
+   "prob": 0.982
+  },
+  {
+   "text": "ada",
+   "start": 51.92,
+   "end": 52.3,
+   "prob": 0.476
+  },
+  {
+   "text": "kaca",
+   "start": 52.3,
+   "end": 52.68,
+   "prob": 0.983
+  },
+  {
+   "text": "yang",
+   "start": 52.68,
+   "end": 52.98,
+   "prob": 0.995
+  },
+  {
+   "text": "sangat",
+   "start": 52.98,
+   "end": 53.36,
+   "prob": 0.997
+  },
+  {
+   "text": "kuat.",
+   "start": 53.36,
+   "end": 53.92,
+   "prob": 0.997
+  },
+  {
+   "text": "Di",
+   "start": 54.1,
+   "end": 54.24,
+   "prob": 0.833
+  },
+  {
+   "text": "antara",
+   "start": 54.24,
+   "end": 54.5,
+   "prob": 0.955
+  },
+  {
+   "text": "lapisan,",
+   "start": 54.5,
+   "end": 55.04,
+   "prob": 0.999
+  },
+  {
+   "text": "ada",
+   "start": 55.22,
+   "end": 55.44,
+   "prob": 0.998
+  },
+  {
+   "text": "lem",
+   "start": 55.44,
+   "end": 55.6,
+   "prob": 0.988
+  },
+  {
+   "text": "khusus.",
+   "start": 55.6,
+   "end": 56.24,
+   "prob": 0.996
+  },
+  {
+   "text": "Lem",
+   "start": 56.24,
+   "end": 56.64,
+   "prob": 0.5
+  },
+  {
+   "text": "ini",
+   "start": 56.64,
+   "end": 56.98,
+   "prob": 0.988
+  },
+  {
+   "text": "membuat",
+   "start": 56.98,
+   "end": 57.34,
+   "prob": 0.97
+  },
+  {
+   "text": "lapisan",
+   "start": 57.34,
+   "end": 57.82,
+   "prob": 0.997
+  },
+  {
+   "text": "bisa",
+   "start": 57.82,
+   "end": 58.08,
+   "prob": 0.997
+  },
+  {
+   "text": "bergeser",
+   "start": 58.08,
+   "end": 58.64,
+   "prob": 0.987
+  },
+  {
+   "text": "sedikit",
+   "start": 58.64,
+   "end": 59.08,
+   "prob": 0.997
+  },
+  {
+   "text": "saat",
+   "start": 59.08,
+   "end": 59.38,
+   "prob": 0.978
+  },
+  {
+   "text": "layar",
+   "start": 59.38,
+   "end": 59.76,
+   "prob": 0.993
+  },
+  {
+   "text": "dilipat.",
+   "start": 59.76,
+   "end": 60.4,
+   "prob": 0.986
+  },
+  {
+   "text": "Lihat",
+   "start": 60.58,
+   "end": 60.76,
+   "prob": 0.97
+  },
+  {
+   "text": "ujungnya.",
+   "start": 60.76,
+   "end": 61.38,
+   "prob": 0.992
+  },
+  {
+   "text": "Tiap",
+   "start": 61.64,
+   "end": 61.86,
+   "prob": 0.938
+  },
+  {
+   "text": "lapisan",
+   "start": 61.86,
+   "end": 62.3,
+   "prob": 0.998
+  },
+  {
+   "text": "bergeser",
+   "start": 62.3,
+   "end": 62.9,
+   "prob": 0.996
+  },
+  {
+   "text": "tidak",
+   "start": 62.9,
+   "end": 63.24,
+   "prob": 0.976
+  },
+  {
+   "text": "sama",
+   "start": 63.24,
+   "end": 63.52,
+   "prob": 0.999
+  },
+  {
+   "text": "jauh.",
+   "start": 63.52,
+   "end": 64.1,
+   "prob": 0.998
+  },
+  {
+   "text": "Mirip",
+   "start": 64.22,
+   "end": 64.42,
+   "prob": 0.978
+  },
+  {
+   "text": "halaman",
+   "start": 64.42,
+   "end": 64.74,
+   "prob": 0.987
+  },
+  {
+   "text": "buku",
+   "start": 64.74,
+   "end": 64.98,
+   "prob": 0.993
+  },
+  {
+   "text": "tebal",
+   "start": 64.98,
+   "end": 65.32,
+   "prob": 0.997
+  },
+  {
+   "text": "yang",
+   "start": 65.32,
+   "end": 65.48,
+   "prob": 0.996
+  },
+  {
+   "text": "ditekuk.",
+   "start": 65.48,
+   "end": 66.0,
+   "prob": 0.87
+  },
+  {
+   "text": "Halamannya",
+   "start": 66.28,
+   "end": 66.72,
+   "prob": 0.965
+  },
+  {
+   "text": "ikut",
+   "start": 66.72,
+   "end": 67.16,
+   "prob": 0.989
+  },
+  {
+   "text": "bergeser.",
+   "start": 67.16,
+   "end": 67.92,
+   "prob": 0.997
+  },
+  {
+   "text": "Karena",
+   "start": 68.2,
+   "end": 68.32,
+   "prob": 0.946
+  },
+  {
+   "text": "bisa",
+   "start": 68.32,
+   "end": 68.58,
+   "prob": 0.997
+  },
+  {
+   "text": "bergeser,",
+   "start": 68.58,
+   "end": 69.34,
+   "prob": 0.997
+  },
+  {
+   "text": "layar",
+   "start": 69.62,
+   "end": 69.78,
+   "prob": 0.986
+  },
+  {
+   "text": "tidak",
+   "start": 69.78,
+   "end": 70.08,
+   "prob": 0.991
+  },
+  {
+   "text": "terlalu",
+   "start": 70.08,
+   "end": 70.4,
+   "prob": 0.999
+  },
+  {
+   "text": "tegang",
+   "start": 70.4,
+   "end": 70.8,
+   "prob": 0.99
+  },
+  {
+   "text": "saat",
+   "start": 70.8,
+   "end": 71.0,
+   "prob": 0.996
+  },
+  {
+   "text": "ditekuk.",
+   "start": 71.0,
+   "end": 71.62,
+   "prob": 0.982
+  },
+  {
+   "text": "Jadi,",
+   "start": 71.94,
+   "end": 72.38,
+   "prob": 0.989
+  },
+  {
+   "text": "engsel",
+   "start": 72.66,
+   "end": 72.9,
+   "prob": 0.894
+  },
+  {
+   "text": "dan",
+   "start": 72.9,
+   "end": 73.1,
+   "prob": 0.987
+  },
+  {
+   "text": "lapisan",
+   "start": 73.1,
+   "end": 73.54,
+   "prob": 0.997
+  },
+  {
+   "text": "yang",
+   "start": 73.54,
+   "end": 73.72,
+   "prob": 0.996
+  },
+  {
+   "text": "bisa",
+   "start": 73.72,
+   "end": 73.9,
+   "prob": 0.997
+  },
+  {
+   "text": "bergeser",
+   "start": 73.9,
+   "end": 74.46,
+   "prob": 0.996
+  },
+  {
+   "text": "bekerja",
+   "start": 74.46,
+   "end": 75.04,
+   "prob": 0.99
+  },
+  {
+   "text": "bersama.",
+   "start": 75.04,
+   "end": 75.72,
+   "prob": 0.994
+  },
+  {
+   "text": "Itulah",
+   "start": 76.02,
+   "end": 76.32,
+   "prob": 0.991
+  },
+  {
+   "text": "rahasia",
+   "start": 76.32,
+   "end": 76.74,
+   "prob": 0.953
+  },
+  {
+   "text": "layar",
+   "start": 76.74,
+   "end": 77.12,
+   "prob": 0.987
+  },
+  {
+   "text": "yang",
+   "start": 77.12,
+   "end": 77.34,
+   "prob": 0.996
+  },
+  {
+   "text": "bisa",
+   "start": 77.34,
+   "end": 77.58,
+   "prob": 0.988
+  },
+  {
+   "text": "dilipat.",
+   "start": 77.58,
+   "end": 78.12,
+   "prob": 0.993
+  },
+  {
+   "text": "KEPROK",
+   "start": 78.32,
+   "end": 78.86,
+   "prob": 0.742
+  },
+  {
+   "text": "ATUH!",
+   "start": 78.86,
+   "end": 79.46,
+   "prob": 0.764
+  }
+ ]
+}

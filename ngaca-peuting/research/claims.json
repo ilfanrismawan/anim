@@ -1,0 +1,145 @@
+{
+  "round": "ngaca-peuting_2026-12-02",
+  "claims": [
+    {
+      "id": "np-c01",
+      "topic_id": "ngaca-peuting",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "n01",
+          "url": "https://www.scientificamerican.com/blog/illusion-chasers/locking-eyes-with-a-monster/",
+          "publisher": "Scientific American (blog Illusion Chasers), Martinez-Conde & Macknik, 7 Mei 2019",
+          "title": "Locking Eyes with a Monster",
+          "accessed": "2026-12-02",
+          "inspected": "full text dibaca 2026-12-02 (web-fetch)"
+        },
+        {
+          "id": "n02",
+          "url": "https://doi.org/10.1068/p6466",
+          "publisher": "Perception 39(7):1007-1008 (2010)",
+          "title": "Caputo GB â€” Strange-face-in-the-mirror illusion",
+          "accessed": "2026-12-02",
+          "inspected": "metadata sitasi dari hasil pencarian (DOI, volume, halaman); full text primer BELUM dibuka (ora.uniurb.it 403)"
+        },
+        {
+          "id": "n03",
+          "url": "https://es.scribd.com/document/100668698/Strange-Faces-in-the-Mirror",
+          "publisher": "Scribd (salinan unggahan pengguna, tanpa metadata)",
+          "title": "Strange Faces in the Mirror",
+          "accessed": "2026-12-02",
+          "inspected": "dibaca 2026-12-02 (web-fetch); reliabilitas rendah, hanya pendukung detail 25 W & 10 menit"
+        }
+      ],
+      "visualization_type": "reconstruction",
+      "claim": "Caputo (2010, Perception 39:1007-1008): 50 orang menatap bayangan wajahnya sendiri di cermin selama sesi 10 menit, di ruangan redup (bohlam pijar 25 W). Dalam waktu kurang dari 1 menit, kebanyakan mulai melihat 'wajah aneh' (strange-face illusion).",
+      "caveat": "Detail 25 W dari salinan Scribd (reliabilitas rendah) dan ringkasan; 50 orang, 10 menit, <1 menit dari Scientific American (full text). Narasikan 'kurang ti samenit, kalolobaanana mimiti ningali…'. Profil peserta tidak disebut di sumber yang dibaca."
+    },
+    {
+      "id": "np-c02",
+      "topic_id": "ngaca-peuting",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "n01",
+          "url": "https://www.scientificamerican.com/blog/illusion-chasers/locking-eyes-with-a-monster/",
+          "publisher": "Scientific American (blog Illusion Chasers), Martinez-Conde & Macknik, 7 Mei 2019",
+          "title": "Locking Eyes with a Monster",
+          "accessed": "2026-12-02",
+          "inspected": "full text dibaca 2026-12-02 (web-fetch)"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "claim": "Yang dilaporkan peserta: wajah sendiri berubah bentuk sangat besar, wajah orang tua (masih hidup atau sudah meninggal), wajah arketipe (nenek tua, anak kecil, potret leluhur), wajah hewan (kucing, babi, singa), bahkan sosok fantastis/monster.",
+      "caveat": "Persentase tiap jenis TIDAK ada di sumber yang dibaca. Jangan sebut angka."
+    },
+    {
+      "id": "np-c03",
+      "topic_id": "ngaca-peuting",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "n01",
+          "url": "https://www.scientificamerican.com/blog/illusion-chasers/locking-eyes-with-a-monster/",
+          "publisher": "Scientific American (blog Illusion Chasers), Martinez-Conde & Macknik, 7 Mei 2019",
+          "title": "Locking Eyes with a Monster",
+          "accessed": "2026-12-02",
+          "inspected": "full text dibaca 2026-12-02 (web-fetch)"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "claim": "Semua 50 peserta melaporkan perasaan 'otherness' (wajah yang tiba-tiba terasa asing), sebagian merasakan emosi kuat.",
+      "caveat": "Kutipan Scientific American atas studi asli."
+    },
+    {
+      "id": "np-c04",
+      "topic_id": "ngaca-peuting",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "n01",
+          "url": "https://www.scientificamerican.com/blog/illusion-chasers/locking-eyes-with-a-monster/",
+          "publisher": "Scientific American (blog Illusion Chasers), Martinez-Conde & Macknik, 7 Mei 2019",
+          "title": "Locking Eyes with a Monster",
+          "accessed": "2026-12-02",
+          "inspected": "full text dibaca 2026-12-02 (web-fetch)"
+        },
+        {
+          "id": "n04",
+          "url": "https://mindhacks.com/2010/09/18/the-strange-face-in-the-mirror-illusion/",
+          "publisher": "Mind Hacks (2010)",
+          "title": "The strange-face-in-the-mirror illusion",
+          "accessed": "2026-12-02",
+          "inspected": "ringkasan hasil pencarian; full text BELUM dibuka"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "claim": "Mekanisme belum pasti. Dugaan: Troxler fading (saraf penglihatan berkurang aktivitasnya saat menatap lama sehingga detail memudar) lalu otak 'mengisi' kekosongan berdasarkan wiring, ekspektasi, dan pengalaman; Caputo juga menduga terganggunya penyatuan fitur (mata, hidung, mulut) menjadi satu wajah utuh.",
+      "caveat": "HIPOTESIS — Scientific American: mekanismenya 'remain somewhat obscure', Troxler 'could be part of the explanation'. WAJIB dinarasikan sebagai dugaan peneliti ('cenah para ahli, kamungkinan…')."
+    },
+    {
+      "id": "np-c05",
+      "topic_id": "ngaca-peuting",
+      "status": "verified",
+      "sources": [
+        {
+          "id": "n01",
+          "url": "https://www.scientificamerican.com/blog/illusion-chasers/locking-eyes-with-a-monster/",
+          "publisher": "Scientific American (blog Illusion Chasers), Martinez-Conde & Macknik, 7 Mei 2019",
+          "title": "Locking Eyes with a Monster",
+          "accessed": "2026-12-02",
+          "inspected": "full text dibaca 2026-12-02 (web-fetch)"
+        }
+      ],
+      "visualization_type": "reconstruction",
+      "claim": "Efeknya tidak terbatas pada cermin: muncul juga saat dua orang saling menatap mata di ruangan redup (studi lanjutan Caputo; studi 2019 di Journal of Trauma and Dissociation dengan 90 dewasa muda sehat, termasuk 15 pelukis potret yang menggambar apa yang mereka lihat).",
+      "caveat": "Tahun studi dyad pertama tidak disebut di teks; cukup 'panalungtikan saterusna'. Pesan kunci: bukan 'kekuatan cermin'."
+    },
+    {
+      "id": "np-c06",
+      "topic_id": "ngaca-peuting",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "n05",
+          "url": "https://www.bola.com/ragam/read/5566882/7-arti-mitos-becermin-di-malam-hari",
+          "publisher": "Bola.com",
+          "title": "7 arti mitos becermin di malam hari",
+          "accessed": "2026-12-02",
+          "inspected": "ringkasan hasil pencarian; full text BELUM dibuka (sumber populer)"
+        },
+        {
+          "id": "n06",
+          "url": "https://www.merdeka.com/jatim/read/8203141/mitos-sering-bercermin-yang-banyak-dipercaya-bawa-efek-negatif",
+          "publisher": "Merdeka.com",
+          "title": "Mitos sering bercermin yang banyak dipercaya",
+          "accessed": "2026-12-02",
+          "inspected": "ringkasan hasil pencarian; full text BELUM dibuka (sumber populer)"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "claim": "Di Indonesia dikenal pamali bercermin malam hari: dipercaya jiwa bisa terperangkap di cermin atau mengundang makhluk yang menyerupai wajah kita.",
+      "caveat": "Sumber populer, full text belum dibuka. Varian Sunda spesifik belum ada sumber; konfirmasi frasa ke pemilik channel. Jangan mengejek kepercayaan."
+    }
+  ]
+}
