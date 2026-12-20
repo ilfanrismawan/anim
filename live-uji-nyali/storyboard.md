@@ -12,12 +12,12 @@
 | Aset | Sumber | Catatan |
 |---|---|---|
 | Kamar maneh | `begadang-subuh/assets/SET_kamar_gamer.blend` | Lampu dimatikan, cuma cahaya HP. Kasur kedua untuk Abel |
-| Rumah kosong | **Baru.** Bisa mulai dari `pocong-ketuk-panto/assets/SET_ruangtamu.blend` + `SET_gang.blend` | Ruang tamu ditinggalkan: debu, kain putih menutup sofa, foto keluarga dengan wajah tertutup jamur, lorong panjang ke belakang (dipakai di S17 dan S19). Wajib berdimensi (wainscoting, list, kusen) |
+| Rumah kosong | **Baru.** Bisa mulai dari `Assets/pocong-ketuk-panto/assets/SET_ruangtamu.blend` + `SET_gang.blend` | Ruang tamu ditinggalkan: debu, kain putih menutup sofa, foto keluarga dengan wajah tertutup jamur, lorong panjang ke belakang (dipakai di S17 dan S19). Wajib berdimensi (wainscoting, list, kusen) |
 | Maneh | `Assets/characters/CHR_Seri.blend` → `CHR_maneh` | Hoodie, rebahan memegang HP |
 | Asep Stum | `CHR_asep` | Senter di HP, ring light kecil, ekspresi sok berani → bingung |
 | Jule | `CHR_jule` (blonde) | Hanya di layar chat (S06) |
 | Abel Gehu | `CHR_Abel` v3 | Tidur di kasur sebelah, gehu hidup di bantal |
-| Pak RT (baru) | Turunan `kesurupan-massal-sekolah/assets/CHR_teacher.blend` | Peci, kemeja batik, sarung, buku iuran. **Versi palsu** sama persis, hanya matanya tidak pernah berkedip dan bayangannya tidak ikut senter |
+| Pak RT (baru) | Turunan `Assets/kesurupan-massal-sekolah/assets/CHR_teacher.blend` | Peci, kemeja batik, sarung, buku iuran. **Versi palsu** sama persis, hanya matanya tidak pernah berkedip dan bayangannya tidak ikut senter |
 | Sosok | **Baru** | Siluet tinggi kurus, kain gelap, tanpa wajah (gelap rata). Selalu sedikit tidak fokus. Tangan pucat panjang untuk S19 |
 | UI live | **Baru**, 2D | Layar live generik (bukan logo/UI TikTok asli): nama akun, jumlah penonton, kolom komentar, ikon hati dan gift mawar buatan sendiri. Nama akun maneh `manehh.07` |
 | Notif & chat | **Baru**, 2D | Chat Jule ("berani teu live di imah kosong? 😈"), notif "asepstum sedang live" |

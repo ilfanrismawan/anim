@@ -9,13 +9,13 @@
 
 | Aset | Sumber | Catatan |
 |---|---|---|
-| Set kelas | `kesurupan-massal-sekolah/assets/SET_classroom_smp.blend` + `PROP_classroom_props.blend` | Ganti suasana ke **siang jam terakhir**: cahaya jendela oranye miring, debu kapur melayang. Tambah papan tulis soal "No. 5" |
+| Set kelas | `Assets/kesurupan-massal-sekolah/assets/SET_classroom_smp.blend` + `PROP_classroom_props.blend` | Ganti suasana ke **siang jam terakhir**: cahaya jendela oranye miring, debu kapur melayang. Tambah papan tulis soal "No. 5" |
 | Maneh | `Assets/characters/CHR_Seri.blend` → `CHR_maneh` | Toggle seragam sekolah, headset. Butuh shape key/pose **nguap** (mulut lebar) dan **nahan** (pipi kembung, hidung kembang kempis, mata berair) |
 | Jule | `CHR_jule_kerudung` (prefix `JULEK`) | Versi kerudung untuk sekolah (usulan di character bible). Pegang HP |
 | Asep Stum | `CHR_asep` | Seragam. Pose nguap ekstrem (mulut selebar galon) |
 | Abel Gehu | `CHR_Abel` (v3) | Tidur di bangku pojok sejak S01, gehu hidup di meja |
-| Bu Imas (baru) | Turunan `kesurupan-massal-sekolah/assets/CHR_teacher.blend` | Kacamata bulat besar, seragam batik/khaki, spidol. Tambahkan ke `CHR_Seri.blend` (grup SERI_Pendukung) + `docs/karakter/README.md` kalau disetujui |
-| Murid figuran | `kesurupan-massal-sekolah/assets/CHR_students.blend` | 6–8 murid untuk gelombang nguap. Rig nguap sederhana (rahang + kepala mendongak) |
+| Bu Imas (baru) | Turunan `Assets/kesurupan-massal-sekolah/assets/CHR_teacher.blend` | Kacamata bulat besar, seragam batik/khaki, spidol. Tambahkan ke `CHR_Seri.blend` (grup SERI_Pendukung) + `docs/karakter/README.md` kalau disetujui |
+| Murid figuran | `Assets/kesurupan-massal-sekolah/assets/CHR_students.blend` | 6–8 murid untuk gelombang nguap. Rig nguap sederhana (rahang + kepala mendongak) |
 | Galon | Baru, prop sederhana | Galon air bening generik tanpa merek |
 | UI grup kelas | Baru, 2D/plane | Gelembung chat "hoaaaa…aam" dengan 47 huruf A. Nama grup generik ("XI IPA 2"), tanpa logo aplikasi |
 | Ayam jago berkacamata | Baru, kecil | Gelembung mimpi Abel di S13 |
