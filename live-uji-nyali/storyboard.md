@@ -60,3 +60,20 @@ Total ±8.316 frame (+60 frame tahan saat timing dikunci).
 - Sosok: material gelap tanpa pantulan, sedikit depth-of-field supaya selalu agak kabur. Gerakan sangat lambat (≥2 dtk per langkah).
 - Suara (untuk CapCut): sunyi rumah kosong, dengung ring light, dering telepon, notif live. Bisikan "…nol tujuh" di S16 sangat pelan. Hindari lonjakan volume (bukan jumpscare).
 - Render: full render di Vast.ai, revisi lokal. Serahkan MP4 per shot + subtitle; perakitan di CapCut.
+
+## Revisi v2 (21 Des 2026), ikut `naskah_dialog.md` v2
+
+S01–S13 tetap, dengan dua perubahan: S03 diganti shot sosok **mulai berjalan** dari ujung lorong tepat setelah "Halo guys, aing Asep Stum!", dan di S08 tambahkan sisipan lorong (sosok di tengah lorong). S06 kini Jule terdengar lewat VN, bukan hanya chat. S01–S16 bergeser maju ±3 dtk karena baris 3 v1 dibuang. Shot setelah S16 diganti:
+
+| Shot | Perkiraan (dtk) | VO v2 | Visual & kamera |
+|---|---|---|---|
+| S17 | 89–97 | "Tiap circle…", "Hantu mana hantu?" | Asep tertawa ke kamera, pose sok berani. Di lorong belakangnya kosong; sosoknya tidak terlihat lagi (lebih seram dari terlihat) |
+| S18 | 97–103 | "Tangan… bukan tangan Asep" | Sama dengan S19 v1: kamera dibalik, tangan pucat panjang memegang HP ☠ |
+| S19 | 103–112 | Voice note Pak RT | Kamar maneh: gelembung VN di layar HP, gelombang suara bergerak. Insert cepat foto keluarga pemilik rumah berjamur (tanpa pindah waktu). "Asep udah telat": layar live membeku di lorong kosong |
+| S20 | 113–119 | "Ada satu ngaran lagi… Ngaran maneh." | Kilas balik 1 dtk ke S16 ("makasih, manehh.07!") dengan bisikan "…nol tujuh" diperjelas. Potong ke close-up wajah maneh |
+| S21 | 120–125 | "Akun Asep live lagi…" | Layar live: kamera berjalan keluar pintu rumah kosong, menyusuri gang malam (pakai `SET_gang`), berhenti di depan rumah maneh |
+| S22 | 125–131 | "Maneh ngonci pintu…", Abel | Montase cepat: kunci diputar, lampu dimatikan, Abel bangun setengah sadar. SFX ketukan pelan tiga kali (tanpa lonjakan volume) |
+| S23 | 131–137 | "Ketukannya berhenti… di tukangeun maneh!" | Sunyi. HP maneh menyala sendiri: layar live akun `manehh.07`, kamera menghadap punggung maneh dari belakang. Komentar "DI BELAKANG KAMU!!" mengalir |
+| S24 | 137–143 | Sosok + penutup seri | Frame sama dengan S01, tapi maneh yang di depan kamera dan siluet di belakangnya (loop). Penutup seri pelan, tahan 1 dtk |
+
+Aset tambahan v2: UI voice note, versi gang malam dari `Assets/pocong-ketuk-panto/assets/SET_gang.blend`. Montase malam Jumat dan adegan siang Pak RT (S21–S22 v1) tidak dipakai.

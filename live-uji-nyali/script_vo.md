@@ -1,6 +1,8 @@
 # Naskah VO v1: "Live Uji Nyali" (`live-uji-nyali`)
 
 - **Jalur: B1 Hiburan-horor** (hantu nyata, nol edukasi, tanpa nasihat). Aturan: `.agents/skills/anim-repo-director/references/jalur-hiburan.md` + `segmen-tong-dilanggar/TEMPLATE_NASKAH.md`.
+- ⚠️ **Alur terbaru = `naskah_dialog.md` v2 (21 Des 2026):** arah cerita dipertegas, payoff ±9 dtk, lalu masalah baru (sosok datang ke maneh). Tabel di bawah = v1, arsip.
+- **Versi multi-suara untuk rekaman: `naskah_dialog.md`** (Narator, Asep, Jule, Abel, Pak RT, Sosok).
 - Status: **draf v1 (20 Des 2026), belum direkam.** Rasa Sunda dan ejaan perlu dicek pemilik channel.
 - Jenis: **fiksi murni.** Rumah, pantangan, dan sosoknya karangan. Label kecil **"CERITA FIKSI"** di awal video dan di caption.
 - Estimasi **±138 dtk** (309 kata, 2,6 kata/dtk + jeda). Kunci timing dengan Whisper setelah rekaman.
