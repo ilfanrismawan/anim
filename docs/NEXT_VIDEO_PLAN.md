@@ -9,6 +9,10 @@ status: proposal — menunggu keputusan pemilik channel
 
 # Rencana video berikutnya (setelah sukses "Ketindihan")
 
+> **Update 20 Des 2026 (2):** folder baru **`live-uji-nyali/`** ("Live Uji Nyali", jalur **B1 Hiburan-horor**,
+> ±138 dtk, Gen Z fit 10/10, putaran 13 #1). Naskah v1 + 8 kotak + QC + storyboard 25 shot. Menunggu cek rasa Sunda,
+> keputusan durasi, lalu rekaman VO.
+
 > **Update 20 Des 2026:** folder baru **`nguap-nular/`** ("Nguap Nular Satu Kelas", ±108 dtk, Gen Z fit 10/10,
 > riset putaran 11 #2). Naskah v1 + QC + storyboard 19 shot sudah ditulis; set kelas dipakai ulang dari
 > `kesurupan-massal-sekolah/`, tokoh baru Bu Imas. **Ditunda (disimpan)**: pemilik channel mendahulukan topik horor berat.

@@ -250,6 +250,7 @@ Supaya tidak terulang. Tambahkan setiap kali memakai kalimat baru.
 | tidur duluan | اَلسَّمَكُ لَا يَلْبَسُ الْخُوذَةَ | As-samaku laa yalbasul khuudzah | Ikan tidak memakai helm |
 | ban stum (belum tayang) | اَلْبَقَرَةُ تَشْرَبُ الشَّايَ فِي الْمَطْبَخِ | Al-baqaratu tasyrabusy-syaaya fil-mathbakh | Sapi minum teh di dapur |
 | nguap nular (draf) | اَلدِّيكُ يَلْبَسُ النَّظَّارَةَ | Ad-diiku yalbasun-nazhzhaarah | Ayam jago memakai kacamata |
+| live uji nyali (draf) | اَلْجَارُ يَبِيْعُ الْبَطِّيْخَ | Al-jaaru yabii'ul-baththiikh | Tetangga menjual semangka |
 
 Yang paling pas: kalimat sehari-hari yang remeh (pisang, kunci, sandal, kucing) dan kebetulan nyambung tipis dengan adegan (sandal hilang di pos ronda, kucing di kursi dekat jaket). Jangan memakai ayat, doa, atau kalimat ibadah.
 
