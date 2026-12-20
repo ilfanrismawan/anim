@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {"id": "s01", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233580", "type": "jurnal (PLoS One 2011)", "read": "full text"},
+    {"id": "s02", "url": "https://www.nottingham.ac.uk/news/pressreleases/2017/august/yawning-why-is-it-so-contagious-and-why-should-it-matter.aspx", "type": "rilis universitas", "read": "ringkasan pencarian"},
+    {"id": "s03", "url": "https://doi.org/10.1016/j.cub.2017.07.062", "type": "jurnal (Current Biology 2017)", "read": "ringkasan pencarian"},
+    {"id": "s04", "url": "https://www.americanscientist.org/sites/americanscientist.org/files/200510314450_646.pdf", "type": "artikel ulasan (American Scientist 2005)", "read": "belum (503)"},
+    {"id": "s05", "url": "https://nu.or.id/ilmu-hadits/memahami-hadits-menguap-berasal-dari-setan-hniYV", "type": "pagar agama", "read": "dari putaran 11"}
+  ]
+}

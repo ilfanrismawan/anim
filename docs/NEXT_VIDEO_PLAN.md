@@ -9,6 +9,18 @@ status: proposal — menunggu keputusan pemilik channel
 
 # Rencana video berikutnya (setelah sukses "Ketindihan")
 
+> **Update 20 Des 2026:** folder baru **`nguap-nular/`** ("Nguap Nular Satu Kelas", ±108 dtk, Gen Z fit 10/10,
+> riset putaran 11 #2). Naskah v1 + QC + storyboard 19 shot sudah ditulis; set kelas dipakai ulang dari
+> `kesurupan-massal-sekolah/`, tokoh baru Bu Imas. **Ditunda (disimpan)**: pemilik channel mendahulukan topik horor berat.
+
+> **Update 19 Des 2026:** folder baru **`jule-ngecas-pusar/`** ("Jangan Pernah Maneh Ngecas HP di Pusar", ±89 dtk,
+> Gen Z fit 8/10). Versi 3D dari template naskah 2D Jule, dengan satu tujuan (baterai 100% sebelum ujian jam 7)
+> sesuai data mie ayam. Naskah v2 (punchline dipadatkan) + QC + storyboard 12 segmen sudah ditulis; menunggu cek Sunda + rekaman VO.
+
+> **Update 18 Des 2026:** naskah v1 + storyboard **`azab-apantat/`** ("Azab Tukang Apantat", ±119 dtk, Gen Z fit 9/10)
+> sudah ditulis dan menunggu cek rasa Sunda + rekaman VO. Memenya ramai Okt–Nov 2026 dan cepat basi, jadi
+> prioritaskan tayang begitu jarak posting dari mie ayam (17 Des) sudah ≥3 hari dan gelombang FYP-nya lewat.
+
 > **Update 9 Des 2026:** audiens inti Gen Z & Gen Alpha. Kandidat topik baru diambil dari
 > [`horror-topics/research/round10_2026-12-09/research_notes.md`](../horror-topics/research/round10_2026-12-09/research_notes.md).
 > Topik cadangan lama di bawah (bau melati, kucing natap kosong, sandekala, dll.) wajib lolos uji Gen Z
@@ -46,14 +58,14 @@ Jangan diproduksi dulu:
 
 Ketiganya berdurasi 72–83 dtk dan VO-nya sudah terkunci, jadi tidak perlu render ulang. Perbaiki di tahap edit:
 
-1. **Detik 0–2:** tampilkan teks hook besar di frame pertama. Kalau shot pertama statis atau berupa establishing shot, mulai dari momen aksi, misalnya uang melayang, bola api muncul, atau pocong melompat.
+1. **Detik 0–2:** langsung kejadian di frame pertama, **tanpa teks hook** (aturan 17 Des 2026). Kalau shot pertama statis atau berupa establishing shot, mulai dari momen aksi, misalnya uang melayang, bola api muncul, atau pocong melompat.
 2. ~~Subtitle harus verbatim mengikuti VO.~~ **Diganti 9 Des 2026:** subtitle kata per kata ditulis bahasa Indonesia penuh (kecuali kalimat Arab dan INNAMAA SYUDUDUU!!), timing tetap dari alignment Whisper + `LISTEN_CHECK.md`. Lihat skill `anim-repo-director` aturan 8.
 3. **Rapatkan jeda.** Buang semua jeda lebih dari 0,4 dtk di antara kalimat. Targetnya pengurangan 5–10 dtk tanpa memotong isi.
 4. **Beat "INNAMMAA SYUDUDU" cukup sekali.** Pocong dan tuyul punya dua beat reaksi, jadi pertimbangkan membuang beat kedua ("Maqoli inna…") kalau terasa menahan alur.
 5. **Penutup tuntas, tanpa janji Part 2** (aturan baru 1 Des 2026). Boleh label seri "Seri Hantu vs Sains #2" atau pertanyaan pemantik komentar, tapi jangan teks "Part 2: …?" atau "Next: …". Tidak perlu mengubah VO.
 6. **Pertahankan gaya "bahasa dihijiin"** di VO, subtitle, dan caption. Ini meme campur Sunda-Indonesia yang disengaja, jadi jangan dikoreksi ke Sunda baku.
 
-Banaspati secara khusus: kalimat pertama ("Malam hari di dekat rawa, udara terasa dingin dan sepi") melanggar aturan "detik 0–2 harus kejadian". Saran: buka dengan visual SHOT_02 (bola cahaya biru) dan teks hook "Bola api ini BUKAN hantu?" di atas VO kalimat 1, atau potong kalimat 1.
+Banaspati secara khusus: kalimat pertama ("Malam hari di dekat rawa, udara terasa dingin dan sepi") melanggar aturan "detik 0–2 harus kejadian". Saran: buka dengan visual SHOT_02 (bola cahaya biru) di atas VO kalimat 1, atau potong kalimat 1.
 
 ---
 
@@ -72,7 +84,7 @@ Banaspati secara khusus: kalimat pertama ("Malam hari di dekat rawa, udara teras
 
 | Waktu | Isi | Catatan |
 |---|---|---|
-| 0–2 dtk | Teks hook dan visual langsung. Contoh: kartu komentar penonton di layar ("aya suara jama seuri…") dan close-up sosok bayangan | Frame pertama harus sudah kejadian |
+| 0–2 dtk | Visual kejadian langsung, tanpa teks hook. Contoh: close-up sosok bayangan | Frame pertama harus sudah kejadian |
 | 2–8 dtk | Kalimat POV: "Maneh pernah ketindihan terus kadenge sora nu seuri?" | **Sunda wajib dicek penutur asli** |
 | 8–10 dtk | Beat reaksi (opsional, maksimal 1) | – |
 | 10–35 dtk | Penjelasan: otak setengah bermimpi sehingga mimpi "bocor" ke dunia nyata. Pakai visual partikel mimpi seperti S16 | Re-hook tiap 8–10 dtk dengan perubahan skala atau kamera |
@@ -156,6 +168,8 @@ Belum ada keputusan produksi dari pemilik channel.
 
 **8 Des: sumber kedua + naskah v2.** detikJabar (Whisnu Pradana, 26 Mei 2026, liputan sendiri) mengonfirmasi video AI buatan 5 remaja Ngamprah, prank ke ortu, ortu menyebarkan ke sanak saudara, didata & dibina → pk-c04..c06 jadi `verified` (k06/k07 di `sources.json`). Detail "grup pesan keluarga" dan "Mapolres Cimahi" tetap hanya iNews; PRFM (403, belum terbaca) menulis "ditangkap", jadi VO pakai "dipanggil polisi… dibina". Naskah ditulis ulang ke **v2** (`pocong-ketuk-panto/script_vo.md`, v1 → `script_vo_v1.md`) mengikuti aturan 12–19: maneh jadi warga lalu jadi polisi, 5 siklus tapi→jadi, pemicu share "tag dulur nu sok neruskeun" di ±60%, "bikinan AI" baru dibuka di dtk 52 (70%), penutup seri sama dengan foto-bertiga, storyboard 20 shot memakai aset yang sudah ada. Berikutnya: cek Sunda oleh pemilik channel → rekam VO → Whisper → shot_plan + contact sheet. Atur jadwal posting dengan `foto-bertiga` (jarak ≥3 hari, aturan 19).
 
+**10 Des: draf naskah v3 (target sekitar 84 detik).** V2 diarsipkan ke pocong-ketuk-panto/script_vo_v2.md; pocong-ketuk-panto/script_vo.md kini punya kolom subtitle Indonesia, pemicu share implisit tanpa ajakan, dan lima siklus tapi→jadi yang ditata ulang. Reveal AI tetap di sekitar 70% durasi; status masih belum direkam dan estimasi waktu belum dikunci. Langkah berikutnya: pemilik channel cek rasa Sunda → rekam VO → alignment Whisper + LISTEN_CHECK.md → kunci storyboard/frame 60 fps → build shot scenes dan contact sheet.
+
 ## K. Topik baru less-education (4 Des 2026): kisah nyata dengan akhir tuntas
 
 Riset putaran 8 ada di [`horror-topics/research/round8_2026-12-04/research_notes.md`](../horror-topics/research/round8_2026-12-04/research_notes.md).
@@ -186,7 +200,7 @@ Sumber topik: [`horror-topics/research/round10_2026-12-09/research_notes.md`](..
 |---|---|---|---|---|
 | 1 | Kuping ngiung | `kuping-ngiung/` | ±11 Des | 19 shot sudah dirender, tinggal edit CapCut |
 | 2 | Foto bertiga | `foto-bertiga/` | ±14 Des | VO sudah direkam |
-| 3 | **Begadang sampai subuh, mulai liat bayangan** | `begadang-subuh/` | **±18 Des (Kamis)** | **Fase 0 selesai 9 Des** (8 klaim, 0 error; Waters 2018 full text). **VO direkam 9 Des (130,8 dtk), timing Whisper terkunci, naskah v3 versi rekaman + storyboard v3 (28 shot) + SRT draf.** Aset Fase 2 selesai: kamar gamer, jaket/headset/HP, UI HP, Maneh + Jule blonde. Menunggu keputusan "sirit" (aturan 17). Berikutnya: build_shot_scenes + contact sheet. Catatan: halusinasi butuh ≥24 jam terjaga, lihat `begadang-subuh/research/research_notes.md` |
+| 3 | **Begadang sampai subuh, mulai liat bayangan** | `begadang-subuh/` | **±18 Des (Kamis)** | **Fase 0 selesai 9 Des** (8 klaim, 0 error; Waters 2018 full text). **VO direkam 9 Des (130,8 dtk), timing Whisper terkunci, naskah v3 versi rekaman + storyboard v3 (28 shot) + SRT draf.** Aset Fase 2 selesai: kamar gamer, jaket/headset/HP, UI HP, Maneh + Jule blonde. "sirit" diputuskan dibiarkan. **17 Des: 28 scene selesai dipoles dan lolos preflight, siap full render Vast.ai** (cara: `begadang-subuh/storyboard.md` bagian Render final). Catatan: halusinasi butuh ≥24 jam terjaga, lihat `begadang-subuh/research/research_notes.md` |
 | 4 | **Lagu FYP nempel pas mau tidur** | `lagu-fyp-nempel/` (baru) | **±22 Des (Senin)** | Sama-sama topik suara dengan kuping ngiung, jadi diberi jarak 2 video |
 
 **Target tahapan produksi:**
@@ -204,3 +218,13 @@ Sumber topik: [`horror-topics/research/round10_2026-12-09/research_notes.md`](..
 - *Begadang:* jangan klaim satu malam begadang pasti bikin halusinasi; pakai "mulai salah liat / salah denger" (Waters dkk. 2018: distorsi persepsi mulai 24–48 jam). Pemicu share implisit (tanpa ajakan, aturan 20): tokoh Jule, teman mabar yang selalu bilang "satu lagi" sampai subuh. Aset: kamar remaja, HP, laptop, earphone.
 - *Lagu FYP:* sudut horornya sound seram yang terngiang di kamar gelap; jawaban (earworm, Scullin dkk. 2021) baru dibuka setelah 70% durasi. Jangan memakai lagu atau sound berhak cipta yang dikenali di VO/visual; pakai melodi buatan sendiri atau sound bebas lisensi. Pemicu share implisit (tanpa ajakan, aturan 20): momen sound yang terus terngiang di kepala, tanpa kalimat "tulis di komen".
 - Setelah tiap video tayang, tulis file pelajaran di `docs/learnings/` dan catat apakah aturan Gen Z menaikkan share % dibanding ngaca (6,06%).
+
+## M. Riset topik putaran 11 (17 Des 2026): dialami bareng teman
+
+Detail: [`horror-topics/research/round11_2026-12-17/research_notes.md`](../horror-topics/research/round11_2026-12-17/research_notes.md). Disaring dengan pola foto bertiga.
+1. **Yang tidur duluan pas nginep, mukanya dicoret** (rekomendasi utama).
+2. Nguap nular satu kelas.
+3. Naik gunung ganjil, yang paling belakang.
+4. Filter FYP mendeteksi muka di kamar kosong.
+
+**17 Des: dipilih #1 → folder `tidur-duluan/`.** 4 klaim (0 error), naskah VO v5 (±161 dtk, pembuka konflik detik 0) + QC di `script_vo.md`, storyboard 32 shot di `storyboard.md`. 19 Des: VO direkam (198,9 dtk, naskah v6 dengan sisipan meme, tidak ada yang dipotong); timing dikunci; 36 scene shot + 5 aset meme baru; subtitle Indonesia `postproduction/capcut_handoff/subtitle_id_chunks.srt`; animatic ber-VO di `qa/animatic_vo.mp4`. Usulan posting ±26 Des, setelah lagu FYP. Berikutnya: polish animasi → render penuh (Vast.ai) → CapCut.

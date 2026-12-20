@@ -1,0 +1,103 @@
+{
+  "round": "nguap-nular_2026-12-20",
+  "claims": [
+    {
+      "id": "ng-c01",
+      "topic_id": "nguap-nular",
+      "status": "verified",
+      "claim": "Nguap lebih sering dan lebih cepat menular ke orang dekat: paling tinggi antar keluarga, lalu teman, kenalan, dan terakhir orang asing.",
+      "sources": [
+        {
+          "id": "s01",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233580",
+          "publisher": "PLoS One 6(12):e28472 (2011)",
+          "title": "Norscia & Palagi - Yawn Contagion and Empathy in Homo sapiens",
+          "accessed": "2026-12-20",
+          "inspected": "full text dibaca (web-fetch, ±40 ribu karakter pertama). 109 orang dewasa, 480 kejadian dianalisis. Frekuensi penularan: kenalan 0,386, teman 0,519, keluarga 0,850. Jeda respons orang asing & kenalan lebih lama daripada teman & keluarga (P = 0,038)."
+        }
+      ],
+      "visualization_type": "illustrative",
+      "notes": "Studi pengamatan murni: hubungan, bukan sebab pasti. Di VO cukup 'paling gancang kalau orang deket', tanpa angka."
+    },
+    {
+      "id": "ng-c02",
+      "topic_id": "nguap-nular",
+      "status": "verified",
+      "claim": "Mendengar nguap saja (tanpa melihat) juga bisa menular; modalitas indra tidak mengubah penularan.",
+      "sources": [
+        {
+          "id": "s01",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3233580",
+          "publisher": "PLoS One (2011)",
+          "title": "Norscia & Palagi 2011",
+          "accessed": "2026-12-20",
+          "inspected": "Pemicu dikodekan: hanya suara, hanya visual, atau keduanya. Diskusi: 'sensory modality did not affect contagion'. Tidak ada angka terpisah untuk suara saja."
+        }
+      ],
+      "visualization_type": "illustrative",
+      "notes": "Dasar tangga 1 (merem tapi kedengeran Asep)."
+    },
+    {
+      "id": "ng-c03",
+      "topic_id": "nguap-nular",
+      "status": "verified",
+      "claim": "Disuruh menahan nguap justru menaikkan dorongan untuk nguap. Kepekaan bagian otak pengatur gerak (korteks motorik primer) memprediksi seberapa gampang seseorang ketularan nguap.",
+      "sources": [
+        {
+          "id": "s02",
+          "url": "https://www.nottingham.ac.uk/news/pressreleases/2017/august/yawning-why-is-it-so-contagious-and-why-should-it-matter.aspx",
+          "publisher": "University of Nottingham (Agustus 2017)",
+          "title": "Yawning - why is it so contagious and why should it matter?",
+          "accessed": "2026-12-20",
+          "inspected": "hanya ringkasan hasil pencarian; halaman dan paper belum dibuka langsung (eprints 44492 tidak resolve)"
+        },
+        {
+          "id": "s03",
+          "url": "https://doi.org/10.1016/j.cub.2017.07.062",
+          "publisher": "Current Biology 27(17):2713-2717 (2017)",
+          "title": "Brown et al. - A Neural Basis for Contagious Yawning",
+          "accessed": "2026-12-20",
+          "inspected": "ringkasan hasil pencarian: 36 orang dewasa, TMS; menahan menaikkan dorongan dan mengubah cara nguap (penuh vs tertahan), tetapi tidak mengubah kecenderungan dasar tertular; ukuran korteks motorik menjelaskan ±setengah variasi antar orang"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "notes": "Status naik ke strict setelah paper dibuka. VO hanya bilang 'makin ditahan, makin pengen' dan 'bagian gerak di otak'. Jangan bilang 'makin sering nguap' (yang naik dorongannya)."
+    },
+    {
+      "id": "ng-c04",
+      "topic_id": "nguap-nular",
+      "status": "qualified",
+      "claim": "Membaca atau memikirkan tentang nguap saja bisa memicu nguap.",
+      "sources": [
+        {
+          "id": "s04",
+          "url": "https://www.americanscientist.org/sites/americanscientist.org/files/200510314450_646.pdf",
+          "publisher": "American Scientist (2005)",
+          "title": "Provine - Yawning",
+          "accessed": "2026-12-20",
+          "inspected": "belum terbaca (503 saat dicoba). Isi diketahui dari ringkasan: Provine 1986 'Yawning as a Stereotyped Action Pattern and Releasing Stimulus' (Ethology) menemukan lebih banyak orang nguap/tergoda nguap saat membaca tentang nguap dibanding cegukan; Carskadon 1991 mereplikasi."
+        }
+      ],
+      "visualization_type": "illustrative",
+      "notes": "Dasar tangga 2 (Jule ngetik 'hoaaam' di grup kelas) dan loop penutup ('kalau dari tadi maneh nguap nonton ini'). Buka PDF sebelum naskah dikunci."
+    },
+    {
+      "id": "ng-c05",
+      "topic_id": "nguap-nular",
+      "status": "guardrail",
+      "claim": "Ada hadits sahih tentang menguap dan anjuran menutup mulut.",
+      "sources": [
+        {
+          "id": "s05",
+          "url": "https://nu.or.id/ilmu-hadits/memahami-hadits-menguap-berasal-dari-setan-hniYV",
+          "publisher": "NU Online",
+          "title": "Memahami Hadits Menguap Berasal dari Setan",
+          "accessed": "2026-12-17",
+          "inspected": "dari riset putaran 11"
+        }
+      ],
+      "visualization_type": "none",
+      "notes": "Pagar: VO tidak menyebut setan dan tidak menyinggung hadits. 'Yang dioper' cuma rumor Jule soal 'sesuatu', dijawab 'bukan jurig, otak maneh sendiri'. Maneh menutup mulut saat nguap di S09."
+    }
+  ]
+}
