@@ -1,0 +1,46 @@
+{
+  "sources": [
+    {
+      "id": "s01",
+      "url": "https://www.abajournal.com/magazine/article/how_the_cops_caught_btk",
+      "publisher": "ABA Journal (1 Mei 2006), wawancara Lt. Ken Landwehr dan jaksa Kevin O'Connor",
+      "read": "artikel penuh dibaca di browser",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "s02",
+      "url": "https://oxygen.com/snapped/crime-time/floppy-disk-exposed-dennis-rader-btk-killer",
+      "publisher": "Oxygen (2018)",
+      "read": "dibaca lewat web-fetch",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "s03",
+      "url": "https://www.biography.com/crime/btk-killer-dennis-rader-timeline",
+      "publisher": "Biography.com (2025)",
+      "read": "dibaca lewat web-fetch",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "s04",
+      "url": "https://www.cbsnews.com/news/computer-trail-led-to-btk-suspect",
+      "publisher": "CBS News / AP (4 Mar 2005)",
+      "read": "dibaca lewat web-fetch",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "s05",
+      "url": "https://www.nbcnews.com/news/amp/wbna6988048",
+      "publisher": "NBC News / AP (2005)",
+      "read": "dibaca lewat web-fetch; teks AP yang sama dengan s04, jadi bukan sumber terpisah",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": "s06",
+      "url": "https://en.wikipedia.org/wiki/Dennis_Rader",
+      "publisher": "Wikipedia",
+      "read": "sebagian: awal dibaca utuh, bagian penangkapan dari ringkasan, bagian akhir tidak dibaca",
+      "accessed": "2026-12-24"
+    }
+  ]
+}

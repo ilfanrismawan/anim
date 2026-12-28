@@ -1,0 +1,111 @@
+{
+  "scope": "Filesystem and old manifest only; no Blender execution. Never overwrite or rebuild completed source assets.",
+  "assets": [
+    {
+      "id": "PHONE",
+      "path": "D:/Anim/Assets/01_existing_iphone_prepared.blend",
+      "exists": true,
+      "status": "reuse_candidate",
+      "notes": "Eksterior saja; manifest sumber tidak memastikan SKU atau ukuran riil."
+    },
+    {
+      "id": "HAND",
+      "path": "D:/Anim/Assets/02_human_hand.blend",
+      "exists": true,
+      "status": "reuse_candidate",
+      "notes": "Rig/contact perlu diuji nanti."
+    },
+    {
+      "id": "HAND_PAIR",
+      "path": "D:/Anim/Assets/02_human_hand.blend",
+      "exists": true,
+      "status": "reuse_candidate_adapter",
+      "notes": "Tangan pasangan memerlukan adapter; jangan mengubah sumber."
+    },
+    {
+      "id": "ENVIRONMENT",
+      "path": "D:/Anim/Assets/08_cinematic_environment.blend",
+      "exists": true,
+      "status": "reuse_candidate",
+      "notes": "Lighting/template saja, belum dibuka ulang."
+    },
+    {
+      "id": "HOLDER",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "BIKE",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "SCOOTER_CONCEPT",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "ENGINE_CONCEPT",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "CAMERA_CONCEPT",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "MAP_UI",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "CAMERA_UI",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "POTTED_PLANT",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "OPTICAL_TARGET",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "TRAY",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "GLASS",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "TEST_MOUNT",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    },
+    {
+      "id": "ROAD",
+      "path": null,
+      "status": "planned_only_not_created",
+      "notes": "Kandidat kebutuhan, bukan aset yang sudah tersedia/terverifikasi."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\mug_art_v3\\iter_01\\asset.py",
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\mug_art_v3\\iter_01\\asset.py\", line 22, in <module>\n    handle = am3d.torus(\"Handle\", R, D_H, mat=handle_mat, bevel=0.003)\nTypeError: torus() got an unexpected keyword argument 'bevel'\n",
+ "checks": {},
+ "renders": [],
+ "blender": "5.2.3 LTS"
+}

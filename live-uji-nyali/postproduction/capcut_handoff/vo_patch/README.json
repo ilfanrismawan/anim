@@ -1,0 +1,26 @@
+[
+ {
+  "sumber": "ElevenLabs_2026-12-20T21_38_31_gurfon_ivc_s50_sim75_v4.mp3",
+  "hasil": "patch_111s_akun_pak_wowo_asli.wav",
+  "menggantikan": "±111 dtk: muncul akun Pak RT asli",
+  "durasi_s": 2.43
+ },
+ {
+  "sumber": "ElevenLabs_2026-12-20T21_53_47_gurfon_ivc_s50_sim75_v4.mp3",
+  "hasil": "patch_181s_jule_ngakhawatirin.wav",
+  "menggantikan": "±181,1 dtk",
+  "durasi_s": 2.51
+ },
+ {
+  "sumber": "ElevenLabs_2026-12-20T21_54_28_gurfon_s50_sim75_v4.mp3",
+  "hasil": "patch_190s_jule_mantau_berteriak.wav",
+  "menggantikan": "±190,1 dtk",
+  "durasi_s": 4.21
+ },
+ {
+  "sumber": "ElevenLabs_2026-12-20T21_55_34_gurfon_ivc_s50_sim75_v4.mp3",
+  "hasil": "patch_196s_shalat_zuhur_online.wav",
+  "menggantikan": "±196 dtk",
+  "durasi_s": 5.07
+ }
+]

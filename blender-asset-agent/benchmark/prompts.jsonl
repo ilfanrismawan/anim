@@ -1,0 +1,20 @@
+{"id": "furn_01", "category": "furniture", "prompt": "a small round coffee table with three tapered legs"}
+{"id": "furn_02", "category": "furniture", "prompt": "a mid-century armchair with a wooden frame and fabric seat cushion"}
+{"id": "furn_03", "category": "furniture", "prompt": "a three-shelf bookcase made of painted plywood"}
+{"id": "furn_04", "category": "furniture", "prompt": "a bar stool with a round seat, chrome legs and a foot ring"}
+{"id": "kitch_01", "category": "kitchenware", "prompt": "a ceramic teapot with a spout, a handle and a lid"}
+{"id": "kitch_02", "category": "kitchenware", "prompt": "a glass water bottle with a metal screw cap"}
+{"id": "kitch_03", "category": "kitchenware", "prompt": "a cast iron frying pan with a long handle"}
+{"id": "kitch_04", "category": "kitchenware", "prompt": "a wooden cutting board with a juice groove and a hanging hole"}
+{"id": "light_01", "category": "lighting", "prompt": "a desk lamp with a weighted base, an arm and a conical metal shade"}
+{"id": "light_02", "category": "lighting", "prompt": "a pendant lamp with a glass globe hanging from a cable"}
+{"id": "deco_01", "category": "decor", "prompt": "a terracotta flower pot with a saucer"}
+{"id": "deco_02", "category": "decor", "prompt": "a picture frame standing on a small easel stand"}
+{"id": "tech_01", "category": "electronics", "prompt": "a retro radio with a speaker grille and two knobs"}
+{"id": "tech_02", "category": "electronics", "prompt": "a laptop opened at about 110 degrees"}
+{"id": "tool_01", "category": "tools", "prompt": "a claw hammer with a wooden handle"}
+{"id": "tool_02", "category": "tools", "prompt": "a metal toolbox with a carrying handle and latches"}
+{"id": "arch_01", "category": "architecture", "prompt": "a wooden front door with a frame, panels and a door handle"}
+{"id": "arch_02", "category": "architecture", "prompt": "a short concrete staircase with five steps and a metal handrail"}
+{"id": "veh_01", "category": "vehicles", "prompt": "a simple toy car with four wheels, windows and headlights"}
+{"id": "space_01", "category": "space", "prompt": "a small cube satellite with solar panels and an antenna"}

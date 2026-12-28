@@ -1,0 +1,382 @@
+{
+ "source": "estimasi",
+ "fps": 60,
+ "lines": [
+  {
+   "n": 1,
+   "shot": "S01",
+   "src": "U",
+   "a": 0.0,
+   "b": 4.23,
+   "end": 4.53,
+   "vo": "Di desa ini, terdapat satu pantangan mutlak yang tidak boleh dilangar:",
+   "sub": "Di desa ini, terdapat satu pantangan mutlak yang tidak boleh dilanggar:"
+  },
+  {
+   "n": 2,
+   "shot": "S01",
+   "src": "U",
+   "a": 4.53,
+   "b": 7.22,
+   "end": 7.62,
+   "vo": "Jangan pernah ngetincakin suku ke kepala desa.",
+   "sub": "Jangan pernah menginjakkan kaki ke kepala desa."
+  },
+  {
+   "n": 3,
+   "shot": "S02",
+   "src": "U",
+   "a": 7.62,
+   "b": 14.32,
+   "end": 14.82,
+   "vo": "Konon, siapa pun yang melangar, maneh teu akan pernah diizinin pulang sebagai manusia, tapi sebagai batu ginyal.",
+   "sub": "Konon, siapa pun yang melanggar, kamu nggak akan pernah diizinkan pulang sebagai manusia, tapi sebagai batu ginjal."
+  },
+  {
+   "n": 4,
+   "shot": "S03",
+   "src": "U",
+   "a": 14.82,
+   "b": 15.92,
+   "end": 16.52,
+   "vo": "INNAMAA SYUDUDUU!!",
+   "sub": "INNAMAA SYUDUDUU!!"
+  },
+  {
+   "n": 5,
+   "shot": "S04",
+   "src": "U",
+   "a": 16.52,
+   "b": 21.14,
+   "end": 21.44,
+   "vo": "Tragedi ini menimpa Deyan Bonteng (Mahasiswa yang pernah KKN di Desa Anu).",
+   "sub": "Tragedi ini menimpa Deyan Bonteng, mahasiswa yang pernah KKN di Desa Anu."
+  },
+  {
+   "n": 6,
+   "shot": "S05",
+   "src": "U",
+   "a": 21.44,
+   "b": 24.51,
+   "end": 24.71,
+   "vo": "Akibat ngga kehaja ngenincakkin kakinyah ke kepala desa,",
+   "sub": "Akibat nggak sengaja menginjakkan kakinya ke kepala desa,"
+  },
+  {
+   "n": 7,
+   "shot": "S06",
+   "src": "U",
+   "a": 24.71,
+   "b": 40.22,
+   "end": 40.72,
+   "vo": "Deyan Bonteng merasakan hal yang teu wajar seperti susah, ripuh, miskin, kelaparan, homeless, busung lapar, panuan, penyakitan, penyakit orang miskin, gagal, meninggal besok, dimusuhi masyarakat, dibenci rezim, dijauhi babatemen, jomblo seumur hidup, melarat, asam lambung, diomongin tetangga.",
+   "sub": "Deyan Bonteng merasakan hal yang nggak wajar seperti susah, repot, miskin, kelaparan, homeless, busung lapar, panuan, penyakitan, penyakit orang miskin, gagal, meninggal besok, dimusuhi masyarakat, dibenci rezim, dijauhi teman-teman, jomblo seumur hidup, melarat, asam lambung, diomongin tetangga."
+  },
+  {
+   "n": 8,
+   "shot": "S07",
+   "src": "U",
+   "a": 40.72,
+   "b": 45.42,
+   "end": 45.72,
+   "vo": "Kabar tragis itu sampai ke telinga Jule, Asep Stum, dan Abel Gehu.",
+   "sub": "Kabar tragis itu sampai ke telinga Jule, Asep Stum, dan Abel Gehu."
+  },
+  {
+   "n": 9,
+   "shot": "S08",
+   "src": "U",
+   "a": 45.72,
+   "b": 51.95,
+   "end": 52.35,
+   "vo": "Nyaho-nyahonyah si Jule beserta babatemennyah Asep Stum, dan Abel Gehu, mereka nekat berangkat ke Desa Anu.",
+   "sub": "Tahu-tahunya si Jule beserta teman-temannya Asep Stum dan Abel Gehu, mereka nekat berangkat ke Desa Anu."
+  },
+  {
+   "n": 10,
+   "shot": "S09",
+   "src": "U",
+   "a": 52.35,
+   "b": 54.66,
+   "end": 55.16,
+   "vo": "Hunaka qitthatun shaghiratun tal'abu fil hadiqah!",
+   "sub": "هُنَاكَ قِطَّةٌ صَغِيرَةٌ تَلْعَبُ فِي الْحَدِيقَةِ"
+  },
+  {
+   "n": 11,
+   "shot": "S10",
+   "src": "U",
+   "a": 55.16,
+   "b": 60.24,
+   "end": 60.54,
+   "vo": "Setelah sesampai di desa Anu, kabut tebal langsung menyergap, suasana menjadi gelap total",
+   "sub": "Sesampainya di Desa Anu, kabut tebal langsung menyergap, suasana menjadi gelap total."
+  },
+  {
+   "n": 12,
+   "shot": "S11",
+   "src": "U",
+   "a": 60.54,
+   "b": 69.39,
+   "end": 69.69,
+   "vo": "saat Jule dan babatemennyah mau menghurungkin Flashlight HP, tiba-tiba semua baterai HP nya lowbat seperti ada makhluk yang menyerap energi dari perangkat elektronik.",
+   "sub": "Saat Jule dan teman-temannya mau menyalakan flashlight HP, tiba-tiba semua baterai HP-nya lowbat, seperti ada makhluk yang menyerap energi dari perangkat elektronik."
+  },
+  {
+   "n": 13,
+   "shot": "S12",
+   "src": "U",
+   "a": 69.69,
+   "b": 74.3,
+   "end": 74.6,
+   "vo": "Untungnya tadi di pagi hari Abel Gehu sarapan Power Bank terlebih dahulu.",
+   "sub": "Untungnya tadi pagi Abel Gehu sarapan power bank terlebih dahulu."
+  },
+  {
+   "n": 14,
+   "shot": "S13",
+   "src": "U",
+   "a": 74.6,
+   "b": 79.22,
+   "end": 79.62,
+   "vo": "Sehingga Jule, dan babatemennyah sekarang bisa ikut ngecas di puser Abel Gehu.",
+   "sub": "Sehingga Jule dan teman-temannya sekarang bisa ikut ngecas di pusar Abel Gehu."
+  },
+  {
+   "n": 15,
+   "shot": "S14",
+   "src": "U",
+   "a": 79.62,
+   "b": 86.02,
+   "end": 86.42,
+   "vo": "Flashlight HP bisa menyala, tapi... wajah perempuan pucat langsung menempel satu jengkal di depan muka mereka.",
+   "sub": "Flashlight HP bisa menyala, tapi... wajah perempuan pucat langsung menempel satu jengkal di depan muka mereka."
+  },
+  {
+   "n": 16,
+   "shot": "S15",
+   "src": "U",
+   "a": 86.42,
+   "b": 90.65,
+   "end": 91.15,
+   "vo": "Matanya putih polos, lalu tawa serak pecah bersama bau amis darah.",
+   "sub": "Matanya putih polos, lalu tawa serak pecah bersama bau amis darah."
+  },
+  {
+   "n": 17,
+   "shot": "S16",
+   "src": "U",
+   "a": 91.15,
+   "b": 95.93,
+   "end": 96.43,
+   "vo": "Sekedip mata, ia sudah menutup jalan keluar, punggungnya bolong hitam, penuh belatung.",
+   "sub": "Sekedip mata, ia sudah menutup jalan keluar, punggungnya bolong hitam, penuh belatung."
+  },
+  {
+   "n": 18,
+   "shot": "S17",
+   "src": "U",
+   "a": 96.43,
+   "b": 102.45,
+   "end": 103.25,
+   "vo": "Tangan dingin sekeras batu mencekik leher Abel dari belakang. \"Jangan pulang... beliin dulu nasi koneng.\"",
+   "sub": "Tangan dingin sekeras batu mencekik leher Abel dari belakang. \"Jangan pulang... beliin dulu nasi kuning.\""
+  },
+  {
+   "n": 19,
+   "shot": "S18",
+   "src": "P",
+   "a": 103.25,
+   "b": 106.71,
+   "end": 107.01,
+   "vo": "Kapaksa, Asep Stum meuli nasi koneng sabungkus. Karetnyah dua.",
+   "sub": "Terpaksa, Asep Stum beli nasi kuning sebungkus. Karetnya dua."
+  },
+  {
+   "n": 20,
+   "shot": "S19",
+   "src": "P",
+   "a": 107.01,
+   "b": 111.24,
+   "end": 111.64,
+   "vo": "Tapi tiap disuap, nasinyah kaluar deui dari punggungnyah. Pantesan teu wareg-wareg.",
+   "sub": "Tapi tiap disuap, nasinya keluar lagi dari punggungnya. Pantesan nggak kenyang-kenyang."
+  },
+  {
+   "n": 21,
+   "shot": "S20",
+   "src": "P",
+   "a": 111.64,
+   "b": 114.72,
+   "end": 115.22,
+   "vo": "Jadi Abel Gehu nutupin bolongnyah pake gehu. Pas.",
+   "sub": "Jadi Abel Gehu menutup bolongnya pakai tahu isi. Pas."
+  },
+  {
+   "n": 22,
+   "shot": "S21",
+   "src": "P",
+   "a": 115.22,
+   "b": 120.22,
+   "end": 120.62,
+   "vo": "Akhirnyah kenyang. Bilang nuhun, terus balik bobo ka jero taneuh. Maraneh boleh pulang.",
+   "sub": "Akhirnya kenyang. Bilang terima kasih, terus balik tidur ke dalam tanah. Kalian boleh pulang."
+  },
+  {
+   "n": 23,
+   "shot": "S22",
+   "src": "P",
+   "a": 120.62,
+   "b": 124.85,
+   "end": 125.15,
+   "vo": "Tapi tiap circle pasti aya hiji yang jalan bari maen HP.",
+   "sub": "Tapi tiap circle pasti ada satu yang jalan sambil main HP."
+  },
+  {
+   "n": 24,
+   "shot": "S23",
+   "src": "P",
+   "a": 125.15,
+   "b": 126.69,
+   "end": 127.59,
+   "vo": "Krek. Jule ngetincak kepalanyah.",
+   "sub": "Krek. Jule menginjak kepalanya."
+  },
+  {
+   "n": 25,
+   "shot": "S24",
+   "src": "P",
+   "a": 127.59,
+   "b": 130.14,
+   "end": 131.04,
+   "vo": "Geuning si teteh teh... kepala desanyah.",
+   "sub": "Ternyata si teteh itu... kepala desanya."
+  },
+  {
+   "n": 26,
+   "shot": "S25",
+   "src": "P",
+   "a": 131.04,
+   "b": 137.2,
+   "end": 137.6,
+   "vo": "Keisukannyah, penyakit Deyan Bonteng nambah hiji: batu ginyal. Jumlahnyah tilu. Yang satu bisa dipake ngecas HP.",
+   "sub": "Besoknya, penyakit Deyan Bonteng nambah satu: batu ginjal. Jumlahnya tiga. Yang satu bisa dipakai ngecas HP."
+  },
+  {
+   "n": 27,
+   "shot": "S26",
+   "src": "P",
+   "a": 137.6,
+   "b": 139.52,
+   "end": 140.02,
+   "vo": "Besok aing bahas naon lagih?",
+   "sub": "Besok aku bahas apa lagi?"
+  }
+ ],
+ "shots": {
+  "S01": [
+   0.0,
+   7.62
+  ],
+  "S02": [
+   7.62,
+   14.82
+  ],
+  "S03": [
+   14.82,
+   16.52
+  ],
+  "S04": [
+   16.52,
+   21.44
+  ],
+  "S05": [
+   21.44,
+   24.71
+  ],
+  "S06": [
+   24.71,
+   40.72
+  ],
+  "S07": [
+   40.72,
+   45.72
+  ],
+  "S08": [
+   45.72,
+   52.35
+  ],
+  "S09": [
+   52.35,
+   55.16
+  ],
+  "S10": [
+   55.16,
+   60.54
+  ],
+  "S11": [
+   60.54,
+   69.69
+  ],
+  "S12": [
+   69.69,
+   74.6
+  ],
+  "S13": [
+   74.6,
+   79.62
+  ],
+  "S14": [
+   79.62,
+   86.42
+  ],
+  "S15": [
+   86.42,
+   91.15
+  ],
+  "S16": [
+   91.15,
+   96.43
+  ],
+  "S17": [
+   96.43,
+   103.25
+  ],
+  "S18": [
+   103.25,
+   107.01
+  ],
+  "S19": [
+   107.01,
+   111.64
+  ],
+  "S20": [
+   111.64,
+   115.22
+  ],
+  "S21": [
+   115.22,
+   120.62
+  ],
+  "S22": [
+   120.62,
+   125.15
+  ],
+  "S23": [
+   125.15,
+   127.59
+  ],
+  "S24": [
+   127.59,
+   131.04
+  ],
+  "S25": [
+   131.04,
+   137.6
+  ],
+  "S26": [
+   137.6,
+   140.02
+  ]
+ }
+}

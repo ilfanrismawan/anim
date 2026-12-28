@@ -1,0 +1,18 @@
+{
+  "shot": "I_recap_controller",
+  "status": "visually_verified_in_active_capcut_editor",
+  "file": "D:\\Anim\\exports\\12_dynamic\\I_recap_controller.mp4",
+  "sha256": "33958133F88787EC20CFCEFE1ED8A13DBB9C4DC844A8A88DF428C373A2DA7CDF",
+  "bytes": 1245638,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "samples": 32,
+  "frames": 45,
+  "duration_seconds": 1.5,
+  "planned_timeline_seconds": "48.8-50.3",
+  "visual_verification": "Controller recap with localized pixels and subtitle visible at 00:49:23; start/end placement inspected against ruler",
+  "timeline_duration": "01:01:12",
+  "cloud_version_api_verified": false,
+  "source_blend_modified": false,
+  "full_film_render_started": false
+}

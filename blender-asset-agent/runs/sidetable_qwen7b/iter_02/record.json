@@ -1,0 +1,23 @@
+{
+ "time": "2026-11-21T11:08:08",
+ "run": "sidetable_qwen7b",
+ "iter": 2,
+ "prompt": "a simple wooden side table with four legs and a small drawer",
+ "code": "import am3d\nimport math\nfrom mathutils import Vector\n\nroot = am3d.new_asset(\"SideTable\")\n\n# Materials\ntable_mat = am3d.mat_wood(name=\"TableWood\", light=(0.45, 0.27, 0.13), dark=(0.22, 0.12, 0.05), rough=0.55, grain_axis='Z')\nleg_mat = am3d.mat_wood(name=\"LegWood\", light=(0.45, 0.27, 0.13), dark=(0.22, 0.12, 0.05), rough=0.55, grain_axis='Z')\ndrawer_mat = am3d.mat_wood(name=\"DrawerWood\", light=(0.45, 0.27, 0.13), dark=(0.22, 0.12, 0.05), rough=0.55, grain_axis='Z')\n\n# Table top\ntable_top = am3d.box(name=\"TableTop\", size=(0.5, 0.3, 0.01), loc=(0, 0, 0.15), mat=table_mat, bevel=0.01)\nam3d.attach(table_top, root)\n\n# Legs\nleg_length = 0.4\nleg_radius = 0.02\nleg_offset = 0.2\nleg1 = am3d.rod(name=\"Leg1\", p0=(-leg_offset, -leg_offset, 0), p1=(0, 0, leg_length), radius=leg_radius, mat=leg_mat, parent=table_top)\nleg2 = am3d.rod(name=\"Leg2\", p0=(leg_offset, -leg_offset, 0), p1=(0, 0, leg_length), radius=leg_radius, mat=leg_mat, parent=table_top)\nleg3 = am3d.rod(name=\"Leg3\", p0=(-leg_offset, leg_offset, 0), p1=(0, 0, leg_length), radius=leg_radius, mat=leg_mat, parent=table_top)\nleg4 = am3d.rod(name=\"Leg4\", p0=(leg_offset, leg_offset, 0), p1=(0, 0, leg_length), radius=leg_radius, mat=leg_mat, parent=table_top)\n\n# Drawer\ndrawer_width = 0.2\ndrawer_height = 0.1\ndrawer_depth = 0.05\ndrawer_loc = (0, 0, 0.15)\ndrawer = am3d.box(name=\"Drawer\", size=(drawer_width, drawer_height, drawer_depth), loc=drawer_loc, mat=drawer_mat, bevel=0.01)\nam3d.attach(drawer, table_top)\n\n# Anchor points\nam3d.anchor(\"ANCHOR_Drawer\", loc=(0, 0, 0.15 + drawer_height / 2), parent=drawer)\n\n# Adjust table top to rest on the ground\ntable_top.location.z = 0.0\n\n# Remove degenerate faces\ntable_top_mesh = table_top.data\nbmesh_table_top = bmesh.from_mesh(table_top_mesh)\nbmesh.ops.remove_doubles(bmesh_table_top, verts=bmesh_table_top.verts, dist=1e-6)\nbmesh.ops.triangulate(bmesh_table_top, faces=bmesh_table_top.faces)\nbmesh_table_top.to_mesh(table_top_mesh)\ntable_top_mesh.update()\n\nam3d.finish()",
+ "guard_problems": [],
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b\\iter_02\\asset.py\", line 41, in <module>\n    bmesh_table_top = bmesh.from_mesh(table_top_mesh)\n                      ^^^^^\nNameError: name 'bmesh' is not defined\n",
+ "checks": {},
+ "critique": {
+  "issues": [],
+  "fixes": [],
+  "source": "none (did not run)"
+ },
+ "score": 0.0,
+ "renders": [],
+ "review_sheet": null,
+ "feedback": "The script failed in Blender:\nTraceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b\\iter_02\\asset.py\", line 41, in <module>\n    bmesh_table_top = bmesh.from_mesh(table_top_mesh)\n                      ^^^^^\nNameError: name 'bmesh' is not defined\n\n\nReturn the complete corrected script.",
+ "coder": "qwen2.5-coder:7b",
+ "critic": "heuristic",
+ "seconds": 531.2
+}

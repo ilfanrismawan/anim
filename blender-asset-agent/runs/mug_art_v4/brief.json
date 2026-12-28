@@ -1,0 +1,61 @@
+{
+ "brief": {
+  "concept": "A charming ceramic coffee mug with a simple, elegant handle, perfect for a cozy morning",
+  "style": "warm stylized-realistic, soft 3 mm bevels, matte glazed ceramic",
+  "dimensions_cm": {
+   "width": 8,
+   "depth": 8,
+   "height": 10
+  },
+  "silhouette": "round mug with a slightly tapered body and a cylindrical handle",
+  "parts": [
+   {
+    "name": "Body",
+    "shape": "vessel",
+    "size_cm": "r4 depth 9",
+    "material": "glazed ceramic",
+    "color": "#F2E6D9"
+   },
+   {
+    "name": "Handle",
+    "shape": "arc",
+    "size_cm": "r1.5 depth 8",
+    "material": "glazed ceramic",
+    "color": "#F2E6D9"
+   },
+   {
+    "name": "Base",
+    "shape": "box",
+    "size_cm": "8x8x1",
+    "material": "glazed ceramic",
+    "color": "#F2E6D9"
+   }
+  ],
+  "palette": [
+   {
+    "hex": "#F2E6D9",
+    "role": "dominant",
+    "use": "body, handle, base"
+   }
+  ],
+  "focal_detail": "the handle with a slight wear mark on the top",
+  "imperfections": [
+   "slight glaze imperfections on the handle"
+  ],
+  "educational_notes": [
+   "the mug is a single piece for simplicity, no internal mechanisms"
+  ],
+  "avoid": [
+   "handle that is too thick or too thin",
+   "mug with a handle that is not cylindrical"
+  ]
+ },
+ "raw": null,
+ "skill_sections": [
+  "asset-contract.md › Coordinates",
+  "asset-contract.md › Scientific honesty",
+  "science-and-story.md › Mechanical processes",
+  "SKILL.md › Phase selection"
+ ],
+ "seconds": 300.4
+}

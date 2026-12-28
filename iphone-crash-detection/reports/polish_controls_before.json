@@ -1,0 +1,75 @@
+{
+ "blender": "5.2.3 LTS",
+ "suffix": "",
+ "tests": {
+  "phone_exterior: shell_opacity=0.25 -> frame alpha": 0.25,
+  "phone_exterior: screen_glow=4 -> emission strength": 0.3,
+  "car_stylized: wheel_rotation=1.5 -> wheel Y rotation": 1.5,
+  "car_stylized: headlight_glow=7 -> emission (new check)": 2.0,
+  "road_set: barrier face x - car stop x (expect 2.12 = bumper anchor)": 2.12,
+  "phone_interior_concept: glow_accel=5 -> emission strength": 0.0,
+  "phone_interior_concept: fits_inside_phone_shell": true,
+  "sensor_accel: displacement=1 -> mass x (expect 0.38)": 0.38,
+  "sensor_accel: displacement=1 -> west spring length (expect 1.03)": 1.03,
+  "sensor_accel: displacement=1 -> east spring length (expect 0.27)": 0.27,
+  "sensor_accel: displacement=1 -> clearance moving finger tip to fixed block (must be > 0)": 0.02,
+  "sensor_gyro: twist=1 -> rotor Z degrees (expect 40)": 40.0,
+  "sensor_gyro: vibration=1 -> rotor scale x,y (expect 1.14, 0.86)": [
+   1.14,
+   0.86
+  ],
+  "sensor_baro: pressure=1 -> lowest membrane point, local z (expect about -0.33)": -0.332,
+  "dash missing": [],
+  "dash mount rotation z deg (expect -90)": -90.0,
+  "dash gauge_glow=3 -> gauge emission (new check)": 1.2,
+  "cutaway missing": [],
+  "cutaway y range (expect open side at about 0)": [
+   0.0,
+   0.92
+  ],
+  "ui default: alert/call group scale (expect 0, 0)": [
+   0.0,
+   0.0
+  ],
+  "ui alert_visible=1 -> alert scale (expect 1)": 1.0,
+  "ui countdown=0.5 -> dot 3, dot 7, dot 9 emission (expect 3, 0.1, 0.1)": [
+   0.1,
+   0.1,
+   0.1
+  ],
+  "ui sits in front of the screen: y range (screen front is -0.00427)": [
+   -0.0053,
+   0.0
+  ],
+  "ui call_visible=1 -> call scale; ui_glow=4 -> call bg emission (new check)": [
+   1.0,
+   1.5
+  ],
+  "fx missing": [],
+  "wave travel=1 -> mover x (expect 1.0)": 1.0,
+  "sound phase=1 -> ring 1 scale (expect 0.08)": 0.08,
+  "call phase=1 -> arc 1 z, scale (expect 0.6, 1.8)": [
+   0.6,
+   1.8
+  ],
+  "gps progress=0.5 -> dot 7, dot 8, dot 9 scale (expect 1, 0, 0)": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "signal flow=1 -> baro pulse x,z (expect -0.0285, 0.031)": [
+   -0.0285,
+   0.031
+  ],
+  "signal flow=0.5 -> mic pulse x,z (expect -0.0105, about -0.0165)": [
+   -0.0105,
+   -0.0165
+  ],
+  "gps progress=1 -> last dot scale (new check, expect 1)": 1.0,
+  "mini drive=1 -> normal car moved (expect 1.5)": 1.5,
+  "mini drive=1 -> marked car moved (expect 0.9, stopped early)": 0.9,
+  "mini drive=1 -> marked car emission (expect 6)": 0.4,
+  "mini car objects": 72,
+  "schematic_effects: anchors missing": []
+ }
+}

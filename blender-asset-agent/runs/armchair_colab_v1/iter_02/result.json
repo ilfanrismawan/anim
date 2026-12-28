@@ -1,0 +1,60 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_02\\asset.py",
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 10,
+  "meshes": 7,
+  "faces": 176,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.39,
+   -0.2519,
+   0.0
+  ],
+  "bbox_max": [
+   0.39,
+   0.2519,
+   0.8
+  ],
+  "dims_m": [
+   0.78,
+   0.5037,
+   0.8
+  ],
+  "no_material": [],
+  "floating_parts": [
+   {
+    "part": "SeatFrame",
+    "nearest": "Backrest",
+    "gap_m": 0.0
+   },
+   {
+    "part": "Cushion",
+    "nearest": "SeatFrame",
+    "gap_m": 0.0075
+   },
+   {
+    "part": "Backrest",
+    "nearest": "SeatFrame",
+    "gap_m": 0.0
+   }
+  ],
+  "issues": [
+   "Part 'SeatFrame' floats: not connected to the rest of the asset. Nearest part is 'Backrest', 0 mm away. Move or resize it so it touches that part.",
+   "Part 'Cushion' floats: not connected to the rest of the asset. Nearest part is 'SeatFrame', 8 mm away. Move or resize it so it touches that part.",
+   "Part 'Backrest' floats: not connected to the rest of the asset. Nearest part is 'SeatFrame', 0 mm away. Move or resize it so it touches that part."
+  ]
+ },
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_02\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_02\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_02\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_02\\view_top34.png"
+ ],
+ "blender": "5.2.3 LTS",
+ "exec_seconds": 0.14,
+ "blend": "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_02\\asset.blend",
+ "total_seconds": 13.74
+}

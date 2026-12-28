@@ -1,0 +1,39 @@
+{
+  "state": "stopped_incomplete",
+  "supervisor_pid": 14312,
+  "scene": "D:\\Anim\\scenes\\09_final_animation_clean.blend",
+  "scene_sha256": "a172a1d03d699d80548ae083e0512b5d02fd73b498e88d77f179b362b639192e",
+  "overlay_enabled": false,
+  "expected_frames": 1800,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "frame_directory": "renders/final_frames",
+  "log": "D:\\Anim\\renders\\09_final_render.log",
+  "output": "renders/final_video.mp4",
+  "started_unix": 1794274762.787298,
+  "command": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Blender\\blender-5.2.3-windows-x64\\blender.exe",
+    "-b",
+    "D:\\Anim\\scenes\\09_final_animation_clean.blend",
+    "--python",
+    "D:\\Anim\\scripts\\09_render_final.py",
+    "--",
+    "--start",
+    "1",
+    "--end",
+    "1800",
+    "--preset",
+    "FINAL",
+    "--encode"
+  ],
+  "blender_pid": 22548,
+  "completed_frames": 248,
+  "latest_frame": 248,
+  "elapsed_seconds": 27009,
+  "updated_unix": 1794301771.340909,
+  "process_exit_code": 4294967295,
+  "error_log_tail": "E 207 98.94\n06:06:20.109  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0208.png'\nPRODUCTION09_FRAME 208 74.71\n06:07:32.281  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0209.png'\nPRODUCTION09_FRAME 209 72.21\n06:08:48.437  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0210.png'\nPRODUCTION09_FRAME 210 76.09\n06:10:17.281  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0211.png'\nPRODUCTION09_FRAME 211 88.83\n06:11:47.219  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0212.png'\nPRODUCTION09_FRAME 212 90.0\n06:13:20.141  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0213.png'\nPRODUCTION09_FRAME 213 92.84\n06:15:01.031  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0214.png'\nPRODUCTION09_FRAME 214 101.01\n06:16:43.453  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0215.png'\nPRODUCTION09_FRAME 215 102.28\n06:18:24.062  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0216.png'\nPRODUCTION09_FRAME 216 100.64\n06:20:20.156  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0217.png'\nPRODUCTION09_FRAME 217 116.01\n06:22:11.578  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0218.png'\nPRODUCTION09_FRAME 218 111.29\n06:23:57.750  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0219.png'\nPRODUCTION09_FRAME 219 106.15\n06:26:24.812  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0220.png'\nPRODUCTION09_FRAME 220 147.78\n06:29:17.203  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0221.png'\nPRODUCTION09_FRAME 221 172.11\n06:32:30.656  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0222.png'\nPRODUCTION09_FRAME 222 193.3\n06:35:15.984  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0223.png'\nPRODUCTION09_FRAME 223 165.49\n06:39:10.000  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0224.png'\nPRODUCTION09_FRAME 224 234.18\n06:42:15.297  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0225.png'\nPRODUCTION09_FRAME 225 184.77\n06:44:34.484  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0226.png'\nPRODUCTION09_FRAME 226 139.11\n06:46:48.422  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0227.png'\nPRODUCTION09_FRAME 227 133.82\n06:48:41.047  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0228.png'\nPRODUCTION09_FRAME 228 112.46\n06:50:40.156  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0229.png'\nPRODUCTION09_FRAME 229 119.25\n06:52:46.219  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0230.png'\nPRODUCTION09_FRAME 230 126.15\n06:54:56.562  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0231.png'\nPRODUCTION09_FRAME 231 130.01\n06:57:11.391  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0232.png'\nPRODUCTION09_FRAME 232 134.94\n07:00:05.906  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0233.png'\nPRODUCTION09_FRAME 233 175.04\n07:01:55.000  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0234.png'\nPRODUCTION09_FRAME 234 108.47\n07:03:31.750  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0235.png'\nPRODUCTION09_FRAME 235 96.75\n07:05:12.578  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0236.png'\nPRODUCTION09_FRAME 236 100.82\n07:06:50.109  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0237.png'\nPRODUCTION09_FRAME 237 97.51\n07:08:23.141  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0238.png'\nPRODUCTION09_FRAME 238 92.97\n07:09:59.000  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0239.png'\nPRODUCTION09_FRAME 239 96.47\n07:11:55.437  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0240.png'\nPRODUCTION09_FRAME 240 116.93\n07:14:22.812  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0241.png'\nPRODUCTION09_FRAME 241 146.5\n07:16:14.500  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0242.png'\nPRODUCTION09_FRAME 242 111.28\n07:18:19.344  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0243.png'\nPRODUCTION09_FRAME 243 125.04\n07:19:57.453  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0244.png'\nPRODUCTION09_FRAME 244 97.95\n07:22:01.531  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0245.png'\nPRODUCTION09_FRAME 245 124.19\n07:24:17.141  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0246.png'\nPRODUCTION09_FRAME 246 136.16\n07:26:43.297  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0247.png'\nPRODUCTION09_FRAME 247 145.59\n07:28:44.609  render           | Saved: 'D:\\Anim\\renders\\final_frames\\touchscreen_0248.png'\nPRODUCTION09_FRAME 248 121.66\n"
+}

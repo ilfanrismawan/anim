@@ -1,0 +1,58 @@
+{
+ "time": "2026-11-21T10:59:16",
+ "run": "sidetable_qwen7b",
+ "iter": 1,
+ "prompt": "a simple wooden side table with four legs and a small drawer",
+ "code": "import am3d\nimport math\nfrom mathutils import Vector\n\nroot = am3d.new_asset(\"SideTable\")\n\n# Materials\ntable_mat = am3d.mat_wood(name=\"TableWood\", light=(0.45, 0.27, 0.13), dark=(0.22, 0.12, 0.05), rough=0.55, grain_axis='Z')\nleg_mat = am3d.mat_wood(name=\"LegWood\", light=(0.45, 0.27, 0.13), dark=(0.22, 0.12, 0.05), rough=0.55, grain_axis='Z')\ndrawer_mat = am3d.mat_wood(name=\"DrawerWood\", light=(0.45, 0.27, 0.13), dark=(0.22, 0.12, 0.05), rough=0.55, grain_axis='Z')\n\n# Table top\ntable_top = am3d.box(name=\"TableTop\", size=(0.5, 0.3, 0.01), loc=(0, 0, 0.15), mat=table_mat, bevel=0.01)\nam3d.attach(table_top, root)\n\n# Legs\nleg_length = 0.4\nleg_radius = 0.02\nleg_offset = 0.2\nleg1 = am3d.rod(name=\"Leg1\", p0=(-leg_offset, -leg_offset, 0), p1=(0, 0, leg_length), radius=leg_radius, mat=leg_mat, parent=table_top)\nleg2 = am3d.rod(name=\"Leg2\", p0=(leg_offset, -leg_offset, 0), p1=(0, 0, leg_length), radius=leg_radius, mat=leg_mat, parent=table_top)\nleg3 = am3d.rod(name=\"Leg3\", p0=(-leg_offset, leg_offset, 0), p1=(0, 0, leg_length), radius=leg_radius, mat=leg_mat, parent=table_top)\nleg4 = am3d.rod(name=\"Leg4\", p0=(leg_offset, leg_offset, 0), p1=(0, 0, leg_length), radius=leg_radius, mat=leg_mat, parent=table_top)\n\n# Drawer\ndrawer_width = 0.2\ndrawer_height = 0.1\ndrawer_depth = 0.05\ndrawer_loc = (0, 0, 0.15)\ndrawer = am3d.box(name=\"Drawer\", size=(drawer_width, drawer_height, drawer_depth), loc=drawer_loc, mat=drawer_mat, bevel=0.01)\nam3d.attach(drawer, table_top)\n\n# Anchor points\nam3d.anchor(\"ANCHOR_Drawer\", loc=(0, 0, 0.15 + drawer_height / 2), parent=drawer)\n\nam3d.finish()",
+ "guard_problems": [],
+ "ok": true,
+ "error": null,
+ "checks": {
+  "objects": 8,
+  "meshes": 6,
+  "faces": 300,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.25,
+   -0.2182,
+   -0.0115
+  ],
+  "bbox_max": [
+   0.25,
+   0.2182,
+   0.4115
+  ],
+  "dims_m": [
+   0.5,
+   0.4363,
+   0.4231
+  ],
+  "no_material": [],
+  "issues": [
+   "Asset does not rest on the ground: lowest point z=-0.012 m (should be 0).",
+   "12 degenerate (zero-area) faces."
+  ]
+ },
+ "critique": {
+  "prompt_match": null,
+  "proportions": null,
+  "craft": 5.0,
+  "materials": null,
+  "aesthetic": null,
+  "issues": [],
+  "fixes": [],
+  "source": "heuristic (no VLM configured: visual quality NOT judged)"
+ },
+ "score": 4.0,
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b\\iter_01\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b\\iter_01\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b\\iter_01\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b\\iter_01\\view_top34.png"
+ ],
+ "review_sheet": "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b\\iter_01\\review_sheet.png",
+ "feedback": "It ran. Dimensions (m): [0.5, 0.4363, 0.4231], faces: 300, meshes: 6.\n\nAutomatic checks found:\n- Asset does not rest on the ground: lowest point z=-0.012 m (should be 0).\n- 12 degenerate (zero-area) faces.\n\nReturn the complete corrected script.",
+ "coder": "qwen2.5-coder:7b",
+ "critic": "heuristic",
+ "seconds": 458.8
+}

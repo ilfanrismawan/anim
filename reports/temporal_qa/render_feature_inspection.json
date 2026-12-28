@@ -1,0 +1,258 @@
+{
+  "eevee": {
+    "taa_samples": 16,
+    "taa_render_samples": 32,
+    "use_taa_reprojection": true,
+    "use_shadow_jitter_viewport": false,
+    "use_volumetric_shadows": false,
+    "volumetric_shadow_samples": 16,
+    "use_shadows": true,
+    "shadow_pool_size": "512",
+    "shadow_ray_count": 1,
+    "shadow_step_count": 6,
+    "use_raytracing": false,
+    "shadow_resolution_scale": 1.0
+  },
+  "lights": [
+    {
+      "name": "LIGHT_EnvironmentFill",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_FillCool",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_KeyWarm",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_MacroFill",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_MacroKey",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_MacroRim",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_ProductFill",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_ProductSoftbox",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_ProductStripLeft",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_ProductStripRight",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_RimSoft",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_TechnicalFill",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_TechnicalKey",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "LIGHT_TechnicalRim",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "PREVIEW_03_Edge",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "PREVIEW_03_Fill",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "PREVIEW_03_Key",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "PREVIEW_03_SectionFill",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "PREVIEW_04_Fill",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "PREVIEW_04_Key",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "PREVIEW_04_Rim",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "PREVIEW_05_Fill",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "PREVIEW_05_Key",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    },
+    {
+      "name": "PREVIEW_05_Rim",
+      "use_shadow": true,
+      "shadow_buffer_clip_start": 0.05000000074505806,
+      "shadow_soft_size": 0.0,
+      "shadow_filter_radius": 1.0,
+      "shadow_maximum_resolution": 0.0010000000474974513,
+      "use_shadow_jitter": false,
+      "shadow_jitter_overblur": 10.0
+    }
+  ]
+}

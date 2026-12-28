@@ -1,0 +1,2899 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penghitung Durasi &amp; Timestamp Naskah</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #171a23;
+      --surface-2: #1e222e;
+      --surface-3: #262b3a;
+      --border: #2d3344;
+      --text: #e8ecf4;
+      --text-muted: #939db4;
+      --text-dim: #646e85;
+      --accent: #6c8cff;
+      --accent-soft: rgba(108, 140, 255, 0.14);
+      --green: #3ddc97;
+      --green-soft: rgba(61, 220, 151, 0.14);
+      --amber: #f5b942;
+      --amber-soft: rgba(245, 185, 66, 0.15);
+      --red: #ff6b7a;
+      --red-soft: rgba(255, 107, 122, 0.15);
+      --purple: #b58cff;
+      --purple-soft: rgba(181, 140, 255, 0.15);
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", "Fira Code", "Cascadia Code", Consolas, monospace;
+      --editor-font-size: 15px;
+      --editor-line-height: 26px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      overflow: hidden;
+    }
+
+    .app {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    /* Top Header & Stats */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent), var(--purple));
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 14px;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .brand p {
+      margin: 0;
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .stats-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .stat-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      display: flex;
+      flex-direction: column;
+      min-width: 96px;
+    }
+
+    .stat-card.primary {
+      border-color: rgba(108, 140, 255, 0.45);
+      background: rgba(108, 140, 255, 0.08);
+    }
+
+    .stat-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .stat-value {
+      font-family: var(--font-mono);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 1px;
+    }
+
+    .stat-sub {
+      font-size: 10px;
+      color: var(--text-dim);
+      font-family: var(--font-mono);
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 7px 12px;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, transform 0.08s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    button:hover {
+      background: var(--surface-3);
+      border-color: #414962;
+    }
+
+    button:active {
+      transform: translateY(1px);
+    }
+
+    button.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    button.primary:hover {
+      background: #5a7bf5;
+    }
+
+    button.danger-text:hover {
+      color: var(--red);
+      border-color: rgba(255, 107, 122, 0.4);
+    }
+
+    /* Controls Bar */
+    .controls-bar {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 8px 20px;
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      font-size: 12px;
+    }
+
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .control-group label {
+      color: var(--text-muted);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    input[type="range"] {
+      accent-color: var(--accent);
+      cursor: pointer;
+      width: 110px;
+    }
+
+    input[type="number"], select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      width: 66px;
+    }
+
+    select {
+      width: auto;
+      font-family: var(--font-sans);
+    }
+
+    .checkbox-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      color: var(--text-muted);
+      user-select: none;
+    }
+
+    .checkbox-label input {
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .preset-pills {
+      display: inline-flex;
+      gap: 4px;
+    }
+
+    .pill {
+      padding: 3px 8px;
+      font-size: 11px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .pill.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* TTS Bar */
+    .tts-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 7px 20px;
+      background: #141824;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      font-size: 12px;
+    }
+
+    .tts-title {
+      font-weight: 700;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+
+    .tts-buttons {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tts-btn {
+      padding: 5px 10px;
+      font-size: 11.5px;
+      border-radius: 6px;
+    }
+
+    .tts-btn.playing {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .tts-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .tts-voice-select {
+      max-width: 220px;
+      min-width: 140px;
+      padding: 4px 8px;
+      font-size: 11.5px;
+    }
+
+    .tts-rate-val {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text);
+      min-width: 36px;
+    }
+
+    .tts-status {
+      margin-left: auto;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .tts-status.active {
+      background: var(--green-soft);
+      border-color: rgba(61, 220, 151, 0.4);
+      color: var(--green);
+    }
+
+    .tts-status.paused {
+      background: var(--amber-soft);
+      border-color: rgba(245, 185, 66, 0.4);
+      color: var(--amber);
+    }
+
+    .tts-status.err {
+      background: var(--red-soft);
+      border-color: rgba(255, 107, 122, 0.4);
+      color: var(--red);
+    }
+
+    /* Target Progress Bar */
+    .timeline-strip {
+      padding: 8px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .timeline-track {
+      position: relative;
+      flex: 1;
+      height: 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+    }
+
+    .timeline-seg {
+      height: 100%;
+      border-right: 1px solid rgba(15, 17, 23, 0.7);
+      transition: opacity 0.15s;
+      cursor: pointer;
+    }
+
+    .timeline-seg:hover {
+      opacity: 0.75;
+    }
+
+    .target-status {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+
+    .status-ok { background: var(--green-soft); color: var(--green); }
+    .status-warn { background: var(--amber-soft); color: var(--amber); }
+    .status-over { background: var(--red-soft); color: var(--red); }
+
+    /* Main Split Workspace */
+    .workspace {
+      flex: 1;
+      display: grid;
+      grid-template-columns: minmax(540px, 1.35fr) minmax(320px, 1fr);
+      min-height: 0;
+    }
+
+    /* Left: Script Editor with Synchronized Line Gutter */
+    .editor-pane {
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid var(--border);
+      min-height: 0;
+      background: var(--bg);
+    }
+
+    .pane-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 14px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .pane-header strong {
+      color: var(--text);
+      font-size: 12px;
+    }
+
+    .editor-container {
+      position: relative;
+      flex: 1;
+      display: flex;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .editor-col-strip {
+      display: flex;
+      align-items: center;
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-dim);
+      font-weight: 600;
+      user-select: none;
+    }
+
+    .gutter-col-head {
+      width: 282px;
+      flex-shrink: 0;
+      display: grid;
+      grid-template-columns: 28px 54px 42px 1fr 26px;
+      gap: 4px;
+      align-items: center;
+      padding: 5px 8px;
+      border-right: 1px solid var(--border);
+    }
+
+    .editor-col-tip {
+      flex: 1;
+      padding: 5px 14px;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      text-transform: none;
+      letter-spacing: 0;
+      font-weight: 500;
+      color: var(--text-muted);
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    .gutter {
+      width: 282px;
+      flex-shrink: 0;
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      overflow: hidden;
+      user-select: none;
+      position: relative;
+    }
+
+    .gutter-inner {
+      padding: 14px 0;
+      will-change: transform;
+    }
+
+    .gutter-row {
+      display: grid;
+      grid-template-columns: 28px 54px 42px 1fr 26px;
+      gap: 4px;
+      align-items: start;
+      padding: 0 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      line-height: var(--editor-line-height);
+      color: var(--text-dim);
+      border-bottom: 1px solid rgba(45, 51, 68, 0.25);
+    }
+
+    .gutter-row.active-line {
+      background: rgba(108, 140, 255, 0.08);
+    }
+
+    .gutter-row.speaking-line {
+      background: rgba(61, 220, 151, 0.14);
+      box-shadow: inset 3px 0 0 var(--green);
+    }
+
+    .gutter-row.is-empty {
+      opacity: 0.4;
+    }
+
+    .gutter-row.is-comment {
+      color: var(--purple);
+      opacity: 0.72;
+    }
+
+    .g-num {
+      color: var(--text-dim);
+      text-align: right;
+      padding-right: 4px;
+    }
+
+    .g-ts {
+      color: var(--accent);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .g-dur {
+      text-align: right;
+      color: var(--green);
+      font-weight: 600;
+    }
+
+    .g-dur.long {
+      color: var(--amber);
+    }
+
+    .g-beat-wrap {
+      display: flex;
+      align-items: center;
+      height: var(--editor-line-height);
+      overflow: hidden;
+    }
+
+    .beat-pill {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      padding: 2px 6px;
+      border-radius: 4px;
+      line-height: 1.25;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+      cursor: help;
+      border: 1px solid transparent;
+    }
+
+    .beat-hook { background: rgba(255, 107, 122, 0.16); color: #ff8b96; border-color: rgba(255, 107, 122, 0.35); }
+    .beat-latar { background: rgba(108, 140, 255, 0.15); color: #94abff; border-color: rgba(108, 140, 255, 0.32); }
+    .beat-stakes { background: rgba(245, 185, 66, 0.16); color: #f8c865; border-color: rgba(245, 185, 66, 0.35); }
+    .beat-eskalasi { background: rgba(78, 205, 196, 0.16); color: #6ce0d8; border-color: rgba(78, 205, 196, 0.32); }
+    .beat-eskalasi2 { background: rgba(255, 140, 108, 0.16); color: #ffa48a; border-color: rgba(255, 140, 108, 0.34); }
+    .beat-share { background: rgba(232, 121, 249, 0.16); color: #f0abfc; border-color: rgba(232, 121, 249, 0.34); }
+    .beat-klimaks { background: rgba(181, 140, 255, 0.18); color: #c7a8ff; border-color: rgba(181, 140, 255, 0.4); }
+    .beat-jawaban { background: rgba(181, 140, 255, 0.2); color: #d3bbff; border-color: rgba(181, 140, 255, 0.45); }
+    .beat-twist { background: rgba(251, 113, 133, 0.16); color: #fda4af; border-color: rgba(251, 113, 133, 0.36); }
+    .beat-payoff { background: rgba(61, 220, 151, 0.16); color: #63e6ab; border-color: rgba(61, 220, 151, 0.35); }
+    .beat-pause { background: rgba(245, 185, 66, 0.14); color: var(--amber); border-color: rgba(245, 185, 66, 0.3); }
+
+    .g-play-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: var(--editor-line-height);
+    }
+
+    .line-play-btn {
+      width: 22px;
+      height: 20px;
+      padding: 0;
+      border-radius: 4px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-dim);
+      font-size: 9px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .line-play-btn:hover {
+      background: var(--surface-3);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .line-play-btn.is-speaking {
+      background: var(--green-soft);
+      border-color: rgba(61, 220, 151, 0.5);
+      color: var(--green);
+    }
+
+    /* Kolom nama karakter (terpisah dari teks naskah) */
+    .names-col, .names-col-head {
+      width: 112px;
+      flex-shrink: 0;
+      border-right: 1px solid var(--border);
+    }
+
+    .names-col-head {
+      padding: 5px 10px;
+    }
+
+    .names-col {
+      background: var(--surface);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .names-inner {
+      padding: 14px 0;
+      will-change: transform;
+    }
+
+    .name-row {
+      overflow: hidden; /* cegah margin input menggeser baris */
+      padding: 0 6px;
+      border-bottom: 1px solid rgba(45, 51, 68, 0.25);
+    }
+
+    .name-row.active-line {
+      background: rgba(108, 140, 255, 0.08);
+    }
+
+    .name-input {
+      display: block;
+      width: 100%;
+      height: 22px;
+      margin-top: 1px;
+      padding: 0 6px;
+      border: 1px solid transparent;
+      border-left: 3px solid var(--name-color, transparent);
+      border-radius: 4px;
+      outline: none;
+      background: transparent;
+      color: var(--name-color, var(--text));
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-overflow: ellipsis;
+    }
+
+    .name-input::placeholder {
+      color: var(--text-dim);
+      font-weight: 400;
+      opacity: 0.55;
+    }
+
+    .name-input::-webkit-calendar-picker-indicator {
+      display: none !important;
+    }
+
+    .name-input:hover, .name-input:focus {
+      background: var(--bg);
+      border-top-color: var(--border);
+      border-right-color: var(--border);
+      border-bottom-color: var(--border);
+    }
+
+    .name-input:disabled {
+      visibility: hidden;
+    }
+
+    .td-name {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .editor-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 0;
+      min-height: 0;
+    }
+
+    textarea#scriptInput {
+      width: 100%;
+      height: 100%;
+      border: none;
+      outline: none;
+      resize: none;
+      background: transparent;
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: var(--editor-font-size);
+      line-height: var(--editor-line-height);
+      padding: 14px 18px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+    }
+
+    /* Hidden mirror for exact per-line wrapped height measurement */
+    #mirror {
+      position: absolute;
+      top: 0;
+      left: 0;
+      visibility: hidden;
+      pointer-events: none;
+      z-index: -1;
+      font-family: var(--font-sans);
+      font-size: var(--editor-font-size);
+      line-height: var(--editor-line-height);
+      padding: 14px 18px;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      box-sizing: border-box;
+    }
+
+    .mirror-line {
+      min-height: var(--editor-line-height);
+    }
+
+    /* Right: Per-Line Breakdown Table */
+    .table-pane {
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      background: var(--surface);
+    }
+
+    .table-scroll {
+      flex: 1;
+      overflow-y: auto;
+      min-height: 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+
+    thead th {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: var(--surface-2);
+      color: var(--text-muted);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-weight: 600;
+      text-align: left;
+      padding: 9px 7px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tbody tr {
+      border-bottom: 1px solid rgba(45, 51, 68, 0.55);
+      cursor: pointer;
+      transition: background 0.1s;
+    }
+
+    tbody tr:hover {
+      background: var(--surface-2);
+    }
+
+    tbody tr.active-row {
+      background: var(--accent-soft);
+    }
+
+    tbody tr.speaking-row {
+      background: rgba(61, 220, 151, 0.14);
+      box-shadow: inset 3px 0 0 var(--green);
+    }
+
+    tbody td {
+      padding: 8px 7px;
+      vertical-align: top;
+    }
+
+    .td-mono {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      white-space: nowrap;
+    }
+
+    .td-num {
+      color: var(--text-dim);
+      width: 32px;
+      text-align: right;
+    }
+
+    .td-ts {
+      color: var(--accent);
+    }
+
+    .td-dur {
+      color: var(--green);
+      font-weight: 600;
+    }
+
+    .td-words {
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .td-text {
+      color: var(--text);
+      line-height: 1.45;
+      max-width: 340px;
+      word-break: break-word;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    .badge-hook { background: var(--red-soft); color: var(--red); }
+    .badge-reveal { background: var(--purple-soft); color: var(--purple); }
+    .badge-pause { background: var(--amber-soft); color: var(--amber); }
+
+    /* Tabs on right pane */
+    .pane-tabs {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .tab-btn {
+      padding: 5px 10px;
+      font-size: 11.5px;
+      font-weight: 600;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tab-btn:hover {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: var(--accent-soft);
+      border-color: rgba(108, 140, 255, 0.35);
+      color: var(--accent);
+    }
+
+    .tab-badge {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-weight: 700;
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    .tab-badge.ok {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+
+    .tab-badge.err {
+      background: var(--red-soft);
+      color: var(--red);
+    }
+
+    .tab-panel {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+
+    .tab-panel.hidden {
+      display: none;
+    }
+
+    /* Rules & Checklist panel */
+    .rules-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .rules-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+
+    .rules-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .rules-card-head h3 {
+      margin: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .jalur-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .auto-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 7px 9px;
+      border-radius: 7px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .auto-icon {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .auto-item.ok .auto-icon { background: var(--green-soft); color: var(--green); }
+    .auto-item.warn .auto-icon { background: var(--amber-soft); color: var(--amber); }
+    .auto-item.err .auto-icon { background: var(--red-soft); color: var(--red); }
+
+    .auto-body strong {
+      display: block;
+      color: var(--text);
+      font-size: 12px;
+    }
+
+    .auto-body span {
+      color: var(--text-muted);
+      font-size: 11.2px;
+    }
+
+    .manual-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12px;
+      line-height: 1.4;
+      color: var(--text);
+      transition: background 0.12s;
+    }
+
+    .manual-item:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .manual-item input {
+      margin-top: 2px;
+      accent-color: var(--green);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .manual-item.checked span {
+      color: var(--text-dim);
+      text-decoration: line-through;
+    }
+
+    .manual-item small {
+      display: block;
+      color: var(--text-muted);
+      font-size: 11px;
+    }
+
+    .edu-tag {
+      display: inline-block;
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--purple-soft);
+      color: var(--purple);
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+
+    .progress-mini {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .btn-link {
+      padding: 3px 8px;
+      font-size: 11px;
+      background: transparent;
+      border-color: var(--border);
+      color: var(--text-muted);
+    }
+
+    .footer-hint {
+      padding: 7px 14px;
+      background: var(--surface-2);
+      border-top: 1px solid var(--border);
+      font-size: 11px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      background: var(--bg);
+      padding: 1px 5px;
+      border-radius: 4px;
+      color: var(--accent);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--surface-3);
+      border: 1px solid var(--accent);
+      color: var(--text);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 99;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 960px) {
+      body, html { overflow: auto; }
+      .app { height: auto; min-height: 100vh; }
+      .workspace { grid-template-columns: 1fr; }
+      .editor-container { height: 420px; }
+      .table-scroll { max-height: 420px; }
+      .gutter, .gutter-col-head { width: 268px; }
+      .gutter-col-head, .gutter-row { grid-template-columns: 24px 48px 36px 1fr 22px; }
+      .names-col, .names-col-head { width: 88px; }
+      .editor-col-tip { display: none; }
+      .tts-status { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">VO</div>
+        <div>
+          <h1>Penghitung Durasi &amp; Timestamp Naskah</h1>
+          <p>Hitung durasi total &amp; timestamp per baris secara real-time</p>
+        </div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-card primary">
+          <span class="stat-label">Total Durasi</span>
+          <span class="stat-value" id="statDuration">00:00.0</span>
+          <span class="stat-sub" id="statFrames">0.0 dtk · 0 frame @60fps</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Kata</span>
+          <span class="stat-value" id="statWords">0</span>
+          <span class="stat-sub" id="statChars">0 karakter</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Baris Aktif</span>
+          <span class="stat-value" id="statLines">0</span>
+          <span class="stat-sub" id="statAvg">rata 0.0 dtk/baris</span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="btnSample" title="Isi contoh naskah">Muat Contoh</button>
+        <button id="btnSplitNames" title="Pindahkan &quot;Nama: dialog&quot; dari teks naskah ke kolom karakter">Pisahkan Nama</button>
+        <button id="btnCopyMd" title="Salin tabel Markdown siap pakai">Salin Markdown</button>
+        <button id="btnCopyTs" title="Salin naskah dengan timestamp">Salin + Timestamp</button>
+        <button id="btnDownloadSrt" class="primary" title="Unduh file subtitle .srt">Unduh .SRT</button>
+        <button id="btnClear" class="danger-text" title="Kosongkan editor">Bersihkan</button>
+      </div>
+    </header>
+
+    <section class="controls-bar">
+      <div class="control-group">
+        <label for="wpmRange">Kecepatan (WPM):</label>
+        <input type="range" id="wpmRange" min="90" max="220" step="5" value="150" />
+        <input type="number" id="wpmInput" min="60" max="300" value="150" />
+        <div class="preset-pills" id="wpmPresets">
+          <span class="pill" data-wpm="125">Santai 125</span>
+          <span class="pill active" data-wpm="150">Normal 150</span>
+          <span class="pill" data-wpm="175">Cepat 175</span>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label for="linePauseInput">Jeda/baris (dtk):</label>
+        <input type="number" id="linePauseInput" min="0" max="5" step="0.1" value="0.4" />
+      </div>
+
+      <div class="control-group">
+        <label for="targetInput">Target (dtk):</label>
+        <input type="number" id="targetInput" min="0" max="600" step="5" value="80" />
+      </div>
+
+      <label class="checkbox-label">
+        <input type="checkbox" id="punctPauseCheck" checked />
+        Jeda tanda baca (<code>, . ! ? ...</code>)
+      </label>
+
+      <label class="checkbox-label">
+        <input type="checkbox" id="ignoreCommentCheck" checked />
+        Abaikan baris <code>#</code> / <code>//</code>
+      </label>
+    </section>
+
+    <section class="tts-bar" aria-label="Kontrol Text-to-Speech">
+      <span class="tts-title">TTS Suara</span>
+      <div class="tts-buttons">
+        <button type="button" class="tts-btn primary" id="btnTtsPlayAll" title="Bacakan semua baris naskah secara berurutan">▶ Baca Semua</button>
+        <button type="button" class="tts-btn" id="btnTtsPlayFrom" title="Mulai baca dari baris tempat kursor berada">▶ Dari Baris Aktif</button>
+        <button type="button" class="tts-btn" id="btnTtsPause" disabled title="Jeda atau lanjutkan pembacaan">⏸ Jeda</button>
+        <button type="button" class="tts-btn" id="btnTtsStop" disabled title="Hentikan pembacaan">■ Stop</button>
+      </div>
+      <div class="control-group">
+        <label for="ttsVoiceSelect">Suara:</label>
+        <select id="ttsVoiceSelect" class="tts-voice-select" title="Pilih suara TTS browser">
+          <option value="">Memuat suara…</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="ttsRateRange">Tempo:</label>
+        <input type="range" id="ttsRateRange" min="0.6" max="1.8" step="0.05" value="1.0" style="width:86px" />
+        <span class="tts-rate-val" id="ttsRateVal">1.00x</span>
+      </div>
+      <span class="tts-status" id="ttsStatus">Siap</span>
+    </section>
+
+    <section class="timeline-strip">
+      <span style="font-size:11px; color:var(--text-muted); white-space:nowrap;">Peta Durasi:</span>
+      <div class="timeline-track" id="timelineTrack"></div>
+      <span class="target-status status-ok" id="targetStatus">0.0 / 80 dtk (0%)</span>
+    </section>
+
+    <main class="workspace">
+      <section class="editor-pane">
+        <div class="pane-header">
+          <strong>Editor Naskah (1 Baris = 1 Segmen Timestamp)</strong>
+          <span>Tips: pakai <code>[jeda 1.5]</code> untuk jeda manual · <code># catatan</code> dan <code>(arahan)</code> tidak dihitung</span>
+        </div>
+        <div class="editor-col-strip">
+          <div class="gutter-col-head">
+            <span style="text-align:right;padding-right:4px;">#</span>
+            <span>Waktu</span>
+            <span style="text-align:right;">Dur</span>
+            <span>Patokan</span>
+            <span style="text-align:center;">TTS</span>
+          </div>
+          <div class="names-col-head">Karakter</div>
+          <div class="editor-col-tip">
+            <span>Arahkan kursor ke badge patokan untuk panduan isi · klik ▶ untuk dengar 1 baris</span>
+            <span id="beatRefLabel">Skala: target</span>
+          </div>
+        </div>
+        <div class="editor-container">
+          <div class="gutter" id="gutter">
+            <div class="gutter-inner" id="gutterInner"></div>
+          </div>
+          <div class="names-col" id="namesCol">
+            <div class="names-inner" id="namesInner"></div>
+            <datalist id="namesList"></datalist>
+          </div>
+          <div class="editor-wrap">
+            <textarea id="scriptInput" spellcheck="false" placeholder="Tulis atau tempel naskah di sini...&#10;Setiap baris baru otomatis menghitung durasi dan timestamp kumulatif."></textarea>
+            <div id="mirror" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="table-pane">
+        <div class="pane-header">
+          <div class="pane-tabs">
+            <button type="button" class="tab-btn active" data-tab="breakdown">Rincian Per Line</button>
+            <button type="button" class="tab-btn" data-tab="rules">
+              Aturan &amp; Checklist
+              <span class="tab-badge ok" id="rulesTabBadge">OK</span>
+            </button>
+          </div>
+          <span id="tableSummary">Klik baris untuk fokus ke editor</span>
+        </div>
+
+        <div class="tab-panel" id="panelBreakdown">
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th style="text-align:right">#</th>
+                  <th>Timestamp</th>
+                  <th>Durasi</th>
+                  <th>Patokan</th>
+                  <th style="text-align:center">Kata</th>
+                  <th>Posisi</th>
+                  <th>Naskah</th>
+                  <th style="text-align:center">TTS</th>
+                </tr>
+              </thead>
+              <tbody id="breakdownBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="tab-panel hidden" id="panelRules">
+          <div class="rules-scroll">
+            <div class="rules-card">
+              <div class="rules-card-head">
+                <h3>1. Pilih Jalur Video</h3>
+                <span class="progress-mini" id="jalurHint">Aturan umum aktif</span>
+              </div>
+              <div class="jalur-pills" id="jalurPills">
+                <span class="pill active" data-jalur="umum">Umum</span>
+                <span class="pill" data-jalur="edukasi">A. Edukasi</span>
+                <span class="pill" data-jalur="horor">B1. Horor Nyata</span>
+                <span class="pill" data-jalur="absurd">B2. Absurd/Komedi</span>
+              </div>
+            </div>
+
+            <div class="rules-card">
+              <div class="rules-card-head">
+                <h3>2. Cek Otomatis Naskah</h3>
+                <span class="progress-mini" id="autoScoreText">0 masalah</span>
+              </div>
+              <div class="check-list" id="autoChecklist"></div>
+            </div>
+
+            <div class="rules-card">
+              <div class="rules-card-head">
+                <h3>3. Harus Ngapain Aja (Checklist)</h3>
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <span class="progress-mini" id="manualProgress">0/0 selesai</span>
+                  <button type="button" class="btn-link" id="btnResetChecklist">Reset</button>
+                </div>
+              </div>
+              <div class="check-list" id="manualChecklist"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-hint">
+          <span>Hook ideal: baris 1 mulai <code>00:00.0</code>, konflik masuk ≤ <code>00:02.0</code></span>
+          <span>Auto-tersimpan di browser</span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast">Disalin!</div>
+
+  <script>
+    const STORAGE_KEY = "anim_script_timer_v1";
+
+    const SAMPLE_SCRIPT = `# Contoh Naskah VO (tiap baris = 1 segmen)
+Maneh ulah molor! Yang tidur tiheula, mukanyah dicoret.
+Malam ini, maneh nginep bertilu di imah Asep Stum.
+Jam salapan lebih sepuluh, si Abel Gehu geus molor duluan.
+Asep Stum langsung nyokot spidol, tapi Jule di video call langsung nyegah.
+[jeda 0.8]
+Katanya kalau mukanya dicoret, arwahnya nggak bisa balik lagi!
+INNAMAA SYUDUDUU!!
+Ternyata pas maneh ngaca di WC, muka maneh sorangan yang udah kumisan.`;
+
+    const els = {
+      scriptInput: document.getElementById("scriptInput"),
+      mirror: document.getElementById("mirror"),
+      gutter: document.getElementById("gutter"),
+      gutterInner: document.getElementById("gutterInner"),
+      namesCol: document.getElementById("namesCol"),
+      namesInner: document.getElementById("namesInner"),
+      namesList: document.getElementById("namesList"),
+      btnSplitNames: document.getElementById("btnSplitNames"),
+      breakdownBody: document.getElementById("breakdownBody"),
+      timelineTrack: document.getElementById("timelineTrack"),
+      statDuration: document.getElementById("statDuration"),
+      statFrames: document.getElementById("statFrames"),
+      statWords: document.getElementById("statWords"),
+      statChars: document.getElementById("statChars"),
+      statLines: document.getElementById("statLines"),
+      statAvg: document.getElementById("statAvg"),
+      targetStatus: document.getElementById("targetStatus"),
+      wpmRange: document.getElementById("wpmRange"),
+      wpmInput: document.getElementById("wpmInput"),
+      wpmPresets: document.getElementById("wpmPresets"),
+      linePauseInput: document.getElementById("linePauseInput"),
+      targetInput: document.getElementById("targetInput"),
+      punctPauseCheck: document.getElementById("punctPauseCheck"),
+      ignoreCommentCheck: document.getElementById("ignoreCommentCheck"),
+      btnSample: document.getElementById("btnSample"),
+      btnCopyMd: document.getElementById("btnCopyMd"),
+      btnCopyTs: document.getElementById("btnCopyTs"),
+      btnDownloadSrt: document.getElementById("btnDownloadSrt"),
+      btnClear: document.getElementById("btnClear"),
+      toast: document.getElementById("toast"),
+      panelBreakdown: document.getElementById("panelBreakdown"),
+      panelRules: document.getElementById("panelRules"),
+      tableSummary: document.getElementById("tableSummary"),
+      rulesTabBadge: document.getElementById("rulesTabBadge"),
+      jalurPills: document.getElementById("jalurPills"),
+      jalurHint: document.getElementById("jalurHint"),
+      autoChecklist: document.getElementById("autoChecklist"),
+      autoScoreText: document.getElementById("autoScoreText"),
+      manualChecklist: document.getElementById("manualChecklist"),
+      manualProgress: document.getElementById("manualProgress"),
+      btnResetChecklist: document.getElementById("btnResetChecklist"),
+      btnTtsPlayAll: document.getElementById("btnTtsPlayAll"),
+      btnTtsPlayFrom: document.getElementById("btnTtsPlayFrom"),
+      btnTtsPause: document.getElementById("btnTtsPause"),
+      btnTtsStop: document.getElementById("btnTtsStop"),
+      ttsVoiceSelect: document.getElementById("ttsVoiceSelect"),
+      ttsRateRange: document.getElementById("ttsRateRange"),
+      ttsRateVal: document.getElementById("ttsRateVal"),
+      ttsStatus: document.getElementById("ttsStatus"),
+      beatRefLabel: document.getElementById("beatRefLabel"),
+    };
+
+    const SEG_COLORS = ["#6c8cff", "#3ddc97", "#b58cff", "#f5b942", "#4ecdc4", "#ff8c6c"];
+
+    const JALUR_HINTS = {
+      umum: "Aturan channel dasar aktif",
+      edukasi: "Horor-sains: fakta diriset, jawaban ≥70%",
+      horor: "Hiburan B1: hantu nyata, ada korban fiktif",
+      absurd: "Hiburan B2: absurd/komedi tanpa edukasi",
+    };
+
+    const MANUAL_TASKS = [
+      {
+        id: "konflik_detik0",
+        title: "Konflik langsung di 5–6 kata pertama (detik 0–2)",
+        desc: "Bukan aturan main atau latar cerita. Masalahnya sudah terjadi di frame pertama.",
+      },
+      {
+        id: "tanpa_teks_hook",
+        title: "Tanpa teks hook di layar pembuka",
+        desc: "Cukup visual kejadian + kalimat pertama VO. Subtitle kata per kata tetap ada.",
+      },
+      {
+        id: "rehook_8_10",
+        title: "Re-hook tiap 8–10 detik",
+        desc: "Jaga penonton supaya nggak turun di tengah video.",
+      },
+      {
+        id: "tangga_tapi_jadi",
+        title: "Alur tengah berbentuk tangga “tapi… → jadi…”",
+        desc: "Minimal 4 siklus aksi dengan penonton (maneh) sebagai pelaku.",
+      },
+      {
+        id: "meme_pendek",
+        title: "Daftar meme singkat (maks 3–4 item)",
+        desc: "Jangan terlalu panjang supaya tidak memutus tangga cerita.",
+      },
+      {
+        id: "share_implisit",
+        title: "1 momen pemicu share implisit di 60–80% durasi",
+        desc: "Situasi/tokoh yang bikin ingat teman, tanpa kalimat ajakan.",
+      },
+      {
+        id: "tuntas_no_part2",
+        title: "Cerita tuntas, tanpa Part 2",
+        desc: "Ending harus membayar rasa penasaran atau loop ke awal.",
+      },
+      {
+        id: "vo_sub_terpisah",
+        title: "VO bahasa dihijiin, subtitle Bahasa Indonesia penuh",
+        desc: "Kalimat Arab & INNAMAA SYUDUDUU!! ditulis apa adanya di subtitle.",
+      },
+      {
+        id: "tanpa_makian_gore",
+        title: "Tanpa makian, gore/jumpscare, atau tips keselamatan",
+        desc: "Suasana seram dibangun lewat atmosfer, bukan nasihat ahli.",
+      },
+      {
+        id: "edu_reveal_70",
+        title: "Jawaban/nama fenomena baru dibuka setelah 70% durasi",
+        desc: "Termasuk kalimat “itu bukan hantu”.",
+        jalur: "edukasi",
+      },
+      {
+        id: "edu_riset_caption",
+        title: "Fakta sudah diriset; angka & sumber taruh di caption",
+        desc: "Jangan membacakan angka statistik atau nama sumber di VO.",
+        jalur: "edukasi",
+      },
+      {
+        id: "qc_baca_keras",
+        title: "QC Naskah: lolos tes dibaca keras",
+        desc: "Cek jembatan antar kalimat/babak, tidak terburu-buru, dan tulis QC di file naskah.",
+      },
+    ];
+
+    let lastAnalysis = { rows: [], totalDuration: 0, totalWords: 0, activeLines: 0 };
+    let activeLineIndex = 0;
+    let currentJalur = "umum";
+    // Nama karakter per baris; indeksnya selalu sama dengan baris di textarea
+    let speakers = [];
+    let prevLines = [];
+    const DEFAULT_NAMES = ["Jule", "Asep", "Abel", "Maneh", "Narasi"];
+    const speakerSnapshots = new Map(); // teks naskah -> nama, untuk undo/redo
+    let manualDone = {};
+    let savedTtsVoice = "";
+
+    // State TTS (Web Speech API)
+    const ttsState = {
+      supported: typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined",
+      voices: [],
+      isPlaying: false,
+      isPaused: false,
+      mode: "idle", // "idle" | "single" | "seq"
+      speakingLineIndex: -1,
+      queue: [],
+      queuePos: 0,
+      pauseTimer: null,
+      runId: 0,
+    };
+
+    function getBeatRefDuration(totalDuration, targetSec) {
+      if (targetSec > 0 && totalDuration < targetSec) {
+        return { refDur: targetSec, isTarget: true };
+      }
+      return { refDur: Math.max(totalDuration, 1), isTarget: false };
+    }
+
+    function getBeatForRow(row, refDur, jalur) {
+      if (row.type === "pause") {
+        return {
+          key: "pause",
+          label: "JEDA",
+          cls: "beat-pause",
+          tip: `Jeda manual ${row.duration.toFixed(1)} dtk untuk memberi ruang napas, tegang, atau efek suara.`,
+        };
+      }
+      if (row.type !== "speech") return null;
+
+      const pct = refDur > 0 ? (row.start / refDur) * 100 : 0;
+      const rehookNote = row.start >= 8 && Math.floor(row.start / 9) > Math.floor(Math.max(0, row.start - row.duration) / 9)
+        ? " · Cek re-hook 8–10 dtk!"
+        : "";
+
+      if (row.start < 2.0) {
+        return {
+          key: "hook",
+          label: "HOOK",
+          cls: "beat-hook",
+          tip: "0–2 dtk: Konflik langsung dalam 5–6 kata pertama (POV 'maneh'). Bukan aturan main atau latar.",
+        };
+      }
+      if (pct < 12) {
+        return {
+          key: "latar",
+          label: "LATAR",
+          cls: "beat-latar",
+          tip: "2 dtk–12%: Latar singkat (siapa, di mana, kapan) & aturan masalahnya. Cukup 1–2 kalimat padat." + rehookNote,
+        };
+      }
+      if (pct < 25) {
+        return {
+          key: "stakes",
+          label: "STAKES",
+          cls: "beat-stakes",
+          tip: "12–25%: Taruhan / bahaya. Jelaskan apa yang bakal terjadi kalau gagal supaya penonton peduli." + rehookNote,
+        };
+      }
+      if (pct < 45) {
+        return {
+          key: "eskalasi",
+          label: "ESKALASI",
+          cls: "beat-eskalasi",
+          tip: "25–45%: Tangga 'tapi… → jadi…' siklus 1–2 dengan penonton (maneh) sebagai pelaku aktif." + rehookNote,
+        };
+      }
+      if (pct < 60) {
+        return {
+          key: "eskalasi2",
+          label: "ESKALASI+",
+          cls: "beat-eskalasi2",
+          tip: "45–60%: Tangga siklus 3–4, masalah makin parah/aneh. Selipkan kejutan kecil biar nggak rata." + rehookNote,
+        };
+      }
+      if (pct < 70) {
+        return {
+          key: "share",
+          label: "SHARE",
+          cls: "beat-share",
+          tip: "60–70%: Momen pemicu share implisit (situasi/tokoh yang bikin ingat teman), tanpa kata ajakan." + rehookNote,
+        };
+      }
+      if (pct < 82) {
+        if (jalur === "edukasi") {
+          return {
+            key: "jawaban",
+            label: "JAWABAN",
+            cls: "beat-jawaban",
+            tip: "70–82% (Edukasi): Baru buka jawaban / nama fenomena di sini! Jangan bacakan angka statistik." + rehookNote,
+          };
+        }
+        return {
+          key: "klimaks",
+          label: "KLIMAKS",
+          cls: "beat-klimaks",
+          tip: "70–82%: Puncak ketegangan/kejadian. Posisi ideal beat reaksi INNAMAA SYUDUDUU!! (maks 1x)." + rehookNote,
+        };
+      }
+      if (pct < 92) {
+        return {
+          key: "twist",
+          label: jalur === "absurd" ? "PUNCHLINE" : "TWIST",
+          cls: "beat-twist",
+          tip: "82–92%: Pembalik / reaksi puncak / konsekuensi. Kalau ada kalimat Arab, beri jarak dari INNAMAA." + rehookNote,
+        };
+      }
+      return {
+        key: "payoff",
+        label: "PAYOFF",
+        cls: "beat-payoff",
+        tip: "92–100%: Ending tuntas — bayar rasa penasaran atau loop ke awal. Dilarang Part 2.",
+      };
+    }
+
+    function formatTime(sec) {
+      const s = Math.max(0, sec);
+      const mins = Math.floor(s / 60);
+      const rem = s - mins * 60;
+      const wholeSec = Math.floor(rem);
+      const tenths = Math.floor((rem - wholeSec) * 10 + 1e-6);
+      const mm = String(mins).padStart(2, "0");
+      const ss = String(wholeSec).padStart(2, "0");
+      return `${mm}:${ss}.${tenths}`;
+    }
+
+    function formatSrtTime(sec) {
+      const s = Math.max(0, sec);
+      const hrs = Math.floor(s / 3600);
+      const mins = Math.floor((s % 3600) / 60);
+      const wholeSec = Math.floor(s % 60);
+      const ms = Math.round((s - Math.floor(s)) * 1000);
+      const pad2 = (n) => String(n).padStart(2, "0");
+      const pad3 = (n) => String(n).padStart(3, "0");
+      return `${pad2(hrs)}:${pad2(mins)}:${pad2(wholeSec)},${pad3(ms)}`;
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg) {
+      els.toast.textContent = msg;
+      els.toast.classList.add("show");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => els.toast.classList.remove("show"), 1800);
+    }
+
+    function getSettings() {
+      return {
+        wpm: Math.max(60, Math.min(300, Number(els.wpmInput.value) || 150)),
+        linePause: Math.max(0, Math.min(5, Number(els.linePauseInput.value) || 0)),
+        targetSec: Math.max(0, Number(els.targetInput.value) || 0),
+        punctPause: els.punctPauseCheck.checked,
+        ignoreComments: els.ignoreCommentCheck.checked,
+      };
+    }
+
+    function extractManualPause(line) {
+      let extraPause = 0;
+      const cleaned = line.replace(/\[(?:jeda|pause)\s+([0-9]+(?:[.,][0-9]+)?)\s*s?\]/gi, (_, val) => {
+        extraPause += parseFloat(val.replace(",", ".")) || 0;
+        return " ";
+      });
+      return { cleaned, extraPause };
+    }
+
+    // Arahan adegan dalam (…) tidak diucapkan. Kurung yang belum ditutup dibiarkan apa adanya.
+    function stripDirections(text) {
+      let out = text;
+      let prev;
+      do {
+        prev = out;
+        out = out.replace(/(\*{1,2})\([^()]*\)\1|\([^()]*\)/g, " "); // termasuk *(arahan)*
+      } while (out !== prev);
+      if (out === text) return text;
+      return out
+        .replace(/\s+([.,!?;:…]+)(?=\s|$)/g, "$1") // "Halo (senyum)." -> "Halo."
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function countPunctuationPause(text) {
+      let pause = 0;
+      const ellipses = (text.match(/\.{3}|…/g) || []).length;
+      const stripped = text.replace(/\.{3}|…/g, "");
+      const sentences = (stripped.match(/[.!?]+/g) || []).length;
+      const commas = (stripped.match(/[,;:]+/g) || []).length;
+      pause += ellipses * 0.45;
+      pause += sentences * 0.25;
+      pause += commas * 0.15;
+      return pause;
+    }
+
+    function setScript(text, names = []) {
+      els.scriptInput.value = text;
+      prevLines = text.split("\n");
+      speakers = prevLines.map((_, i) => String(names[i] || ""));
+    }
+
+    // Geser nama mengikuti baris yang ditambah, dihapus, dipecah, atau digabung
+    function syncSpeakersToLines(lines) {
+      const old = prevLines;
+      const oldLen = old.length;
+      const newLen = lines.length;
+      const cursorLine = els.scriptInput.value.slice(0, els.scriptInput.selectionStart || 0).split("\n").length - 1;
+      const maxCommon = Math.min(oldLen, newLen);
+      let suffix = 0;
+      let prefix = 0;
+      const sameEnd = () => old[oldLen - 1 - suffix] === lines[newLen - 1 - suffix];
+      // Baris di bawah kursor pasti tidak berubah; ini membedakan baris-baris yang isinya sama
+      while (suffix < Math.min(maxCommon, newLen - 1 - cursorLine) && sameEnd()) suffix++;
+      while (prefix < maxCommon - suffix && old[prefix] === lines[prefix]) prefix++;
+      while (suffix < maxCommon - prefix && sameEnd()) suffix++;
+
+      const removed = speakers.slice(prefix, oldLen - suffix);
+      const addedCount = newLen - suffix - prefix;
+      const added = Array.from({ length: addedCount }, (_, i) => removed[i] || "");
+      // Baris digabung: pakai nama pertama yang terisi
+      if (addedCount === 1 && !added[0]) added[0] = removed.find(Boolean) || "";
+      speakers = [...speakers.slice(0, prefix), ...added, ...speakers.slice(oldLen - suffix)];
+      prevLines = lines;
+      return { from: prefix, count: addedCount, multiLine: addedCount > 1 || oldLen !== newLen };
+    }
+
+    function rememberSpeakers(text) {
+      speakerSnapshots.delete(text);
+      speakerSnapshots.set(text, speakers.slice());
+      if (speakerSnapshots.size > 200) speakerSnapshots.delete(speakerSnapshots.keys().next().value);
+    }
+
+    function getSpeakerColors() {
+      const colors = {};
+      speakers.forEach((name) => {
+        const key = name.trim().toLowerCase();
+        if (key && !colors[key]) colors[key] = SEG_COLORS[Object.keys(colors).length % SEG_COLORS.length];
+      });
+      return colors;
+    }
+
+    // Input dipakai ulang (tidak dibuat ulang) supaya fokus tidak hilang saat mengetik nama
+    function renderNames(rows, heights) {
+      const colors = getSpeakerColors();
+      while (els.namesInner.children.length > rows.length) els.namesInner.lastChild.remove();
+      while (els.namesInner.children.length < rows.length) {
+        const rowEl = document.createElement("div");
+        rowEl.className = "name-row";
+        const input = document.createElement("input");
+        input.type = "text";
+        input.className = "name-input";
+        input.placeholder = "nama…";
+        input.maxLength = 40;
+        input.spellcheck = false;
+        input.autocomplete = "off";
+        input.setAttribute("list", "namesList");
+        rowEl.appendChild(input);
+        els.namesInner.appendChild(rowEl);
+      }
+      rows.forEach((r, i) => {
+        const rowEl = els.namesInner.children[i];
+        const input = rowEl.firstChild;
+        const name = speakers[i] || "";
+        rowEl.style.height = `${heights[i]}px`;
+        rowEl.classList.toggle("active-line", i === activeLineIndex);
+        input.dataset.line = i;
+        input.setAttribute("aria-label", `Karakter baris ${i + 1}`);
+        input.disabled = r.type === "comment" || r.type === "pause";
+        if (input.value !== name) input.value = name;
+        const color = colors[name.trim().toLowerCase()];
+        if (color) input.style.setProperty("--name-color", color);
+        else input.style.removeProperty("--name-color");
+      });
+
+      const typing = document.activeElement && document.activeElement.classList.contains("name-input")
+        ? Number(document.activeElement.dataset.line) : -1;
+      const names = [...DEFAULT_NAMES];
+      speakers.forEach((s, i) => {
+        const n = s.trim();
+        if (n && i !== typing && !names.some((x) => x.toLowerCase() === n.toLowerCase())) names.push(n);
+      });
+      if (els.namesList.dataset.key !== names.join("|")) {
+        els.namesList.dataset.key = names.join("|");
+        els.namesList.replaceChildren(...names.map((n) => {
+          const opt = document.createElement("option");
+          opt.value = n;
+          return opt;
+        }));
+      }
+    }
+
+    function withSpeaker(r) {
+      return r.speaker ? `${r.speaker}: ${r.raw.trim()}` : r.raw;
+    }
+
+    const LABEL_RE = /^\s*(?:[>-]\s+)?(?:\*\*)?(\p{L}[\p{L}\p{N}.'’-]*(?: [\p{L}\p{N}.'’-]+){0,2})\s*(?::\s*\*\*|\*\*\s*:|:)\s*(?!\/\/)(\S.*)$/u;
+    // Kata sebelum titik dua yang bukan nama tokoh
+    const NOT_NAMES = new Set(["catatan", "note", "judul", "subtitle", "vo", "visual", "sfx", "bgm", "durasi", "contoh", "ternyata", "katanya", "cenah"]);
+
+    // Ambil nama dari baris "Abel: teks". Huruf kecil diterima kalau namanya sudah dikenal atau muncul berulang.
+    function extractNames(lines) {
+      const known = new Map();
+      [...DEFAULT_NAMES, ...speakers].forEach((n) => {
+        const name = n.trim();
+        if (name && !known.has(name.toLowerCase())) known.set(name.toLowerCase(), name);
+      });
+      const matches = lines.map((line) => {
+        const m = line.match(LABEL_RE);
+        // "Jam 10:30" adalah waktu, bukan nama
+        return m && !(/\d$/.test(m[1]) && /^[^:]*:\d/.test(line)) ? m : null;
+      });
+      const counts = {};
+      matches.forEach((m) => {
+        if (m) counts[m[1].toLowerCase()] = (counts[m[1].toLowerCase()] || 0) + 1;
+      });
+      let moved = 0;
+      const names = [];
+      const texts = lines.map((line, i) => {
+        const m = matches[i];
+        names[i] = "";
+        if (!m) return line;
+        const key = m[1].toLowerCase();
+        const isName = known.has(key) || (!NOT_NAMES.has(key) && (/^\p{Lu}/u.test(m[1]) || counts[key] >= 2));
+        if (!isName) return line;
+        if (!known.has(key)) known.set(key, m[1][0].toUpperCase() + m[1].slice(1));
+        names[i] = known.get(key);
+        moved += 1;
+        return m[2].trimEnd();
+      });
+      return { texts, names, moved };
+    }
+
+    function splitNamesFromText() {
+      const { texts, names, moved } = extractNames(els.scriptInput.value.split("\n"));
+      if (!moved) return showToast('Tidak ada baris berformat "Nama: dialog"');
+      stopTts(true);
+      setScript(texts.join("\n"), names.map((n, i) => n || speakers[i]));
+      analyzeScript();
+      showToast(`${moved} nama dipindah ke kolom karakter`);
+    }
+
+    // Saat menempel "Nama: dialog", nama langsung masuk kolom karakter
+    function handlePaste(e) {
+      const pasted = e.clipboardData ? e.clipboardData.getData("text/plain").replace(/\r\n?/g, "\n") : "";
+      if (!pasted) return;
+      const input = els.scriptInput;
+      const before = input.value.slice(0, input.selectionStart);
+      const startLine = before.split("\n").length - 1;
+      const midLine = before.slice(before.lastIndexOf("\n") + 1).trim() !== "";
+      const lines = pasted.split("\n");
+      // Kalau ditempel di tengah kalimat, baris pertamanya sambungan dialog, bukan baris baru
+      const head = midLine ? [lines.shift()] : [];
+      const { texts, names, moved } = extractNames(lines);
+      if (!moved) return;
+
+      e.preventDefault();
+      stopTts(true);
+      const text = [...head, ...texts].join("\n");
+      // execCommand menjaga Ctrl+Z tetap berfungsi
+      if (!document.execCommand("insertText", false, text)) {
+        input.setRangeText(text, input.selectionStart, input.selectionEnd, "end");
+        analyzeScript();
+      }
+      names.forEach((name, i) => { speakers[startLine + head.length + i] = name; });
+      analyzeScript();
+      showToast(`${moved} nama otomatis masuk kolom karakter`);
+    }
+
+    function analyzeScript(ev) {
+      const text = els.scriptInput.value;
+      const changed = syncSpeakersToLines(text.split("\n"));
+      if (ev && (ev.inputType === "historyUndo" || ev.inputType === "historyRedo")) {
+        const snap = speakerSnapshots.get(text);
+        // Baris yang dipulihkan memakai nama lamanya; baris lain tetap memakai nama sekarang
+        if (snap) speakers = speakers.map((s, i) => {
+          const restored = changed.multiLine && i >= changed.from && i < changed.from + changed.count;
+          return restored ? (snap[i] || "") : (s || snap[i] || "");
+        });
+      }
+      rememberSpeakers(text);
+      const settings = getSettings();
+      const rawLines = text.split("\n");
+      const secPerWord = 60 / settings.wpm;
+
+      let cursor = 0;
+      let totalWords = 0;
+      let activeLines = 0;
+      const rows = [];
+
+      rawLines.forEach((raw, idx) => {
+        const trimmed = raw.trim();
+        const isEmpty = trimmed.length === 0;
+        const isDirection = !isEmpty && stripDirections(trimmed) === "";
+        const isComment = isDirection || (settings.ignoreComments && (trimmed.startsWith("#") || trimmed.startsWith("//")));
+
+        if (isEmpty || isComment) {
+          rows.push({
+            index: idx,
+            raw,
+            type: isEmpty ? "empty" : "comment",
+            words: 0,
+            duration: 0,
+            start: cursor,
+            end: cursor,
+            manualPause: 0,
+          });
+          return;
+        }
+
+        const { cleaned, extraPause } = extractManualPause(stripDirections(trimmed));
+        const wordsList = cleaned.trim().split(/\s+/).filter(Boolean);
+        const words = wordsList.length;
+
+        let duration = words * secPerWord;
+        if (words > 0 && settings.punctPause) {
+          duration += countPunctuationPause(cleaned);
+        }
+        duration += extraPause;
+
+        const isPauseOnly = words === 0 && extraPause > 0;
+        const start = cursor;
+        const end = start + duration;
+
+        if (!isPauseOnly) {
+          activeLines += 1;
+          totalWords += words;
+        }
+
+        rows.push({
+          index: idx,
+          raw,
+          type: isPauseOnly ? "pause" : "speech",
+          speaker: isPauseOnly ? "" : (speakers[idx] || "").trim(),
+          words,
+          duration,
+          start,
+          end,
+          manualPause: extraPause,
+        });
+
+        cursor = end;
+        // Tambahkan jeda antar baris setelah baris bicara (bukan di baris paling akhir)
+        if (!isPauseOnly && idx < rawLines.length - 1) {
+          cursor += settings.linePause;
+        }
+      });
+
+      const totalDuration = cursor;
+      lastAnalysis = { rows, totalDuration, totalWords, activeLines };
+      renderAll(settings);
+      saveState();
+    }
+
+    function syncMirrorAndGutter(rows) {
+      const settings = getSettings();
+      const { refDur } = getBeatRefDuration(lastAnalysis.totalDuration, settings.targetSec);
+
+      // Samakan lebar mirror dengan area konten textarea
+      els.mirror.style.width = els.scriptInput.clientWidth + "px";
+
+      const mirrorFrag = document.createDocumentFragment();
+      rows.forEach((r) => {
+        const div = document.createElement("div");
+        div.className = "mirror-line";
+        div.textContent = r.raw.length > 0 ? r.raw : "\u00a0";
+        mirrorFrag.appendChild(div);
+      });
+      els.mirror.innerHTML = "";
+      els.mirror.appendChild(mirrorFrag);
+
+      const mirrorNodes = els.mirror.children;
+      const gutterFrag = document.createDocumentFragment();
+      renderNames(rows, rows.map((_, i) => (mirrorNodes[i] ? mirrorNodes[i].getBoundingClientRect().height : 26)));
+
+      rows.forEach((r, i) => {
+        const h = mirrorNodes[i] ? mirrorNodes[i].getBoundingClientRect().height : 26;
+        const rowEl = document.createElement("div");
+        rowEl.className = "gutter-row";
+        if (r.type === "empty") rowEl.classList.add("is-empty");
+        if (r.type === "comment") rowEl.classList.add("is-comment");
+        if (i === activeLineIndex) rowEl.classList.add("active-line");
+        if (i === ttsState.speakingLineIndex) rowEl.classList.add("speaking-line");
+        rowEl.style.height = `${h}px`;
+
+        const numHtml = `<span class="g-num">${i + 1}</span>`;
+        let tsHtml = `<span class="g-ts">—</span>`;
+        let durHtml = `<span class="g-dur"></span>`;
+        let beatHtml = `<span class="g-beat-wrap"></span>`;
+        let playHtml = `<span class="g-play-wrap"></span>`;
+
+        const beat = getBeatForRow(r, refDur, currentJalur);
+
+        if (r.type === "speech") {
+          tsHtml = `<span class="g-ts">${formatTime(r.start)}</span>`;
+          const isLong = r.duration >= 8;
+          durHtml = `<span class="g-dur ${isLong ? "long" : ""}">${r.duration.toFixed(1)}s</span>`;
+          if (beat) {
+            beatHtml = `<span class="g-beat-wrap"><span class="beat-pill ${beat.cls}" title="${escapeHtml(beat.tip)}">${beat.label}</span></span>`;
+          }
+          const isThisSpeaking = i === ttsState.speakingLineIndex && ttsState.isPlaying;
+          playHtml = `<span class="g-play-wrap"><button type="button" class="line-play-btn ${isThisSpeaking ? "is-speaking" : ""}" data-play-line="${i}" title="${isThisSpeaking ? "Stop baris ini" : "Dengar baris ini (TTS)"}">${isThisSpeaking ? "■" : "▶"}</button></span>`;
+        } else if (r.type === "pause") {
+          tsHtml = `<span class="g-ts">${formatTime(r.start)}</span>`;
+          durHtml = `<span class="g-dur" style="color:var(--amber)">+${r.duration.toFixed(1)}s</span>`;
+          if (beat) {
+            beatHtml = `<span class="g-beat-wrap"><span class="beat-pill ${beat.cls}" title="${escapeHtml(beat.tip)}">${beat.label}</span></span>`;
+          }
+        } else if (r.type === "comment") {
+          tsHtml = `<span class="g-ts" style="color:var(--purple)">catatan</span>`;
+        }
+
+        rowEl.innerHTML = numHtml + tsHtml + durHtml + beatHtml + playHtml;
+        gutterFrag.appendChild(rowEl);
+      });
+
+      els.gutterInner.innerHTML = "";
+      els.gutterInner.appendChild(gutterFrag);
+      syncScroll();
+    }
+
+    function syncScroll() {
+      els.gutterInner.style.transform = `translateY(${-els.scriptInput.scrollTop}px)`;
+      els.namesInner.style.transform = `translateY(${-els.scriptInput.scrollTop}px)`;
+    }
+
+    function renderAll(settings) {
+      const { rows, totalDuration, totalWords, activeLines } = lastAnalysis;
+      const totalChars = els.scriptInput.value.replace(/\n/g, "").length;
+      const frames60 = Math.round(totalDuration * 60);
+
+      els.statDuration.textContent = formatTime(totalDuration);
+      els.statFrames.textContent = `${totalDuration.toFixed(1)} dtk · ${frames60.toLocaleString("id-ID")} frame @60fps`;
+      els.statWords.textContent = totalWords.toLocaleString("id-ID");
+      els.statChars.textContent = `${totalChars.toLocaleString("id-ID")} karakter`;
+      els.statLines.textContent = activeLines;
+      const avg = activeLines > 0 ? totalDuration / activeLines : 0;
+      els.statAvg.textContent = `rata ${avg.toFixed(1)} dtk/baris`;
+
+      // Target status & ref scale for patokan
+      const { refDur, isTarget } = getBeatRefDuration(totalDuration, settings.targetSec);
+      els.beatRefLabel.textContent = isTarget
+        ? `Skala patokan: target ${settings.targetSec} dtk`
+        : `Skala patokan: total ${totalDuration.toFixed(1)} dtk`;
+
+      if (settings.targetSec > 0) {
+        const pct = Math.round((totalDuration / settings.targetSec) * 100);
+        els.targetStatus.textContent = `${totalDuration.toFixed(1)} / ${settings.targetSec} dtk (${pct}%)`;
+        els.targetStatus.className = "target-status " + (
+          pct > 105 ? "status-over" : pct >= 85 ? "status-ok" : "status-warn"
+        );
+      } else {
+        els.targetStatus.textContent = `${totalDuration.toFixed(1)} dtk`;
+        els.targetStatus.className = "target-status status-ok";
+      }
+
+      // Sync gutter
+      syncMirrorAndGutter(rows);
+
+      // Timeline visual strip
+      const trackFrag = document.createDocumentFragment();
+      const speechRows = rows.filter((r) => r.type === "speech" || r.type === "pause");
+      if (totalDuration > 0) {
+        speechRows.forEach((r, idx) => {
+          const seg = document.createElement("div");
+          seg.className = "timeline-seg";
+          const pctW = (r.duration / totalDuration) * 100;
+          seg.style.width = `${Math.max(pctW, 0.5)}%`;
+          seg.style.background = r.type === "pause" ? "var(--amber)" : SEG_COLORS[idx % SEG_COLORS.length];
+          seg.title = `Baris ${r.index + 1}: ${formatTime(r.start)} – ${formatTime(r.end)} (${r.duration.toFixed(1)} dtk)`;
+          seg.onclick = () => focusLine(r.index);
+          trackFrag.appendChild(seg);
+        });
+      }
+      els.timelineTrack.innerHTML = "";
+      els.timelineTrack.appendChild(trackFrag);
+
+      // Breakdown table
+      const speakerColors = getSpeakerColors();
+      const tbodyFrag = document.createDocumentFragment();
+      speechRows.forEach((r) => {
+        const tr = document.createElement("tr");
+        tr.dataset.lineIndex = r.index;
+        if (r.index === activeLineIndex) tr.classList.add("active-row");
+        if (r.index === ttsState.speakingLineIndex) tr.classList.add("speaking-row");
+        tr.onclick = (e) => {
+          if (e.target.closest("[data-play-line]")) return;
+          focusLine(r.index);
+        };
+
+        const posPct = refDur > 0 ? Math.round((r.start / refDur) * 100) : 0;
+        const beat = getBeatForRow(r, refDur, currentJalur);
+        const beatHtml = beat
+          ? `<span class="beat-pill ${beat.cls}" title="${escapeHtml(beat.tip)}">${beat.label}</span>`
+          : "";
+        const isThisSpeaking = r.index === ttsState.speakingLineIndex && ttsState.isPlaying;
+        const ttsBtnHtml = r.type === "speech"
+          ? `<button type="button" class="line-play-btn ${isThisSpeaking ? "is-speaking" : ""}" data-play-line="${r.index}" title="${isThisSpeaking ? "Stop baris ini" : "Dengar baris ini (TTS)"}">${isThisSpeaking ? "■" : "▶"}</button>`
+          : "";
+
+        tr.innerHTML = `
+          <td class="td-mono td-num">${r.index + 1}</td>
+          <td class="td-mono td-ts">${formatTime(r.start)} → ${formatTime(r.end)}</td>
+          <td class="td-mono td-dur">${r.duration.toFixed(1)} dtk</td>
+          <td>${beatHtml}</td>
+          <td class="td-mono td-words">${r.words}</td>
+          <td class="td-mono" style="color:var(--text-muted)">${posPct}%</td>
+          <td class="td-text">${r.speaker ? `<div class="td-name" style="color:${speakerColors[r.speaker.toLowerCase()]}">${escapeHtml(r.speaker)}</div>` : ""}${escapeHtml(r.raw)}</td>
+          <td style="text-align:center">${ttsBtnHtml}</td>
+        `;
+        tbodyFrag.appendChild(tr);
+      });
+      els.breakdownBody.innerHTML = "";
+      els.breakdownBody.appendChild(tbodyFrag);
+
+      renderRulesCheck();
+    }
+
+    function runAutoChecks() {
+      const { rows, totalDuration } = lastAnalysis;
+      const speechRows = rows.filter((r) => r.type === "speech");
+      const fullText = speechRows.map((r) => r.raw).join("\n");
+      const lower = fullText.toLowerCase();
+      const checks = [];
+
+      // 1. Cek CTA terlarang
+      const ctaMatches = lower.match(/\b(like|komen|komentar|follow|tag|share|save|subscribe|kirim ke teman|tulis di komentar)\b/g);
+      const uniqueCta = [...new Set(ctaMatches || [])];
+      if (uniqueCta.length > 0) {
+        checks.push({
+          status: "err",
+          label: "DILARANG",
+          title: "Ada kata ajakan / CTA",
+          desc: `Ditemukan: ${uniqueCta.join(", ")}. Hapus supaya interaksi muncul alami dari cerita.`,
+        });
+      } else {
+        checks.push({
+          status: "ok",
+          label: "OK",
+          title: "Bebas kata ajakan / CTA",
+          desc: "Tidak ditemukan like, komen, follow, tag, share, save.",
+        });
+      }
+
+      // 2. Cek Part 2
+      const part2Match = lower.match(/\b(part\s*2|part\s*dua|bagian\s*2|lanjut\s*part)\b/);
+      if (part2Match) {
+        checks.push({
+          status: "err",
+          label: "DILARANG",
+          title: "Ada indikasi Part 2",
+          desc: `Ditemukan "${part2Match[0]}". Cerita wajib tuntas dalam satu video.`,
+        });
+      } else {
+        checks.push({
+          status: "ok",
+          label: "OK",
+          title: "Tanpa janji Part 2",
+          desc: "Tidak ada penanda pemecahan episode.",
+        });
+      }
+
+      // 3. Hook baris pertama & POV maneh
+      if (speechRows.length === 0) {
+        checks.push({
+          status: "warn",
+          label: "CEK",
+          title: "Naskah masih kosong",
+          desc: "Tulis baris pertama berisi konflik dalam 5–6 kata pertama.",
+        });
+      } else {
+        const firstLine = speechRows[0].raw.trim();
+        const firstSix = firstLine.split(/\s+/).slice(0, 6).join(" ").toLowerCase();
+        const hasPov = /\b(maneh|kamu|lo|lu)\b/.test(firstLine.toLowerCase());
+        const startsRule = /^(di desa ini|ada siji aturan|ada satu aturan|dulu|pada suatu|konon|pernah nggak|malam hari di)/.test(firstSix);
+
+        if (startsRule) {
+          checks.push({
+            status: "warn",
+            label: "RAWAN",
+            title: "Pembuka mirip latar / aturan main",
+            desc: `Awal: "${firstLine.split(/\s+/).slice(0, 6).join(" ")}…". Langsung taruh masalah/kejadian di detik 0.`,
+          });
+        } else if (hasPov) {
+          checks.push({
+            status: "ok",
+            label: "OK",
+            title: "Hook pakai POV orang kedua",
+            desc: "Baris pertama sudah mengajak penonton (maneh/kamu) masuk ke kejadian.",
+          });
+        } else {
+          checks.push({
+            status: "warn",
+            label: "CEK",
+            title: "Belum ada POV orang kedua di baris 1",
+            desc: "Pertimbangkan memakai 'maneh' atau 'kamu' supaya langsung relatable.",
+          });
+        }
+      }
+
+      // 4. INNAMAA SYUDUDUU!!
+      const innamaaCount = (fullText.match(/\binnama+\b/gi) || []).length;
+      if (innamaaCount > 1) {
+        checks.push({
+          status: "err",
+          label: `${innamaaCount}x`,
+          title: "INNAMAA SYUDUDUU!! terlalu banyak",
+          desc: "Maksimal 1 kali per video di momen klimaks.",
+        });
+      } else if (innamaaCount === 1) {
+        checks.push({
+          status: "ok",
+          label: "1x",
+          title: "INNAMAA SYUDUDUU!! pas (1x)",
+          desc: "Pastikan ditempatkan di klimaks dan diberi jarak dari kalimat Arab.",
+        });
+      } else {
+        checks.push({
+          status: "warn",
+          label: "0x",
+          title: "Belum ada INNAMAA SYUDUDUU!!",
+          desc: "Opsional/ciri khas: maks 1x di momen klimaks.",
+        });
+      }
+
+      // 5. Kalimat Arab
+      const arabLines = speechRows.filter((r) => /[\u0600-\u06FF]/.test(r.raw));
+      if (arabLines.length === 1) {
+        checks.push({
+          status: "ok",
+          label: "1x",
+          title: "Sisipan kalimat Arab terdeteksi",
+          desc: "Jangan lupa sertakan cara baca dan beri jarak dari beat INNAMAA.",
+        });
+      } else if (arabLines.length > 1) {
+        checks.push({
+          status: "warn",
+          label: `${arabLines.length}x`,
+          title: "Lebih dari 1 baris mengandung huruf Arab",
+          desc: "Standar channel: 1 kalimat Arab random per video.",
+        });
+      } else {
+        checks.push({
+          status: "warn",
+          label: "0x",
+          title: "Belum ada sisipan kalimat Arab",
+          desc: "Tambahkan 1 kalimat Arab berharakat + cara baca.",
+        });
+      }
+
+      // 6. Siklus tangga tapi -> jadi
+      const tapiCount = (lower.match(/\btapi\b/g) || []).length;
+      const jadiCount = (lower.match(/\bjadi(?:nya)?\b/g) || []).length;
+      const cycles = Math.min(tapiCount, jadiCount);
+      if (cycles >= 4) {
+        checks.push({
+          status: "ok",
+          label: `${cycles}x`,
+          title: "Pola tangga “tapi… → jadi…” kuat",
+          desc: `Terdeteksi ${tapiCount} kata "tapi" dan ${jadiCount} kata "jadi/jadinya".`,
+        });
+      } else {
+        checks.push({
+          status: "warn",
+          label: `${cycles}/4`,
+          title: "Siklus “tapi… → jadi…” kurang dari 4",
+          desc: `Terdeteksi ${tapiCount} "tapi" & ${jadiCount} "jadi". Tambah eskalasi bila perlu.`,
+        });
+      }
+
+      // 7. Khusus Edukasi: peringatan angka di VO
+      if (currentJalur === "edukasi") {
+        const numberMatches = fullText.match(/\b\d+(?:[.,]\d+)?\s*(?:%|persen|juta|ribu|tahun|km|meter|detik|menit|jam)\b/gi);
+        if (numberMatches && numberMatches.length > 0) {
+          checks.push({
+            status: "warn",
+            label: "CEK",
+            title: "Ada angka/satuan di VO Edukasi",
+            desc: `Ditemukan: ${numberMatches.slice(0, 3).join(", ")}. Cek apakah sebaiknya dipindah ke caption.`,
+          });
+        }
+        if (totalDuration > 0) {
+          const revealMark = formatTime(totalDuration * 0.7);
+          checks.push({
+            status: "ok",
+            label: "≥70%",
+            title: `Patokan buka jawaban: ${revealMark}`,
+            desc: "Nama fenomena / penjelasan utama baru dibuka setelah titik ini.",
+          });
+        }
+      }
+
+      // 8. Baris terlalu panjang (>10 dtk tanpa jeda re-hook)
+      const longLines = speechRows.filter((r) => r.duration > 10);
+      if (longLines.length > 0) {
+        const nums = longLines.map((r) => r.index + 1).join(", ");
+        checks.push({
+          status: "warn",
+          label: `${longLines.length}`,
+          title: "Ada baris > 10 detik (cek re-hook)",
+          desc: `Baris #${nums}. Pecah atau beri re-hook tiap 8–10 detik.`,
+        });
+      }
+
+      return checks;
+    }
+
+    function renderRulesCheck() {
+      // Auto checklist
+      const checks = runAutoChecks();
+      const errCount = checks.filter((c) => c.status === "err").length;
+      const warnCount = checks.filter((c) => c.status === "warn").length;
+
+      els.autoChecklist.innerHTML = checks.map((c) => `
+        <div class="auto-item ${c.status}">
+          <span class="auto-icon">${escapeHtml(c.label)}</span>
+          <div class="auto-body">
+            <strong>${escapeHtml(c.title)}</strong>
+            <span>${escapeHtml(c.desc)}</span>
+          </div>
+        </div>
+      `).join("");
+
+      if (errCount > 0) {
+        els.autoScoreText.textContent = `${errCount} larangan · ${warnCount} cek`;
+        els.rulesTabBadge.textContent = `${errCount}!`;
+        els.rulesTabBadge.className = "tab-badge err";
+      } else if (warnCount > 0) {
+        els.autoScoreText.textContent = `${warnCount} perlu dicek`;
+        els.rulesTabBadge.textContent = `${warnCount}`;
+        els.rulesTabBadge.className = "tab-badge";
+      } else {
+        els.autoScoreText.textContent = "Semua lolos";
+        els.rulesTabBadge.textContent = "OK";
+        els.rulesTabBadge.className = "tab-badge ok";
+      }
+
+      // Manual checklist
+      const visibleTasks = MANUAL_TASKS.filter((t) => !t.jalur || t.jalur === currentJalur);
+      let doneCount = 0;
+      els.manualChecklist.innerHTML = visibleTasks.map((t) => {
+        const checked = !!manualDone[t.id];
+        if (checked) doneCount++;
+        const tag = t.jalur === "edukasi" ? `<span class="edu-tag">EDUKASI</span>` : "";
+        return `
+          <label class="manual-item ${checked ? "checked" : ""}">
+            <input type="checkbox" data-task-id="${t.id}" ${checked ? "checked" : ""} />
+            <div>
+              <span><strong>${escapeHtml(t.title)}</strong>${tag}</span>
+              <small>${escapeHtml(t.desc)}</small>
+            </div>
+          </label>
+        `;
+      }).join("");
+
+      els.manualProgress.textContent = `${doneCount}/${visibleTasks.length} selesai`;
+    }
+
+    function focusLine(lineIndex) {
+      const lines = els.scriptInput.value.split("\n");
+      let pos = 0;
+      for (let i = 0; i < lineIndex && i < lines.length; i++) {
+        pos += lines[i].length + 1;
+      }
+      els.scriptInput.focus();
+      els.scriptInput.setSelectionRange(pos, pos + (lines[lineIndex] || "").length);
+      activeLineIndex = lineIndex;
+      syncMirrorAndGutter(lastAnalysis.rows);
+    }
+
+    function updateActiveLineFromCursor() {
+      const pos = els.scriptInput.selectionStart || 0;
+      const before = els.scriptInput.value.slice(0, pos);
+      const nextIdx = before.split("\n").length - 1;
+      if (nextIdx !== activeLineIndex) {
+        activeLineIndex = nextIdx;
+        const gutterRows = els.gutterInner.children;
+        for (let i = 0; i < gutterRows.length; i++) {
+          gutterRows[i].classList.toggle("active-line", i === activeLineIndex);
+          if (els.namesInner.children[i]) els.namesInner.children[i].classList.toggle("active-line", i === activeLineIndex);
+        }
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          script: els.scriptInput.value,
+          speakers,
+          wpm: els.wpmInput.value,
+          linePause: els.linePauseInput.value,
+          targetSec: els.targetInput.value,
+          punctPause: els.punctPauseCheck.checked,
+          ignoreComments: els.ignoreCommentCheck.checked,
+          jalur: currentJalur,
+          manualDone,
+          ttsVoice: els.ttsVoiceSelect.value || savedTtsVoice,
+          ttsRate: els.ttsRateRange.value,
+        }));
+      } catch (_) {}
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) {
+          setScript(SAMPLE_SCRIPT);
+          return;
+        }
+        const data = JSON.parse(raw);
+        if (typeof data.script === "string") setScript(data.script, Array.isArray(data.speakers) ? data.speakers : []);
+        if (data.wpm) {
+          els.wpmInput.value = data.wpm;
+          els.wpmRange.value = data.wpm;
+          updateWpmPills(Number(data.wpm));
+        }
+        if (data.linePause !== undefined) els.linePauseInput.value = data.linePause;
+        if (data.targetSec !== undefined) els.targetInput.value = data.targetSec;
+        if (data.punctPause !== undefined) els.punctPauseCheck.checked = data.punctPause;
+        if (data.ignoreComments !== undefined) els.ignoreCommentCheck.checked = data.ignoreComments;
+        if (data.jalur && JALUR_HINTS[data.jalur]) {
+          currentJalur = data.jalur;
+          els.jalurPills.querySelectorAll(".pill").forEach((p) => {
+            p.classList.toggle("active", p.dataset.jalur === currentJalur);
+          });
+          els.jalurHint.textContent = JALUR_HINTS[currentJalur];
+        }
+        if (data.manualDone && typeof data.manualDone === "object") {
+          manualDone = data.manualDone;
+        }
+        if (typeof data.ttsVoice === "string") {
+          savedTtsVoice = data.ttsVoice;
+        }
+        if (data.ttsRate !== undefined) {
+          els.ttsRateRange.value = data.ttsRate;
+          els.ttsRateVal.textContent = `${Number(data.ttsRate).toFixed(2)}x`;
+        }
+      } catch (_) {
+        setScript(SAMPLE_SCRIPT);
+      }
+    }
+
+    // ===== TTS (Web Speech API) =====
+    function setTtsStatus(text, kind = "") {
+      els.ttsStatus.textContent = text;
+      els.ttsStatus.className = "tts-status" + (kind ? ` ${kind}` : "");
+    }
+
+    function updateTtsControls() {
+      const playing = ttsState.isPlaying;
+      const paused = ttsState.isPaused;
+      els.btnTtsPlayAll.disabled = !ttsState.supported;
+      els.btnTtsPlayFrom.disabled = !ttsState.supported;
+      els.btnTtsPause.disabled = !playing;
+      els.btnTtsStop.disabled = !playing;
+      els.btnTtsPlayAll.classList.toggle("playing", playing && ttsState.mode === "seq");
+      els.btnTtsPause.textContent = paused ? "▶ Lanjut" : "⏸ Jeda";
+      updateSpeakingHighlights();
+    }
+
+    function updateSpeakingHighlights() {
+      const idx = ttsState.isPlaying ? ttsState.speakingLineIndex : -1;
+      const gutterRows = els.gutterInner.children;
+      for (let i = 0; i < gutterRows.length; i++) {
+        gutterRows[i].classList.toggle("speaking-line", i === idx);
+        const btn = gutterRows[i].querySelector(".line-play-btn");
+        if (btn) {
+          const active = i === idx;
+          btn.classList.toggle("is-speaking", active);
+          btn.textContent = active ? "■" : "▶";
+          btn.title = active ? "Stop baris ini" : "Dengar baris ini (TTS)";
+        }
+      }
+      const trs = els.breakdownBody.children;
+      for (let i = 0; i < trs.length; i++) {
+        const lineIdx = Number(trs[i].dataset.lineIndex);
+        const active = lineIdx === idx;
+        trs[i].classList.toggle("speaking-row", active);
+        const btn = trs[i].querySelector(".line-play-btn");
+        if (btn) {
+          btn.classList.toggle("is-speaking", active);
+          btn.textContent = active ? "■" : "▶";
+          btn.title = active ? "Stop baris ini" : "Dengar baris ini (TTS)";
+        }
+      }
+    }
+
+    function scrollEditorToLine(lineIndex) {
+      const gutterRows = els.gutterInner.children;
+      const target = gutterRows[lineIndex];
+      if (!target) return;
+      const top = target.offsetTop;
+      const bottom = top + target.offsetHeight;
+      const viewTop = els.scriptInput.scrollTop;
+      const viewBottom = viewTop + els.scriptInput.clientHeight;
+      if (top < viewTop + 20 || bottom > viewBottom - 20) {
+        els.scriptInput.scrollTop = Math.max(0, top - 60);
+        syncScroll();
+      }
+      const row = els.breakdownBody.querySelector(`tr[data-line-index="${lineIndex}"]`);
+      if (row && !els.panelBreakdown.classList.contains("hidden")) {
+        row.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+    }
+
+    function populateTtsVoices() {
+      if (!ttsState.supported) {
+        els.ttsVoiceSelect.innerHTML = `<option value="">TTS tidak didukung browser</option>`;
+        els.ttsVoiceSelect.disabled = true;
+        setTtsStatus("Browser tidak mendukung TTS", "err");
+        updateTtsControls();
+        return;
+      }
+
+      const rawVoices = window.speechSynthesis.getVoices() || [];
+      if (!rawVoices.length) {
+        els.ttsVoiceSelect.innerHTML = `<option value="">Default browser</option>`;
+        return;
+      }
+
+      const rank = (v) => {
+        const lang = (v.lang || "").toLowerCase();
+        if (lang === "id-id") return 0;
+        if (lang.startsWith("id")) return 1;
+        if (lang.startsWith("ms")) return 2;
+        if (lang.startsWith("en")) return 3;
+        return 4;
+      };
+      const sorted = [...rawVoices].sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name));
+      ttsState.voices = sorted;
+
+      els.ttsVoiceSelect.innerHTML = sorted.map((v) => {
+        const label = `${v.name} (${v.lang})`;
+        return `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(label)}</option>`;
+      }).join("");
+
+      const targetUri = savedTtsVoice && sorted.some((v) => v.voiceURI === savedTtsVoice)
+        ? savedTtsVoice
+        : (sorted.find((v) => (v.lang || "").toLowerCase().startsWith("id")) || sorted[0]).voiceURI;
+
+      els.ttsVoiceSelect.value = targetUri;
+    }
+
+    function getSelectedVoice() {
+      const uri = els.ttsVoiceSelect.value;
+      return ttsState.voices.find((v) => v.voiceURI === uri) || null;
+    }
+
+    function cleanTextForSpeech(raw) {
+      return extractManualPause(stripDirections(raw)).cleaned
+        .replace(/[\[\]]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function stopTts(silent = false) {
+      ttsState.runId += 1;
+      clearTimeout(ttsState.pauseTimer);
+      ttsState.pauseTimer = null;
+      if (ttsState.supported) {
+        try { window.speechSynthesis.cancel(); } catch (_) {}
+      }
+      ttsState.isPlaying = false;
+      ttsState.isPaused = false;
+      ttsState.mode = "idle";
+      ttsState.speakingLineIndex = -1;
+      ttsState.queue = [];
+      ttsState.queuePos = 0;
+      if (!silent) setTtsStatus("Siap");
+      updateTtsControls();
+    }
+
+    function speakCurrentQueueItem(runId) {
+      if (runId !== ttsState.runId || !ttsState.isPlaying) return;
+      if (ttsState.queuePos >= ttsState.queue.length) {
+        stopTts(true);
+        setTtsStatus("Selesai");
+        return;
+      }
+
+      const settings = getSettings();
+      const row = ttsState.queue[ttsState.queuePos];
+      ttsState.speakingLineIndex = row.index;
+      scrollEditorToLine(row.index);
+      updateTtsControls();
+
+      if (row.type === "pause") {
+        setTtsStatus(`Jeda ${row.duration.toFixed(1)}s…`, "paused");
+        ttsState.pauseTimer = setTimeout(() => {
+          ttsState.queuePos += 1;
+          speakCurrentQueueItem(runId);
+        }, Math.max(100, row.duration * 1000));
+        return;
+      }
+
+      const speakText = cleanTextForSpeech(row.raw);
+      if (!speakText) {
+        ttsState.queuePos += 1;
+        speakCurrentQueueItem(runId);
+        return;
+      }
+
+      const utter = new SpeechSynthesisUtterance(speakText);
+      const voice = getSelectedVoice();
+      if (voice) {
+        utter.voice = voice;
+        utter.lang = voice.lang;
+      } else {
+        utter.lang = "id-ID";
+      }
+      utter.rate = Math.max(0.6, Math.min(1.8, Number(els.ttsRateRange.value) || 1.0));
+
+      const linePosLabel = ttsState.mode === "seq"
+        ? `Baris ${row.index + 1} (${ttsState.queuePos + 1}/${ttsState.queue.length})`
+        : `Baris ${row.index + 1}`;
+      setTtsStatus(`Membaca ${linePosLabel}…`, "active");
+
+      const advance = () => {
+        if (runId !== ttsState.runId || !ttsState.isPlaying) return;
+        const isLast = ttsState.queuePos >= ttsState.queue.length - 1;
+        if (isLast || ttsState.mode === "single") {
+          stopTts(true);
+          setTtsStatus("Selesai");
+          return;
+        }
+        const waitMs = Math.max(0, (row.manualPause || 0) + settings.linePause) * 1000;
+        ttsState.queuePos += 1;
+        if (waitMs > 60) {
+          ttsState.pauseTimer = setTimeout(() => speakCurrentQueueItem(runId), waitMs);
+        } else {
+          speakCurrentQueueItem(runId);
+        }
+      };
+
+      utter.onend = advance;
+      utter.onerror = (ev) => {
+        if (runId !== ttsState.runId) return;
+        if (ev && (ev.error === "canceled" || ev.error === "interrupted")) return;
+        setTtsStatus(`Gagal baca baris ${row.index + 1}`, "err");
+        advance();
+      };
+
+      try {
+        window.speechSynthesis.speak(utter);
+      } catch (_) {
+        stopTts(true);
+        setTtsStatus("Gagal memutar TTS", "err");
+      }
+    }
+
+    function playTtsSequence(startLineIndex = 0) {
+      if (!ttsState.supported) return showToast("Browser tidak mendukung TTS");
+      stopTts(true);
+      const playable = lastAnalysis.rows.filter(
+        (r) => (r.type === "speech" || r.type === "pause") && r.index >= startLineIndex
+      );
+      if (!playable.length) {
+        setTtsStatus("Tidak ada baris");
+        return showToast("Tidak ada baris naskah untuk dibacakan");
+      }
+      ttsState.runId += 1;
+      ttsState.isPlaying = true;
+      ttsState.isPaused = false;
+      ttsState.mode = "seq";
+      ttsState.queue = playable;
+      ttsState.queuePos = 0;
+      speakCurrentQueueItem(ttsState.runId);
+    }
+
+    function toggleTtsLine(lineIndex) {
+      if (!ttsState.supported) return showToast("Browser tidak mendukung TTS");
+      if (ttsState.isPlaying && ttsState.speakingLineIndex === lineIndex) {
+        stopTts();
+        return;
+      }
+      const row = lastAnalysis.rows[lineIndex];
+      if (!row || row.type !== "speech") return;
+      stopTts(true);
+      ttsState.runId += 1;
+      ttsState.isPlaying = true;
+      ttsState.isPaused = false;
+      ttsState.mode = "single";
+      ttsState.queue = [row];
+      ttsState.queuePos = 0;
+      speakCurrentQueueItem(ttsState.runId);
+    }
+
+    function toggleTtsPause() {
+      if (!ttsState.supported || !ttsState.isPlaying) return;
+      if (ttsState.isPaused) {
+        window.speechSynthesis.resume();
+        ttsState.isPaused = false;
+        setTtsStatus(`Lanjut baris ${ttsState.speakingLineIndex + 1}…`, "active");
+      } else {
+        window.speechSynthesis.pause();
+        ttsState.isPaused = true;
+        setTtsStatus("Dijeda", "paused");
+      }
+      updateTtsControls();
+    }
+
+    function updateWpmPills(val) {
+      els.wpmPresets.querySelectorAll(".pill").forEach((p) => {
+        p.classList.toggle("active", Number(p.dataset.wpm) === val);
+      });
+    }
+
+    // Event listeners
+    els.scriptInput.addEventListener("input", analyzeScript);
+    els.scriptInput.addEventListener("scroll", syncScroll);
+
+    els.scriptInput.addEventListener("paste", handlePaste);
+    els.btnSplitNames.addEventListener("click", splitNamesFromText);
+    els.namesInner.addEventListener("input", (e) => {
+      speakers[Number(e.target.dataset.line)] = e.target.value;
+      analyzeScript();
+    });
+    els.namesInner.addEventListener("focusin", (e) => {
+      activeLineIndex = Number(e.target.dataset.line);
+      [els.gutterInner, els.namesInner].forEach((col) => {
+        [...col.children].forEach((row, i) => row.classList.toggle("active-line", i === activeLineIndex));
+      });
+    });
+    // Enter di kolom nama: lanjut menulis dialog di baris yang sama
+    els.namesInner.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" || e.isComposing) return;
+      e.preventDefault();
+      const line = Number(e.target.dataset.line);
+      const end = prevLines.slice(0, line + 1).join("\n").length;
+      els.scriptInput.focus();
+      els.scriptInput.setSelectionRange(end, end);
+    });
+    // Kolom nama tidak menggulir sendiri; semua gulir diteruskan ke naskah
+    els.namesCol.addEventListener("scroll", () => {
+      const shift = els.namesCol.scrollTop;
+      if (!shift) return;
+      els.namesCol.scrollTop = 0;
+      els.scriptInput.scrollTop += shift;
+    });
+    els.namesCol.addEventListener("wheel", (e) => {
+      els.scriptInput.scrollTop += e.deltaMode === 1 ? e.deltaY * 26 : e.deltaY;
+      e.preventDefault();
+    }, { passive: false });
+    els.scriptInput.addEventListener("click", updateActiveLineFromCursor);
+    els.scriptInput.addEventListener("keyup", updateActiveLineFromCursor);
+
+    els.wpmRange.addEventListener("input", () => {
+      els.wpmInput.value = els.wpmRange.value;
+      updateWpmPills(Number(els.wpmRange.value));
+      analyzeScript();
+    });
+
+    els.wpmInput.addEventListener("input", () => {
+      const val = Number(els.wpmInput.value) || 150;
+      els.wpmRange.value = Math.max(90, Math.min(220, val));
+      updateWpmPills(val);
+      analyzeScript();
+    });
+
+    els.wpmPresets.addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      const wpm = Number(pill.dataset.wpm);
+      els.wpmInput.value = wpm;
+      els.wpmRange.value = wpm;
+      updateWpmPills(wpm);
+      analyzeScript();
+    });
+
+    [els.linePauseInput, els.targetInput, els.punctPauseCheck, els.ignoreCommentCheck].forEach((el) => {
+      el.addEventListener("input", analyzeScript);
+      el.addEventListener("change", analyzeScript);
+    });
+
+    els.btnSample.addEventListener("click", () => {
+      setScript(SAMPLE_SCRIPT);
+      analyzeScript();
+      showToast("Contoh naskah dimuat");
+    });
+
+    els.btnClear.addEventListener("click", () => {
+      const hasContent = els.scriptInput.value.trim() || speakers.some((s) => s.trim());
+      if (hasContent && !confirm("Kosongkan semua teks naskah dan nama karakter?")) return;
+      setScript("");
+      analyzeScript();
+      els.scriptInput.focus();
+    });
+
+    els.btnCopyTs.addEventListener("click", async () => {
+      const lines = lastAnalysis.rows
+        .filter((r) => r.type === "speech" || r.type === "pause")
+        .map((r) => `[${formatTime(r.start)} - ${formatTime(r.end)}] (${r.duration.toFixed(1)}s) ${withSpeaker(r)}`);
+      if (!lines.length) return showToast("Belum ada naskah");
+      await navigator.clipboard.writeText(lines.join("\n"));
+      showToast("Naskah + timestamp disalin!");
+    });
+
+    els.btnCopyMd.addEventListener("click", async () => {
+      const speech = lastAnalysis.rows.filter((r) => r.type === "speech");
+      if (!speech.length) return showToast("Belum ada naskah");
+      const hasNames = speech.some((r) => r.speaker);
+      const cell = (s) => s.replace(/\|/g, "\\|");
+      const header = hasNames
+        ? "| # | Waktu (dtk) | Durasi | Kata | Karakter | VO |\n|---|---|---|---|---|---|"
+        : "| # | Waktu (dtk) | Durasi | Kata | VO |\n|---|---|---|---|---|";
+      const body = speech.map((r, idx) =>
+        `| ${idx + 1} | ${r.start.toFixed(1)}–${r.end.toFixed(1)} | ${r.duration.toFixed(1)} dtk | ${r.words} | ${hasNames ? `${cell(r.speaker)} | ` : ""}${cell(r.raw)} |`
+      );
+      await navigator.clipboard.writeText([header, ...body].join("\n"));
+      showToast("Tabel Markdown disalin!");
+    });
+
+    els.btnDownloadSrt.addEventListener("click", () => {
+      const speech = lastAnalysis.rows.filter((r) => r.type === "speech");
+      if (!speech.length) return showToast("Belum ada naskah");
+      const srt = speech.map((r, idx) =>
+        `${idx + 1}\n${formatSrtTime(r.start)} --> ${formatSrtTime(r.end)}\n${stripDirections(r.raw.trim())}\n`
+      ).join("\n");
+      const blob = new Blob([srt], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "naskah_estimasi.srt";
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("File .SRT diunduh!");
+    });
+
+    // Tab switching
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const tab = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        els.panelBreakdown.classList.toggle("hidden", tab !== "breakdown");
+        els.panelRules.classList.toggle("hidden", tab !== "rules");
+        els.tableSummary.textContent = tab === "breakdown"
+          ? "Klik baris untuk fokus ke editor"
+          : "Cek aturan channel & progres";
+      });
+    });
+
+    // Jalur selector
+    els.jalurPills.addEventListener("click", (e) => {
+      const pill = e.target.closest(".pill");
+      if (!pill) return;
+      currentJalur = pill.dataset.jalur;
+      els.jalurPills.querySelectorAll(".pill").forEach((p) => {
+        p.classList.toggle("active", p.dataset.jalur === currentJalur);
+      });
+      els.jalurHint.textContent = JALUR_HINTS[currentJalur] || "";
+      renderAll(getSettings());
+      saveState();
+    });
+
+    // TTS events
+    els.btnTtsPlayAll.addEventListener("click", () => playTtsSequence(0));
+    els.btnTtsPlayFrom.addEventListener("click", () => playTtsSequence(Math.max(0, activeLineIndex)));
+    els.btnTtsPause.addEventListener("click", toggleTtsPause);
+    els.btnTtsStop.addEventListener("click", () => stopTts());
+
+    els.ttsVoiceSelect.addEventListener("change", () => {
+      savedTtsVoice = els.ttsVoiceSelect.value;
+      saveState();
+    });
+
+    els.ttsRateRange.addEventListener("input", () => {
+      els.ttsRateVal.textContent = `${Number(els.ttsRateRange.value).toFixed(2)}x`;
+      saveState();
+    });
+
+    els.gutterInner.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-play-line]");
+      if (!btn) return;
+      toggleTtsLine(Number(btn.dataset.playLine));
+    });
+
+    els.breakdownBody.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-play-line]");
+      if (!btn) return;
+      e.stopPropagation();
+      toggleTtsLine(Number(btn.dataset.playLine));
+    });
+
+    if (ttsState.supported && "onvoiceschanged" in window.speechSynthesis) {
+      window.speechSynthesis.onvoiceschanged = populateTtsVoices;
+    }
+    window.addEventListener("beforeunload", () => stopTts(true));
+
+    // Manual checklist toggle
+    els.manualChecklist.addEventListener("change", (e) => {
+      const cb = e.target.closest('input[type="checkbox"]');
+      if (!cb) return;
+      manualDone[cb.dataset.taskId] = cb.checked;
+      renderRulesCheck();
+      saveState();
+    });
+
+    els.btnResetChecklist.addEventListener("click", () => {
+      manualDone = {};
+      renderRulesCheck();
+      saveState();
+      showToast("Checklist direset");
+    });
+
+    window.addEventListener("resize", () => syncMirrorAndGutter(lastAnalysis.rows));
+
+    // Init
+    loadState();
+    populateTtsVoices();
+    analyzeScript();
+    updateTtsControls();
+  </script>
+</body>
+</html>

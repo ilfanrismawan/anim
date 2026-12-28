@@ -1,0 +1,2687 @@
+{
+ "blender_used": "5.2.3 LTS (originals were written by 5.3; see notes)",
+ "files": {
+  "assets/phone_exterior.blend": {
+   "polished": true,
+   "v2_file": "assets/phone_exterior_v2.blend",
+   "anchors_compared": {
+    "PHONE_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_ScreenCenter": {
+     "before": {
+      "world": [
+       0.0,
+       -0.0039,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       -0.0039,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_MicHole": {
+     "before": {
+      "world": [
+       -0.0105,
+       0.0,
+       -0.07335
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.0105,
+       0.0,
+       -0.07335
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_Interior": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "CAM_Target_Phone": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {
+    "PHONE_Root.shell_opacity": {
+     "before": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 1.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 1.0
+     },
+     "same": true
+    },
+    "PHONE_Root.screen_glow": {
+     "before": {
+      "min": 0.0,
+      "max": 8.0,
+      "default": 0.3
+     },
+     "after": {
+      "min": 0.0,
+      "max": 8.0,
+      "default": 0.3
+     },
+     "same": true
+    }
+   },
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 4,
+   "drivers_after": 4,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 4,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 26,
+    "after": 26
+   },
+   "triangles_render": {
+    "before": 4508,
+    "after": 4508,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     0.0729,
+     0.0125,
+     0.1471
+    ],
+    "after": [
+     0.0729,
+     0.0125,
+     0.1471
+    ]
+   },
+   "ok": true
+  },
+  "assets/car_stylized.blend": {
+   "polished": true,
+   "v2_file": "assets/car_stylized_v2.blend",
+   "anchors_compared": {
+    "CAR_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_FrontBumper": {
+     "before": {
+      "world": [
+       2.12,
+       0.0,
+       0.4
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       2.12,
+       0.0,
+       0.4
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_Dash": {
+     "before": {
+      "world": [
+       0.55,
+       0.0,
+       0.98
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.55,
+       0.0,
+       0.98
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_CabinCenter": {
+     "before": {
+      "world": [
+       -0.3,
+       0.0,
+       1.05
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.3,
+       0.0,
+       1.05
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "CAM_Target_Car": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.7
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.7
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {
+    "CAR_Root.wheel_rotation": {
+     "before": {
+      "min": -100000.0,
+      "max": 100000.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": -100000.0,
+      "max": 100000.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "CAR_Root.headlight_glow": {
+     "before": {
+      "min": 0.0,
+      "max": 20.0,
+      "default": 2.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 20.0,
+      "default": 2.0
+     },
+     "same": true
+    }
+   },
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 5,
+   "drivers_after": 5,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 1,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 45,
+    "after": 59
+   },
+   "triangles_render": {
+    "before": 5264,
+    "after": 8232,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     4.24,
+     1.94,
+     1.435
+    ],
+    "after": [
+     4.24,
+     1.94,
+     1.435
+    ]
+   },
+   "ok": true
+  },
+  "assets/road_set.blend": {
+   "polished": true,
+   "v2_file": "assets/road_set_v2.blend",
+   "anchors_compared": {
+    "ROAD_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_CarStart": {
+     "before": {
+      "world": [
+       -16.0,
+       1.75,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -16.0,
+       1.75,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_CarStop": {
+     "before": {
+      "world": [
+       11.57,
+       1.75,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       11.57,
+       1.75,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_BarrierFace": {
+     "before": {
+      "world": [
+       13.69,
+       1.75,
+       0.45
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       13.69,
+       1.75,
+       0.45
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "CAM_Target_Road": {
+     "before": {
+      "world": [
+       6.0,
+       1.75,
+       0.6
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       6.0,
+       1.75,
+       0.6
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {},
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 0,
+   "drivers_after": 0,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 0,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 55,
+    "after": 55
+   },
+   "triangles_render": {
+    "before": 3184,
+    "after": 3184,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     90.0,
+     44.0,
+     6.12
+    ],
+    "after": [
+     90.0,
+     44.0,
+     6.12
+    ]
+   },
+   "ok": true
+  },
+  "assets/phone_interior_concept.blend": {
+   "polished": true,
+   "v2_file": "assets/phone_interior_concept_v2.blend",
+   "anchors_compared": {
+    "PHONEINT_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_Processor": {
+     "before": {
+      "world": [
+       -0.022,
+       -0.0012,
+       0.031
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.022,
+       -0.0012,
+       0.031
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_Sensor_Accel": {
+     "before": {
+      "world": [
+       -0.0265,
+       -0.001,
+       0.006
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.0265,
+       -0.001,
+       0.006
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_Sensor_Gyro": {
+     "before": {
+      "world": [
+       -0.018,
+       -0.001,
+       0.006
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.018,
+       -0.001,
+       0.006
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_Sensor_Baro": {
+     "before": {
+      "world": [
+       -0.022,
+       -0.001,
+       -0.012
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.022,
+       -0.001,
+       -0.012
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_Sensor_Gps": {
+     "before": {
+      "world": [
+       -0.022,
+       -0.001,
+       0.056
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.022,
+       -0.001,
+       0.056
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_Sensor_Mic": {
+     "before": {
+      "world": [
+       -0.0105,
+       -0.0011,
+       -0.0708
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.0105,
+       -0.0011,
+       -0.0708
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "CAM_Target_PhoneInterior": {
+     "before": {
+      "world": [
+       -0.012,
+       0.0,
+       0.012
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.012,
+       0.0,
+       0.012
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {
+    "PHONEINT_Root.glow_processor": {
+     "before": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "PHONEINT_Root.glow_accel": {
+     "before": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "PHONEINT_Root.glow_gyro": {
+     "before": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "PHONEINT_Root.glow_baro": {
+     "before": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "PHONEINT_Root.glow_gps": {
+     "before": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "PHONEINT_Root.glow_mic": {
+     "before": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 30.0,
+      "default": 0.0
+     },
+     "same": true
+    }
+   },
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 6,
+   "drivers_after": 6,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 6,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 27,
+    "after": 34
+   },
+   "triangles_render": {
+    "before": 4676,
+    "after": 5464,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     0.063,
+     0.0049,
+     0.1385
+    ],
+    "after": [
+     0.063,
+     0.0052,
+     0.1385
+    ]
+   },
+   "ok": true
+  },
+  "assets/sensor_accel_concept.blend": {
+   "polished": true,
+   "v2_file": "assets/sensor_accel_concept_v2.blend",
+   "anchors_compared": {
+    "ACCEL_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_AccelMass": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.41
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.41
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "CAM_Target_Accel": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.17
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.17
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {
+    "ACCEL_Root.displacement": {
+     "before": {
+      "min": -1.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": -1.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "ACCEL_Root.mass_glow": {
+     "before": {
+      "min": 0.0,
+      "max": 20.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 20.0,
+      "default": 0.0
+     },
+     "same": true
+    }
+   },
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 6,
+   "drivers_after": 6,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 1,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 67,
+    "after": 67
+   },
+   "triangles_render": {
+    "before": 4272,
+    "after": 4272,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     3.0,
+     2.0,
+     0.38
+    ],
+    "after": [
+     3.0,
+     2.0,
+     0.38
+    ]
+   },
+   "ok": true
+  },
+  "assets/sensor_gyro_concept.blend": {
+   "polished": true,
+   "v2_file": "assets/sensor_gyro_concept_v2.blend",
+   "anchors_compared": {
+    "GYRO_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_GyroRing": {
+     "before": {
+      "world": [
+       0.78,
+       0.0,
+       0.19
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.78,
+       0.0,
+       0.19
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "CAM_Target_Gyro": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.19
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.19
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {
+    "GYRO_Root.twist": {
+     "before": {
+      "min": -1.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": -1.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "GYRO_Root.vibration": {
+     "before": {
+      "min": -1.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": -1.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "GYRO_Root.ring_glow": {
+     "before": {
+      "min": 0.0,
+      "max": 20.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 20.0,
+      "default": 0.0
+     },
+     "same": true
+    }
+   },
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 4,
+   "drivers_after": 4,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 1,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 44,
+    "after": 44
+   },
+   "triangles_render": {
+    "before": 6596,
+    "after": 6596,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     2.6,
+     2.6,
+     0.38
+    ],
+    "after": [
+     2.6,
+     2.6,
+     0.38
+    ]
+   },
+   "ok": true
+  },
+  "assets/sensor_baro_concept.blend": {
+   "polished": true,
+   "v2_file": "assets/sensor_baro_concept_v2.blend",
+   "anchors_compared": {
+    "BARO_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_BaroMembrane": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.44
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.44
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "CAM_Target_Baro": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.42
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.42
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {
+    "BARO_Root.pressure": {
+     "before": {
+      "min": -1.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": -1.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "BARO_Root.membrane_glow": {
+     "before": {
+      "min": 0.0,
+      "max": 20.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 20.0,
+      "default": 0.0
+     },
+     "same": true
+    }
+   },
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 2,
+   "drivers_after": 2,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 1,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 24,
+    "after": 24
+   },
+   "triangles_render": {
+    "before": 7672,
+    "after": 7672,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     2.6,
+     2.6,
+     0.55
+    ],
+    "after": [
+     2.6,
+     2.6,
+     0.55
+    ]
+   },
+   "ok": true
+  },
+  "assets/schematic_effects.blend": {
+   "polished": false,
+   "reason": "no _v2 file (intentionally not polished)"
+  },
+  "assets/car_interior_dash.blend": {
+   "polished": true,
+   "v2_file": "assets/car_interior_dash_v2.blend",
+   "anchors_compared": {
+    "DASH_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_PhoneMount": {
+     "before": {
+      "world": [
+       0.046,
+       0.06,
+       0.158
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       -1.5708
+      ]
+     },
+     "after": {
+      "world": [
+       0.046,
+       0.06,
+       0.158
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       -1.5708
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_DriverEye": {
+     "before": {
+      "world": [
+       -0.75,
+       -0.38,
+       0.28
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.75,
+       -0.38,
+       0.28
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "CAM_Target_Dash": {
+     "before": {
+      "world": [
+       0.046,
+       0.06,
+       0.158
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.046,
+       0.06,
+       0.158
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {
+    "DASH_Root.gauge_glow": {
+     "before": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 1.2
+     },
+     "after": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 1.2
+     },
+     "same": true
+    }
+   },
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 1,
+   "drivers_after": 1,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 1,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 26,
+    "after": 50
+   },
+   "triangles_render": {
+    "before": 5264,
+    "after": 7677,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     1.9509,
+     1.63,
+     1.03
+    ],
+    "after": [
+     1.9509,
+     1.63,
+     1.03
+    ]
+   },
+   "ok": true
+  },
+  "assets/car_cutaway.blend": {
+   "polished": true,
+   "v2_file": "assets/car_cutaway_v2.blend",
+   "anchors_compared": {
+    "CUT_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_Dash": {
+     "before": {
+      "world": [
+       0.6,
+       0.3,
+       0.99
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.6,
+       0.3,
+       0.99
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_WaveStart": {
+     "before": {
+      "world": [
+       0.95,
+       0.4,
+       1.05
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.95,
+       0.4,
+       1.05
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_CabinCenter": {
+     "before": {
+      "world": [
+       -0.3,
+       0.4,
+       1.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.3,
+       0.4,
+       1.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "CAM_Target_Cutaway": {
+     "before": {
+      "world": [
+       -0.1,
+       0.4,
+       0.95
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.1,
+       0.4,
+       0.95
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {},
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 0,
+   "drivers_after": 0,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 0,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 26,
+    "after": 26
+   },
+   "triangles_render": {
+    "before": 3820,
+    "after": 3820,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     4.24,
+     0.92,
+     1.435
+    ],
+    "after": [
+     4.24,
+     0.92,
+     1.435
+    ]
+   },
+   "ok": true
+  },
+  "assets/phone_ui_screens.blend": {
+   "polished": true,
+   "v2_file": "assets/phone_ui_screens_v2.blend",
+   "anchors_compared": {
+    "PHONEUI_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "PHONEUI_AlertGroup": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "PHONEUI_CallGroup": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {
+    "PHONEUI_Root.alert_visible": {
+     "before": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "PHONEUI_Root.call_visible": {
+     "before": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "PHONEUI_Root.countdown": {
+     "before": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "PHONEUI_Root.ui_glow": {
+     "before": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 1.5
+     },
+     "after": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 1.5
+     },
+     "same": true
+    }
+   },
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 20,
+   "drivers_after": 20,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 14,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 32,
+    "after": 33
+   },
+   "triangles_render": {
+    "before": 2932,
+    "after": 3188,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "after": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "ok": true
+  },
+  "assets/fx_schematics.blend": {
+   "polished": true,
+   "v2_file": "assets/fx_schematics_v2.blend",
+   "anchors_compared": {
+    "FXWAVE_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "FXSOUND_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "FXCALL_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "FXGPS_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "FXSIG_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "ANCHOR_SignalEnd": {
+     "before": {
+      "world": [
+       -0.022,
+       -0.0013,
+       0.031
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       -0.022,
+       -0.0013,
+       0.031
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {
+    "FXCALL_Root.phase": {
+     "before": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "FXCALL_Root.strength": {
+     "before": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 2.5
+     },
+     "after": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 2.5
+     },
+     "same": true
+    },
+    "FXGPS_Root.progress": {
+     "before": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "FXGPS_Root.strength": {
+     "before": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 3.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 3.0
+     },
+     "same": true
+    },
+    "FXSIG_Root.flow": {
+     "before": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "FXSIG_Root.strength": {
+     "before": {
+      "min": 0.0,
+      "max": 20.0,
+      "default": 3.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 20.0,
+      "default": 3.0
+     },
+     "same": true
+    },
+    "FXSOUND_Root.phase": {
+     "before": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "FXSOUND_Root.strength": {
+     "before": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 2.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 2.0
+     },
+     "same": true
+    },
+    "FXWAVE_Root.travel": {
+     "before": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    },
+    "FXWAVE_Root.strength": {
+     "before": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 2.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 10.0,
+      "default": 2.0
+     },
+     "same": true
+    }
+   },
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 92,
+   "drivers_after": 101,
+   "drivers_missing_after": [],
+   "drivers_added": [
+    [
+     "OB:FXGPS_StopHalo",
+     "scale",
+     0
+    ],
+    [
+     "OB:FXGPS_StopHalo",
+     "scale",
+     1
+    ],
+    [
+     "OB:FXGPS_StopHalo",
+     "scale",
+     2
+    ],
+    [
+     "OB:FXGPS_StopPinHead",
+     "scale",
+     0
+    ],
+    [
+     "OB:FXGPS_StopPinHead",
+     "scale",
+     1
+    ],
+    [
+     "OB:FXGPS_StopPinHead",
+     "scale",
+     2
+    ],
+    [
+     "OB:FXGPS_StopPinPost",
+     "scale",
+     0
+    ],
+    [
+     "OB:FXGPS_StopPinPost",
+     "scale",
+     1
+    ],
+    [
+     "OB:FXGPS_StopPinPost",
+     "scale",
+     2
+    ]
+   ],
+   "drivers_repointed_by_socket_name": 15,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 53,
+    "after": 56
+   },
+   "triangles_render": {
+    "before": 7188,
+    "after": 9244,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     24.516,
+     0.5,
+     0.6046
+    ],
+    "after": [
+     24.516,
+     0.5,
+     3.1266
+    ]
+   },
+   "ok": true
+  },
+  "assets/mini_cars.blend": {
+   "polished": true,
+   "v2_file": "assets/mini_cars_v2.blend",
+   "anchors_compared": {
+    "MINI_Root": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    },
+    "CAM_Target_MiniCars": {
+     "before": {
+      "world": [
+       0.0,
+       0.0,
+       0.05
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "after": {
+      "world": [
+       0.0,
+       0.0,
+       0.05
+      ],
+      "rot": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "same": true
+    }
+   },
+   "controls_compared": {
+    "MINI_Root.drive": {
+     "before": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "after": {
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+     },
+     "same": true
+    }
+   },
+   "controls_added": [],
+   "collections_same_names": true,
+   "collection_members_removed": {},
+   "drivers_before": 73,
+   "drivers_after": 73,
+   "drivers_missing_after": [],
+   "drivers_added": [],
+   "drivers_repointed_by_socket_name": 1,
+   "shape_keys_same": true,
+   "objects": {
+    "before": 85,
+    "after": 85
+   },
+   "triangles_render": {
+    "before": 2024,
+    "after": 2024,
+    "under_300k": true
+   },
+   "bbox_size": {
+    "before": [
+     5.07,
+     3.2,
+     0.226
+    ],
+    "after": [
+     5.07,
+     3.2,
+     0.226
+    ]
+   },
+   "ok": true
+  }
+ },
+ "control_tests": {
+  "phone_exterior: shell_opacity=0.25 -> frame alpha": {
+   "original_report_5_3": 0.25,
+   "originals_in_5_2": 0.25,
+   "v2_in_5_2": 0.25,
+   "v2_equals_original_report": true
+  },
+  "phone_exterior: screen_glow=4 -> emission strength": {
+   "original_report_5_3": 4.0,
+   "originals_in_5_2": 0.3,
+   "v2_in_5_2": 4.0,
+   "v2_equals_original_report": true
+  },
+  "car_stylized: wheel_rotation=1.5 -> wheel Y rotation": {
+   "original_report_5_3": 1.5,
+   "originals_in_5_2": 1.5,
+   "v2_in_5_2": 1.5,
+   "v2_equals_original_report": true
+  },
+  "car_stylized: headlight_glow=7 -> emission (new check)": {
+   "original_report_5_3": null,
+   "originals_in_5_2": 2.0,
+   "v2_in_5_2": 7.0,
+   "v2_equals_originals_in_5_2": false,
+   "note": "check added in polish phase (not in earlier reports)"
+  },
+  "road_set: barrier face x - car stop x (expect 2.12 = bumper anchor)": {
+   "original_report_5_3": null,
+   "originals_in_5_2": 2.12,
+   "v2_in_5_2": 2.12,
+   "v2_equals_originals_in_5_2": true,
+   "note": "check added in polish phase (not in earlier reports)"
+  },
+  "phone_interior_concept: glow_accel=5 -> emission strength": {
+   "original_report_5_3": 5.0,
+   "originals_in_5_2": 0.0,
+   "v2_in_5_2": 5.0,
+   "v2_equals_original_report": true
+  },
+  "phone_interior_concept: fits_inside_phone_shell": {
+   "original_report_5_3": true,
+   "originals_in_5_2": true,
+   "v2_in_5_2": true,
+   "v2_equals_original_report": true
+  },
+  "sensor_accel: displacement=1 -> mass x (expect 0.38)": {
+   "original_report_5_3": 0.38,
+   "originals_in_5_2": 0.38,
+   "v2_in_5_2": 0.38,
+   "v2_equals_original_report": true
+  },
+  "sensor_accel: displacement=1 -> west spring length (expect 1.03)": {
+   "original_report_5_3": 1.03,
+   "originals_in_5_2": 1.03,
+   "v2_in_5_2": 1.03,
+   "v2_equals_original_report": true
+  },
+  "sensor_accel: displacement=1 -> east spring length (expect 0.27)": {
+   "original_report_5_3": 0.27,
+   "originals_in_5_2": 0.27,
+   "v2_in_5_2": 0.27,
+   "v2_equals_original_report": true
+  },
+  "sensor_accel: displacement=1 -> clearance moving finger tip to fixed block (must be > 0)": {
+   "original_report_5_3": 0.02,
+   "originals_in_5_2": 0.02,
+   "v2_in_5_2": 0.02,
+   "v2_equals_original_report": true
+  },
+  "sensor_gyro: twist=1 -> rotor Z degrees (expect 40)": {
+   "original_report_5_3": 40.0,
+   "originals_in_5_2": 40.0,
+   "v2_in_5_2": 40.0,
+   "v2_equals_original_report": true
+  },
+  "sensor_gyro: vibration=1 -> rotor scale x,y (expect 1.14, 0.86)": {
+   "original_report_5_3": [
+    1.14,
+    0.86
+   ],
+   "originals_in_5_2": [
+    1.14,
+    0.86
+   ],
+   "v2_in_5_2": [
+    1.14,
+    0.86
+   ],
+   "v2_equals_original_report": true
+  },
+  "sensor_baro: pressure=1 -> lowest membrane point, local z (expect about -0.33)": {
+   "original_report_5_3": -0.332,
+   "originals_in_5_2": -0.332,
+   "v2_in_5_2": -0.332,
+   "v2_equals_original_report": true
+  },
+  "dash missing": {
+   "original_report_5_3": [],
+   "originals_in_5_2": [],
+   "v2_in_5_2": [],
+   "v2_equals_original_report": true
+  },
+  "dash mount rotation z deg (expect -90)": {
+   "original_report_5_3": -90.0,
+   "originals_in_5_2": -90.0,
+   "v2_in_5_2": -90.0,
+   "v2_equals_original_report": true
+  },
+  "dash gauge_glow=3 -> gauge emission (new check)": {
+   "original_report_5_3": null,
+   "originals_in_5_2": 1.2,
+   "v2_in_5_2": 3.0,
+   "v2_equals_originals_in_5_2": false,
+   "note": "check added in polish phase (not in earlier reports)"
+  },
+  "cutaway missing": {
+   "original_report_5_3": [],
+   "originals_in_5_2": [],
+   "v2_in_5_2": [],
+   "v2_equals_original_report": true
+  },
+  "cutaway y range (expect open side at about 0)": {
+   "original_report_5_3": [
+    0.0,
+    0.92
+   ],
+   "originals_in_5_2": [
+    0.0,
+    0.92
+   ],
+   "v2_in_5_2": [
+    0.0,
+    0.92
+   ],
+   "v2_equals_original_report": true
+  },
+  "ui default: alert/call group scale (expect 0, 0)": {
+   "original_report_5_3": [
+    0.0,
+    0.0
+   ],
+   "originals_in_5_2": [
+    0.0,
+    0.0
+   ],
+   "v2_in_5_2": [
+    0.0,
+    0.0
+   ],
+   "v2_equals_original_report": true
+  },
+  "ui alert_visible=1 -> alert scale (expect 1)": {
+   "original_report_5_3": 1.0,
+   "originals_in_5_2": 1.0,
+   "v2_in_5_2": 1.0,
+   "v2_equals_original_report": true
+  },
+  "ui countdown=0.5 -> dot 3, dot 7, dot 9 emission (expect 3, 0.1, 0.1)": {
+   "original_report_5_3": [
+    3.0,
+    0.1,
+    0.1
+   ],
+   "originals_in_5_2": [
+    0.1,
+    0.1,
+    0.1
+   ],
+   "v2_in_5_2": [
+    3.0,
+    0.1,
+    0.1
+   ],
+   "v2_equals_original_report": true
+  },
+  "ui sits in front of the screen: y range (screen front is -0.00427)": {
+   "original_report_5_3": [
+    -0.0053,
+    0.0
+   ],
+   "originals_in_5_2": [
+    -0.0053,
+    0.0
+   ],
+   "v2_in_5_2": [
+    -0.0053,
+    0.0
+   ],
+   "v2_equals_original_report": true
+  },
+  "ui call_visible=1 -> call scale; ui_glow=4 -> call bg emission (new check)": {
+   "original_report_5_3": null,
+   "originals_in_5_2": [
+    1.0,
+    1.5
+   ],
+   "v2_in_5_2": [
+    1.0,
+    4.0
+   ],
+   "v2_equals_originals_in_5_2": false,
+   "note": "check added in polish phase (not in earlier reports)"
+  },
+  "fx missing": {
+   "original_report_5_3": [],
+   "originals_in_5_2": [],
+   "v2_in_5_2": [],
+   "v2_equals_original_report": true
+  },
+  "wave travel=1 -> mover x (expect 1.0)": {
+   "original_report_5_3": 1.0,
+   "originals_in_5_2": 1.0,
+   "v2_in_5_2": 1.0,
+   "v2_equals_original_report": true
+  },
+  "sound phase=1 -> ring 1 scale (expect 0.08)": {
+   "original_report_5_3": 0.08,
+   "originals_in_5_2": 0.08,
+   "v2_in_5_2": 0.08,
+   "v2_equals_original_report": true
+  },
+  "call phase=1 -> arc 1 z, scale (expect 0.6, 1.8)": {
+   "original_report_5_3": [
+    0.6,
+    1.8
+   ],
+   "originals_in_5_2": [
+    0.6,
+    1.8
+   ],
+   "v2_in_5_2": [
+    0.6,
+    1.8
+   ],
+   "v2_equals_original_report": true
+  },
+  "gps progress=0.5 -> dot 7, dot 8, dot 9 scale (expect 1, 0, 0)": {
+   "original_report_5_3": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "originals_in_5_2": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "v2_in_5_2": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "v2_equals_original_report": true
+  },
+  "signal flow=1 -> baro pulse x,z (expect -0.0285, 0.031)": {
+   "original_report_5_3": [
+    -0.0285,
+    0.031
+   ],
+   "originals_in_5_2": [
+    -0.0285,
+    0.031
+   ],
+   "v2_in_5_2": [
+    -0.0285,
+    0.031
+   ],
+   "v2_equals_original_report": true
+  },
+  "signal flow=0.5 -> mic pulse x,z (expect -0.0105, about -0.0165)": {
+   "original_report_5_3": [
+    -0.0105,
+    -0.0165
+   ],
+   "originals_in_5_2": [
+    -0.0105,
+    -0.0165
+   ],
+   "v2_in_5_2": [
+    -0.0105,
+    -0.0165
+   ],
+   "v2_equals_original_report": true
+  },
+  "gps progress=1 -> last dot scale (new check, expect 1)": {
+   "original_report_5_3": null,
+   "originals_in_5_2": 1.0,
+   "v2_in_5_2": 1.0,
+   "v2_equals_originals_in_5_2": true,
+   "note": "check added in polish phase (not in earlier reports)"
+  },
+  "mini drive=1 -> normal car moved (expect 1.5)": {
+   "original_report_5_3": 1.5,
+   "originals_in_5_2": 1.5,
+   "v2_in_5_2": 1.5,
+   "v2_equals_original_report": true
+  },
+  "mini drive=1 -> marked car moved (expect 0.9, stopped early)": {
+   "original_report_5_3": 0.9,
+   "originals_in_5_2": 0.9,
+   "v2_in_5_2": 0.9,
+   "v2_equals_original_report": true
+  },
+  "mini drive=1 -> marked car emission (expect 6)": {
+   "original_report_5_3": 6.0,
+   "originals_in_5_2": 0.4,
+   "v2_in_5_2": 6.0,
+   "v2_equals_original_report": true
+  },
+  "mini car objects": {
+   "original_report_5_3": 72,
+   "originals_in_5_2": 72,
+   "v2_in_5_2": 72,
+   "v2_equals_original_report": true
+  },
+  "schematic_effects: anchors missing": {
+   "original_report_5_3": null,
+   "originals_in_5_2": [],
+   "v2_in_5_2": [],
+   "v2_equals_originals_in_5_2": true,
+   "note": "check added in polish phase (not in earlier reports)"
+  }
+ },
+ "summary": {
+  "structure_ok_all_files": true,
+  "all_old_control_tests_identical_to_original_reports": true,
+  "tests_compared_with_original_reports": 31
+ },
+ "notes": [
+  "Originals were saved by Blender 5.3; only 5.2.3 is installed here. In 5.2.3 the original files' material drivers (inputs[31], inputs[4]) hit the wrong Principled socket, so emission tests on the ORIGINAL files give wrong numbers in 5.2 (column originals_in_5_2). The v2 files address the same sockets by name, so they match the 5.3 report numbers.",
+  "Controlling property, target socket, generator offset/gain and clamps are unchanged; only the path text changed from index to name.",
+  "drivers_added lists the stop-marker drivers in fx_schematics_v2 (same rule as FXGPS_Dot_14)."
+ ]
+}

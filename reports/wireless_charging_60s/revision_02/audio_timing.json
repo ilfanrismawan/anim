@@ -1,0 +1,15 @@
+{
+  "sample_rate": 44100,
+  "channels": 1,
+  "decoded_format": "s16le",
+  "decoded_samples": 2968704,
+  "audio_duration_seconds": 67.31755102040816,
+  "fps": 30,
+  "total_frames": 2020,
+  "video_duration_seconds": 67.33333333333333,
+  "final_frame_padding_seconds": 0.015782312925168185,
+  "measurement": "Full MP3 decode to PCM; samples calculated from byte count",
+  "audio_source_sha256": "6b83454576b70e521839d78dd458122eb7924be4dd601cb3b4b7da5a8243a2a3",
+  "audio_editing": "None; original MP3 unchanged",
+  "scene_alignment_verified": false
+}

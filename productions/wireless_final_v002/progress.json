@@ -1,0 +1,14 @@
+{
+  "shot": "S24",
+  "frame": 2020,
+  "total_frames": 2020,
+  "new_frames_this_run": 1651,
+  "resumed_frames": 369,
+  "elapsed_seconds": 13914.545341968536,
+  "last_frame_seconds": 8.566676139831543,
+  "source_sha256": "9ce7359ca33859a8cb9e0ab5d9ae19c19304a8dc5ab256b7dc13acc178da3120",
+  "state": "render_and_encoding_complete",
+  "render_method": "cached animation per contiguous shot range",
+  "frames_validated": 2020,
+  "shots_encoded": 24
+}

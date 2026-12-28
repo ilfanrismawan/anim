@@ -1,0 +1,20 @@
+# Segmen v3 (timing VO rekaman). <ID> <blend> <frame awal> <frame akhir>; segmen > 600 frame dibelah A/B supaya render paralel seimbang
+# Dirender di Vast.ai, digabung lagi oleh scripts/gabung_final.py
+S01 scenes/S01.blend 1 191
+S02 scenes/S02.blend 192 517
+S03 scenes/S03.blend 518 726
+S04A scenes/S04.blend 727 1175
+S04B scenes/S04.blend 1176 1623
+S05A scenes/S05.blend 1624 2061
+S05B scenes/S05.blend 2062 2499
+S06A scenes/S06.blend 2500 2804
+S06B scenes/S06.blend 2805 3109
+S07A scenes/S07.blend 3110 3653
+S07B scenes/S07.blend 3654 4197
+S08A scenes/S08.blend 4198 4515
+S08B scenes/S08.blend 4516 4833
+S09 scenes/S09.blend 4834 5196
+S10 scenes/S10.blend 5197 5635
+S11A scenes/S11.blend 5636 6029
+S11B scenes/S11.blend 6030 6422
+S12 scenes/S12.blend 6423 6924

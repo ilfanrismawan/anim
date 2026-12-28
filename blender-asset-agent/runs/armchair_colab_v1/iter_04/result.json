@@ -1,0 +1,79 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_04\\asset.py",
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 10,
+  "meshes": 7,
+  "faces": 176,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.39,
+   -0.2519,
+   -0.3276
+  ],
+  "bbox_max": [
+   0.39,
+   0.2519,
+   0.8
+  ],
+  "dims_m": [
+   0.78,
+   0.5037,
+   1.1276
+  ],
+  "no_material": [],
+  "floating_parts": [
+   {
+    "part": "Cushion",
+    "nearest": "Leg",
+    "gap_m": 0.1369
+   },
+   {
+    "part": "Backrest",
+    "nearest": "SeatFrame",
+    "gap_m": 0.0048
+   },
+   {
+    "part": "Leg",
+    "nearest": "Cushion",
+    "gap_m": 0.1369
+   },
+   {
+    "part": "Leg.001",
+    "nearest": "Cushion",
+    "gap_m": 0.1369
+   },
+   {
+    "part": "Leg.002",
+    "nearest": "Cushion",
+    "gap_m": 0.1369
+   },
+   {
+    "part": "Leg.003",
+    "nearest": "Cushion",
+    "gap_m": 0.1369
+   }
+  ],
+  "issues": [
+   "Asset does not rest on the ground: lowest point z=-0.328 m (should be 0). Shift the parts that reach z=-0.328 by +0.328 m in Z (move the parts, not the root).",
+   "Part 'Cushion' floats: not connected to the rest of the asset. Nearest part is 'Leg', 137 mm away. Move or resize it so it touches that part.",
+   "Part 'Backrest' floats: not connected to the rest of the asset. Nearest part is 'SeatFrame', 5 mm away. Move or resize it so it touches that part.",
+   "Part 'Leg' floats: not connected to the rest of the asset. Nearest part is 'Cushion', 137 mm away. Move or resize it so it touches that part.",
+   "Part 'Leg.001' floats: not connected to the rest of the asset. Nearest part is 'Cushion', 137 mm away. Move or resize it so it touches that part.",
+   "Part 'Leg.002' floats: not connected to the rest of the asset. Nearest part is 'Cushion', 137 mm away. Move or resize it so it touches that part.",
+   "Part 'Leg.003' floats: not connected to the rest of the asset. Nearest part is 'Cushion', 137 mm away. Move or resize it so it touches that part."
+  ]
+ },
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_04\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_04\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_04\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_04\\view_top34.png"
+ ],
+ "blender": "5.2.3 LTS",
+ "exec_seconds": 0.16,
+ "blend": "D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_04\\asset.blend",
+ "total_seconds": 5.12
+}

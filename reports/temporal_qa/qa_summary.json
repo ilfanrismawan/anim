@@ -1,0 +1,25 @@
+{
+  "tested_rendered_frames": 98,
+  "protected_files_unchanged": 64,
+  "state_comparison_errors": [],
+  "sample_recommendations": {
+    "1": 32,
+    "2": 32,
+    "3": 32,
+    "4": 32,
+    "5": 32,
+    "6": {
+      "1203-1259": 32,
+      "1260-1289": 64,
+      "1290-1378": 32
+    },
+    "7": 32
+  },
+  "ui_64_to_32_measured_time_ratio": 1.6900930609874778,
+  "field_presentation_measured_time_ratio": 1.0940762555524672,
+  "original_benchmark_calibrated_estimate_hours": 10.930525509383923,
+  "current_qa_refreshed_estimate_hours": 9.453115422362902,
+  "estimate_method": "Original untouched seven-frame benchmark, adjusted by matched field range ratio and measured UI64/32 ratio for only 30 UI frames. Refreshed estimate substitutes short QA means for shots2/4/6, retains previous benchmark means for shots1/3/5/7. Neither estimator measures every final frame.",
+  "verified_command_plans": 9,
+  "full_final_render_started": false
+}

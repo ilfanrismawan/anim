@@ -1,0 +1,62 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.000,malam,serangga_malam,sfx_01_serangga_malam.mp3,-24,0.07965
+2,0.250,jam tiga,jam_berdetak,sfx_02_jam_berdetak.mp3,-12,0.56999
+3,2.200,push rank,ketuk_layar,sfx_03_ketuk_layar.mp3,-17,0.57343
+4,2.420,push rank,ketuk_layar,sfx_04_ketuk_layar.mp3,-17,0.57343
+5,2.750,push rank,ketuk_layar,sfx_05_ketuk_layar.mp3,-17,0.57343
+6,3.000,push rank,ketuk_layar,sfx_06_ketuk_layar.mp3,-17,0.57343
+7,5.020,voice chat,masuk_voice_chat,sfx_07_masuk_voice_chat.mp3,-13,0.15138
+8,10.340,Gas,gas_motor,sfx_08_gas_motor.mp3,-9,0.35858
+9,12.450,azan subuh,ayam_jago,sfx_09_ayam_jago.mp3,-11,0.23148
+10,13.460,alarm,alarm_hp,sfx_10_alarm_hp.mp3,-11,0.20269
+11,18.620,mandi,guyuran_air,sfx_11_guyuran_air.mp3,-9,0.57343
+12,19.300,cabut,ambil_tas,sfx_12_ambil_tas.mp3,-11,0.53832
+13,19.780,sekolah,pintu,sfx_13_pintu.mp3,-9,0.57343
+14,23.850,papan tulis,spidol,sfx_14_spidol.mp3,-14,0.48551
+15,25.950,geser,papan_bergeser,sfx_15_papan_bergeser.mp3,-14,0.18496
+16,27.920,kucek,kucek_mata,sfx_16_kucek_mata.mp3,-13,0.25852
+17,33.350,nge-chat,chat_jule,sfx_17_chat_jule.mp3,-10,0.22011
+18,35.860,malam,lampu_mati,sfx_18_lampu_mati.mp3,-7,0.57343
+19,35.950,malam,serangga_malam,sfx_19_serangga_malam.mp3,-24,0.07813
+20,38.650,jam dua,jam_berdetak,sfx_20_jam_berdetak.mp3,-12,0.57343
+21,40.000,mabar,ketuk_layar,sfx_21_ketuk_layar.mp3,-17,0.57343
+22,40.250,mabar,ketuk_layar,sfx_22_ketuk_layar.mp3,-17,0.57343
+23,40.500,mabar,ketuk_layar,sfx_23_ketuk_layar.mp3,-17,0.57343
+24,40.700,mabar,ketuk_layar,sfx_24_ketuk_layar.mp3,-17,0.57343
+25,43.400,jaket,jaket_bergesek,sfx_25_jaket_bergesek.mp3,-11,0.35865
+26,46.360,senter,senter_diklik,sfx_26_senter_diklik.mp3,-5,0.57343
+27,53.500,jaketnya,jaket_bergesek,sfx_27_jaket_bergesek.mp3,-10,0.33990
+28,54.600,pindah,kursi_bergeser,sfx_28_kursi_bergeser.mp3,-11,0.24906
+29,55.450,jantung,detak_jantung,sfx_29_detak_jantung.mp3,-8,0.57343
+30,59.200,lihat,tarik_selimut,sfx_30_tarik_selimut.mp3,-14,0.38110
+31,63.000,sepi,jam_berdetak,sfx_31_jam_berdetak.mp3,-17,0.33803
+32,65.900,manggil,panggilan_samar,sfx_32_panggilan_samar.mp3,-15,0.15379
+33,67.600,pelan,panggilan_samar,sfx_33_panggilan_samar.mp3,-13,0.21171
+34,68.500,selimut,selimut_bergerak,sfx_34_selimut_bergerak.mp3,-13,0.22117
+35,71.740,headset,headset_diambil,sfx_35_headset_diambil.mp3,-8,0.57343
+36,73.000,selimut,selimut_dibuka,sfx_36_selimut_dibuka.mp3,-12,0.31636
+37,77.100,kalah,layar_kalah,sfx_37_layar_kalah.mp3,-13,0.15107
+38,81.980,sekali lagi,satu_jari,sfx_38_satu_jari.mp3,-13,0.15583
+39,83.750,subuh,ayam_jago,sfx_39_ayam_jago.mp3,-11,0.23716
+40,86.040,papan tulis,papan_bergeser,sfx_40_papan_bergeser.mp3,-13,0.20659
+41,87.260,jaket,jaket_bergesek,sfx_41_jaket_bergesek.mp3,-10,0.40385
+42,88.200,orang,lampu_nyala,sfx_42_lampu_nyala.mp3,-5,0.57343
+43,92.950,capek,otak_ngorok,sfx_43_otak_ngorok.mp3,-12,0.42941
+44,94.340,salah,salah_tebak,sfx_44_salah_tebak.mp3,-11,0.34505
+45,98.900,semalam,jam_berdetak,sfx_45_jam_berdetak.mp3,-13,0.46418
+46,100.600,benda mati,papan_bergeser,sfx_46_papan_bergeser.mp3,-13,0.20752
+47,102.740,besoknya,lampu_mati,sfx_47_lampu_mati.mp3,-8,0.57343
+48,103.600,jaket,jaket_bergesek,sfx_48_jaket_bergesek.mp3,-10,0.40385
+49,106.400,alarm,alarm_otak,sfx_49_alarm_otak.mp3,-10,0.23821
+50,108.000,sensitif,alarm_otak,sfx_50_alarm_otak.mp3,-11,0.18766
+51,109.260,rem,rem_selip,sfx_51_rem_selip.mp3,-12,0.24030
+52,111.300,serem,detak_jantung,sfx_52_detak_jantung.mp3,-10,0.57343
+53,115.400,kucing,kucing,sfx_53_kucing.mp3,-10,0.22436
+54,118.600,molor,ngorok,sfx_54_ngorok.mp3,-10,0.49013
+55,122.800,nge-chat,notif_jule,sfx_55_notif_jule.mp3,-10,0.22011
+56,125.140,matiin,layar_mati,sfx_56_layar_mati.mp3,-7,0.57343
+57,126.760,tonjok,ayunan,sfx_57_ayunan.mp3,-15,0.21315
+58,127.400,dadanya,tonjokan,sfx_58_tonjokan.mp3,-5,0.57343
+59,128.150,Netflix,dentuman_generik,sfx_59_dentuman_generik.mp3,-6,0.57343
+60,129.000,malam,serangga_malam,sfx_60_serangga_malam.mp3,-24,0.08930
+61,129.400,besok,notif_lagi,sfx_61_notif_lagi.mp3,-12,0.17484

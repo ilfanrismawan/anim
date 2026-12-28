@@ -1,0 +1,50 @@
+{
+  "engine": "BLENDER_EEVEE",
+  "blender_version": "5.2.3 LTS",
+  "resolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "fps": 60,
+  "duration_seconds": 81.5,
+  "total_frames": 4890,
+  "audio": "Original VO timing and playback speed unchanged",
+  "full_render_status": "SHOT_05_RENDERED_QA_PASSED_WAITING_FOR_CAPCUT",
+  "current_preview": {
+    "engine": "BLENDER_EEVEE",
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "frames": 135,
+    "duration_seconds": 4.5,
+    "status": "rendered_preview_only"
+  },
+  "rules": [
+    "Render independent shots only.",
+    "Use Eevee for every production frame.",
+    "Retiming from 30fps plan preserves seconds; scale keyframe frames and convert frame-based drivers to seconds.",
+    "CapCut remains the only assembly/editing stage.",
+    "Do not render Shot 02 until Shot 01 import is confirmed in CapCut."
+  ],
+  "current_full_render": {
+    "shot_id": "SHOT_05",
+    "engine": "BLENDER_EEVEE",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 192,
+    "completed_frames": 192,
+    "duration_seconds": 3.2,
+    "status": "RENDERED_QA_PASSED",
+    "render_file": "shot_05/S05_holder_motor_full_1080x1920_60fps.mp4",
+    "science_note": "Uses existing exterior camera cluster; internal OIS elements are not claimed or shown."
+  },
+  "next_shot": {
+    "shot_id": "SHOT_06",
+    "status": "AWAITING_USER_REVIEW_OF_SHOT_05_AND_CAPCUT_IMPORT",
+    "preview_mode": "PNG_STILLS_ONLY",
+    "preview_video_created": false,
+    "full_render_target": "1080x1920 Eevee at 60fps after user review"
+  },
+  "episode_status": "IN_PROGRESS; Shot 01 through Shot 05 rendered as separate clips; CapCut edit confirmation required before Shot 06"
+}

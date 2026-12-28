@@ -1,0 +1,30 @@
+         79691 function calls (79305 primitive calls) in 0.645 seconds
+
+   Ordered by: cumulative time
+   List reduced from 136 to 22 due to restriction <22>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.054    0.054    0.776    0.776 D:\Anim\scripts\09_assemble_scene.py:12(evaluate_frame)
+        1    0.001    0.001    0.299    0.299 D:\Anim\scripts\09_integrate_scientific_fx.py:10(update_scientific)
+       56    0.000    0.000    0.233    0.004 C:\Users\user\AppData\Local\Programs\Blender\blender-5.2.3-windows-x64\5.2\python\Lib\json\__init__.py:304(loads)
+       56    0.000    0.000    0.232    0.004 C:\Users\user\AppData\Local\Programs\Blender\blender-5.2.3-windows-x64\5.2\python\Lib\json\decoder.py:340(decode)
+       56    0.231    0.004    0.231    0.004 C:\Users\user\AppData\Local\Programs\Blender\blender-5.2.3-windows-x64\5.2\python\Lib\json\decoder.py:351(raw_decode)
+        1    0.003    0.003    0.217    0.217 D:\Anim\scripts\09_animate_cameras.py:17(animate_camera)
+        1    0.044    0.044    0.206    0.206 D:\Anim\scripts\08_build_cameras.py:11(evaluated_points)
+        1    0.011    0.011    0.144    0.144 D:\Anim\scripts\05_field_controls.py:74(update_field)
+        1    0.019    0.019    0.126    0.126 D:\Anim\scripts\06_animation_controls.py:73(update_measurements)
+        1    0.033    0.033    0.126    0.126 D:\Anim\scripts\07_animation_controls.py:26(update_ui)
+        1    0.001    0.001    0.093    0.093 D:\Anim\scripts\04_electrode_controls.py:49(set_touch_visualization)
+       15    0.000    0.000    0.093    0.006 D:\Anim\scripts\07_animation_controls.py:14(config)
+       14    0.005    0.000    0.091    0.007 D:\Anim\scripts\07_animation_controls.py:15(control)
+        2    0.000    0.000    0.083    0.041 D:\Anim\scripts\07_animation_controls.py:23(get_ui_state)
+5691/5683    0.017    0.000    0.083    0.000 {built-in method builtins.max}
+     4352    0.016    0.000    0.082    0.000 {built-in method builtins.min}
+        2    0.000    0.000    0.079    0.039 D:\Anim\scripts\07_animation_controls.py:18(settings)
+        8    0.000    0.000    0.072    0.009 D:\Anim\scripts\04_electrode_controls.py:12(config)
+        4    0.059    0.015    0.067    0.017 D:\Anim\scripts\05_field_controls.py:35(glass_frame)
+        1    0.001    0.001    0.060    0.060 D:\Anim\scripts\06_animation_controls.py:27(_calculate)
+        3    0.002    0.001    0.056    0.019 D:\Anim\scripts\05_field_controls.py:39(get_field_state)
+        1    0.035    0.035    0.055    0.055 D:\Anim\scripts\04_electrode_controls.py:28(update_visualization)
+
+

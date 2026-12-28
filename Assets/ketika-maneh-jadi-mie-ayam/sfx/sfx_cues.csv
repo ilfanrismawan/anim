@@ -1,0 +1,42 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.000,tidur,malam,sfx_01_malam.mp3,-25,0.08332
+2,0.700,kebangun,selimut,sfx_02_selimut.mp3,-13,0.32533
+3,2.400,mie ayam,kuah_mendidih,sfx_03_kuah_mendidih.mp3,-10,0.56399
+4,6.450,minta,kertas_terbang,sfx_04_kertas_terbang.mp3,-12,0.53761
+5,8.000,tanda,kertas_nempel,sfx_05_kertas_nempel.mp3,-12,0.56399
+6,8.240,tangan,pulpen,sfx_06_pulpen.mp3,-10,0.56399
+7,8.700,listrik,dengung_listrik,sfx_07_dengung_listrik.mp3,-9,0.33910
+8,10.450,sundel,tawa_melengking,sfx_08_tawa_melengking.mp3,-8,0.34072
+9,11.160,helm,helm,sfx_09_helm.mp3,-9,0.56399
+10,14.550,risoles,gigitan_renyah,sfx_10_gigitan_renyah.mp3,-6,0.56399
+11,14.980,risoles,kulit_pecah,sfx_11_kulit_pecah.mp3,-6,0.56399
+12,15.220,vario,motor_digas,sfx_12_motor_digas.mp3,-8,0.45982
+13,16.620,160 cc,klakson,sfx_13_klakson.mp3,-9,0.22597
+14,18.000,bubur,bubur_tumpah,sfx_14_bubur_tumpah.mp3,-8,0.56399
+15,19.100,Pak Wowo,langkah_1,sfx_15_langkah_1.mp3,-11,0.56399
+16,19.450,Pak Wowo,langkah_2,sfx_16_langkah_2.mp3,-10,0.56399
+17,19.800,Pak Wowo,langkah_3,sfx_17_langkah_3.mp3,-9,0.56399
+18,21.100,marah,ketel_mendidih,sfx_18_ketel_mendidih.mp3,-12,0.13744
+19,23.120,speaker,toa_berdenging,sfx_19_toa_berdenging.mp3,-10,0.14473
+20,24.120,masjid,mendarat,sfx_20_mendarat.mp3,-9,0.56399
+21,25.820,hari Pahlawan,genderang_upacara,sfx_21_genderang_upacara.mp3,-12,0.45847
+22,29.300,makanya,tuang_kuah,sfx_22_tuang_kuah.mp3,-13,0.56399
+23,31.120,nyimpan,kartu_dicabut,sfx_23_kartu_dicabut.mp3,-10,0.56399
+24,31.500,KTP,kartu_jatuh,sfx_24_kartu_jatuh.mp3,-9,0.56399
+25,32.420,ramen,kuah_mendidih,sfx_25_kuah_mendidih.mp3,-10,0.56399
+26,34.700,kipas,kipas_angin,sfx_26_kipas_angin.mp3,-11,0.37716
+27,35.580,scroll,scroll_1,sfx_27_scroll_1.mp3,-11,0.43788
+28,35.920,TikTok,scroll_2,sfx_28_scroll_2.mp3,-11,0.38103
+29,37.280,PNS,cap_stempel,sfx_29_cap_stempel.mp3,-7,0.56399
+30,38.300,streamer,hadiah_live,sfx_30_hadiah_live.mp3,-13,0.56399
+31,40.320,grup,chat_1,sfx_31_chat_1.mp3,-11,0.22225
+32,41.520,keluarga,chat_2,sfx_32_chat_2.mp3,-12,0.19808
+33,42.620,zaman dulu,chat_3,sfx_33_chat_3.mp3,-12,0.19808
+34,44.550,bersihin,sikat_wc,sfx_34_sikat_wc.mp3,-11,0.31991
+35,45.240,WC,siram_wc,sfx_35_siram_wc.mp3,-10,0.38065
+36,46.280,ngambek,sikut,sfx_36_sikut.mp3,-11,0.56399
+37,49.500,badai,angin_badai,sfx_37_angin_badai.mp3,-9,0.56399
+38,49.700,badai,petir,sfx_38_petir.mp3,-6,0.51498
+39,50.020,cicilan,koin_jatuh,sfx_39_koin_jatuh.mp3,-11,0.56399
+40,51.600,kipas,kipas_kencang,sfx_40_kipas_kencang.mp3,-11,0.40974
+41,52.140,masuk angin,bersin,sfx_41_bersin.mp3,-6,0.56399

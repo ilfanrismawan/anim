@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "project": "naha-pas-ketindihan-sok-aya-sosok",
+  "assets": [
+    {
+      "id": "SET_bedroom",
+      "path": "../ketindihan/assets/SET_bedroom.blend",
+      "status": "reused (read-only)",
+      "collection": "SET_bedroom",
+      "shots": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07A",
+        "S07B",
+        "S08",
+        "S12",
+        "S14A",
+        "S14B",
+        "S15"
+      ],
+      "notes": "Bed frame clearance only 0.10 m (BED_Frame z 0.10-0.30) -> cat must be kitten-scaled in S08. S07A/B: duplicate as linked copies for the 3 'country' rooms.",
+      "phase": "02-master-assets (reused from ketindihan)"
+    },
+    {
+      "id": "CHR_kid",
+      "path": "../ketindihan/assets/CHR_kid.blend",
+      "status": "reused (read-only)",
+      "collection": "CHR_kid",
+      "shots": [
+        "S01",
+        "S03",
+        "S04",
+        "S06",
+        "S07A",
+        "S07B",
+        "S09",
+        "S12",
+        "S14A",
+        "S14B",
+        "S15"
+      ],
+      "phase": "02-master-assets (reused from ketindihan)"
+    },
+    {
+      "id": "FX_dream",
+      "path": "../ketindihan/assets/FX_dream.blend",
+      "status": "reused (read-only)",
+      "collection": "FX_dream",
+      "objects_used": [
+        "FX_ShadowFigure",
+        "FX_ChestWeight",
+        "FX_DreamStream"
+      ],
+      "shots": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07B",
+        "S10",
+        "S12",
+        "S13",
+        "S14A",
+        "S15"
+      ],
+      "notes": "MAT_ShadowSmoke churn driver uses frame/30; rewrite to frame/60 in shot scenes (native 60 fps).",
+      "phase": "02-master-assets (reused from ketindihan)"
+    },
+    {
+      "id": "NEURO_brain",
+      "path": "../ketindihan/assets/ASSET_neuro.blend",
+      "status": "reused (read-only)",
+      "collection": "NEURO_brain",
+      "shots": [
+        "S09",
+        "S10",
+        "S11"
+      ],
+      "known_issue": "BRAIN_Root.cutaway does NOT hide BRAIN_Hemisphere.R at render time. In shot scenes: driver_remove('hide_render'/'hide_viewport') on the appended copy, then set hide_render=True explicitly (see scripts/preview_new_assets.py).",
+      "phase": "02-master-assets (reused from ketindihan)"
+    },
+    {
+      "id": "CHR_kid_xray",
+      "path": "../ketindihan/assets/ASSET_xray.blend",
+      "status": "reused (read-only)",
+      "shots": [
+        "S13"
+      ],
+      "phase": "02-master-assets (reused from ketindihan)"
+    },
+    {
+      "id": "PROP_cat_clay",
+      "path": "assets/PROP_cat_clay.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "PROP_cat_clay",
+      "build_script": "scripts/build_new_assets.py -- cat",
+      "source_sha256": "fb591c4fd5e61bf201b6ebe316f8bd1e50418d138ec162b8f036cc0658f31281",
+      "anchors": {
+        "root": "CAT_Root",
+        "list": [
+          "ANCHOR_CatHead"
+        ]
+      },
+      "controls": {
+        "CAT_Root.breath_rate": {
+          "default": 0.33,
+          "desc": "breaths/s"
+        },
+        "CAT_Root.breath_amount": {
+          "default": 1.0,
+          "desc": "0 still .. 1 normal"
+        },
+        "CAT_Root.tail_sway": {
+          "default": 1.0,
+          "desc": "tail-tip sway amount"
+        }
+      },
+      "style": "Clay/Stylized: subsurf L2, roughness 0.68, SSS 0.12, Noise+Voronoi fingerprint bump, soft orange tabby bands; eyes CLOSED (sleeping)",
+      "size": "~0.34 m long, ~0.15 m tall at scale 1. Front = local -Y.",
+      "usage": "S08 under the bed: CAT_Root.scale = 0.6 (kitten) because bed clearance is 0.10 m; e.g. location (0.32, 0.32, 0), rot Z -90 deg to face a camera on the -X side.",
+      "drivers": "simple expressions (work without Python autoexec), frame/60",
+      "shots": [
+        "S08"
+      ],
+      "qa_previews": [
+        "previews/assets/new_cat_studio.png",
+        "previews/assets/new_cat_underbed_S08.png"
+      ],
+      "safety": "No jumpscare: cat never moves suddenly; only breathing + slow tail."
+    },
+    {
+      "id": "FX_alarm_glow",
+      "path": "assets/FX_alarm_glow.blend",
+      "phase": "04-behavior",
+      "status": "complete",
+      "collection": "FX_alarm_glow",
+      "build_script": "scripts/build_new_assets.py -- alarm",
+      "source_sha256": "414f000ca89ab75425e614d974202c2a67409c1de59648df4e240f2287658bc8",
+      "anchors": {
+        "root": "ALARM_Root"
+      },
+      "objects": [
+        "ALARM_Core (emissive fresnel sphere r=0.012 m)",
+        "ALARM_Ring0..2 (expanding fading shells, staggered 1/3 cycle)",
+        "ALARM_Light (point, <=0.8 W, no shadow)"
+      ],
+      "controls": {
+        "ALARM_Root.intensity": {
+          "default": 1.0,
+          "desc": "0 off .. 1 full; keyframe to switch on"
+        },
+        "ALARM_Root.pulse_rate": {
+          "default": 1.2,
+          "desc": "pulses/s, keep <=2 (no strobing)"
+        },
+        "ALARM_Root.ring_size": {
+          "default": 0.05,
+          "desc": "max ring radius m (brain ~0.17 m wide at kid scale; x10 if BRAIN_Root scaled x10)"
+        },
+        "ALARM_Root.time_offset": {
+          "default": 0.0,
+          "desc": "phase shift s"
+        }
+      },
+      "colour": "saturated red-orange (1.0,0.13,0.03), emission <=1.5 so AgX keeps the hue",
+      "usage": "S11: place in front of the medial face of BRAIN_Hemisphere.L (e.g. x=-0.03 at kid scale) with Hemisphere.R hidden; scale ALARM_Root together with BRAIN_Root. Keep brain dream/awake glow low so the red reads.",
+      "drivers": "simple expressions (fmod/pow), frame/60",
+      "scientific_label": "Illustrative schematic of the HYPOTHESISED threat-activated vigilance system (claim k08). Not an anatomical location; no amygdala label.",
+      "shots": [
+        "S11"
+      ],
+      "qa_previews": [
+        "previews/assets/new_alarm_brain_phaseA.png",
+        "previews/assets/new_alarm_brain_phaseB.png"
+      ],
+      "known_limitations": [
+        "Core is semi-transparent by design (reads as glow inside the brain); final contrast to be checked under S11 lighting"
+      ]
+    },
+    {
+      "id": "FX_culture_silhouettes",
+      "path": "assets/FX_culture_silhouettes.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "FX_culture_silhouettes",
+      "build_script": "scripts/build_new_assets.py -- silhouettes",
+      "source_sha256": "fb1a5f072cddccd170c22e8c20a8ddcc907573dd7faea76d20d3369c9549b2d8",
+      "dependencies": [
+        "../ketindihan/assets/FX_dream.blend (MAT_ShadowSmoke appended; churn driver retargeted to SIL_Root.time_scale, frame/60)"
+      ],
+      "anchors": {
+        "root": "SIL_Root",
+        "list": [
+          "ANCHOR_SIL_Karabasan_Head",
+          "ANCHOR_SIL_Pandafeche_Head"
+        ]
+      },
+      "objects": [
+        "SIL_Karabasan (squat crouching ~1.15 m, broad back, heavy arms)",
+        "SIL_Pandafeche (tall slender cloak + pointed hood ~2.05 m)"
+      ],
+      "controls": {
+        "SIL_*.fx_form / fx_density / fx_rim": {
+          "desc": "same as FX_ShadowFigure"
+        },
+        "SIL_Root.time_scale": {
+          "default": 1.0,
+          "desc": "smoke churn speed"
+        }
+      },
+      "usage": "S07A rooms 1-2; room 3 (eureup-eureup) uses FX_ShadowFigure from FX_dream. Face each silhouette toward ANCHOR_SleepHead like kt_fx.place_shadow_figure.",
+      "scientific_label": "Illustrative, culturally neutral silhouettes for Karabasan (Turkey) and Pandafeche (Abruzzo, Italy) per Jalal et al. 2021/2015 (claim k10). Faceless on purpose: no monster design, no cat features, no mockery.",
+      "shots": [
+        "S07A",
+        "S07B"
+      ],
+      "qa_previews": [
+        "previews/assets/new_silhouettes_lineup.png",
+        "previews/assets/new_karabasan_bedroom.png"
+      ]
+    }
+  ],
+  "notes": "Reused ketindihan assets are appended read-only (never re-saved). New assets built by scripts/build_new_assets.py; QA sheet previews/assets/new_assets_sheet.png (scripts/preview_new_assets.py)."
+}

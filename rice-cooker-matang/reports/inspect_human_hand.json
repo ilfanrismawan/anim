@@ -1,0 +1,457 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "blend_path": "D:\\Anim\\Assets\\02_human_hand.blend",
+  "scenes": [
+    "Scene"
+  ],
+  "collections": [
+    "HAND_Asset",
+    "HAND_PreviewStudio"
+  ],
+  "objects": [
+    {
+      "name": "FINGER_TouchPoint",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "HAND_Skin",
+      "collections": [
+        "HAND_Asset"
+      ],
+      "custom_properties": [
+        "definition"
+      ]
+    },
+    {
+      "name": "HAND_Camera_Bent",
+      "type": "CAMERA",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        2.999747,
+        3.999662,
+        6.999409
+      ],
+      "rotation_euler": [
+        -0.314853,
+        0.422854,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "HAND_PreviewStudio"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "HAND_Camera_Full",
+      "type": "CAMERA",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        2.999747,
+        3.999662,
+        7.999325
+      ],
+      "rotation_euler": [
+        -0.27188,
+        0.378349,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "HAND_PreviewStudio"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "HAND_Camera_Side",
+      "type": "CAMERA",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -5.999494,
+        2.999747,
+        0.999916
+      ],
+      "rotation_euler": [
+        -0.142143,
+        -1.390943,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "HAND_PreviewStudio"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "HAND_Camera_Tip",
+      "type": "CAMERA",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.999916,
+        3.649692,
+        3.499705
+      ],
+      "rotation_euler": [
+        -0.168998,
+        -0.096839,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "HAND_PreviewStudio"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "HAND_Fill",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        3.999662,
+        0.999916,
+        3.999662
+      ],
+      "rotation_euler": [
+        0.088159,
+        0.785398,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "HAND_PreviewStudio"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "HAND_Key",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -2.999747,
+        3.999662,
+        5.999494
+      ],
+      "rotation_euler": [
+        -0.356733,
+        -0.463648,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "HAND_PreviewStudio"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "HAND_Rig",
+      "type": "ARMATURE",
+      "dimensions": [
+        2.359801,
+        4.429626,
+        1.111044
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "HAND_Asset"
+      ],
+      "custom_properties": [
+        "Index_IK_FK",
+        "skin_object",
+        "control_notes"
+      ]
+    },
+    {
+      "name": "HAND_Rim",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        3.999662,
+        -2.999747
+      ],
+      "rotation_euler": [
+        -0.694738,
+        -3.141593,
+        -0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "HAND_PreviewStudio"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "HAND_Skin",
+      "type": "MESH",
+      "dimensions": [
+        2.553009,
+        4.315864,
+        0.618857
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "HAND_Rig",
+      "collections": [
+        "HAND_Asset"
+      ],
+      "custom_properties": [
+        "index_distal_vertex_ids"
+      ]
+    },
+    {
+      "name": "NAIL_INDEX",
+      "type": "MESH",
+      "dimensions": [
+        0.221372,
+        0.349777,
+        0.063775
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "HAND_Rig",
+      "collections": [
+        "HAND_Asset"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "NAIL_LITTLE",
+      "type": "MESH",
+      "dimensions": [
+        0.1757,
+        0.289176,
+        0.05395
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "HAND_Rig",
+      "collections": [
+        "HAND_Asset"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "NAIL_MIDDLE",
+      "type": "MESH",
+      "dimensions": [
+        0.227003,
+        0.37926,
+        0.065115
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "HAND_Rig",
+      "collections": [
+        "HAND_Asset"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "NAIL_RING",
+      "type": "MESH",
+      "dimensions": [
+        0.2106,
+        0.349771,
+        0.061545
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "HAND_Rig",
+      "collections": [
+        "HAND_Asset"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "NAIL_THUMB",
+      "type": "MESH",
+      "dimensions": [
+        0.247211,
+        0.283331,
+        0.067787
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "HAND_Rig",
+      "collections": [
+        "HAND_Asset"
+      ],
+      "custom_properties": []
+    }
+  ],
+  "missing_images": []
+}

@@ -1,0 +1,2541 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "blend_path": "D:\\Anim\\ketindihan\\assets\\SET_house_exterior.blend",
+  "scenes": [
+    "Scene"
+  ],
+  "collections": [
+    "SET_house_exterior"
+  ],
+  "objects": [
+    {
+      "name": "ANCHOR_ExtHouseCenter",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -1.125,
+        0.0,
+        2.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_ExtKidWindow",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        2.0,
+        0.65,
+        1.5
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_ExtPullbackEnd",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        9.0,
+        0.9,
+        1.9
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Bush0",
+      "type": "MESH",
+      "dimensions": [
+        0.722804,
+        0.912,
+        0.608
+      ],
+      "location": [
+        2.4,
+        -0.45,
+        -0.25
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.2,
+        0.8
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Bush1",
+      "type": "MESH",
+      "dimensions": [
+        0.722804,
+        0.912,
+        0.608
+      ],
+      "location": [
+        2.4,
+        0.65,
+        -0.25
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.2,
+        0.8
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Bush2",
+      "type": "MESH",
+      "dimensions": [
+        0.722804,
+        0.912,
+        0.608
+      ],
+      "location": [
+        2.4,
+        1.75,
+        -0.25
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.2,
+        0.8
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Bush3",
+      "type": "MESH",
+      "dimensions": [
+        0.722804,
+        0.912,
+        0.608
+      ],
+      "location": [
+        2.4,
+        -2.7,
+        -0.25
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.2,
+        0.8
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Bush4",
+      "type": "MESH",
+      "dimensions": [
+        0.722804,
+        0.912,
+        0.608
+      ],
+      "location": [
+        2.4,
+        -2.1,
+        -0.25
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.2,
+        0.8
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Chimney",
+      "type": "MESH",
+      "dimensions": [
+        0.5,
+        0.5,
+        1.2
+      ],
+      "location": [
+        -2.325,
+        -2.5,
+        4.3
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Door",
+      "type": "MESH",
+      "dimensions": [
+        0.06,
+        0.9,
+        1.75
+      ],
+      "location": [
+        1.91,
+        -0.85,
+        0.875
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_DoorKnob",
+      "type": "MESH",
+      "dimensions": [
+        0.07,
+        0.07,
+        0.07
+      ],
+      "location": [
+        1.95,
+        -1.18,
+        0.85
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Facade",
+      "type": "MESH",
+      "dimensions": [
+        0.1,
+        9.2,
+        3.25
+      ],
+      "location": [
+        1.9,
+        0.0,
+        1.225
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_FenceRail+0.25",
+      "type": "MESH",
+      "dimensions": [
+        0.03,
+        9.3,
+        0.05
+      ],
+      "location": [
+        7.47,
+        0.0,
+        0.25
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_FenceRail-0.10",
+      "type": "MESH",
+      "dimensions": [
+        0.03,
+        9.3,
+        0.05
+      ],
+      "location": [
+        7.47,
+        0.0,
+        -0.1
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Foundation",
+      "type": "MESH",
+      "dimensions": [
+        6.25,
+        9.3,
+        0.25
+      ],
+      "location": [
+        -1.075,
+        0.0,
+        -0.32
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Gable+5",
+      "type": "MESH",
+      "dimensions": [
+        6.15,
+        0.1,
+        1.5
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Gable-5",
+      "type": "MESH",
+      "dimensions": [
+        6.15,
+        0.1,
+        1.5
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Ground",
+      "type": "MESH",
+      "dimensions": [
+        40.0,
+        40.0,
+        0.0
+      ],
+      "location": [
+        6.0,
+        0.0,
+        -0.45
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_KidLintel",
+      "type": "MESH",
+      "dimensions": [
+        0.08,
+        1.16,
+        0.1
+      ],
+      "location": [
+        1.97,
+        0.65,
+        2.15
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_KidShutter-1",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.32,
+        1.2
+      ],
+      "location": [
+        1.98,
+        -0.05,
+        1.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_KidShutter1",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.32,
+        1.2
+      ],
+      "location": [
+        1.98,
+        1.35,
+        1.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_KidSill",
+      "type": "MESH",
+      "dimensions": [
+        0.16,
+        1.16,
+        0.06
+      ],
+      "location": [
+        2.0,
+        0.65,
+        0.87
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Moon",
+      "type": "MESH",
+      "dimensions": [
+        4.399997,
+        4.399998,
+        4.4
+      ],
+      "location": [
+        -40.0,
+        -16.0,
+        24.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_OtherGlass",
+      "type": "MESH",
+      "dimensions": [
+        0.02,
+        1.0,
+        1.2
+      ],
+      "location": [
+        1.87,
+        -2.4,
+        1.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_OtherLintel",
+      "type": "MESH",
+      "dimensions": [
+        0.08,
+        1.16,
+        0.1
+      ],
+      "location": [
+        1.97,
+        -2.4,
+        2.15
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_OtherShutter-1",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.32,
+        1.2
+      ],
+      "location": [
+        1.98,
+        -3.1,
+        1.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_OtherShutter1",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.32,
+        1.2
+      ],
+      "location": [
+        1.98,
+        -1.7,
+        1.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_OtherSill",
+      "type": "MESH",
+      "dimensions": [
+        0.16,
+        1.16,
+        0.06
+      ],
+      "location": [
+        2.0,
+        -2.4,
+        0.87
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_PathStone0",
+      "type": "MESH",
+      "dimensions": [
+        0.44,
+        0.352,
+        0.04
+      ],
+      "location": [
+        3.15,
+        -0.85,
+        -0.43
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.8,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_PathStone1",
+      "type": "MESH",
+      "dimensions": [
+        0.44,
+        0.352,
+        0.04
+      ],
+      "location": [
+        3.7,
+        -0.734373,
+        -0.43
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.8,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_PathStone2",
+      "type": "MESH",
+      "dimensions": [
+        0.44,
+        0.352,
+        0.04
+      ],
+      "location": [
+        4.25,
+        -0.78814,
+        -0.43
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.8,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_PathStone3",
+      "type": "MESH",
+      "dimensions": [
+        0.44,
+        0.352,
+        0.04
+      ],
+      "location": [
+        4.8,
+        -0.932532,
+        -0.43
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.8,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_PathStone4",
+      "type": "MESH",
+      "dimensions": [
+        0.44,
+        0.352,
+        0.04
+      ],
+      "location": [
+        5.35,
+        -0.956015,
+        -0.43
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.8,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_PathStone5",
+      "type": "MESH",
+      "dimensions": [
+        0.44,
+        0.352,
+        0.04
+      ],
+      "location": [
+        5.9,
+        -0.824186,
+        -0.43
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.8,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_PathStone6",
+      "type": "MESH",
+      "dimensions": [
+        0.44,
+        0.352,
+        0.04
+      ],
+      "location": [
+        6.45,
+        -0.730175,
+        -0.43
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.8,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket00",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        -4.48,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket01",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        -4.16,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket02",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        -3.84,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket03",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        -3.52,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket04",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        -3.2,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket05",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        -2.88,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket06",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        -2.56,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket07",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        -2.24,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket08",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        -1.92,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket09",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        -1.6,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket14",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        0.0,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket15",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        0.32,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket16",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        0.64,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket17",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        0.96,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket18",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        1.28,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket19",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        1.6,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket20",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        1.92,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket21",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        2.24,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket22",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        2.56,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket23",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        2.88,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket24",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        3.2,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket25",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        3.52,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket26",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        3.84,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket27",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        4.16,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Picket28",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.09,
+        0.95
+      ],
+      "location": [
+        7.5,
+        4.48,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_RoofBack",
+      "type": "MESH",
+      "dimensions": [
+        3.892059,
+        9.8,
+        0.08
+      ],
+      "location": [
+        -2.8875,
+        0.0,
+        3.575
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.437791,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_RoofFront",
+      "type": "MESH",
+      "dimensions": [
+        3.892059,
+        9.8,
+        0.08
+      ],
+      "location": [
+        0.6375,
+        0.0,
+        3.575
+      ],
+      "rotation_euler": [
+        0.0,
+        -2.703801,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": [
+        "moon",
+        "fill",
+        "other_windows",
+        "usage"
+      ]
+    },
+    {
+      "name": "EXT_SkyBackdrop",
+      "type": "MESH",
+      "dimensions": [
+        70.0,
+        160.0,
+        0.0
+      ],
+      "location": [
+        -45.0,
+        0.0,
+        18.0
+      ],
+      "rotation_euler": [
+        -0.0,
+        1.570796,
+        0.0
+      ],
+      "scale": [
+        70.0,
+        160.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Step0",
+      "type": "MESH",
+      "dimensions": [
+        0.3,
+        1.2,
+        0.12
+      ],
+      "location": [
+        2.15,
+        -0.85,
+        -0.12
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Step1",
+      "type": "MESH",
+      "dimensions": [
+        0.3,
+        1.2,
+        0.12
+      ],
+      "location": [
+        2.43,
+        -0.85,
+        -0.24
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_Step2",
+      "type": "MESH",
+      "dimensions": [
+        0.3,
+        1.2,
+        0.12
+      ],
+      "location": [
+        2.71,
+        -0.85,
+        -0.36
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy0_0",
+      "type": "MESH",
+      "dimensions": [
+        2.504297,
+        2.710649,
+        2.517507
+      ],
+      "location": [
+        4.5,
+        3.8,
+        2.75
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy0_1",
+      "type": "MESH",
+      "dimensions": [
+        1.861519,
+        1.852767,
+        1.958132
+      ],
+      "location": [
+        4.416251,
+        4.444582,
+        2.95
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy0_2",
+      "type": "MESH",
+      "dimensions": [
+        1.861519,
+        1.852767,
+        1.958132
+      ],
+      "location": [
+        3.871581,
+        3.633898,
+        3.15
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy0_3",
+      "type": "MESH",
+      "dimensions": [
+        1.861519,
+        1.852767,
+        1.958132
+      ],
+      "location": [
+        4.745686,
+        3.19822,
+        3.35
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy1_0",
+      "type": "MESH",
+      "dimensions": [
+        1.909453,
+        1.910499,
+        1.998278
+      ],
+      "location": [
+        5.6,
+        -4.2,
+        2.15
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy1_1",
+      "type": "MESH",
+      "dimensions": [
+        1.474182,
+        1.442805,
+        1.523536
+      ],
+      "location": [
+        5.535578,
+        -3.704168,
+        2.35
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy1_2",
+      "type": "MESH",
+      "dimensions": [
+        1.474182,
+        1.442805,
+        1.523536
+      ],
+      "location": [
+        5.116601,
+        -4.327771,
+        2.55
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy1_3",
+      "type": "MESH",
+      "dimensions": [
+        1.474182,
+        1.442805,
+        1.523536
+      ],
+      "location": [
+        5.788989,
+        -4.662907,
+        2.75
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy2_0",
+      "type": "MESH",
+      "dimensions": [
+        3.474007,
+        3.563061,
+        3.498659
+      ],
+      "location": [
+        -2.0,
+        6.2,
+        4.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy2_1",
+      "type": "MESH",
+      "dimensions": [
+        2.644476,
+        2.810681,
+        2.606066
+      ],
+      "location": [
+        -2.11596,
+        7.092498,
+        4.25
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy2_2",
+      "type": "MESH",
+      "dimensions": [
+        2.644476,
+        2.810681,
+        2.606066
+      ],
+      "location": [
+        -2.870118,
+        5.970013,
+        4.45
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeCanopy2_3",
+      "type": "MESH",
+      "dimensions": [
+        2.644476,
+        2.810681,
+        2.606066
+      ],
+      "location": [
+        -1.65982,
+        5.366767,
+        4.65
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeTrunk0",
+      "type": "MESH",
+      "dimensions": [
+        0.312,
+        0.312,
+        3.2
+      ],
+      "location": [
+        4.5,
+        3.8,
+        1.15
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeTrunk1",
+      "type": "MESH",
+      "dimensions": [
+        0.24,
+        0.24,
+        2.6
+      ],
+      "location": [
+        5.6,
+        -4.2,
+        0.85
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_TreeTrunk2",
+      "type": "MESH",
+      "dimensions": [
+        0.432,
+        0.432,
+        4.5
+      ],
+      "location": [
+        -2.0,
+        6.2,
+        1.8
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_WallBack",
+      "type": "MESH",
+      "dimensions": [
+        0.1,
+        9.2,
+        3.25
+      ],
+      "location": [
+        -4.15,
+        0.0,
+        1.225
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_WallSideA",
+      "type": "MESH",
+      "dimensions": [
+        6.15,
+        0.1,
+        3.25
+      ],
+      "location": [
+        -1.125,
+        4.55,
+        1.225
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_WallSideB",
+      "type": "MESH",
+      "dimensions": [
+        6.15,
+        0.1,
+        3.25
+      ],
+      "location": [
+        -1.125,
+        -4.55,
+        1.225
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_ExtFill",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        14.0,
+        2.0,
+        6.0
+      ],
+      "rotation_euler": [
+        1.230959,
+        0.0,
+        1.712693
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_ExtMoon",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        1.062529,
+        -0.0,
+        -1.19029
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "EXT_Root",
+      "collections": [
+        "SET_house_exterior"
+      ],
+      "custom_properties": []
+    }
+  ],
+  "missing_images": []
+}

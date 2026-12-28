@@ -1,0 +1,463 @@
+{
+ "blender": "5.2.3 LTS",
+ "assets": {
+  "duo_exterior": {
+   "control_tests": {
+    "exterior fold=1 -> right pivot Y rotation deg (expect -90)": {
+     "v1": -90.0,
+     "v2": -90.0,
+     "identical": true,
+     "matches_old_report": true
+    },
+    "exterior fold=1 -> closed size x,z mm (expect about 12.6 thick, 78 tall)": {
+     "v1": [
+      12.6,
+      78.0
+     ],
+     "v2": [
+      12.6,
+      78.0
+     ],
+     "identical": true,
+     "matches_old_report": true
+    },
+    "exterior fold=1 -> gap between inner screens mm (must be > 0)": {
+     "v1": 2.3,
+     "v2": 2.3,
+     "identical": true,
+     "matches_old_report": true
+    },
+    "exterior fold=0 -> open size x,y mm": {
+     "v1": [
+      159.8,
+      118.0
+     ],
+     "v2": [
+      159.8,
+      118.0
+     ],
+     "identical": true,
+     "matches_old_report": true
+    }
+   },
+   "controls_baseline_vs_v2_identical": true,
+   "control_names_ranges_defaults": {
+    "fold": {
+     "value": 0.0,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    "inner_glow": {
+     "value": 1.2,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 1.2
+    },
+    "outer_glow": {
+     "value": 0.8,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 0.8
+    }
+   },
+   "anchors_baseline": [
+    "ANCHOR_Hinge",
+    "ANCHOR_ScreenCenter_L",
+    "ANCHOR_ScreenCenter_R",
+    "CAM_Target_Duo",
+    "DUO_Pivot_L",
+    "DUO_Pivot_R",
+    "DUO_Root"
+   ],
+   "anchors_unchanged_world_position": true,
+   "anchors_moved": {},
+   "new_empties_in_v2": [],
+   "collections_baseline": [
+    "ASSET_Duo"
+   ],
+   "collections_v2": [
+    "ASSET_Duo"
+   ],
+   "root": "DUO_Root",
+   "root_same": true,
+   "missing_objects": [],
+   "parent_changed": [],
+   "missing_or_changed_drivers": [],
+   "shape_keys_same": true,
+   "materials_removed": [],
+   "objects_before": 17,
+   "objects_after": 25,
+   "mesh_objects_before": 10,
+   "mesh_objects_after": 18,
+   "tris_before": 2648,
+   "tris_after": 6104,
+   "bbox_world_before": {
+    "fold=0.0": {
+     "min": [
+      -0.0799,
+      -0.059,
+      -0.0052
+     ],
+     "max": [
+      0.0799,
+      0.059,
+      0.003
+     ]
+    },
+    "fold=1.0": {
+     "min": [
+      -0.0067,
+      -0.059,
+      -0.0038
+     ],
+     "max": [
+      0.0091,
+      0.059,
+      0.0808
+     ]
+    }
+   },
+   "bbox_world_v2": {
+    "fold=0.0": {
+     "min": [
+      -0.0799,
+      -0.059,
+      -0.0058
+     ],
+     "max": [
+      0.0799,
+      0.059,
+      0.003
+     ]
+    },
+    "fold=1.0": {
+     "min": [
+      -0.0067,
+      -0.059,
+      -0.0058
+     ],
+     "max": [
+      0.0097,
+      0.059,
+      0.0808
+     ]
+    }
+   },
+   "added_objects": [
+    "DUO_HingeKnuckle_1",
+    "DUO_HingeKnuckle_2",
+    "DUO_HingeKnuckle_3",
+    "DUO_HingeStrip",
+    "DUO_LensGlass_1",
+    "DUO_LensGlass_2",
+    "DUO_LensRing_1",
+    "DUO_LensRing_2"
+   ],
+   "structure_ok": true
+  },
+  "fold_layers_concept": {
+   "control_tests": {
+    "layers fold=1 -> right-end stagger cover vs titanium (expect about 0.64 = 0.203*pi)": {
+     "v1": 0.638,
+     "v2": 0.638,
+     "identical": true,
+     "matches_old_report": true
+    },
+    "layers fold=1 -> left ends stay level, difference (expect 0)": {
+     "v1": 0.0,
+     "v2": 0.0,
+     "identical": true,
+     "matches_old_report": true
+    },
+    "layers fold=1 -> panel inner bend radius (expect about 0.30)": {
+     "v1": 0.296,
+     "v2": 0.296,
+     "identical": true,
+     "matches_old_report": true
+    },
+    "layers fold=0.5 -> panel is an L/quarter shape: width, height": {
+     "v1": [
+      2.2,
+      0.86
+     ],
+     "v2": [
+      2.2,
+      0.86
+     ],
+     "identical": true,
+     "matches_old_report": true
+    }
+   },
+   "controls_baseline_vs_v2_identical": true,
+   "control_names_ranges_defaults": {
+    "fold": {
+     "value": 0.5,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    "adhesive_glow": {
+     "value": 0.6,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 0.6
+    },
+    "panel_glow": {
+     "value": 1.0,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 1.0
+    }
+   },
+   "anchors_baseline": [
+    "ANCHOR_FoldCentre",
+    "CAM_Target_FoldLayers",
+    "FOLD_Root"
+   ],
+   "anchors_unchanged_world_position": true,
+   "anchors_moved": {},
+   "new_empties_in_v2": [],
+   "collections_baseline": [
+    "ASSET_FoldLayers"
+   ],
+   "collections_v2": [
+    "ASSET_FoldLayers"
+   ],
+   "root": "FOLD_Root",
+   "root_same": true,
+   "missing_objects": [],
+   "parent_changed": [],
+   "missing_or_changed_drivers": [],
+   "shape_keys_same": true,
+   "materials_removed": [],
+   "objects_before": 12,
+   "objects_after": 12,
+   "mesh_objects_before": 9,
+   "mesh_objects_after": 9,
+   "tris_before": 3548,
+   "tris_after": 3548,
+   "bbox_world_before": {
+    "fold=0.0": {
+     "min": [
+      -1.4,
+      -0.35,
+      -0.13
+     ],
+     "max": [
+      1.4,
+      0.35,
+      0.104
+     ]
+    },
+    "fold=1.0": {
+     "min": [
+      -0.4483,
+      -0.35,
+      -0.13
+     ],
+     "max": [
+      0.4483,
+      0.35,
+      1.5042
+     ]
+    }
+   },
+   "bbox_world_v2": {
+    "fold=0.0": {
+     "min": [
+      -1.4,
+      -0.35,
+      -0.13
+     ],
+     "max": [
+      1.4,
+      0.35,
+      0.104
+     ]
+    },
+    "fold=1.0": {
+     "min": [
+      -0.4483,
+      -0.35,
+      -0.13
+     ],
+     "max": [
+      0.4483,
+      0.35,
+      1.5042
+     ]
+    }
+   },
+   "added_objects": [],
+   "structure_ok": true
+  },
+  "hinge_concept": {
+   "control_tests": {
+    "hinge mesh parts (conceptual; Apple says 100+ components)": {
+     "v1": 106,
+     "v2": 106,
+     "identical": true,
+     "matches_old_report": true
+    },
+    "hinge fold=1 -> pivots L,R deg (expect 90, -90)": {
+     "v1": [
+      90.0,
+      -90.0
+     ],
+     "v2": [
+      90.0,
+      -90.0
+     ],
+     "identical": true,
+     "matches_old_report": true
+    },
+    "hinge fold=1 -> centre support z (expect -0.19)": {
+     "v1": -0.19,
+     "v2": -0.19,
+     "identical": true,
+     "matches_old_report": true
+    },
+    "hinge fold=1 -> gap between facing magnets (must be > 0)": {
+     "v1": 0.22,
+     "v2": 0.22,
+     "identical": true,
+     "matches_old_report": true
+    },
+    "hinge fold=1 -> magnets at same height, difference (expect 0)": {
+     "v1": 0.0,
+     "v2": 0.0,
+     "identical": true,
+     "matches_old_report": true
+    }
+   },
+   "controls_baseline_vs_v2_identical": true,
+   "control_names_ranges_defaults": {
+    "fold": {
+     "value": 1.0,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    "magnet_glow": {
+     "value": 0.0,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 0.0
+    }
+   },
+   "anchors_baseline": [
+    "ANCHOR_PlateEdge_L",
+    "ANCHOR_PlateEdge_R",
+    "CAM_Target_Hinge",
+    "HINGE_Pivot_L",
+    "HINGE_Pivot_R",
+    "HINGE_Root"
+   ],
+   "anchors_unchanged_world_position": true,
+   "anchors_moved": {},
+   "new_empties_in_v2": [],
+   "collections_baseline": [
+    "ASSET_Hinge"
+   ],
+   "collections_v2": [
+    "ASSET_Hinge"
+   ],
+   "root": "HINGE_Root",
+   "root_same": true,
+   "missing_objects": [],
+   "parent_changed": [],
+   "missing_or_changed_drivers": [],
+   "shape_keys_same": true,
+   "materials_removed": [],
+   "objects_before": 112,
+   "objects_after": 137,
+   "mesh_objects_before": 106,
+   "mesh_objects_after": 131,
+   "tris_before": 5712,
+   "tris_after": 9468,
+   "bbox_world_before": {
+    "fold=0.0": {
+     "min": [
+      -1.51,
+      -1.34,
+      -0.44
+     ],
+     "max": [
+      1.51,
+      1.34,
+      0.178
+     ]
+    },
+    "fold=1.0": {
+     "min": [
+      -0.44,
+      -1.34,
+      -0.44
+     ],
+     "max": [
+      0.44,
+      1.34,
+      1.34
+     ]
+    }
+   },
+   "bbox_world_v2": {
+    "fold=0.0": {
+     "min": [
+      -1.51,
+      -1.54,
+      -0.44
+     ],
+     "max": [
+      1.51,
+      1.54,
+      0.1782
+     ]
+    },
+    "fold=1.0": {
+     "min": [
+      -0.44,
+      -1.54,
+      -0.44
+     ],
+     "max": [
+      0.44,
+      1.54,
+      1.34
+     ]
+    }
+   },
+   "added_objects": [
+    "HINGE_Groove_L1",
+    "HINGE_Groove_L2",
+    "HINGE_Groove_R1",
+    "HINGE_Groove_R2",
+    "HINGE_ScrewSlot_L1",
+    "HINGE_ScrewSlot_L2",
+    "HINGE_ScrewSlot_L3",
+    "HINGE_ScrewSlot_L4",
+    "HINGE_ScrewSlot_R1",
+    "HINGE_ScrewSlot_R2",
+    "HINGE_ScrewSlot_R3",
+    "HINGE_ScrewSlot_R4",
+    "HINGE_Screw_L1",
+    "HINGE_Screw_L2",
+    "HINGE_Screw_L3",
+    "HINGE_Screw_L4",
+    "HINGE_Screw_R1",
+    "HINGE_Screw_R2",
+    "HINGE_Screw_R3",
+    "HINGE_Screw_R4",
+    "HINGE_SupportRib_1",
+    "HINGE_SupportRib_2",
+    "HINGE_SupportRib_3",
+    "HINGE_SupportRib_4",
+    "HINGE_SupportRib_5"
+   ],
+   "structure_ok": true
+  }
+ },
+ "all_controls_identical": true,
+ "all_structure_ok": true
+}

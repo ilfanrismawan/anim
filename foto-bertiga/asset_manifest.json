@@ -1,0 +1,405 @@
+{
+  "schema_version": "1.0",
+  "project": "foto-bertiga",
+  "updated": "2026-12-09",
+  "style": "clay/stylized, Blender 5.2 Eevee, 60 fps, 9:16 1080x1920",
+  "ethics": [
+    "no gore / no jumpscare: window-peek face is indung, mood via dim lighting only",
+    "no real people or brand logos"
+  ],
+  "conventions": {
+    "facing": "all characters/props face -Y; Root at feet/ground (z=0)",
+    "import": "bpy.data.libraries.load(path, link=False) -> append collections by name",
+    "pose_api": "sys.path.insert(0, 'D:/Anim/foto-bertiga/scripts'); import build_characters as BC; BC.apply_pose(P, name, keyframe_frame=None); BC.set_expression(P, expr, keyframe_frame=None); BC.set_fx(P, 'sweat', on)",
+    "poses": [
+      "idle",
+      "photo_pose",
+      "push_left",
+      "push_right",
+      "shock",
+      "laugh",
+      "scold",
+      "whisper",
+      "sit",
+      "jule_finger_up",
+      "jule_protest"
+    ],
+    "expressions": [
+      "neutral",
+      "kaget",
+      "ketawa",
+      "marah",
+      "jule_pout (JULE only)",
+      "cemberut (JULE only)"
+    ],
+    "pivots": "{P}_Root > {P}_Pelvis > {P}_Leg_L/R > {P}_Knee_L/R ; {P}_Pelvis > {P}_Spine > {P}_Shoulder_L/R > {P}_Elbow_L/R ; {P}_Spine > {P}_Head",
+    "rebuild": "blender -b --python scripts/build_characters.py | build_set_foto.py | build_props_foto.py ; QA: blender -b --python scripts/render_qa_assets.py -- chars|set|props",
+    "presets": "BC.apply_preset('JULE', 'jule_finger_up' | 'jule_pout' | 'jule_protest'): finger_up = pose jule_finger_up + expr jule_pout + raised index finger (obj fx 'finger_up'), used S02 + S24; jule_protest = pose jule_protest + expr cemberut"
+  },
+  "assets": [
+    {
+      "id": "CHR_cast",
+      "path": "assets/characters_library.blend",
+      "collections": [
+        "CHR_maneh",
+        "CHR_jule",
+        "CHR_teman",
+        "CHR_indung"
+      ],
+      "prefixes": {
+        "CHR_maneh": "MANEH (mustard shirt, black quiff, POV/protagonist)",
+        "CHR_jule": "JULE (rev. 9 Des: teen girl, cream/ivory hijab draped over chest+shoulders, ivory puffy long-sleeve top, long light-blue skirt, almond eyes + lashes, thin straight brows, small nose, red-pink lip tint, soft smile, strong blush; inspired by owner's consenting friend, described look only, no photo textures)",
+        "CHR_teman": "TEMAN (green shirt, blue cap)",
+        "CHR_indung": "INDUNG (maroon hijab + sage gamis, root scale 1.07)"
+      },
+      "status": "built",
+      "source": "scripts/build_characters.py (adapted from kuping-ngiung/scripts/build_characters.py) + scripts/fb_clay.py",
+      "qa": [
+        "qa/character_lineup.png",
+        "qa/character_expressions.png",
+        "qa/character_faces.png"
+      ],
+      "sha256": "2dfca0a4bbe4bc403c46df5a496fd361c4d423281cdd27ebbffb1480b5e3db8f"
+    },
+    {
+      "id": "SET_FOTO",
+      "path": "assets/set_foto.blend",
+      "collections": [
+        "SET_FOTO",
+        "LGT_FOTO_Day",
+        "LGT_FOTO_Dim",
+        "CAM_SET_FOTO"
+      ],
+      "markers": {
+        "SET_FOTO_PhotoSpot": "(0,1.25,0) line-up centre; kids at x=-0.62/0/+0.62",
+        "SET_FOTO_WindowPeek": "(0.28,2.35,0) put INDUNG_Root here facing -Y: face lands in the right window pane behind teralis bars, above Kang Guling",
+        "SET_FOTO_DoorEntry": "(2.55,0.6,0) door on right wall; INDUNG_Root rot z=-90 deg",
+        "SET_FOTO_PhoneHold": "(0,-1.0,1.25) photographer phone position"
+      },
+      "lighting": "text block set_lighting.py -> set_lighting('day'|'dim'); dim = cool, window backlit + LGT_Dim_PeekSpot on the peek face",
+      "cameras": [
+        "CAM_SET_PhotoFront",
+        "CAM_SET_Wide",
+        "CAM_SET_Door"
+      ],
+      "status": "built",
+      "source": "scripts/build_set_foto.py (adapted from kuping-ngiung/scripts/build_bedroom_set.py)",
+      "qa": "qa/set_contact.png",
+      "sha256": "f2b229284e23a2a9a65a433d62dcc24e8efe019dceef8c7083ee5165c90e7698"
+    },
+    {
+      "id": "PROPS_FOTO",
+      "path": "assets/props_foto.blend",
+      "collections": [
+        "PROP_Phone",
+        "PROP_Cat",
+        "PROP_Guling",
+        "FX_Flash",
+        "OVL_Diagram3",
+        "PROP_OldPhoto",
+        "PROP_OldPhotoDiorama",
+        "PROP_Pisang",
+        "PROP_MapAsia"
+      ],
+      "roots": {
+        "PROP_Phone_Root": "screen material PROP_Phone_Screen: image nodes PHOTO_IMAGE (swap render of the photo) + UI_OVERLAY (ui_camera.png | ui_gallery.png)",
+        "PROP_Cat_Root": "sitting cat 0.36 m; pivots Cat_Head, Cat_Tail, Cat_LegFront_L/R, Cat_LegBack_L/R",
+        "PROP_Guling_Root": "upright guling 1.02 m, torus glasses z 0.80, curved tag KANG/GULING z 0.56, Guling_Peci hidden (obj['fx']='peci')",
+        "FX_Flash_Root": "custom prop ['flash'] 0..1 drives card alpha/emission + FX_Flash_Light (1500 W at 1.0); parent to camera",
+        "OVL_Diagram3_Root": "3 boxes, middle OVL_Box_1 red (materials OVL_Red / OVL_RedFill)",
+        "PROP_OldPhoto_Root": "48x37 cm sepia B/W print (assets/tex/old_photo_bw.png, node OLD_PHOTO_IMAGE)",
+        "KAKEK_Root": "PROP_OldPhotoDiorama: kakek seated centre (prefix KAKEK, same pose/expression API, 'ketawa' for S12 smile), FAM_BAPAK, FAM_IBU, FAM_ANAK1, FAM_ANAK2; camera CAM_OldPhoto. For a 3D B/W look use compositor Hue/Saturation sat=0 + sepia",
+        "PROP_Pisang_Root": "clay banana 0.24 m along X (S22, held by Kang Guling)",
+        "PROP_MapAsia_Root": "clay SE/E-Asia map in XY plane, proj ll(lon,lat)=((lon-120)*0.05,(lat-20)*0.05); highlights Map_HL_Vietnam/Map_HL_Jepang, pins Map_Pin_VN/JP, labels with emissive mats MAP_Label_VN/MAP_Label_JP (Emission strength 0.25 off / 4 on), Map_Question '?'"
+      },
+      "api": "text block props_api.py: reset(), phone_mode('camera'|'gallery'), set_phone_photo(path), guling_peci(on), set_flash(v, frame=None)",
+      "textures": [
+        "assets/tex/ui_camera.png",
+        "assets/tex/ui_gallery.png",
+        "assets/tex/phone_photo_placeholder.png",
+        "assets/tex/old_photo_raw.png",
+        "assets/tex/old_photo_bw.png"
+      ],
+      "status": "built",
+      "source": "scripts/build_props_foto.py (adapted from kuping-ngiung/scripts/build_props_and_ear.py)",
+      "qa": "qa/props_contact.png",
+      "sha256": "50eb8e03ad4859fced07ecce35dcd0e92033e4fe778900374b4d0ae2dd1aabe7"
+    },
+    {
+      "id": "SHOTS_FOTO",
+      "status": "built (layout+animation, NOT final-rendered)",
+      "source": "scripts/build_shot_scenes.py (adapted from kuping-ngiung/scripts/build_shot_scenes.py); blender -b --python scripts/build_shot_scenes.py [-- S01 ...]",
+      "notes": "one .blend per shot, absolute VO frame ranges from shot_timing.json, 1080x1920 60fps Eevee AgX. S11 renders scenes/tex/photo_S11_A.png/_B.png + photo_S11_peek_uv.json used by S12 (phone zoom) and S23 (print); S15 uses scenes/tex/flashback_sepia.png (prep_flashback). S10 switches cameras via timeline markers. S18-S21 sepia via material recolor (sepiaize). S12: over-the-shoulder lens push (fixed target) then hard cut at f3600 into the screen-filling photo; camera never passes through Maneh.",
+      "qa": [
+        "qa/contact_S01-S05.png",
+        "qa/contact_S06-S10.png",
+        "qa/contact_S11-S15.png",
+        "qa/contact_S16-S20.png",
+        "qa/contact_S21-S25.png"
+      ],
+      "motion_tests": [
+        "qa/motion_test_S01.mp4",
+        "qa/motion_test_S09.mp4",
+        "qa/motion_test_S12.mp4",
+        "qa/motion_test_S24.mp4"
+      ],
+      "shots": [
+        {
+          "shot": "S01",
+          "path": "scenes/shot_S01.blend",
+          "frames": [
+            1,
+            311
+          ],
+          "qa": "qa/contact_shots/contact_S01.png",
+          "sha256": "d0a38477649550a75fcc6c509eea9dcd016a5e1111c00ccebf88ce3700c0011e"
+        },
+        {
+          "shot": "S02",
+          "path": "scenes/shot_S02.blend",
+          "frames": [
+            312,
+            782
+          ],
+          "qa": "qa/contact_shots/contact_S02.png",
+          "sha256": "3a0788aa1fad597093db2c2100fcd2d2b38afea6e6b957c6fd8d480a3fa0a22c"
+        },
+        {
+          "shot": "S03",
+          "path": "scenes/shot_S03.blend",
+          "frames": [
+            783,
+            991
+          ],
+          "qa": "qa/contact_shots/contact_S03.png",
+          "sha256": "960b061b4508d4ed4aa5c2a6fc5a7c15f38eecaa9fbf35cb5fd113a22e9f7c9f"
+        },
+        {
+          "shot": "S04",
+          "path": "scenes/shot_S04.blend",
+          "frames": [
+            992,
+            1179
+          ],
+          "qa": "qa/contact_shots/contact_S04.png",
+          "sha256": "f579e9d5ec6c97bbb432304ca149cf5ba155d8bd32ff85ce20b2763f080c8cb9"
+        },
+        {
+          "shot": "S05",
+          "path": "scenes/shot_S05.blend",
+          "frames": [
+            1180,
+            1482
+          ],
+          "qa": "qa/contact_shots/contact_S05.png",
+          "sha256": "fee970523c2535b616e2c2bae3602b44fad0f1ec8688c28341a0d4600db893ea"
+        },
+        {
+          "shot": "S06",
+          "path": "scenes/shot_S06.blend",
+          "frames": [
+            1483,
+            1765
+          ],
+          "qa": "qa/contact_shots/contact_S06.png",
+          "sha256": "e588ae9b1b144a6b296e9fc5c35d9b81ad0c35b28b86d3caeb7331e0b9d9d631"
+        },
+        {
+          "shot": "S07",
+          "path": "scenes/shot_S07.blend",
+          "frames": [
+            1766,
+            2071
+          ],
+          "qa": "qa/contact_shots/contact_S07.png",
+          "sha256": "d92bedd596a63e4bb4446bc2d8865094c6f2725b639bd0bcddbf00da32893a1c"
+        },
+        {
+          "shot": "S08",
+          "path": "scenes/shot_S08.blend",
+          "frames": [
+            2072,
+            2483
+          ],
+          "qa": "qa/contact_shots/contact_S08.png",
+          "sha256": "35485b1deb7fee24615acf5360fe21d4a3885fd5eefa542d525b0249b24ed6a4"
+        },
+        {
+          "shot": "S09",
+          "path": "scenes/shot_S09.blend",
+          "frames": [
+            2484,
+            2744
+          ],
+          "qa": "qa/contact_shots/contact_S09.png",
+          "sha256": "1b5f25b3789aba9f0aa62c502c604461ea271d66167c245c564c9596ecfd24ba"
+        },
+        {
+          "shot": "S10",
+          "path": "scenes/shot_S10.blend",
+          "frames": [
+            2745,
+            3231
+          ],
+          "qa": "qa/contact_shots/contact_S10.png",
+          "sha256": "ec6355f30c57908c8cc8cb4705c13b536c35ae47780e744dc243ab0a5257f017"
+        },
+        {
+          "shot": "S11",
+          "path": "scenes/shot_S11.blend",
+          "frames": [
+            3232,
+            3389
+          ],
+          "qa": "qa/contact_shots/contact_S11.png",
+          "sha256": "1592c94efac77f68a8162085b772d98402f1d214fe4cc12c80785013e2832483"
+        },
+        {
+          "shot": "S12",
+          "path": "scenes/shot_S12.blend",
+          "frames": [
+            3390,
+            3817
+          ],
+          "qa": "qa/contact_shots/contact_S12.png",
+          "sha256": "c885ee58fce56833c94315cc00dfdee522e572f95e43e33790f25f626006f55d"
+        },
+        {
+          "shot": "S13",
+          "path": "scenes/shot_S13.blend",
+          "frames": [
+            3818,
+            3917
+          ],
+          "qa": "qa/contact_shots/contact_S13.png",
+          "sha256": "7772e59d6767db910ae9bf0ab87aeae118d7952b94995193e66df9fa2b1ba567"
+        },
+        {
+          "shot": "S14",
+          "path": "scenes/shot_S14.blend",
+          "frames": [
+            3918,
+            4242
+          ],
+          "qa": "qa/contact_shots/contact_S14.png",
+          "sha256": "d3a558ce74c123401c79d23e1c9bbc48518289e4a53635bdad80ad0754d7d70b"
+        },
+        {
+          "shot": "S15",
+          "path": "scenes/shot_S15.blend",
+          "frames": [
+            4243,
+            4732
+          ],
+          "qa": "qa/contact_shots/contact_S15.png",
+          "sha256": "84eea748744ab2c677e6447bc366f63439eac6d03119ebd74cce727be4a64e77"
+        },
+        {
+          "shot": "S16",
+          "path": "scenes/shot_S16.blend",
+          "frames": [
+            4733,
+            5011
+          ],
+          "qa": "qa/contact_shots/contact_S16.png",
+          "sha256": "03d18788caaed15020b687f31b42658ce78713c3b369f9def8b89a9a60865523"
+        },
+        {
+          "shot": "S17",
+          "path": "scenes/shot_S17.blend",
+          "frames": [
+            5012,
+            5523
+          ],
+          "qa": "qa/contact_shots/contact_S17.png",
+          "sha256": "39748108805173e0dddfb8cfdd66aeb32a76f3a550c0b353d8efb0f1134024a6"
+        },
+        {
+          "shot": "S18",
+          "path": "scenes/shot_S18.blend",
+          "frames": [
+            5524,
+            5917
+          ],
+          "qa": "qa/contact_shots/contact_S18.png",
+          "sha256": "40cf65474191fe704e74201306556b486caf11a5db2a12a79a555d66392bce9e"
+        },
+        {
+          "shot": "S19",
+          "path": "scenes/shot_S19.blend",
+          "frames": [
+            5918,
+            6129
+          ],
+          "qa": "qa/contact_shots/contact_S19.png",
+          "sha256": "b1deb2ed0367f4bc3fa66afc65d50f8821eb64f1fff483cfa84278b65ff821c5"
+        },
+        {
+          "shot": "S20",
+          "path": "scenes/shot_S20.blend",
+          "frames": [
+            6130,
+            6552
+          ],
+          "qa": "qa/contact_shots/contact_S20.png",
+          "sha256": "ffc28c33f3aef2193062adb0521af5f9517b0524b49c8f40cd7e33cdbffc80f8"
+        },
+        {
+          "shot": "S21",
+          "path": "scenes/shot_S21.blend",
+          "frames": [
+            6553,
+            6982
+          ],
+          "qa": "qa/contact_shots/contact_S21.png",
+          "sha256": "40429509672cebccf08ae7b70d3932e13568506df8a29ac7da6eed855857923c"
+        },
+        {
+          "shot": "S22",
+          "path": "scenes/shot_S22.blend",
+          "frames": [
+            6983,
+            7126
+          ],
+          "qa": "qa/contact_shots/contact_S22.png",
+          "sha256": "d7d4399b561dc20708e1acdb8a98e32079e15d1c0c036b47d4bb697fc30e5d76"
+        },
+        {
+          "shot": "S23",
+          "path": "scenes/shot_S23.blend",
+          "frames": [
+            7127,
+            7363
+          ],
+          "qa": "qa/contact_shots/contact_S23.png",
+          "sha256": "df8c3932c3855097cdb40714eaf08a1bb7a64a7924b626e4101977dcfaa4d0b1"
+        },
+        {
+          "shot": "S24",
+          "path": "scenes/shot_S24.blend",
+          "frames": [
+            7364,
+            7756
+          ],
+          "qa": "qa/contact_shots/contact_S24.png",
+          "sha256": "e248ebf9b5b7dd22224bb30826f4261d8cd9c4245375a0a4651094288610e7d6"
+        },
+        {
+          "shot": "S25",
+          "path": "scenes/shot_S25.blend",
+          "frames": [
+            7757,
+            7979
+          ],
+          "qa": "qa/contact_shots/contact_S25.png",
+          "sha256": "0f038b62605c2726662f862e3870bcd963461685bb6e87f48dff147c7ee2e187"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "props are laid out side by side in props_foto.blend (roots offset in x); reset root location when appending",
+    "S04 diagram and S10 map are CapCut overlays in the storyboard; OVL_Diagram3 is the 3D fallback",
+    "QA renders use AgX; colours read pastel under AgX, consider 'AgX - Punchy'/Standard in shot builders"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "topic": "Banaspati: Bola Api Terbang di Rawa dan Kuburan",
+  "niche": "horror-folklore",
+  "audience": "Penonton umum Indonesia (TikTok/Reels), bahasa sederhana setara anak sekitar 7 tahun, seram tapi ramah dan edukatif",
+  "language": "id-ID",
+  "narrative_question": "Kenapa kadang ada bola api melayang di rawa atau kuburan malam hari — apakah itu hantu Banaspati, atau ada listrik kecil di dalam lumpur?",
+  "duration_seconds": 72.5,
+  "fps": 30,
+  "final_render_fps": 60,
+  "render_config": "render_config.json",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "atmospheric stylized-realistic educational 3D (night village swamp/graveyard -> microscopic bubble lab-like cutaway -> optical darkness reveal)",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": "voice over.mp3",
+  "existing_assets_to_inspect": [
+    "Assets/indonesia_street/05_indonesia_street.blend",
+    "ketindihan/assets/CHR_kid.blend"
+  ],
+  "scientific_claims_to_verify": [
+    "research/claims.json"
+  ],
+  "production_status": "phase_1_vo_locked"
+}

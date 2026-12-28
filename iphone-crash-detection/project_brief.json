@@ -1,0 +1,24 @@
+{
+  "topic": "Bagaimana iPhone tahu mobilmu kecelakaan?",
+  "niche": "electronics",
+  "audience": "Penonton TikTok/Reels Indonesia; bahasa setara anak 7 tahun",
+  "language": "id-ID",
+  "narrative_question": "Bagaimana iPhone tahu mobilmu kecelakaan?",
+  "duration_seconds": 68.911,
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "stylized realistic educational 3D",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": "audio/voice_over.mp3 (68.911 s, rekaman pengguna); naskah: script/voiceover_id_revisi.txt",
+  "existing_assets_to_inspect": [],
+  "scientific_claims_to_verify": [],
+  "production_status": "all 18 shots rendered (1080x1920 @ 30fps Eevee), encoded to MP4, verified, and packaged for CapCut Pro import",
+  "format": "mechanism reveal",
+  "claims_register": "research/claims.json",
+  "content_safety": "Tabrakan digambar ringan dan bergaya; tidak ada orang terluka; tanpa CTA"
+}

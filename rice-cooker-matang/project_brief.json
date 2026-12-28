@@ -1,0 +1,35 @@
+{
+  "topic": "Bagaimana rice cooker tahu nasinya sudah matang?",
+  "niche": "benda rumah / fisika sehari-hari",
+  "audience": "anak sekitar 7 tahun dan keluarga; penonton TikTok/Reels Indonesia",
+  "language": "id-ID",
+  "narrative_question": "Rice cooker tidak punya mata. Bagaimana ia tahu nasinya sudah matang?",
+  "duration_seconds": 69.17,
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "stylized realistic educational 3D",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": "audio/voice over.mp3",
+  "existing_assets_to_inspect": [
+    "D:/Anim/Assets/02_human_hand.blend",
+    "D:/Anim/Assets/low_poly_living_room",
+    "D:/Anim/Assets/loft_13_living_room_interior"
+  ],
+  "scientific_claims_to_verify": [
+    "C7 bimetal keep-warm (held)",
+    "C8 click sound cause (held)",
+    "C9 digital cookers (held)"
+  ],
+  "production_status": "phase7_cinematography_complete_awaiting_approval",
+  "key_takeaway": "Rice cooker tidak melihat nasi; ia menunggu airnya habis.",
+  "scope_limit": "Rice cooker mekanis biasa (tuas + lampu cook/warm); bukan model digital/fuzzy logic",
+  "evidence": "research/claims.json + research/sources.json",
+  "script": "research/naskah_vo.md (draft v1, unrecorded)",
+  "script_recorded": "research/naskah_vo_rekaman.md",
+  "render_config": "render_config.json (60 fps, staged)"
+}

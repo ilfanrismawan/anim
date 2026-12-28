@@ -189,6 +189,8 @@ def satu_lagi_morning():
 
 def save(im, name):
     p = OUT / name
+    if im.size[0] > im.size[1]:
+        im = im.transpose(Image.ROTATE_270)      # PHONE_Screen UVs are portrait: landscape UI is stored turned
     im.save(p)
     print("wrote", p, im.size)
 

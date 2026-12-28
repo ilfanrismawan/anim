@@ -1,0 +1,535 @@
+{
+ "nama": "editor",
+ "vo": "voice over.mp3",
+ "dur": 1.8,
+ "masuk": "D:\\Anim\\disket-btk\\renders\\final\\S01.mp4",
+ "keluar": "renders/disket-btk_FINAL.mp4",
+ "kerja": "postproduction/editor",
+ "shot": [
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S02.mp4",
+   "dur": 4.7
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S03.mp4",
+   "dur": 2.3
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S04.mp4",
+   "dur": 1.6
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S05.mp4",
+   "dur": 1.85
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S06.mp4",
+   "dur": 1.85
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S07.mp4",
+   "dur": 3.95
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S08.mp4",
+   "dur": 2.75
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S09.mp4",
+   "dur": 3.7
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S10.mp4",
+   "dur": 2.3
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S11.mp4",
+   "dur": 3.5
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S12.mp4",
+   "dur": 2.3
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S13.mp4",
+   "dur": 3.9
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S14.mp4",
+   "dur": 4.85
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S15.mp4",
+   "dur": 1.5
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S16.mp4",
+   "dur": 2.1
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S17.mp4",
+   "dur": 4.85
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S18.mp4",
+   "dur": 3.05
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S19.mp4",
+   "dur": 1.7
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S20.mp4",
+   "dur": 2.1333333333333333
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S21.mp4",
+   "dur": 1.9333333333333333
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S22.mp4",
+   "dur": 1.9666666666666666
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S23.mp4",
+   "dur": 2.1
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S24.mp4",
+   "dur": 2.1166666666666667
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S25.mp4",
+   "dur": 2.65
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S26.mp4",
+   "dur": 2.3666666666666667
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S27.mp4",
+   "dur": 4.65
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S28.mp4",
+   "dur": 2.433333333333333
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S29.mp4",
+   "dur": 2.9
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S30.mp4",
+   "dur": 3.4
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S31.mp4",
+   "dur": 2.433333333333333
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S32.mp4",
+   "dur": 2.25
+  },
+  {
+   "file": "D:\\Anim\\disket-btk\\renders\\final\\S33.mp4",
+   "dur": 1.9333333333333333
+  }
+ ],
+ "teks": {
+  "baris": [
+   [
+    "@0.000 Kamu @0.400 di-chat @0.900 sama",
+    1.1
+   ],
+   [
+    "@1.100 pembunuh.",
+    1.77
+   ],
+   [
+    "@2.230 Isinya:",
+    2.93
+   ],
+   [
+    "@2.930 JUJUR,",
+    3.98
+   ],
+   [
+    "@3.980 kalau @4.160 aku @4.350 kirim",
+    4.6
+   ],
+   [
+    "@4.600 file,",
+    4.98
+   ],
+   [
+    "@4.980 bakal @5.520 ketahuan",
+    6.04
+   ],
+   [
+    "@6.040 nggak?",
+    6.38
+   ],
+   [
+    "@6.670 INNAMAA",
+    7.58
+   ],
+   [
+    "@7.580 SYUDUDUU!!",
+    8.55
+   ],
+   [
+    "@8.980 Ini @9.260 kasus @9.580 nyata.",
+    10.3
+   ],
+   [
+    "@10.520 Sepuluh @11.060 orang",
+    11.32
+   ],
+   [
+    "@11.320 jadi @11.520 korbannya.",
+    12.2
+   ],
+   [
+    "@12.320 Puluhan @12.780 tahun @13.280 dia",
+    13.52
+   ],
+   [
+    "@13.520 nggak @13.680 ketangkap.",
+    14.08
+   ],
+   [
+    "@14.100 Kamu @14.880 harus @15.280 tahu",
+    15.72
+   ],
+   [
+    "@15.720 siapa @15.960 dia,",
+    16.56
+   ],
+   [
+    "@16.560 sebelum @17.120 ada",
+    17.3
+   ],
+   [
+    "@17.300 korban @17.540 lagi.",
+    17.9
+   ],
+   [
+    "@20.880 Suratnya @21.520 hampir",
+    22.02
+   ],
+   [
+    "@22.020 hilang.",
+    22.42
+   ],
+   [
+    "@22.600 Dia @23.060 menaruhnya @23.540 di",
+    23.62
+   ],
+   [
+    "@23.620 kotak @23.860 sereal,",
+    24.56
+   ],
+   [
+    "@24.560 terus @24.740 dibuang",
+    25.26
+   ],
+   [
+    "@25.260 orang @25.640 karena",
+    25.9
+   ],
+   [
+    "@25.900 dikira @26.200 iseng.",
+    26.72
+   ],
+   [
+    "@26.910 Jadi @27.240 kamu @27.440 bongkar",
+    28.04
+   ],
+   [
+    "@28.040 tempat @28.320 sampah,",
+    28.88
+   ],
+   [
+    "@28.880 sampai @29.440 suratnya",
+    29.78
+   ],
+   [
+    "@29.780 ketemu.",
+    30.16
+   ],
+   [
+    "@30.450 Terus @30.840 kamu @31.160 cek",
+    31.74
+   ],
+   [
+    "@31.740 CCTV @32.100 toko.",
+    32.53
+   ],
+   [
+    "@32.730 Tapi @33.120 yang",
+    33.26
+   ],
+   [
+    "@33.260 kelihatan @33.720 cuma",
+    34.04
+   ],
+   [
+    "@34.040 jip @34.280 hitam.",
+    35.08
+   ],
+   [
+    "@35.080 Orangnya @35.460 nggak",
+    35.6
+   ],
+   [
+    "@35.600 dikenali.",
+    36.4
+   ],
+   [
+    "@36.660 Jadi @36.900 kamu @37.240 jawab",
+    37.7
+   ],
+   [
+    "@37.700 suratnya @38.200 lewat",
+    38.54
+   ],
+   [
+    "@38.540 iklan @38.840 koran,",
+    39.54
+   ],
+   [
+    "@39.540 pakai @39.700 kalimat",
+    40.1
+   ],
+   [
+    "@40.100 yang @40.320 dia @40.720 minta:",
+    41.16
+   ],
+   [
+    "@41.540 Rex,",
+    42.26
+   ],
+   [
+    "@42.260 aman.",
+    42.69
+   ],
+   [
+    "@42.940 Padahal,",
+    43.9
+   ],
+   [
+    "@43.900 kamu @44.040 bohong.",
+    44.84
+   ],
+   [
+    "@45.030 Terus @45.400 kamu",
+    45.68
+   ],
+   [
+    "@45.680 menunggu.",
+    46.56
+   ],
+   [
+    "@46.680 Satu @46.960 minggu.",
+    47.7
+   ],
+   [
+    "@47.700 Dua @47.880 minggu.",
+    48.66
+   ],
+   [
+    "@48.660 Nggak @48.820 ada @49.020 kabar.",
+    49.56
+   ],
+   [
+    "@49.960 Sampai @50.240 akhirnya,",
+    50.7
+   ],
+   [
+    "@50.700 ada @51.140 paket @51.660 datang",
+    51.94
+   ],
+   [
+    "@51.940 ke @52.040 stasiun @52.360 TV.",
+    52.74
+   ],
+   [
+    "@52.930 Di @53.160 dalamnya,",
+    53.58
+   ],
+   [
+    "@53.580 ada @53.960 disket.",
+    54.42
+   ],
+   [
+    "@54.670 Kamu @55.080 masukkan @55.840 ke",
+    55.94
+   ],
+   [
+    "@55.940 komputer.",
+    56.6
+   ],
+   [
+    "@56.740 Cuma @56.940 ada @57.120 satu",
+    57.54
+   ],
+   [
+    "@57.540 file @57.880 yang",
+    58.04
+   ],
+   [
+    "@58.040 terbaca.",
+    58.49
+   ],
+   [
+    "@58.740 Kamu @59.100 buka,",
+    59.4
+   ],
+   [
+    "@59.400 pelan-pelan.",
+    60.48
+   ],
+   [
+    "@60.670 Isinya @61.080 cuma:",
+    61.79
+   ],
+   [
+    "@61.790 ini @62.050 tes.",
+    62.6
+   ],
+   [
+    "@62.740 Nggak @62.920 ada @63.060 nama.",
+    63.82
+   ],
+   [
+    "@63.820 Nggak @63.920 ada @64.140 alamat.",
+    64.62
+   ],
+   [
+    "@64.980 Yang @65.180 bisa @65.480 jadi",
+    65.72
+   ],
+   [
+    "@65.720 petunjuk,",
+    66.14
+   ],
+   [
+    "@66.140 sudah @66.560 dia @66.740 hapus.",
+    67.35
+   ],
+   [
+    "@67.540 Tapi @67.900 ada @68.360 satu",
+    68.58
+   ],
+   [
+    "@68.580 hal @68.820 yang @68.940 dia",
+    69.08
+   ],
+   [
+    "@69.080 nggak @69.240 tahu.",
+    69.7
+   ],
+   [
+    "@69.940 File @70.340 bisa",
+    70.54
+   ],
+   [
+    "@70.540 menyimpan",
+    71.02
+   ],
+   [
+    "@71.020 catatan.",
+    71.86
+   ],
+   [
+    "@71.860 Di @71.980 disket @72.240 itu,",
+    72.82
+   ],
+   [
+    "@72.820 catatannya:",
+    73.61
+   ],
+   [
+    "@73.610 Dennis.",
+    74.4
+   ],
+   [
+    "@74.520 File @74.880 yang @75.020 dia",
+    75.24
+   ],
+   [
+    "@75.240 hapus @75.640 juga @75.840 masih",
+    76.06
+   ],
+   [
+    "@76.060 bisa @76.280 dibaca.",
+    76.66
+   ],
+   [
+    "@77.100 Dari @77.320 situ,",
+    77.96
+   ],
+   [
+    "@77.960 ketemu @78.680 tempat @78.940 dia",
+    79.16
+   ],
+   [
+    "@79.160 bikin @79.400 file.",
+    79.66
+   ],
+   [
+    "@79.940 Terus @80.180 ketemu",
+    80.8
+   ],
+   [
+    "@80.800 rumahnya.",
+    81.56
+   ],
+   [
+    "@81.560 Di @81.680 depannya,",
+    82.02
+   ],
+   [
+    "@82.020 ada @82.540 jip @82.900 hitam.",
+    83.2
+   ],
+   [
+    "@83.240 DNA @84.060 keluarganya",
+    84.84
+   ],
+   [
+    "@84.840 cocok,",
+    85.64
+   ],
+   [
+    "@85.640 dan @85.860 dia @86.340 berhasil",
+    87.28
+   ],
+   [
+    "@87.280 ditangkap.",
+    87.8
+   ],
+   [
+    "@87.960 TEPUK @88.200 TANGAN",
+    88.74
+   ],
+   [
+    "@88.740 DONG!!!",
+    89.52
+   ]
+  ],
+  "kartu": [
+   [
+    18.23,
+    20.69,
+    "اَلطَّابِعَةُ لَا تَشْرَبُ الْقَهْوَةَ",
+    "Ath-thaabi'atu laa tasyrabul-qahwah"
+   ]
+  ],
+  "hook": [],
+  "y": null
+ },
+ "sidik": {
+  "teks": "f2585de5ff486dac5792510bcb704bdf9865149d"
+ }
+}

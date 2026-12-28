@@ -1,0 +1,10 @@
+[
+ {"id":"pn-c01","baris":"05","klaim":"Barcode biasa hanya memuat sekitar 20 karakter","status":"verified","sumber":["s1","s3"]},
+ {"id":"pn-c02","baris":"07","klaim":"Kode 2D menyimpan data ke samping dan ke bawah, jadi muat jauh lebih banyak","status":"verified","sumber":["s1","s3"]},
+ {"id":"pn-c03","baris":"10","klaim":"Kotak penanda di tiga pojok membuat kode terbaca dari segala arah","status":"verified","sumber":["s1","s3"]},
+ {"id":"pn-c04","baris":"12","klaim":"Rasio 1:1:3:1:1 dipilih karena paling jarang muncul di barang cetakan (selebaran, majalah, kardus)","status":"verified","sumber":["s1","s3"],"catatan":"survei pengembangnya bersifat informal"},
+ {"id":"pn-c05","baris":"15-17","klaim":"QR punya data cadangan sehingga tetap terbaca saat sebagian kotor/rusak","status":"verified","sumber":["s2"],"catatan":"VO sengaja tidak menyebut persentase. Uji sendiri: frame S15 (level H, tertutup noda) terbaca oleh ZXing. Analogi contekan = penyederhanaan Reed-Solomon"},
+ {"id":"pn-c06","baris":"18-19","klaim":"Pola mask membalik sebagian modul supaya tidak ada pola yang sulit dibaca","status":"verified","sumber":["s4","s5"],"catatan":"Papan catur = salah satu dari 8 pola (mask 0), dan itu yang dipakai QR di video"},
+ {"id":"pn-c07","baris":"19","klaim":"Pola mask yang dipakai dicatat di dalam kode","status":"qualified","sumber":["s6"]},
+ {"id":"pn-c08","baris":"21","klaim":"Dirilis 1994 oleh Denso Wave (Jepang), untuk industri otomotif","status":"verified","sumber":["s1"],"catatan":"Laman menyebut kanban elektronik di industri otomotif; 'ngelacak onderdil' = bahasa sehari-harinya"}
+]

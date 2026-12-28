@@ -1,0 +1,74 @@
+[
+  {
+    "cycle": 0,
+    "variant": "studio_32",
+    "seconds": 11.375382199999876,
+    "samples": 32,
+    "raytracing": false,
+    "fstop": null
+  },
+  {
+    "cycle": 0,
+    "variant": "environment_32",
+    "seconds": 7.539306899998337,
+    "samples": 32,
+    "raytracing": false,
+    "fstop": null
+  },
+  {
+    "cycle": 0,
+    "variant": "environment_blur_32",
+    "seconds": 12.308435799961444,
+    "samples": 32,
+    "raytracing": false,
+    "fstop": 1.4
+  },
+  {
+    "cycle": 1,
+    "variant": "studio_32",
+    "seconds": 7.865805300010834,
+    "samples": 32,
+    "raytracing": false,
+    "fstop": null
+  },
+  {
+    "cycle": 1,
+    "variant": "environment_32",
+    "seconds": 7.570427999948151,
+    "samples": 32,
+    "raytracing": false,
+    "fstop": null
+  },
+  {
+    "cycle": 1,
+    "variant": "environment_blur_32",
+    "seconds": 10.307611700030975,
+    "samples": 32,
+    "raytracing": false,
+    "fstop": 1.4
+  },
+  {
+    "cycle": 2,
+    "variant": "studio_32",
+    "seconds": 8.132864099985454,
+    "samples": 32,
+    "raytracing": false,
+    "fstop": null
+  },
+  {
+    "cycle": 2,
+    "variant": "environment_32",
+    "seconds": 8.404223399993498,
+    "samples": 32,
+    "raytracing": false,
+    "fstop": null
+  },
+  {
+    "cycle": 2,
+    "variant": "environment_blur_32",
+    "seconds": 11.044498700008262,
+    "samples": 32,
+    "raytracing": false,
+    "fstop": 1.4
+  }
+]

@@ -1,0 +1,50 @@
+{
+ "updated": "2026-12-24",
+ "assets": [
+  {
+   "file": "assets/chr_jule/CHR_Jule_Nisan.blend",
+   "bytes": 873013,
+   "sha256": "830c43978341fc388e3a54e7fb3d8d172b69325991b612a6eba4d4a5f6769427"
+  },
+  {
+   "file": "assets/chr_pendukung/CHR_Pendukung_Nisan.blend",
+   "bytes": 516034,
+   "sha256": "77eccc5d75dc2caba3ca3d1d0a76dd198742a2c3a24eb6323f988b1a29dbee67"
+  },
+  {
+   "file": "assets/props/PROP_Akuarium.blend",
+   "bytes": 468293,
+   "sha256": "88de8517aba0419ae7ce141f2d48e2aecbbf4c6657f93b0725afe29d55cd9126"
+  },
+  {
+   "file": "assets/props/PROP_Nisan.blend",
+   "bytes": 999695,
+   "sha256": "a6051da9cabc52ad37d7187bc9fcbc6df1c815c0320c013ddc180bed8a6a4eeb"
+  },
+  {
+   "file": "assets/sets/SET_Kelurahan.blend",
+   "bytes": 275229,
+   "sha256": "b66654428ffe7ac36a41dd836f1b12962c20cb97fb580b6861f017058e81cfb4"
+  },
+  {
+   "file": "assets/sets/SET_KuburanBelakang.blend",
+   "bytes": 568496,
+   "sha256": "f49e39e24730d675aca580d968d79cc2b9a4f4797019af8f57ce09873a0c81a5"
+  },
+  {
+   "file": "assets/sets/SET_RumahSakit.blend",
+   "bytes": 536903,
+   "sha256": "1c7a46315acf133ff2382c2767e34a4723100d9bbaacbc0bcf57659ac38f289e"
+  },
+  {
+   "file": "assets/props/PROP_Tambahan.blend",
+   "bytes": 177353,
+   "sha256": "8952092ea95c707df31858d7128918af2b014e79c2615b28238b3b2e3aa176b4"
+  },
+  {
+   "file": "assets/sets/ENV_Sekitar.blend",
+   "bytes": 630739,
+   "sha256": "f8af7b53b9c25e7941a33953191f3cd056a31bc0dc591ac49cf8293728c9bbeb"
+  }
+ ]
+}

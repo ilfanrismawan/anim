@@ -1,0 +1,15 @@
+{
+  "server_package_id": "7706814910423892481",
+  "start_ms": 28000,
+  "browser_verified_at": "00:28:13",
+  "vid": "v10b9eg5000cdbq1i9vog65m1amo18ig",
+  "audit_note": "All segments preserved. C source duration omitted as default 1500 ms in submitted request; timeline remains explicit 1500 ms and server readback confirms source duration 1500 ms. No visible or timing change.",
+  "shot": "E_field_side",
+  "session_id": "21c7b9b2-af72-4654-a2e4-d180ebb9462c",
+  "cloud_saved": true,
+  "exact_request": "reports/12_dynamic/ABCDE_ACTUALLY_PUSHED.json",
+  "end_ms": 29500,
+  "restore_authorized_by_user": true,
+  "subtitle_visible": true,
+  "insert_visible": true
+}

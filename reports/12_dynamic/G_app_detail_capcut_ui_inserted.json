@@ -1,0 +1,13 @@
+{
+  "shot": "G_app_detail",
+  "timeline_start_seconds": 43.4,
+  "duration_seconds": 1.5,
+  "workspace_media_id": "2e7a10d9-9164-45f6-8348-74d7149b4a5e",
+  "workspace_asset_id": "7708581977901105665",
+  "filename": "G_app_detail.mp4",
+  "md5_verified": "98507D59041C1E1AA65773EF92688176",
+  "preview_visible_in_editor": true,
+  "base_timeline_duration_unchanged": "01:01:12",
+  "cloud_autosave_backend_verified": false,
+  "note": "The clip is visibly present as an overlay in the active CapCut editor at the planned 43.4 second area. The editor session API reports draft session not found, so remote version confirmation is unavailable; the browser editor normally autosaves."
+}

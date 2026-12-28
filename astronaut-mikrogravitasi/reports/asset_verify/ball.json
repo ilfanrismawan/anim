@@ -1,0 +1,19 @@
+{
+ "file": "D:\\Anim\\astronaut-mikrogravitasi\\assets\\ball.blend",
+ "blender": "5.2.3 LTS",
+ "engine": "BLENDER_EEVEE",
+ "collections": [
+  "BALL"
+ ],
+ "objects": 2,
+ "meshes": 1,
+ "anchors": [],
+ "roots": [
+  "BALL_Root"
+ ],
+ "controls": {},
+ "drivers": 0,
+ "missing_material": [],
+ "issues": [],
+ "scrub_deterministic": true
+}

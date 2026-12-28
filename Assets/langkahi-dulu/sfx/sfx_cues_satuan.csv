@@ -1,0 +1,93 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.420,ngelarang,tangan_menghadang,sfx_01_tangan_menghadang.mp3,-14,0.42740
+2,2.500,mayat,tunjuk_lantai,sfx_02_tunjuk_lantai.mp3,-15,0.29803
+3,2.600,mayat,ketuk_lantai,sfx_03_ketuk_lantai.mp3,-13,0.79070
+4,5.380,melangkah,kaki_melangkahi,sfx_04_kaki_melangkahi.mp3,-12,0.54608
+5,6.120,jenjang,langkah_kaki,sfx_05_langkah_kaki.mp3,-10,0.79070
+6,7.020,serius,langkah_kaki,sfx_06_langkah_kaki.mp3,-11,0.79070
+7,7.550,Kakek,kopi_diseruput,sfx_07_kopi_diseruput.mp3,-13,0.79070
+8,8.350,belum mati,cangkir_ditaruh,sfx_08_cangkir_ditaruh.mp3,-15,0.79070
+9,10.240,DP,cap_lunas,sfx_09_cap_lunas.mp3,-9,0.65318
+10,11.580,motornya,motor_menyala,sfx_10_motor_menyala.mp3,-13,0.38995
+11,12.720,kakeknya,motor_ngebut,sfx_11_motor_ngebut.mp3,-8,0.78353
+12,13.460,tabrak,tabrakan,sfx_12_tabrakan.mp3,-2,0.79070
+13,14.200,seminggu lagi,detik_jam,sfx_13_detik_jam.mp3,-17,0.58719
+14,15.200,seminggu lagi,detik_jam,sfx_14_detik_jam.mp3,-17,0.58719
+15,16.200,seminggu lagi,detik_jam,sfx_15_detik_jam.mp3,-17,0.58719
+16,17.100,ngamuk,gebrak_tembok,sfx_16_gebrak_tembok.mp3,-12,0.53624
+17,17.340,ngamuk,gebrak_tembok,sfx_17_gebrak_tembok.mp3,-14,0.46570
+18,17.580,ngamuk,gebrak_tembok,sfx_18_gebrak_tembok.mp3,-14,0.46570
+19,18.200,katering,pintu_dibuka,sfx_19_pintu_dibuka.mp3,-11,0.79070
+20,18.520,katering,kardus_ditumpuk,sfx_20_kardus_ditumpuk.mp3,-12,0.79070
+21,19.900,besok,kotak_dipegang,sfx_21_kotak_dipegang.mp3,-14,0.73449
+22,20.980,minta cerai,surat_disodorkan,sfx_22_surat_disodorkan.mp3,-9,0.46672
+23,23.380,cerai,papan_dicoret,sfx_23_papan_dicoret.mp3,-10,0.61702
+24,25.660,mati,tanda_centang,sfx_24_tanda_centang.mp3,-8,0.79070
+25,25.700,mati,lampu_korslet,sfx_25_lampu_korslet.mp3,-15,0.35784
+26,25.900,mati,lampu_korslet,sfx_26_lampu_korslet.mp3,-15,0.35784
+27,26.100,mati,lampu_korslet,sfx_27_lampu_korslet.mp3,-15,0.35784
+28,26.600,dokter bilang,detik_jam,sfx_28_detik_jam.mp3,-19,0.46642
+29,27.600,dokter bilang,detik_jam,sfx_29_detik_jam.mp3,-19,0.46642
+30,28.600,dokter bilang,detik_jam,sfx_30_detik_jam.mp3,-19,0.46642
+31,29.620,peluk,pelukan,sfx_31_pelukan.mp3,-9,0.79070
+32,31.920,sisanya,hp_diangkat,sfx_32_hp_diangkat.mp3,-18,0.22771
+33,32.400,transfer,transfer_berhasil,sfx_33_transfer_berhasil.mp3,-9,0.45661
+34,33.180,tiap malam,jangkrik_malam,sfx_34_jangkrik_malam.mp3,-25,0.10560
+35,33.550,arwah,angin_dingin,sfx_35_angin_dingin.mp3,-17,0.26098
+36,35.050,malam,pintu_berderit,sfx_36_pintu_berderit.mp3,-17,0.46327
+37,37.660,bunuh lagi,bantal_diayun,sfx_37_bantal_diayun.mp3,-13,0.46003
+38,37.880,bunuh lagi,bantal_mendarat,sfx_38_bantal_mendarat.mp3,-4,0.74484
+39,38.000,bunuh lagi,arwah_buyar,sfx_39_arwah_buyar.mp3,-13,0.36805
+40,39.450,pemakaman,angin_makam,sfx_40_angin_makam.mp3,-19,0.22584
+41,40.820,nangis paling kenceng,sesenggukan,sfx_41_sesenggukan.mp3,-18,0.71481
+42,41.130,nangis paling kenceng,sesenggukan,sfx_42_sesenggukan.mp3,-18,0.71481
+43,41.440,nangis paling kenceng,sesenggukan,sfx_43_sesenggukan.mp3,-18,0.71481
+44,41.750,nangis paling kenceng,sesenggukan,sfx_44_sesenggukan.mp3,-18,0.71481
+45,43.460,satu,tanah_longsor,sfx_45_tanah_longsor.mp3,-8,0.79070
+46,44.200,dikubur,jangkrik_malam,sfx_46_jangkrik_malam.mp3,-26,0.09411
+47,45.540,bangun,mayat_bangun,sfx_47_mayat_bangun.mp3,-5,0.79070
+48,46.550,masih hidup,tangan_melambai,sfx_48_tangan_melambai.mp3,-18,0.29142
+49,48.460,sekop,sekop_diayun,sfx_49_sekop_diayun.mp3,-11,0.47217
+50,48.760,sekop,pukulan_sekop,sfx_50_pukulan_sekop.mp3,-3,0.79070
+51,50.200,capek gali,lap_keringat,sfx_51_lap_keringat.mp3,-17,0.29991
+52,51.100,gali,sekop_ditancap,sfx_52_sekop_ditancap.mp3,-12,0.64430
+53,52.000,susah lupa,bingkai_diusap,sfx_53_bingkai_diusap.mp3,-20,0.20209
+54,52.900,susah lupa,bingkai_diusap,sfx_54_bingkai_diusap.mp3,-20,0.20209
+55,53.800,susah lupa,bingkai_diusap,sfx_55_bingkai_diusap.mp3,-20,0.20209
+56,53.950,mantan,air_mata_netes,sfx_56_air_mata_netes.mp3,-16,0.41194
+57,55.200,buka kulkas,kulkas_dibuka,sfx_57_kulkas_dibuka.mp3,-8,0.79070
+58,55.450,kulkas,dengung_kulkas,sfx_58_dengung_kulkas.mp3,-18,0.23491
+59,56.900,restoran,panci_mendidih,sfx_59_panci_mendidih.mp3,-21,0.41552
+60,57.950,bintang lima,sendok_diketuk,sfx_60_sendok_diketuk.mp3,-15,0.79070
+61,58.400,bintang lima,tutup_panci_bergetar,sfx_61_tutup_panci_bergetar.mp3,-17,0.67516
+62,60.050,bintang satu,kertas_diremas,sfx_62_kertas_diremas.mp3,-11,0.79070
+63,60.780,dimasak,tutup_panci_dibuka,sfx_63_tutup_panci_dibuka.mp3,-5,0.79070
+64,60.950,dimasak,kuah_mendidih,sfx_64_kuah_mendidih.mp3,-12,0.70490
+65,61.600,kabur,jangkrik_malam,sfx_65_jangkrik_malam.mp3,-26,0.09411
+66,61.720,kabur,lari_injak_daun,sfx_66_lari_injak_daun.mp3,-14,0.77224
+67,62.090,kabur,lari_injak_daun,sfx_67_lari_injak_daun.mp3,-16,0.49846
+68,62.460,kabur,lari_injak_daun,sfx_68_lari_injak_daun.mp3,-14,0.77297
+69,62.830,kabur,lari_injak_daun,sfx_69_lari_injak_daun.mp3,-16,0.67946
+70,63.200,kabur,lari_injak_daun,sfx_70_lari_injak_daun.mp3,-14,0.61424
+71,63.300,ngejar,garpu_pisau_beradu,sfx_71_garpu_pisau_beradu.mp3,-9,0.79070
+72,63.570,kabur,lari_injak_daun,sfx_72_lari_injak_daun.mp3,-16,0.75034
+73,63.940,kabur,lari_injak_daun,sfx_73_lari_injak_daun.mp3,-14,0.77224
+74,64.310,kabur,lari_injak_daun,sfx_74_lari_injak_daun.mp3,-16,0.49846
+75,64.350,marah,garpu_pisau_beradu,sfx_75_garpu_pisau_beradu.mp3,-11,0.79070
+76,64.680,kabur,lari_injak_daun,sfx_76_lari_injak_daun.mp3,-14,0.77297
+77,65.050,kabur,lari_injak_daun,sfx_77_lari_injak_daun.mp3,-16,0.67946
+78,66.100,alot,buku_dibalik,sfx_78_buku_dibalik.mp3,-8,0.79070
+79,66.950,nyuruh milih,detak_jantung,sfx_79_detak_jantung.mp3,-16,0.59385
+80,67.280,milih,lengan_menunjuk,sfx_80_lengan_menunjuk.mp3,-16,0.29145
+81,67.800,nyuruh milih,detak_jantung,sfx_81_detak_jantung.mp3,-16,0.59385
+82,68.650,nyuruh milih,detak_jantung,sfx_82_detak_jantung.mp3,-16,0.59385
+83,69.500,nyuruh milih,detak_jantung,sfx_83_detak_jantung.mp3,-16,0.59385
+84,70.350,nyuruh milih,detak_jantung,sfx_84_detak_jantung.mp3,-16,0.59385
+85,71.200,nyuruh milih,detak_jantung,sfx_85_detak_jantung.mp3,-16,0.59385
+86,72.020,dorong,ayun_dorong,sfx_86_ayun_dorong.mp3,-13,0.61816
+87,72.140,dorong,didorong,sfx_87_didorong.mp3,-7,0.43373
+88,72.340,dorong,nabrak_pembunuh,sfx_88_nabrak_pembunuh.mp3,-8,0.79070
+89,72.940,tepuk tangan dong,tepuk_tangan,sfx_89_tepuk_tangan.mp3,-7,0.79070
+90,72.940,tepuk tangan dong,tepuk_rombongan,sfx_90_tepuk_rombongan.mp3,-12,0.56237
+91,73.357,tepuk tangan dong,tepuk_tangan,sfx_91_tepuk_tangan.mp3,-7,0.79070
+92,73.774,tepuk tangan dong,tepuk_tangan,sfx_92_tepuk_tangan.mp3,-7,0.79070

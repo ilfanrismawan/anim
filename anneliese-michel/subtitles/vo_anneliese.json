@@ -1,0 +1,2893 @@
+{
+  "duration": 210.207,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.52,
+      "text": "Kalo maneh pernah terbengar suara aneh di kamar.",
+      "words": [
+        {
+          "word": "Kalo",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "maneh",
+          "start": 0.24,
+          "end": 0.56
+        },
+        {
+          "word": "pernah",
+          "start": 0.56,
+          "end": 0.82
+        },
+        {
+          "word": "terbengar",
+          "start": 0.82,
+          "end": 1.32
+        },
+        {
+          "word": "suara",
+          "start": 1.32,
+          "end": 1.62
+        },
+        {
+          "word": "aneh",
+          "start": 1.62,
+          "end": 2.0
+        },
+        {
+          "word": "di",
+          "start": 2.0,
+          "end": 2.16
+        },
+        {
+          "word": "kamar.",
+          "start": 2.16,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "start": 2.98,
+      "end": 5.76,
+      "text": "Gimana kalo suara itu keluar dari mulut maneh sendiri",
+      "words": [
+        {
+          "word": "Gimana",
+          "start": 2.98,
+          "end": 3.32
+        },
+        {
+          "word": "kalo",
+          "start": 3.32,
+          "end": 3.56
+        },
+        {
+          "word": "suara",
+          "start": 3.56,
+          "end": 3.92
+        },
+        {
+          "word": "itu",
+          "start": 3.92,
+          "end": 4.18
+        },
+        {
+          "word": "keluar",
+          "start": 4.18,
+          "end": 4.66
+        },
+        {
+          "word": "dari",
+          "start": 4.66,
+          "end": 4.96
+        },
+        {
+          "word": "mulut",
+          "start": 4.96,
+          "end": 5.22
+        },
+        {
+          "word": "maneh",
+          "start": 5.22,
+          "end": 5.46
+        },
+        {
+          "word": "sendiri",
+          "start": 5.46,
+          "end": 5.76
+        }
+      ]
+    },
+    {
+      "start": 5.76,
+      "end": 7.74,
+      "text": "dan direkam kepita kaset?",
+      "words": [
+        {
+          "word": "dan",
+          "start": 5.76,
+          "end": 6.34
+        },
+        {
+          "word": "direkam",
+          "start": 6.34,
+          "end": 6.88
+        },
+        {
+          "word": "kepita",
+          "start": 6.88,
+          "end": 7.28
+        },
+        {
+          "word": "kaset?",
+          "start": 7.28,
+          "end": 7.74
+        }
+      ]
+    },
+    {
+      "start": 8.2,
+      "end": 12.14,
+      "text": "Ia kisah nyata analyst Michel di Klingenberg am Main, Jerman Barat.",
+      "words": [
+        {
+          "word": "Ia",
+          "start": 8.2,
+          "end": 8.5
+        },
+        {
+          "word": "kisah",
+          "start": 8.5,
+          "end": 8.8
+        },
+        {
+          "word": "nyata",
+          "start": 8.8,
+          "end": 9.12
+        },
+        {
+          "word": "analyst",
+          "start": 9.12,
+          "end": 9.5
+        },
+        {
+          "word": "Michel",
+          "start": 9.5,
+          "end": 10.08
+        },
+        {
+          "word": "di",
+          "start": 10.08,
+          "end": 10.3
+        },
+        {
+          "word": "Klingenberg",
+          "start": 10.3,
+          "end": 10.84
+        },
+        {
+          "word": "am",
+          "start": 10.84,
+          "end": 11.08
+        },
+        {
+          "word": "Main,",
+          "start": 11.08,
+          "end": 11.32
+        },
+        {
+          "word": "Jerman",
+          "start": 11.56,
+          "end": 11.7
+        },
+        {
+          "word": "Barat.",
+          "start": 11.7,
+          "end": 12.14
+        }
+      ]
+    },
+    {
+      "start": 12.4,
+      "end": 15.02,
+      "text": "Inspirasina di exorcism of Emily Rose.",
+      "words": [
+        {
+          "word": "Inspirasina",
+          "start": 12.4,
+          "end": 13.08
+        },
+        {
+          "word": "di",
+          "start": 13.08,
+          "end": 13.32
+        },
+        {
+          "word": "exorcism",
+          "start": 13.32,
+          "end": 14.04
+        },
+        {
+          "word": "of",
+          "start": 14.04,
+          "end": 14.32
+        },
+        {
+          "word": "Emily",
+          "start": 14.32,
+          "end": 14.64
+        },
+        {
+          "word": "Rose.",
+          "start": 14.64,
+          "end": 15.02
+        }
+      ]
+    },
+    {
+      "start": 15.62,
+      "end": 17.94,
+      "text": "Di umur 16 tahun 1968,",
+      "words": [
+        {
+          "word": "Di",
+          "start": 15.62,
+          "end": 15.8
+        },
+        {
+          "word": "umur",
+          "start": 15.8,
+          "end": 16.08
+        },
+        {
+          "word": "16",
+          "start": 16.08,
+          "end": 16.4
+        },
+        {
+          "word": "tahun",
+          "start": 16.4,
+          "end": 16.76
+        },
+        {
+          "word": "1968,",
+          "start": 16.76,
+          "end": 17.94
+        }
+      ]
+    },
+    {
+      "start": 19.02,
+      "end": 23.04,
+      "text": "si etak kejang Edan dan difonis epilepsi lobustemporal.",
+      "words": [
+        {
+          "word": "si",
+          "start": 19.02,
+          "end": 19.12
+        },
+        {
+          "word": "etak",
+          "start": 19.12,
+          "end": 19.44
+        },
+        {
+          "word": "kejang",
+          "start": 19.44,
+          "end": 19.86
+        },
+        {
+          "word": "Edan",
+          "start": 19.86,
+          "end": 20.42
+        },
+        {
+          "word": "dan",
+          "start": 20.42,
+          "end": 20.84
+        },
+        {
+          "word": "difonis",
+          "start": 20.84,
+          "end": 21.34
+        },
+        {
+          "word": "epilepsi",
+          "start": 21.34,
+          "end": 22.02
+        },
+        {
+          "word": "lobustemporal.",
+          "start": 22.02,
+          "end": 23.04
+        }
+      ]
+    },
+    {
+      "start": 23.28,
+      "end": 25.76,
+      "text": "Ngeserutin minum obat di lantin sama Tegretol.",
+      "words": [
+        {
+          "word": "Ngeserutin",
+          "start": 23.28,
+          "end": 23.9
+        },
+        {
+          "word": "minum",
+          "start": 23.9,
+          "end": 24.12
+        },
+        {
+          "word": "obat",
+          "start": 24.12,
+          "end": 24.4
+        },
+        {
+          "word": "di",
+          "start": 24.4,
+          "end": 24.54
+        },
+        {
+          "word": "lantin",
+          "start": 24.54,
+          "end": 24.94
+        },
+        {
+          "word": "sama",
+          "start": 24.94,
+          "end": 25.12
+        },
+        {
+          "word": "Tegretol.",
+          "start": 25.12,
+          "end": 25.76
+        }
+      ]
+    },
+    {
+      "start": 26.06,
+      "end": 29.22,
+      "text": "Tapi pas kuliah awal 1970an,",
+      "words": [
+        {
+          "word": "Tapi",
+          "start": 26.06,
+          "end": 26.48
+        },
+        {
+          "word": "pas",
+          "start": 26.48,
+          "end": 26.82
+        },
+        {
+          "word": "kuliah",
+          "start": 26.82,
+          "end": 27.14
+        },
+        {
+          "word": "awal",
+          "start": 27.14,
+          "end": 27.52
+        },
+        {
+          "word": "1970an,",
+          "start": 27.52,
+          "end": 29.22
+        }
+      ]
+    },
+    {
+      "start": 29.22,
+      "end": 31.2,
+      "text": "kondisina malah makin brutal,",
+      "words": [
+        {
+          "word": "kondisina",
+          "start": 29.22,
+          "end": 30.08
+        },
+        {
+          "word": "malah",
+          "start": 30.08,
+          "end": 30.36
+        },
+        {
+          "word": "makin",
+          "start": 30.36,
+          "end": 30.68
+        },
+        {
+          "word": "brutal,",
+          "start": 30.68,
+          "end": 31.2
+        }
+      ]
+    },
+    {
+      "start": 31.68,
+      "end": 33.92,
+      "text": "dia mulai lihat wajah-wajah seram",
+      "words": [
+        {
+          "word": "dia",
+          "start": 31.68,
+          "end": 31.7
+        },
+        {
+          "word": "mulai",
+          "start": 31.7,
+          "end": 32.5
+        },
+        {
+          "word": "lihat",
+          "start": 32.5,
+          "end": 32.78
+        },
+        {
+          "word": "wajah",
+          "start": 32.78,
+          "end": 33.14
+        },
+        {
+          "word": "-wajah",
+          "start": 33.14,
+          "end": 33.46
+        },
+        {
+          "word": "seram",
+          "start": 33.46,
+          "end": 33.92
+        }
+      ]
+    },
+    {
+      "start": 33.92,
+      "end": 36.92,
+      "text": "dan denger bisikan kalo dirinya terkutuk",
+      "words": [
+        {
+          "word": "dan",
+          "start": 33.92,
+          "end": 34.3
+        },
+        {
+          "word": "denger",
+          "start": 34.3,
+          "end": 34.58
+        },
+        {
+          "word": "bisikan",
+          "start": 34.58,
+          "end": 35.06
+        },
+        {
+          "word": "kalo",
+          "start": 35.06,
+          "end": 35.56
+        },
+        {
+          "word": "dirinya",
+          "start": 35.56,
+          "end": 35.92
+        },
+        {
+          "word": "terkutuk",
+          "start": 35.92,
+          "end": 36.92
+        }
+      ]
+    },
+    {
+      "start": 36.92,
+      "end": 38.62,
+      "text": "dan bakal ngabusuk dineraka.",
+      "words": [
+        {
+          "word": "dan",
+          "start": 36.92,
+          "end": 37.16
+        },
+        {
+          "word": "bakal",
+          "start": 37.16,
+          "end": 37.48
+        },
+        {
+          "word": "ngabusuk",
+          "start": 37.48,
+          "end": 38.1
+        },
+        {
+          "word": "dineraka.",
+          "start": 38.1,
+          "end": 38.62
+        }
+      ]
+    },
+    {
+      "start": 38.96,
+      "end": 42.54,
+      "text": "Dia tetahan liat salib, air suci, jenggambar jesus,",
+      "words": [
+        {
+          "word": "Dia",
+          "start": 38.96,
+          "end": 39.24
+        },
+        {
+          "word": "tetahan",
+          "start": 39.24,
+          "end": 39.78
+        },
+        {
+          "word": "liat",
+          "start": 39.78,
+          "end": 40.06
+        },
+        {
+          "word": "salib,",
+          "start": 40.06,
+          "end": 40.56
+        },
+        {
+          "word": "air",
+          "start": 40.82,
+          "end": 40.94
+        },
+        {
+          "word": "suci,",
+          "start": 40.94,
+          "end": 41.4
+        },
+        {
+          "word": "jenggambar",
+          "start": 41.7,
+          "end": 42.06
+        },
+        {
+          "word": "jesus,",
+          "start": 42.06,
+          "end": 42.54
+        }
+      ]
+    },
+    {
+      "start": 42.9,
+      "end": 44.18,
+      "text": "terus nolak masuk gereja.",
+      "words": [
+        {
+          "word": "terus",
+          "start": 42.9,
+          "end": 43.04
+        },
+        {
+          "word": "nolak",
+          "start": 43.04,
+          "end": 43.52
+        },
+        {
+          "word": "masuk",
+          "start": 43.52,
+          "end": 43.72
+        },
+        {
+          "word": "gereja.",
+          "start": 43.72,
+          "end": 44.18
+        }
+      ]
+    },
+    {
+      "start": 44.56,
+      "end": 47.22,
+      "text": "Makin parah lagi, dia robek bajunya sendiri,",
+      "words": [
+        {
+          "word": "Makin",
+          "start": 44.56,
+          "end": 44.84
+        },
+        {
+          "word": "parah",
+          "start": 44.84,
+          "end": 45.1
+        },
+        {
+          "word": "lagi,",
+          "start": 45.1,
+          "end": 45.48
+        },
+        {
+          "word": "dia",
+          "start": 45.78,
+          "end": 45.94
+        },
+        {
+          "word": "robek",
+          "start": 45.94,
+          "end": 46.44
+        },
+        {
+          "word": "bajunya",
+          "start": 46.44,
+          "end": 46.72
+        },
+        {
+          "word": "sendiri,",
+          "start": 46.72,
+          "end": 47.22
+        }
+      ]
+    },
+    {
+      "start": 47.58,
+      "end": 49.26,
+      "text": "makan serangga sama batu bara.",
+      "words": [
+        {
+          "word": "makan",
+          "start": 47.58,
+          "end": 47.82
+        },
+        {
+          "word": "serangga",
+          "start": 47.82,
+          "end": 48.42
+        },
+        {
+          "word": "sama",
+          "start": 48.42,
+          "end": 48.64
+        },
+        {
+          "word": "batu",
+          "start": 48.64,
+          "end": 48.96
+        },
+        {
+          "word": "bara.",
+          "start": 48.96,
+          "end": 49.26
+        }
+      ]
+    },
+    {
+      "start": 49.56,
+      "end": 51.8,
+      "text": "Jilati air ompolnya sendiri di lantai",
+      "words": [
+        {
+          "word": "Jilati",
+          "start": 49.56,
+          "end": 50.1
+        },
+        {
+          "word": "air",
+          "start": 50.1,
+          "end": 50.36
+        },
+        {
+          "word": "ompolnya",
+          "start": 50.36,
+          "end": 50.84
+        },
+        {
+          "word": "sendiri",
+          "start": 50.84,
+          "end": 51.14
+        },
+        {
+          "word": "di",
+          "start": 51.14,
+          "end": 51.34
+        },
+        {
+          "word": "lantai",
+          "start": 51.34,
+          "end": 51.8
+        }
+      ]
+    },
+    {
+      "start": 51.8,
+      "end": 55.46,
+      "text": "ampe ngga gong-gong kayak anjing di bawah meja berhari-hari.",
+      "words": [
+        {
+          "word": "ampe",
+          "start": 51.8,
+          "end": 52.3
+        },
+        {
+          "word": "ngga",
+          "start": 52.3,
+          "end": 52.46
+        },
+        {
+          "word": "gong",
+          "start": 52.46,
+          "end": 52.76
+        },
+        {
+          "word": "-gong",
+          "start": 52.76,
+          "end": 53.0
+        },
+        {
+          "word": "kayak",
+          "start": 53.0,
+          "end": 53.2
+        },
+        {
+          "word": "anjing",
+          "start": 53.2,
+          "end": 53.68
+        },
+        {
+          "word": "di",
+          "start": 53.68,
+          "end": 53.86
+        },
+        {
+          "word": "bawah",
+          "start": 53.86,
+          "end": 54.08
+        },
+        {
+          "word": "meja",
+          "start": 54.08,
+          "end": 54.4
+        },
+        {
+          "word": "berhari",
+          "start": 54.4,
+          "end": 55.0
+        },
+        {
+          "word": "-hari.",
+          "start": 55.0,
+          "end": 55.46
+        }
+      ]
+    },
+    {
+      "start": 55.46,
+      "end": 57.88,
+      "text": "Karena perawatan medis dan psikiatri",
+      "words": [
+        {
+          "word": "Karena",
+          "start": 55.46,
+          "end": 56.2
+        },
+        {
+          "word": "perawatan",
+          "start": 56.2,
+          "end": 56.66
+        },
+        {
+          "word": "medis",
+          "start": 56.66,
+          "end": 57.1
+        },
+        {
+          "word": "dan",
+          "start": 57.1,
+          "end": 57.26
+        },
+        {
+          "word": "psikiatri",
+          "start": 57.26,
+          "end": 57.88
+        }
+      ]
+    },
+    {
+      "start": 57.88,
+      "end": 59.28,
+      "text": "bertahun-tahun gak mempan,",
+      "words": [
+        {
+          "word": "bertahun",
+          "start": 57.88,
+          "end": 58.4
+        },
+        {
+          "word": "-tahun",
+          "start": 58.4,
+          "end": 58.68
+        },
+        {
+          "word": "gak",
+          "start": 58.68,
+          "end": 58.82
+        },
+        {
+          "word": "mempan,",
+          "start": 58.82,
+          "end": 59.28
+        }
+      ]
+    },
+    {
+      "start": 59.56,
+      "end": 61.02,
+      "text": "keluargana minta rukiah.",
+      "words": [
+        {
+          "word": "keluargana",
+          "start": 59.56,
+          "end": 60.18
+        },
+        {
+          "word": "minta",
+          "start": 60.18,
+          "end": 60.46
+        },
+        {
+          "word": "rukiah.",
+          "start": 60.46,
+          "end": 61.02
+        }
+      ]
+    },
+    {
+      "start": 61.34,
+      "end": 62.92,
+      "text": "September 1975,",
+      "words": [
+        {
+          "word": "September",
+          "start": 61.34,
+          "end": 61.82
+        },
+        {
+          "word": "1975,",
+          "start": 61.82,
+          "end": 62.92
+        }
+      ]
+    },
+    {
+      "start": 64.02,
+      "end": 65.84,
+      "text": "Uskup Würzburg Josef Stengel",
+      "words": [
+        {
+          "word": "Uskup",
+          "start": 64.02,
+          "end": 64.38
+        },
+        {
+          "word": "Würzburg",
+          "start": 64.38,
+          "end": 64.9
+        },
+        {
+          "word": "Josef",
+          "start": 64.9,
+          "end": 65.4
+        },
+        {
+          "word": "Stengel",
+          "start": 65.4,
+          "end": 65.84
+        }
+      ]
+    },
+    {
+      "start": 65.84,
+      "end": 67.92,
+      "text": "ngasih ijin ke pastor Ernst Alt",
+      "words": [
+        {
+          "word": "ngasih",
+          "start": 65.84,
+          "end": 66.36
+        },
+        {
+          "word": "ijin",
+          "start": 66.36,
+          "end": 66.64
+        },
+        {
+          "word": "ke",
+          "start": 66.64,
+          "end": 66.82
+        },
+        {
+          "word": "pastor",
+          "start": 66.82,
+          "end": 67.14
+        },
+        {
+          "word": "Ernst",
+          "start": 67.14,
+          "end": 67.66
+        },
+        {
+          "word": "Alt",
+          "start": 67.66,
+          "end": 67.92
+        }
+      ]
+    },
+    {
+      "start": 67.92,
+      "end": 69.58,
+      "text": "sama pastor Arnold Trens",
+      "words": [
+        {
+          "word": "sama",
+          "start": 67.92,
+          "end": 68.34
+        },
+        {
+          "word": "pastor",
+          "start": 68.34,
+          "end": 68.72
+        },
+        {
+          "word": "Arnold",
+          "start": 68.72,
+          "end": 69.08
+        },
+        {
+          "word": "Trens",
+          "start": 69.08,
+          "end": 69.58
+        }
+      ]
+    },
+    {
+      "start": 69.58,
+      "end": 72.56,
+      "text": "kerjalanin ritual resmi Rituale Romanum.",
+      "words": [
+        {
+          "word": "kerjalanin",
+          "start": 69.58,
+          "end": 70.44
+        },
+        {
+          "word": "ritual",
+          "start": 70.44,
+          "end": 70.84
+        },
+        {
+          "word": "resmi",
+          "start": 70.84,
+          "end": 71.26
+        },
+        {
+          "word": "Rituale",
+          "start": 71.26,
+          "end": 71.98
+        },
+        {
+          "word": "Romanum.",
+          "start": 71.98,
+          "end": 72.56
+        }
+      ]
+    },
+    {
+      "start": 72.92,
+      "end": 74.1,
+      "text": "Selama 10 bulan,",
+      "words": [
+        {
+          "word": "Selama",
+          "start": 72.92,
+          "end": 73.34
+        },
+        {
+          "word": "10",
+          "start": 73.34,
+          "end": 73.64
+        },
+        {
+          "word": "bulan,",
+          "start": 73.64,
+          "end": 74.1
+        }
+      ]
+    },
+    {
+      "start": 74.38,
+      "end": 75.88,
+      "text": "digelar 67 sesi,",
+      "words": [
+        {
+          "word": "digelar",
+          "start": 74.38,
+          "end": 74.7
+        },
+        {
+          "word": "67",
+          "start": 74.7,
+          "end": 75.4
+        },
+        {
+          "word": "sesi,",
+          "start": 75.4,
+          "end": 75.88
+        }
+      ]
+    },
+    {
+      "start": 76.24,
+      "end": 77.82,
+      "text": "masing-masing sampai 4 jam,",
+      "words": [
+        {
+          "word": "masing",
+          "start": 76.24,
+          "end": 76.5
+        },
+        {
+          "word": "-masing",
+          "start": 76.5,
+          "end": 76.78
+        },
+        {
+          "word": "sampai",
+          "start": 76.78,
+          "end": 77.08
+        },
+        {
+          "word": "4",
+          "start": 77.08,
+          "end": 77.54
+        },
+        {
+          "word": "jam,",
+          "start": 77.54,
+          "end": 77.82
+        }
+      ]
+    },
+    {
+      "start": 78.2,
+      "end": 79.94,
+      "text": "dan semuanya direkam kaset.",
+      "words": [
+        {
+          "word": "dan",
+          "start": 78.2,
+          "end": 78.28
+        },
+        {
+          "word": "semuanya",
+          "start": 78.28,
+          "end": 78.9
+        },
+        {
+          "word": "direkam",
+          "start": 78.9,
+          "end": 79.54
+        },
+        {
+          "word": "kaset.",
+          "start": 79.54,
+          "end": 79.94
+        }
+      ]
+    },
+    {
+      "start": 80.34,
+      "end": 83.22,
+      "text": "Etak suja milunjid dan aliaumata.",
+      "words": [
+        {
+          "word": "Etak",
+          "start": 80.34,
+          "end": 80.84
+        },
+        {
+          "word": "suja",
+          "start": 80.84,
+          "end": 81.32
+        },
+        {
+          "word": "milunjid",
+          "start": 81.32,
+          "end": 82.22
+        },
+        {
+          "word": "dan",
+          "start": 82.22,
+          "end": 82.42
+        },
+        {
+          "word": "aliaumata.",
+          "start": 82.42,
+          "end": 83.22
+        }
+      ]
+    },
+    {
+      "start": 83.22,
+      "end": 85.7,
+      "text": "Yang bikin merinding ya di kasetnya.",
+      "words": [
+        {
+          "word": "Yang",
+          "start": 83.22,
+          "end": 83.36
+        },
+        {
+          "word": "bikin",
+          "start": 83.36,
+          "end": 84.3
+        },
+        {
+          "word": "merinding",
+          "start": 84.3,
+          "end": 84.8
+        },
+        {
+          "word": "ya",
+          "start": 84.8,
+          "end": 85.06
+        },
+        {
+          "word": "di",
+          "start": 85.06,
+          "end": 85.14
+        },
+        {
+          "word": "kasetnya.",
+          "start": 85.14,
+          "end": 85.7
+        }
+      ]
+    },
+    {
+      "start": 85.98,
+      "end": 89.2,
+      "text": "Suara analis berubah jadi geraman rendah dan berat.",
+      "words": [
+        {
+          "word": "Suara",
+          "start": 85.98,
+          "end": 86.5
+        },
+        {
+          "word": "analis",
+          "start": 86.5,
+          "end": 86.94
+        },
+        {
+          "word": "berubah",
+          "start": 86.94,
+          "end": 87.54
+        },
+        {
+          "word": "jadi",
+          "start": 87.54,
+          "end": 87.76
+        },
+        {
+          "word": "geraman",
+          "start": 87.76,
+          "end": 88.1
+        },
+        {
+          "word": "rendah",
+          "start": 88.1,
+          "end": 88.62
+        },
+        {
+          "word": "dan",
+          "start": 88.62,
+          "end": 88.8
+        },
+        {
+          "word": "berat.",
+          "start": 88.8,
+          "end": 89.2
+        }
+      ]
+    },
+    {
+      "start": 89.46,
+      "end": 91.72,
+      "text": "Bahkan kadang keluar 2 suara berbeda",
+      "words": [
+        {
+          "word": "Bahkan",
+          "start": 89.46,
+          "end": 89.88
+        },
+        {
+          "word": "kadang",
+          "start": 89.88,
+          "end": 90.18
+        },
+        {
+          "word": "keluar",
+          "start": 90.18,
+          "end": 90.42
+        },
+        {
+          "word": "2",
+          "start": 90.42,
+          "end": 90.8
+        },
+        {
+          "word": "suara",
+          "start": 90.8,
+          "end": 91.16
+        },
+        {
+          "word": "berbeda",
+          "start": 91.16,
+          "end": 91.72
+        }
+      ]
+    },
+    {
+      "start": 91.72,
+      "end": 93.5,
+      "text": "yang saling debat dari mulutnya.",
+      "words": [
+        {
+          "word": "yang",
+          "start": 91.72,
+          "end": 92.06
+        },
+        {
+          "word": "saling",
+          "start": 92.06,
+          "end": 92.38
+        },
+        {
+          "word": "debat",
+          "start": 92.38,
+          "end": 92.82
+        },
+        {
+          "word": "dari",
+          "start": 92.82,
+          "end": 93.04
+        },
+        {
+          "word": "mulutnya.",
+          "start": 93.04,
+          "end": 93.5
+        }
+      ]
+    },
+    {
+      "start": 93.82,
+      "end": 95.94,
+      "text": "Dia juga ngucapin frasa bahasa latin,",
+      "words": [
+        {
+          "word": "Dia",
+          "start": 93.82,
+          "end": 94.04
+        },
+        {
+          "word": "juga",
+          "start": 94.04,
+          "end": 94.26
+        },
+        {
+          "word": "ngucapin",
+          "start": 94.26,
+          "end": 94.72
+        },
+        {
+          "word": "frasa",
+          "start": 94.72,
+          "end": 95.02
+        },
+        {
+          "word": "bahasa",
+          "start": 95.02,
+          "end": 95.4
+        },
+        {
+          "word": "latin,",
+          "start": 95.4,
+          "end": 95.94
+        }
+      ]
+    },
+    {
+      "start": 96.22,
+      "end": 96.66,
+      "text": "Yunani,",
+      "words": [
+        {
+          "word": "Yunani,",
+          "start": 96.22,
+          "end": 96.66
+        }
+      ]
+    },
+    {
+      "start": 96.96,
+      "end": 99.54,
+      "text": "jengaram kuno yang kepernah dia pelajarin.",
+      "words": [
+        {
+          "word": "jengaram",
+          "start": 96.96,
+          "end": 97.4
+        },
+        {
+          "word": "kuno",
+          "start": 97.4,
+          "end": 97.8
+        },
+        {
+          "word": "yang",
+          "start": 97.8,
+          "end": 98.06
+        },
+        {
+          "word": "kepernah",
+          "start": 98.06,
+          "end": 98.78
+        },
+        {
+          "word": "dia",
+          "start": 98.78,
+          "end": 98.98
+        },
+        {
+          "word": "pelajarin.",
+          "start": 98.98,
+          "end": 99.54
+        }
+      ]
+    },
+    {
+      "start": 99.86,
+      "end": 101.5,
+      "text": "Inama shududu!",
+      "words": [
+        {
+          "word": "Inama",
+          "start": 99.86,
+          "end": 100.6
+        },
+        {
+          "word": "shududu!",
+          "start": 100.6,
+          "end": 101.5
+        }
+      ]
+    },
+    {
+      "start": 102.22,
+      "end": 103.66,
+      "text": "Tubuhnya kurus banget,",
+      "words": [
+        {
+          "word": "Tubuhnya",
+          "start": 102.22,
+          "end": 102.76
+        },
+        {
+          "word": "kurus",
+          "start": 102.76,
+          "end": 103.38
+        },
+        {
+          "word": "banget,",
+          "start": 103.38,
+          "end": 103.66
+        }
+      ]
+    },
+    {
+      "start": 103.94,
+      "end": 105.28,
+      "text": "tapi tenaganya badak,",
+      "words": [
+        {
+          "word": "tapi",
+          "start": 103.94,
+          "end": 104.2
+        },
+        {
+          "word": "tenaganya",
+          "start": 104.2,
+          "end": 104.68
+        },
+        {
+          "word": "badak,",
+          "start": 104.68,
+          "end": 105.28
+        }
+      ]
+    },
+    {
+      "start": 105.48,
+      "end": 107.26,
+      "text": "sampai butuh 3 orang dewasa,",
+      "words": [
+        {
+          "word": "sampai",
+          "start": 105.48,
+          "end": 105.68
+        },
+        {
+          "word": "butuh",
+          "start": 105.68,
+          "end": 106.04
+        },
+        {
+          "word": "3",
+          "start": 106.04,
+          "end": 106.4
+        },
+        {
+          "word": "orang",
+          "start": 106.4,
+          "end": 106.66
+        },
+        {
+          "word": "dewasa,",
+          "start": 106.66,
+          "end": 107.26
+        }
+      ]
+    },
+    {
+      "start": 107.4,
+      "end": 108.22,
+      "text": "termasuk ayahnya,",
+      "words": [
+        {
+          "word": "termasuk",
+          "start": 107.4,
+          "end": 107.74
+        },
+        {
+          "word": "ayahnya,",
+          "start": 107.74,
+          "end": 108.22
+        }
+      ]
+    },
+    {
+      "start": 108.54,
+      "end": 109.38,
+      "text": "buat nahan dia",
+      "words": [
+        {
+          "word": "buat",
+          "start": 108.54,
+          "end": 108.72
+        },
+        {
+          "word": "nahan",
+          "start": 108.72,
+          "end": 109.14
+        },
+        {
+          "word": "dia",
+          "start": 109.14,
+          "end": 109.38
+        }
+      ]
+    },
+    {
+      "start": 109.38,
+      "end": 111.32,
+      "text": "biar tebenturin kepala ketembok.",
+      "words": [
+        {
+          "word": "biar",
+          "start": 109.38,
+          "end": 109.84
+        },
+        {
+          "word": "tebenturin",
+          "start": 109.84,
+          "end": 110.4
+        },
+        {
+          "word": "kepala",
+          "start": 110.4,
+          "end": 110.82
+        },
+        {
+          "word": "ketembok.",
+          "start": 110.82,
+          "end": 111.32
+        }
+      ]
+    },
+    {
+      "start": 111.32,
+      "end": 113.96,
+      "text": "Bagian paling tragisnya baru mulai disini.",
+      "words": [
+        {
+          "word": "Bagian",
+          "start": 111.32,
+          "end": 112.08
+        },
+        {
+          "word": "paling",
+          "start": 112.08,
+          "end": 112.3
+        },
+        {
+          "word": "tragisnya",
+          "start": 112.3,
+          "end": 112.88
+        },
+        {
+          "word": "baru",
+          "start": 112.88,
+          "end": 113.26
+        },
+        {
+          "word": "mulai",
+          "start": 113.26,
+          "end": 113.58
+        },
+        {
+          "word": "disini.",
+          "start": 113.58,
+          "end": 113.96
+        }
+      ]
+    },
+    {
+      "start": 114.32,
+      "end": 116.1,
+      "text": "Si Etak terus-terusan berlutut,",
+      "words": [
+        {
+          "word": "Si",
+          "start": 114.32,
+          "end": 114.52
+        },
+        {
+          "word": "Etak",
+          "start": 114.52,
+          "end": 114.8
+        },
+        {
+          "word": "terus",
+          "start": 114.8,
+          "end": 115.0
+        },
+        {
+          "word": "-terusan",
+          "start": 115.0,
+          "end": 115.38
+        },
+        {
+          "word": "berlutut,",
+          "start": 115.38,
+          "end": 116.1
+        }
+      ]
+    },
+    {
+      "start": 116.28,
+      "end": 118.0,
+      "text": "lalu berdiri ratusan kali,",
+      "words": [
+        {
+          "word": "lalu",
+          "start": 116.28,
+          "end": 116.44
+        },
+        {
+          "word": "berdiri",
+          "start": 116.44,
+          "end": 116.92
+        },
+        {
+          "word": "ratusan",
+          "start": 116.92,
+          "end": 117.6
+        },
+        {
+          "word": "kali,",
+          "start": 117.6,
+          "end": 118.0
+        }
+      ]
+    },
+    {
+      "start": 118.28,
+      "end": 120.94,
+      "text": "sampai kedua lututna sobek jentulangnya retak,",
+      "words": [
+        {
+          "word": "sampai",
+          "start": 118.28,
+          "end": 118.56
+        },
+        {
+          "word": "kedua",
+          "start": 118.56,
+          "end": 118.86
+        },
+        {
+          "word": "lututna",
+          "start": 118.86,
+          "end": 119.3
+        },
+        {
+          "word": "sobek",
+          "start": 119.3,
+          "end": 119.8
+        },
+        {
+          "word": "jentulangnya",
+          "start": 119.8,
+          "end": 120.48
+        },
+        {
+          "word": "retak,",
+          "start": 120.48,
+          "end": 120.94
+        }
+      ]
+    },
+    {
+      "start": 121.22,
+      "end": 122.76,
+      "text": "terus berhenti makan dan minum",
+      "words": [
+        {
+          "word": "terus",
+          "start": 121.22,
+          "end": 121.44
+        },
+        {
+          "word": "berhenti",
+          "start": 121.44,
+          "end": 121.78
+        },
+        {
+          "word": "makan",
+          "start": 121.78,
+          "end": 122.12
+        },
+        {
+          "word": "dan",
+          "start": 122.12,
+          "end": 122.34
+        },
+        {
+          "word": "minum",
+          "start": 122.34,
+          "end": 122.76
+        }
+      ]
+    },
+    {
+      "start": 122.76,
+      "end": 124.7,
+      "text": "karena dilarang suara di kepalanya.",
+      "words": [
+        {
+          "word": "karena",
+          "start": 122.76,
+          "end": 123.14
+        },
+        {
+          "word": "dilarang",
+          "start": 123.14,
+          "end": 123.78
+        },
+        {
+          "word": "suara",
+          "start": 123.78,
+          "end": 124.08
+        },
+        {
+          "word": "di",
+          "start": 124.08,
+          "end": 124.22
+        },
+        {
+          "word": "kepalanya.",
+          "start": 124.22,
+          "end": 124.7
+        }
+      ]
+    },
+    {
+      "start": 125.14,
+      "end": 127.02,
+      "text": "Tanggal 1 Juli 1976,",
+      "words": [
+        {
+          "word": "Tanggal",
+          "start": 125.14,
+          "end": 125.48
+        },
+        {
+          "word": "1",
+          "start": 125.48,
+          "end": 125.72
+        },
+        {
+          "word": "Juli",
+          "start": 125.72,
+          "end": 126.14
+        },
+        {
+          "word": "1976,",
+          "start": 126.14,
+          "end": 127.02
+        }
+      ]
+    },
+    {
+      "start": 128.06,
+      "end": 131.6,
+      "text": "analis meninggal dalam kersare di usia 23 tahun.",
+      "words": [
+        {
+          "word": "analis",
+          "start": 128.06,
+          "end": 128.52
+        },
+        {
+          "word": "meninggal",
+          "start": 128.52,
+          "end": 129.08
+        },
+        {
+          "word": "dalam",
+          "start": 129.08,
+          "end": 129.36
+        },
+        {
+          "word": "kersare",
+          "start": 129.36,
+          "end": 129.86
+        },
+        {
+          "word": "di",
+          "start": 129.86,
+          "end": 130.12
+        },
+        {
+          "word": "usia",
+          "start": 130.12,
+          "end": 130.46
+        },
+        {
+          "word": "23",
+          "start": 130.46,
+          "end": 131.04
+        },
+        {
+          "word": "tahun.",
+          "start": 131.04,
+          "end": 131.6
+        }
+      ]
+    },
+    {
+      "start": 132.04,
+      "end": 134.12,
+      "text": "Berat badannya sisa 30 kilo,",
+      "words": [
+        {
+          "word": "Berat",
+          "start": 132.04,
+          "end": 132.3
+        },
+        {
+          "word": "badannya",
+          "start": 132.3,
+          "end": 132.66
+        },
+        {
+          "word": "sisa",
+          "start": 132.66,
+          "end": 133.12
+        },
+        {
+          "word": "30",
+          "start": 133.12,
+          "end": 133.64
+        },
+        {
+          "word": "kilo,",
+          "start": 133.64,
+          "end": 134.12
+        }
+      ]
+    },
+    {
+      "start": 134.52,
+      "end": 136.58,
+      "text": "kena penomonia, malnutrisi berat,",
+      "words": [
+        {
+          "word": "kena",
+          "start": 134.52,
+          "end": 134.74
+        },
+        {
+          "word": "penomonia,",
+          "start": 134.74,
+          "end": 135.4
+        },
+        {
+          "word": "malnutrisi",
+          "start": 135.7,
+          "end": 136.24
+        },
+        {
+          "word": "berat,",
+          "start": 136.24,
+          "end": 136.58
+        }
+      ]
+    },
+    {
+      "start": 136.88,
+      "end": 138.12,
+      "text": "dan dehidrasi ekstrim.",
+      "words": [
+        {
+          "word": "dan",
+          "start": 136.88,
+          "end": 136.92
+        },
+        {
+          "word": "dehidrasi",
+          "start": 136.92,
+          "end": 137.6
+        },
+        {
+          "word": "ekstrim.",
+          "start": 137.6,
+          "end": 138.12
+        }
+      ]
+    },
+    {
+      "start": 138.5,
+      "end": 140.34,
+      "text": "Tapi kasusnya nggak beres disitu.",
+      "words": [
+        {
+          "word": "Tapi",
+          "start": 138.5,
+          "end": 138.82
+        },
+        {
+          "word": "kasusnya",
+          "start": 138.82,
+          "end": 139.3
+        },
+        {
+          "word": "nggak",
+          "start": 139.3,
+          "end": 139.42
+        },
+        {
+          "word": "beres",
+          "start": 139.42,
+          "end": 139.9
+        },
+        {
+          "word": "disitu.",
+          "start": 139.9,
+          "end": 140.34
+        }
+      ]
+    },
+    {
+      "start": 140.34,
+      "end": 142.16,
+      "text": "Tahun 1978,",
+      "words": [
+        {
+          "word": "Tahun",
+          "start": 140.34,
+          "end": 141.08
+        },
+        {
+          "word": "1978,",
+          "start": 141.08,
+          "end": 142.16
+        }
+      ]
+    },
+    {
+      "start": 143.08,
+      "end": 144.74,
+      "text": "orang tuanya sama kedua pastor",
+      "words": [
+        {
+          "word": "orang",
+          "start": 143.08,
+          "end": 143.36
+        },
+        {
+          "word": "tuanya",
+          "start": 143.36,
+          "end": 143.74
+        },
+        {
+          "word": "sama",
+          "start": 143.74,
+          "end": 144.02
+        },
+        {
+          "word": "kedua",
+          "start": 144.02,
+          "end": 144.36
+        },
+        {
+          "word": "pastor",
+          "start": 144.36,
+          "end": 144.74
+        }
+      ]
+    },
+    {
+      "start": 144.74,
+      "end": 147.18,
+      "text": "diseret ke pengadilan negeri Ashhavenberg",
+      "words": [
+        {
+          "word": "diseret",
+          "start": 144.74,
+          "end": 145.44
+        },
+        {
+          "word": "ke",
+          "start": 145.44,
+          "end": 145.54
+        },
+        {
+          "word": "pengadilan",
+          "start": 145.54,
+          "end": 145.98
+        },
+        {
+          "word": "negeri",
+          "start": 145.98,
+          "end": 146.38
+        },
+        {
+          "word": "Ashhavenberg",
+          "start": 146.38,
+          "end": 147.18
+        }
+      ]
+    },
+    {
+      "start": 147.18,
+      "end": 150.0,
+      "text": "atas tuduhan kelalayan yang nyebabin kematian.",
+      "words": [
+        {
+          "word": "atas",
+          "start": 147.18,
+          "end": 147.72
+        },
+        {
+          "word": "tuduhan",
+          "start": 147.72,
+          "end": 148.1
+        },
+        {
+          "word": "kelalayan",
+          "start": 148.1,
+          "end": 148.7
+        },
+        {
+          "word": "yang",
+          "start": 148.7,
+          "end": 148.94
+        },
+        {
+          "word": "nyebabin",
+          "start": 148.94,
+          "end": 149.48
+        },
+        {
+          "word": "kematian.",
+          "start": 149.48,
+          "end": 150.0
+        }
+      ]
+    },
+    {
+      "start": 150.4,
+      "end": 152.06,
+      "text": "Doktor Forensik Jeng Psikiatr",
+      "words": [
+        {
+          "word": "Doktor",
+          "start": 150.4,
+          "end": 150.7
+        },
+        {
+          "word": "Forensik",
+          "start": 150.7,
+          "end": 151.22
+        },
+        {
+          "word": "Jeng",
+          "start": 151.22,
+          "end": 151.4
+        },
+        {
+          "word": "Psikiatr",
+          "start": 151.4,
+          "end": 152.06
+        }
+      ]
+    },
+    {
+      "start": 152.06,
+      "end": 153.78,
+      "text": "nyimpulin dia kena kombinasi",
+      "words": [
+        {
+          "word": "nyimpulin",
+          "start": 152.06,
+          "end": 152.66
+        },
+        {
+          "word": "dia",
+          "start": 152.66,
+          "end": 152.94
+        },
+        {
+          "word": "kena",
+          "start": 152.94,
+          "end": 153.22
+        },
+        {
+          "word": "kombinasi",
+          "start": 153.22,
+          "end": 153.78
+        }
+      ]
+    },
+    {
+      "start": 153.78,
+      "end": 155.26,
+      "text": "epilepsi lobus temporal",
+      "words": [
+        {
+          "word": "epilepsi",
+          "start": 153.78,
+          "end": 154.46
+        },
+        {
+          "word": "lobus",
+          "start": 154.46,
+          "end": 154.78
+        },
+        {
+          "word": "temporal",
+          "start": 154.78,
+          "end": 155.26
+        }
+      ]
+    },
+    {
+      "start": 155.26,
+      "end": 157.66,
+      "text": "plus psikosis schizofrenia berat.",
+      "words": [
+        {
+          "word": "plus",
+          "start": 155.26,
+          "end": 155.78
+        },
+        {
+          "word": "psikosis",
+          "start": 155.78,
+          "end": 156.42
+        },
+        {
+          "word": "schizofrenia",
+          "start": 156.42,
+          "end": 157.26
+        },
+        {
+          "word": "berat.",
+          "start": 157.26,
+          "end": 157.66
+        }
+      ]
+    },
+    {
+      "start": 157.86,
+      "end": 159.58,
+      "text": "Iman religiusnya yang kuat",
+      "words": [
+        {
+          "word": "Iman",
+          "start": 157.86,
+          "end": 158.18
+        },
+        {
+          "word": "religiusnya",
+          "start": 158.18,
+          "end": 158.94
+        },
+        {
+          "word": "yang",
+          "start": 158.94,
+          "end": 159.1
+        },
+        {
+          "word": "kuat",
+          "start": 159.1,
+          "end": 159.58
+        }
+      ]
+    },
+    {
+      "start": 159.58,
+      "end": 161.22,
+      "text": "nge-bentuk delusi kerasukan.",
+      "words": [
+        {
+          "word": "nge",
+          "start": 159.58,
+          "end": 159.78
+        },
+        {
+          "word": "-bentuk",
+          "start": 159.78,
+          "end": 160.12
+        },
+        {
+          "word": "delusi",
+          "start": 160.12,
+          "end": 160.54
+        },
+        {
+          "word": "kerasukan.",
+          "start": 160.54,
+          "end": 161.22
+        }
+      ]
+    },
+    {
+      "start": 161.62,
+      "end": 163.34,
+      "text": "Dan obat psikiatri tertentu",
+      "words": [
+        {
+          "word": "Dan",
+          "start": 161.62,
+          "end": 161.92
+        },
+        {
+          "word": "obat",
+          "start": 161.92,
+          "end": 162.26
+        },
+        {
+          "word": "psikiatri",
+          "start": 162.26,
+          "end": 162.76
+        },
+        {
+          "word": "tertentu",
+          "start": 162.76,
+          "end": 163.34
+        }
+      ]
+    },
+    {
+      "start": 163.34,
+      "end": 165.96,
+      "text": "justru bisa memperparah halusinasi suara.",
+      "words": [
+        {
+          "word": "justru",
+          "start": 163.34,
+          "end": 163.98
+        },
+        {
+          "word": "bisa",
+          "start": 163.98,
+          "end": 164.2
+        },
+        {
+          "word": "memperparah",
+          "start": 164.2,
+          "end": 165.04
+        },
+        {
+          "word": "halusinasi",
+          "start": 165.04,
+          "end": 165.56
+        },
+        {
+          "word": "suara.",
+          "start": 165.56,
+          "end": 165.96
+        }
+      ]
+    },
+    {
+      "start": 166.4,
+      "end": 167.36,
+      "text": "Doktor Negasin,",
+      "words": [
+        {
+          "word": "Doktor",
+          "start": 166.4,
+          "end": 166.8
+        },
+        {
+          "word": "Negasin,",
+          "start": 166.8,
+          "end": 167.36
+        }
+      ]
+    },
+    {
+      "start": 167.7,
+      "end": 169.02,
+      "text": "nyawanya bisa selamat",
+      "words": [
+        {
+          "word": "nyawanya",
+          "start": 167.7,
+          "end": 168.26
+        },
+        {
+          "word": "bisa",
+          "start": 168.26,
+          "end": 168.52
+        },
+        {
+          "word": "selamat",
+          "start": 168.52,
+          "end": 169.02
+        }
+      ]
+    },
+    {
+      "start": 169.02,
+      "end": 170.6,
+      "text": "kalau dia dipaksa rawat inap",
+      "words": [
+        {
+          "word": "kalau",
+          "start": 169.02,
+          "end": 169.32
+        },
+        {
+          "word": "dia",
+          "start": 169.32,
+          "end": 169.52
+        },
+        {
+          "word": "dipaksa",
+          "start": 169.52,
+          "end": 169.94
+        },
+        {
+          "word": "rawat",
+          "start": 169.94,
+          "end": 170.24
+        },
+        {
+          "word": "inap",
+          "start": 170.24,
+          "end": 170.6
+        }
+      ]
+    },
+    {
+      "start": 170.6,
+      "end": 172.78,
+      "text": "pakai infus makanan seminggu sebelum na.",
+      "words": [
+        {
+          "word": "pakai",
+          "start": 170.6,
+          "end": 170.84
+        },
+        {
+          "word": "infus",
+          "start": 170.84,
+          "end": 171.22
+        },
+        {
+          "word": "makanan",
+          "start": 171.22,
+          "end": 171.68
+        },
+        {
+          "word": "seminggu",
+          "start": 171.68,
+          "end": 172.3
+        },
+        {
+          "word": "sebelum",
+          "start": 172.3,
+          "end": 172.62
+        },
+        {
+          "word": "na.",
+          "start": 172.62,
+          "end": 172.78
+        }
+      ]
+    },
+    {
+      "start": 173.06,
+      "end": 175.06,
+      "text": "Tapi pas pengacara pembelam muter",
+      "words": [
+        {
+          "word": "Tapi",
+          "start": 173.06,
+          "end": 173.46
+        },
+        {
+          "word": "pas",
+          "start": 173.46,
+          "end": 173.78
+        },
+        {
+          "word": "pengacara",
+          "start": 173.78,
+          "end": 174.2
+        },
+        {
+          "word": "pembelam",
+          "start": 174.2,
+          "end": 174.66
+        },
+        {
+          "word": "muter",
+          "start": 174.66,
+          "end": 175.06
+        }
+      ]
+    },
+    {
+      "start": 175.06,
+      "end": 176.9,
+      "text": "kamang kaset rukiah di ruang sidang,",
+      "words": [
+        {
+          "word": "kamang",
+          "start": 175.06,
+          "end": 175.4
+        },
+        {
+          "word": "kaset",
+          "start": 175.4,
+          "end": 175.7
+        },
+        {
+          "word": "rukiah",
+          "start": 175.7,
+          "end": 176.18
+        },
+        {
+          "word": "di",
+          "start": 176.18,
+          "end": 176.32
+        },
+        {
+          "word": "ruang",
+          "start": 176.32,
+          "end": 176.52
+        },
+        {
+          "word": "sidang,",
+          "start": 176.52,
+          "end": 176.9
+        }
+      ]
+    },
+    {
+      "start": 177.26,
+      "end": 178.6,
+      "text": "suasana langsung tegang.",
+      "words": [
+        {
+          "word": "suasana",
+          "start": 177.26,
+          "end": 177.74
+        },
+        {
+          "word": "langsung",
+          "start": 177.74,
+          "end": 178.04
+        },
+        {
+          "word": "tegang.",
+          "start": 178.04,
+          "end": 178.6
+        }
+      ]
+    },
+    {
+      "start": 179.12,
+      "end": 179.96,
+      "text": "Mereka buktiin",
+      "words": [
+        {
+          "word": "Mereka",
+          "start": 179.12,
+          "end": 179.46
+        },
+        {
+          "word": "buktiin",
+          "start": 179.46,
+          "end": 179.96
+        }
+      ]
+    },
+    {
+      "start": 179.96,
+      "end": 181.52,
+      "text": "orang tua dan pastor",
+      "words": [
+        {
+          "word": "orang",
+          "start": 179.96,
+          "end": 180.5
+        },
+        {
+          "word": "tua",
+          "start": 180.5,
+          "end": 180.86
+        },
+        {
+          "word": "dan",
+          "start": 180.86,
+          "end": 181.1
+        },
+        {
+          "word": "pastor",
+          "start": 181.1,
+          "end": 181.52
+        }
+      ]
+    },
+    {
+      "start": 181.52,
+      "end": 184.1,
+      "text": "beneran yakin keringelawan entitas jurik",
+      "words": [
+        {
+          "word": "beneran",
+          "start": 181.52,
+          "end": 182.22
+        },
+        {
+          "word": "yakin",
+          "start": 182.22,
+          "end": 182.72
+        },
+        {
+          "word": "keringelawan",
+          "start": 182.72,
+          "end": 183.26
+        },
+        {
+          "word": "entitas",
+          "start": 183.26,
+          "end": 183.68
+        },
+        {
+          "word": "jurik",
+          "start": 183.68,
+          "end": 184.1
+        }
+      ]
+    },
+    {
+      "start": 184.1,
+      "end": 186.36,
+      "text": "karena suara geraman dan dialog gandanya",
+      "words": [
+        {
+          "word": "karena",
+          "start": 184.1,
+          "end": 184.56
+        },
+        {
+          "word": "suara",
+          "start": 184.56,
+          "end": 184.88
+        },
+        {
+          "word": "geraman",
+          "start": 184.88,
+          "end": 185.32
+        },
+        {
+          "word": "dan",
+          "start": 185.32,
+          "end": 185.54
+        },
+        {
+          "word": "dialog",
+          "start": 185.54,
+          "end": 185.8
+        },
+        {
+          "word": "gandanya",
+          "start": 185.8,
+          "end": 186.36
+        }
+      ]
+    },
+    {
+      "start": 186.36,
+      "end": 188.14,
+      "text": "susah dijelasin medis biasa.",
+      "words": [
+        {
+          "word": "susah",
+          "start": 186.36,
+          "end": 187.06
+        },
+        {
+          "word": "dijelasin",
+          "start": 187.06,
+          "end": 187.5
+        },
+        {
+          "word": "medis",
+          "start": 187.5,
+          "end": 187.74
+        },
+        {
+          "word": "biasa.",
+          "start": 187.74,
+          "end": 188.14
+        }
+      ]
+    },
+    {
+      "start": 188.54,
+      "end": 189.14,
+      "text": "Tetap aja,",
+      "words": [
+        {
+          "word": "Tetap",
+          "start": 188.54,
+          "end": 188.82
+        },
+        {
+          "word": "aja,",
+          "start": 188.82,
+          "end": 189.14
+        }
+      ]
+    },
+    {
+      "start": 189.56,
+      "end": 191.56,
+      "text": "hakim mutusin keempatnya bersalah.",
+      "words": [
+        {
+          "word": "hakim",
+          "start": 189.56,
+          "end": 189.8
+        },
+        {
+          "word": "mutusin",
+          "start": 189.8,
+          "end": 190.3
+        },
+        {
+          "word": "keempatnya",
+          "start": 190.3,
+          "end": 190.96
+        },
+        {
+          "word": "bersalah.",
+          "start": 190.96,
+          "end": 191.56
+        }
+      ]
+    },
+    {
+      "start": 191.96,
+      "end": 193.38,
+      "text": "Phonis 6 bulan penjara",
+      "words": [
+        {
+          "word": "Phonis",
+          "start": 191.96,
+          "end": 192.38
+        },
+        {
+          "word": "6",
+          "start": 192.38,
+          "end": 192.76
+        },
+        {
+          "word": "bulan",
+          "start": 192.76,
+          "end": 193.0
+        },
+        {
+          "word": "penjara",
+          "start": 193.0,
+          "end": 193.38
+        }
+      ]
+    },
+    {
+      "start": 193.38,
+      "end": 195.16,
+      "text": "dengan masa percobaan 3 tahun.",
+      "words": [
+        {
+          "word": "dengan",
+          "start": 193.38,
+          "end": 193.68
+        },
+        {
+          "word": "masa",
+          "start": 193.68,
+          "end": 194.0
+        },
+        {
+          "word": "percobaan",
+          "start": 194.0,
+          "end": 194.58
+        },
+        {
+          "word": "3",
+          "start": 194.58,
+          "end": 194.82
+        },
+        {
+          "word": "tahun.",
+          "start": 194.82,
+          "end": 195.16
+        }
+      ]
+    },
+    {
+      "start": 195.52,
+      "end": 196.42,
+      "text": "Sejak kasus ini,",
+      "words": [
+        {
+          "word": "Sejak",
+          "start": 195.52,
+          "end": 195.88
+        },
+        {
+          "word": "kasus",
+          "start": 195.88,
+          "end": 196.12
+        },
+        {
+          "word": "ini,",
+          "start": 196.12,
+          "end": 196.42
+        }
+      ]
+    },
+    {
+      "start": 196.8,
+      "end": 197.82,
+      "text": "gereja Katolik Jerman",
+      "words": [
+        {
+          "word": "gereja",
+          "start": 196.8,
+          "end": 197.1
+        },
+        {
+          "word": "Katolik",
+          "start": 197.1,
+          "end": 197.48
+        },
+        {
+          "word": "Jerman",
+          "start": 197.48,
+          "end": 197.82
+        }
+      ]
+    },
+    {
+      "start": 197.82,
+      "end": 199.5,
+      "text": "resmi ngalarang exorcisme",
+      "words": [
+        {
+          "word": "resmi",
+          "start": 197.82,
+          "end": 198.4
+        },
+        {
+          "word": "ngalarang",
+          "start": 198.4,
+          "end": 198.84
+        },
+        {
+          "word": "exorcisme",
+          "start": 198.84,
+          "end": 199.5
+        }
+      ]
+    },
+    {
+      "start": 199.5,
+      "end": 202.2,
+      "text": "tanpa pemeriksaan dan persetujuan doktor duluan.",
+      "words": [
+        {
+          "word": "tanpa",
+          "start": 199.5,
+          "end": 200.02
+        },
+        {
+          "word": "pemeriksaan",
+          "start": 200.02,
+          "end": 200.68
+        },
+        {
+          "word": "dan",
+          "start": 200.68,
+          "end": 200.82
+        },
+        {
+          "word": "persetujuan",
+          "start": 200.82,
+          "end": 201.44
+        },
+        {
+          "word": "doktor",
+          "start": 201.44,
+          "end": 201.74
+        },
+        {
+          "word": "duluan.",
+          "start": 201.74,
+          "end": 202.2
+        }
+      ]
+    },
+    {
+      "start": 202.6,
+      "end": 203.18,
+      "text": "Menurut mana,",
+      "words": [
+        {
+          "word": "Menurut",
+          "start": 202.6,
+          "end": 203.0
+        },
+        {
+          "word": "mana,",
+          "start": 203.0,
+          "end": 203.18
+        }
+      ]
+    },
+    {
+      "start": 203.6,
+      "end": 205.24,
+      "text": "suara ganda di kaset eta",
+      "words": [
+        {
+          "word": "suara",
+          "start": 203.6,
+          "end": 204.02
+        },
+        {
+          "word": "ganda",
+          "start": 204.02,
+          "end": 204.4
+        },
+        {
+          "word": "di",
+          "start": 204.4,
+          "end": 204.54
+        },
+        {
+          "word": "kaset",
+          "start": 204.54,
+          "end": 204.84
+        },
+        {
+          "word": "eta",
+          "start": 204.84,
+          "end": 205.24
+        }
+      ]
+    },
+    {
+      "start": 205.24,
+      "end": 206.68,
+      "text": "murni gangguan otak",
+      "words": [
+        {
+          "word": "murni",
+          "start": 205.24,
+          "end": 205.76
+        },
+        {
+          "word": "gangguan",
+          "start": 205.76,
+          "end": 206.16
+        },
+        {
+          "word": "otak",
+          "start": 206.16,
+          "end": 206.68
+        }
+      ]
+    },
+    {
+      "start": 206.68,
+      "end": 209.8,
+      "text": "atau emang ada sesuatu yang bisa dijelasin science?",
+      "words": [
+        {
+          "word": "atau",
+          "start": 206.68,
+          "end": 207.22
+        },
+        {
+          "word": "emang",
+          "start": 207.22,
+          "end": 207.8
+        },
+        {
+          "word": "ada",
+          "start": 207.8,
+          "end": 207.96
+        },
+        {
+          "word": "sesuatu",
+          "start": 207.96,
+          "end": 208.54
+        },
+        {
+          "word": "yang",
+          "start": 208.54,
+          "end": 208.74
+        },
+        {
+          "word": "bisa",
+          "start": 208.74,
+          "end": 208.9
+        },
+        {
+          "word": "dijelasin",
+          "start": 208.9,
+          "end": 209.52
+        },
+        {
+          "word": "science?",
+          "start": 209.52,
+          "end": 209.8
+        }
+      ]
+    }
+  ]
+}

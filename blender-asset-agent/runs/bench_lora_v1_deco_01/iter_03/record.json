@@ -1,0 +1,26 @@
+{
+ "time": "2026-11-23T21:10:14",
+ "run": "bench_lora_v1_deco_01",
+ "iter": 3,
+ "prompt": "a terracotta flower pot with a saucer",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\n\nroot = am3d.new_asset(\"TerracottaPot\")\n\n# Materials\npot_mat = am3d.mat_ceramic(\"PotMaterial\", color=(0.9, 0.88, 0.82))\nsaucer_mat = am3d.mat_concrete(\"SaucerMaterial\", color=(0.5, 0.49, 0.47))\n\n# Dimensions\npot_radius = 0.15\npot_height = 0.30\nsaucer_radius = pot_radius * 1.2\nsaucer_thickness = 0.02\n\n# Pot\nam3d.vessel(\"Pot\", radius=pot_radius, height=pot_height, mat=pot_mat, parent=root)\n\n# Saucer\nsaucer_loc = (0, 0, -pot_height)\nsaucer_radius_small = saucer_radius * 0.95\nsaucer_height_small = saucer_thickness\nam3d.vessel(\"Saucer\", radius=saucer_radius_small, height=saucer_height_small, mat=saucer_mat, loc=saucer_loc, parent=root)\n\n# Connect the pot to the saucer by moving the pot down\npot_loc = (0, 0, -pot_height + saucer_thickness)\nam3d.move(\"Pot\", pot_loc)\n\n# Anchor for attaching the saucer to the pot\nam3d.anchor(\"ANCHOR_Saucer\", (0, 0, -pot_height))\n\n# Finish building the asset\nam3d.finish()",
+ "guard_problems": [],
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_01\\iter_03\\asset.py\", line 26, in <module>\n    am3d.move(\"Pot\", pot_loc)\n    ^^^^^^^^^\nAttributeError: module 'am3d' has no attribute 'move'\n",
+ "checks": {},
+ "critique": {
+  "issues": [],
+  "fixes": [],
+  "source": "none (did not run)"
+ },
+ "score": 0.0,
+ "renders": [],
+ "review_sheet": null,
+ "feedback": "The script failed in Blender:\nTraceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_01\\iter_03\\asset.py\", line 26, in <module>\n    am3d.move(\"Pot\", pot_loc)\n    ^^^^^^^^^\nAttributeError: module 'am3d' has no attribute 'move'\n\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 16.7
+}

@@ -1,0 +1,168 @@
+{
+  "round": "disket-btk_2026-12-24",
+  "claims": [
+    {
+      "id": "btk-c01",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Rader bertanya ke polisi lewat dokumen apakah disket bisa dilacak ke komputer tertentu, dan memintanya dijawab jujur.",
+      "sources": [
+        "s01",
+        "s02",
+        "s03"
+      ],
+      "notes": "Kata 'be honest' hanya ada di s02. Letak pertanyaan: s01 dan s03 menyebut kotak sereal; s02 menyebut pesan berikutnya. VO mengikuti s01."
+    },
+    {
+      "id": "btk-c02",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Kotak sereal itu ditaruh di bak truk pegawai Home Depot, dikira lelucon, dibuang, lalu ditemukan polisi di sampahnya.",
+      "sources": [
+        "s01",
+        "s02",
+        "s03"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "btk-c03",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Polisi menjawab lewat iklan koran sesuai permintaan Rader: 'Rex, it will be OK'. Jawaban itu tipuan.",
+      "sources": [
+        "s01",
+        "s02",
+        "s03",
+        "s06"
+      ],
+      "notes": "s03 memuat versi iklan yang lebih panjang."
+    },
+    {
+      "id": "btk-c04",
+      "topic_id": "disket-btk",
+      "status": "qualified",
+      "claim": "Rekaman CCTV toko menunjukkan orang tak dikenal dengan mobil yang tampak seperti Jeep Cherokee hitam.",
+      "sources": [
+        "s01",
+        "s02",
+        "s06"
+      ],
+      "notes": "s01 menyebut Grand Cherokee. VO cukup 'jip hitam'. Orangnya tidak teridentifikasi."
+    },
+    {
+      "id": "btk-c05",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Disket dikirim ke stasiun TV, sekitar dua minggu lebih setelah iklan (iklan 28 Jan, disket 16 Feb 2005).",
+      "sources": [
+        "s01",
+        "s02",
+        "s03",
+        "s06"
+      ],
+      "notes": "s01 dan s02: dua minggu. Selisih tanggal s03: 19 hari."
+    },
+    {
+      "id": "btk-c06",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Satu-satunya file yang terbaca berisi 'this is a test' dan arahan membaca kartu indeks.",
+      "sources": [
+        "s01",
+        "s03"
+      ],
+      "notes": "Kalimat 'this is a test' hanya di s01. VO tidak menyebut kartunya."
+    },
+    {
+      "id": "btk-c07",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Data tersembunyi di disket menunjuk nama 'Dennis' dan Christ Lutheran Church.",
+      "sources": [
+        "s01",
+        "s03",
+        "s06"
+      ],
+      "notes": "Sumber berbeda soal letaknya: s01 di properties file yang terbaca, s06 di dokumen Word yang dihapus. VO tidak boleh memastikan file yang mana. s01 dan s03 juga menyebut perpustakaan Park City."
+    },
+    {
+      "id": "btk-c08",
+      "topic_id": "disket-btk",
+      "status": "qualified",
+      "claim": "Rader sudah menghapus data pengenal, tetapi membawa disket ke gereja untuk mencetak karena printer rumahnya tidak berfungsi.",
+      "sources": [
+        "s01"
+      ],
+      "notes": "Hanya s01 (keterangan Landwehr). s04 menyebut ia membawa disket ke pendeta untuk mencetak agenda."
+    },
+    {
+      "id": "btk-c09",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Menghapus file dari disket hanya menghilangkan tautannya; isinya tetap ada sampai ditimpa data baru.",
+      "sources": [
+        "s01"
+      ],
+      "notes": "Pakar forensik Mark Rasch di s01. Berlaku untuk disket; jangan digeneralisasi ke semua HP/SSD."
+    },
+    {
+      "id": "btk-c10",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Pencarian internet menemukan situs gereja yang mencantumkan Dennis Rader sebagai ketua jemaat; Jeep hitam terlihat di rumahnya.",
+      "sources": [
+        "s01",
+        "s02",
+        "s06"
+      ],
+      "notes": "Jeep terdaftar atas nama anaknya (s01)."
+    },
+    {
+      "id": "btk-c11",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "DNA dari sampel medis putrinya menunjukkan hubungan keluarga dengan BTK.",
+      "sources": [
+        "s01",
+        "s03",
+        "s06"
+      ],
+      "notes": "VO cukup 'DNA keluarganya'. Jangan menyebut nama atau jenis sampelnya."
+    },
+    {
+      "id": "btk-c12",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Ditangkap 25 Februari 2005; mengaku bersalah atas 10 pembunuhan (1974-1991); 10 hukuman seumur hidup berturut-turut.",
+      "sources": [
+        "s01",
+        "s02",
+        "s03",
+        "s06"
+      ],
+      "notes": "s01 menyebut pelaku meneror wilayah Wichita sejak 1970-an; dasar 'bikin satu kota sieun' di VO."
+    },
+    {
+      "id": "btk-c13",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Setelah ditangkap Rader bertanya kenapa Landwehr membohonginya; dijawab karena ingin menangkapnya.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "VO memakai parafrase."
+    },
+    {
+      "id": "btk-c14",
+      "topic_id": "disket-btk",
+      "status": "verified",
+      "claim": "Saat ditangkap, Rader mengaku sedang merencanakan pembunuhan berikutnya.",
+      "sources": [
+        "s01"
+      ],
+      "notes": "Dasar 'sebelum ada korban lagi' di VO v4."
+    }
+  ]
+}

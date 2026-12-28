@@ -5,7 +5,7 @@ Pakai jalur ini kalau video **menjelaskan kenapa sesuatu terjadi** dengan fakta 
 Aturan umum di `SKILL.md` (bagian 3 dan 4) tetap berlaku. File ini menambahkan aturan yang **hanya** untuk jalur edukasi.
 
 ## 1. Pemilihan topik
-- **Bank topik:** `horror-topics/research/round11_2026-12-17/` (terbaru) dan `round10_2026-12-09/`. Putaran 2–8 arsip; uji ulang dulu.
+- **Bank topik:** `Assets/dokumen/riset/horror-topics/round11_2026-12-17/` (terbaru) dan `round10_2026-12-09/`. Putaran 2–8 arsip; uji ulang dulu.
 - **Uji Gen Z 4 pertanyaan** (SKILL.md bagian 2) + skor Gen Z fit ≥7.
 - **Pola terbaik:** pengalaman yang dialami penonton sendiri ("aku pernah!"), dibuka lewat mitos atau rasa takut, lalu dijawab sains.
 - Contoh topik yang ditolak untuk jalur ini: topik keselamatan yang menuntut nasihat ahli (keracunan gas, arus laut, hipotermia). Pemilik channel bukan ahli dan tidak mau memberi tips keselamatan (keputusan 20 Des 2026). Kalau topik butuh "cara selamat" supaya tuntas, jangan dipakai.
@@ -42,4 +42,4 @@ Nomor merujuk ke SKILL.md.
 
 ## 6. Contoh di repo
 - `nguap-nular/script_vo.md` (draf, ditunda): format lengkap tabel naskah + QC + posisi beat.
-- `tidur-duluan/script_vo.md`, `begadang-subuh/script_vo.md`: versi yang sudah direkam, beserta pelajarannya di `docs/learnings/`.
+- `tidur-duluan/script_vo.md`, `begadang-subuh/script_vo.md`: versi yang sudah direkam, beserta pelajarannya di `Assets/dokumen/learnings/`.

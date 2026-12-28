@@ -1,0 +1,59 @@
+[
+  {
+    "timestamp": "2026-11-10T16:25:41.6377138+07:00",
+    "memory": {
+      "AvailableMBytes": 3337,
+      "PagesInputPersec": 734,
+      "PageReadsPersec": 69,
+      "PagesOutputPersec": 0,
+      "PageWritesPersec": 0,
+      "PercentCommittedBytesInUse": 25
+    },
+    "blender": [
+      {
+        "Id": 9324,
+        "CPU": 1610.75,
+        "WorkingSet64": 2269888512,
+        "PrivateMemorySize64": 2612342784
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-11-10T16:25:56.2790626+07:00",
+    "memory": {
+      "AvailableMBytes": 3331,
+      "PagesInputPersec": 374,
+      "PageReadsPersec": 15,
+      "PagesOutputPersec": 0,
+      "PageWritesPersec": 0,
+      "PercentCommittedBytesInUse": 25
+    },
+    "blender": [
+      {
+        "Id": 9324,
+        "CPU": 1614.890625,
+        "WorkingSet64": 2269888512,
+        "PrivateMemorySize64": 2612342784
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-11-10T16:25:58.1213177+07:00",
+    "memory": {
+      "AvailableMBytes": 3327,
+      "PagesInputPersec": 250,
+      "PageReadsPersec": 11,
+      "PagesOutputPersec": 0,
+      "PageWritesPersec": 0,
+      "PercentCommittedBytesInUse": 25
+    },
+    "blender": [
+      {
+        "Id": 9324,
+        "CPU": 1619.171875,
+        "WorkingSet64": 2269888512,
+        "PrivateMemorySize64": 2612342784
+      }
+    ]
+  }
+]

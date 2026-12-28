@@ -1,4 +1,4 @@
-> **v4 editorial STOP gate:** Individual Eevee shot → encoded MP4 → CapCut Pro import/edit confirmation → next shot. Do not stitch clips in Blender or FFmpeg. See `capcut-first-workflow.md`.
+> **Assembly:** individual Eevee shots → one encoded MP4 each → all pass QA → `tools/post/masuk_editor.py` loads them into Editor Video. Do not stitch clips in Blender or FFmpeg. See `editor-video.md`.
 
 # Production pipeline & quality gates
 

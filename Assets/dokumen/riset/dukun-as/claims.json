@@ -1,0 +1,206 @@
+{
+  "round": "dukun-as_2026-12-24",
+  "claims": [
+    {
+      "id": "as-c01",
+      "topic_id": "dukun-as",
+      "status": "verified",
+      "claim": "Suradji dinyatakan bersalah atas pembunuhan 42 perempuan dan anak perempuan, dilakukan 1986-1997, dikubur di ladang tebu dekat rumahnya di Sei Semayang, Deli Serdang.",
+      "sources": [
+        "s01",
+        "s03",
+        "s05",
+        "s10",
+        "s14"
+      ],
+      "notes": "SUMBER BERBEDA: s06, s08, dan s18 menulis 1986-1994; Kompas 10 Jul 2008 menulis 1984-1994. Korban terakhir meninggal April 1997, jadi VO memakai rentang 1986-1997 ('sebelas tahun'). Umur korban juga berbeda (11-30 atau 13-27) dan tidak dibacakan."
+    },
+    {
+      "id": "as-c02",
+      "topic_id": "dukun-as",
+      "status": "verified",
+      "claim": "Ia dikenal dan dihormati sebagai dukun; warga datang meminta bantuan soal uang, kesehatan, dan asmara.",
+      "sources": [
+        "s03",
+        "s02",
+        "s14"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "as-c03",
+      "topic_id": "dukun-as",
+      "status": "verified",
+      "claim": "Kasus terungkap setelah jenazah seorang perempuan yang hilang tiga hari ditemukan di ladang tebu pada 27 April 1997.",
+      "sources": [
+        "s05",
+        "s07",
+        "s18",
+        "s15"
+      ],
+      "notes": "Tanggal pembunuhan berbeda: 23 April (s05, s18) atau diantar 24 April (s15). VO hanya menyebut 'tiga hari kemudian'. Nama korban tidak disebut."
+    },
+    {
+      "id": "as-c04",
+      "topic_id": "dukun-as",
+      "status": "qualified",
+      "claim": "Seorang warga memberi tahu polisi bahwa ia mengantar korban ke rumah dukun. Ia penarik becak, 15 tahun, dan korban memintanya merahasiakan perjalanan itu.",
+      "sources": [
+        "s05",
+        "s06",
+        "s07",
+        "s15",
+        "s16"
+      ],
+      "notes": "Kesaksian 'mengantar' ada di s05, s06, s07, s15. 'Penarik becak' di s15 dan s16. 'UMUR 15' dan 'MINTA DIRAHASIAKAN' SATU SUMBER ASAL (dokumenter Mediacorp 2014 lewat s15). Umur tidak dipakai di VO. Permintaan merahasiakan dipakai di baris 2; pemilik channel perlu tahu risikonya. Nama saksi tidak disebut. s08 menyebut saksi 'melihat', bukan mengantar."
+    },
+    {
+      "id": "as-c05",
+      "topic_id": "dukun-as",
+      "status": "qualified",
+      "claim": "Polisi awalnya mencurigai (mantan) suami korban, tetapi buktinya tidak cukup.",
+      "sources": [
+        "s05",
+        "s06",
+        "s07"
+      ],
+      "notes": "s05 menyebut mantan suami, s06 dan s07 suami. Kemungkinan satu sumber asal (Intisari 2017). VO cukup 'orang terdekatnya' karena ia tidak bersalah."
+    },
+    {
+      "id": "as-c06",
+      "topic_id": "dukun-as",
+      "status": "qualified",
+      "claim": "Saat didatangi, dukun mengakui korban datang tetapi mengatakan ia pulang selepas magrib; penyelidikan sempat berhenti karena kurang bukti.",
+      "sources": [
+        "s05",
+        "s06",
+        "s07",
+        "s08"
+      ],
+      "notes": "Empat media, tetapi kemungkinan satu sumber asal (Intisari 2017). s15 tidak menyebut penyelidikan berhenti."
+    },
+    {
+      "id": "as-c07",
+      "topic_id": "dukun-as",
+      "status": "qualified",
+      "claim": "Polisi menelusuri laporan orang hilang beberapa tahun sebelumnya; kebanyakan ternyata pasien dukun yang sama.",
+      "sources": [
+        "s05",
+        "s06",
+        "s07",
+        "s08"
+      ],
+      "notes": "Kemungkinan satu sumber asal. Sejalan dengan s01: para saksi bersaksi kerabat mereka hilang setelah mengunjunginya."
+    },
+    {
+      "id": "as-c08",
+      "topic_id": "dukun-as",
+      "status": "verified",
+      "claim": "Penggeledahan menemukan pakaian dan perhiasan perempuan, sebagian milik korban terakhir.",
+      "sources": [
+        "s05",
+        "s06",
+        "s07",
+        "s15"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "as-c09",
+      "topic_id": "dukun-as",
+      "status": "qualified",
+      "claim": "Kasus lama tidak terdeteksi karena korban diduga terlalu malu memberi tahu teman dan keluarga ke mana mereka pergi; pasien juga dilarang menceritakan ritualnya.",
+      "sources": [
+        "s02",
+        "s05"
+      ],
+      "notes": "INTI JAWABAN. 'Diduga malu': laporan BBC 1997, dibaca lewat salinan s02. 'Dilarang menceritakan ritual': hanya s05. Sebabnya dugaan, jadi VO memakai kata 'diduga'."
+    },
+    {
+      "id": "as-c10",
+      "topic_id": "dukun-as",
+      "status": "verified",
+      "claim": "42 jenazah ditemukan di ladang setelah penangkapan dan pengakuan.",
+      "sources": [
+        "s01",
+        "s03",
+        "s05"
+      ],
+      "notes": "Tanggal penangkapan berbeda: 28 April (s01), 30 April (s15), 2 Mei 1997 (s03). Tanggal tidak dibacakan."
+    },
+    {
+      "id": "as-c11",
+      "topic_id": "dukun-as",
+      "status": "verified",
+      "claim": "PN Lubuk Pakam menjatuhkan hukuman mati pada 27 April 1998.",
+      "sources": [
+        "s01",
+        "s03",
+        "s05",
+        "s08",
+        "s09",
+        "s10"
+      ],
+      "notes": "s09 dan s10 menulis 27 April 1997, mustahil karena jenazah baru ditemukan hari itu. s06 menulis 24 April 1998. s01 terbit pada hari vonis."
+    },
+    {
+      "id": "as-c12",
+      "topic_id": "dukun-as",
+      "status": "verified",
+      "claim": "Dieksekusi regu tembak pada 10 Juli 2008 malam di perkebunan di Kecamatan Galang, Deli Serdang.",
+      "sources": [
+        "s04",
+        "s11",
+        "s12",
+        "s13",
+        "s17"
+      ],
+      "notes": "Siang harinya Kejagung masih membantah kabar bahwa eksekusi sudah dilakukan."
+    },
+    {
+      "id": "as-c13",
+      "topic_id": "dukun-as",
+      "status": "verified",
+      "claim": "Di persidangan ia menarik pengakuannya dan mengatakan pengakuan itu dipaksa saat interogasi; hakim tetap menyatakan bersalah.",
+      "sources": [
+        "s05",
+        "s02",
+        "s15"
+      ],
+      "notes": "Tidak di VO; masuk komentar tersemat supaya adil. VO tidak menyebut 'dia mengaku'."
+    },
+    {
+      "id": "as-c14",
+      "topic_id": "dukun-as",
+      "status": "qualified",
+      "claim": "Istri tertuanya, Tumini, dihukum karena membantu; hukuman matinya kemudian menjadi seumur hidup.",
+      "sources": [
+        "s13",
+        "s14",
+        "s05",
+        "s04"
+      ],
+      "notes": "SUMBER BERBEDA: s04 menyebut ia masih terpidana mati per Juli 2008; s05 menyebut vonisnya langsung seumur hidup. Tidak dipakai."
+    },
+    {
+      "id": "as-c15",
+      "topic_id": "dukun-as",
+      "status": "lemah",
+      "claim": "Beberapa tahun sebelumnya pernah ditemukan jenazah perempuan di ladang tebu dan kasusnya dihentikan karena kurang bukti.",
+      "sources": [
+        "s07"
+      ],
+      "notes": "SATU SUMBER. Relevan dengan pertanyaan inti, tetapi jangan masuk VO sebelum ada sumber kedua."
+    },
+    {
+      "id": "as-c16",
+      "topic_id": "dukun-as",
+      "status": "lemah",
+      "claim": "Sekitar 80 keluarga melaporkan anggota perempuan hilang, sehingga korban mungkin lebih dari 42.",
+      "sources": [
+        "s02"
+      ],
+      "notes": "Asal angka tidak jelas dan tidak terbukti di pengadilan. Jangan masuk VO."
+    }
+  ]
+}

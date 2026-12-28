@@ -1,0 +1,103 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.000,suasana,angin_rumah_kosong,sfx_01_angin_rumah_kosong.mp3,-26,0.14035
+2,0.450,lihat itu,komentar_masuk,sfx_02_komentar_masuk.mp3,-16,0.22089
+3,1.200,berdiri,komentar_masuk,sfx_03_komentar_masuk.mp3,-17,0.19600
+4,2.400,belakang,komentar_masuk,sfx_04_komentar_masuk.mp3,-16,0.21913
+5,4.940,live,notif_live,sfx_05_notif_live.mp3,-13,0.18068
+6,8.400,penonton,komentar_masuk,sfx_06_komentar_masuk.mp3,-18,0.17581
+7,8.600,penonton,komentar_masuk,sfx_07_komentar_masuk.mp3,-18,0.17429
+8,8.750,penonton,komentar_masuk,sfx_08_komentar_masuk.mp3,-18,0.17519
+9,8.950,penonton,komentar_masuk,sfx_09_komentar_masuk.mp3,-18,0.17566
+10,13.360,kasih tahu,pagar_berderit,sfx_10_pagar_berderit.mp3,-14,0.60010
+11,20.760,Jule,video_call_masuk,sfx_11_video_call_masuk.mp3,-12,0.20020
+12,25.480,masuk FYP,notif_fyp,sfx_12_notif_fyp.mp3,-13,0.18367
+13,27.220,buka live,notif_live,sfx_13_notif_live.mp3,-12,0.20272
+14,28.300,ring light,ring_light_klik,sfx_14_ring_light_klik.mp3,-9,0.60010
+15,31.700,suasana,dengung_rumah,sfx_15_dengung_rumah.mp3,-28,0.03953
+16,35.380,sosok,lantai_berderit,sfx_16_lantai_berderit.mp3,-15,0.59805
+17,35.700,suasana,dengung_rumah,sfx_17_dengung_rumah.mp3,-28,0.03953
+18,38.300,jalan tol,aspal_ditaruh,sfx_18_aspal_ditaruh.mp3,-10,0.60010
+19,38.750,jalan tol,aspal_ditaruh,sfx_19_aspal_ditaruh.mp3,-10,0.60010
+20,39.150,jalan tol,aspal_ditaruh,sfx_20_aspal_ditaruh.mp3,-10,0.60010
+21,39.350,jalan tol,cone_plastik,sfx_21_cone_plastik.mp3,-18,0.25831
+22,39.700,suasana,dengung_rumah,sfx_22_dengung_rumah.mp3,-28,0.03953
+23,43.700,suasana,dengung_rumah,sfx_23_dengung_rumah.mp3,-28,0.03953
+24,46.000,menelan,telan,sfx_24_telan.mp3,-16,0.45352
+25,47.500,mengetik,ketik_hp,sfx_25_ketik_hp.mp3,-16,0.60010
+26,47.680,mengetik,ketik_hp,sfx_26_ketik_hp.mp3,-16,0.60010
+27,47.860,mengetik,ketik_hp,sfx_27_ketik_hp.mp3,-16,0.60010
+28,48.050,mengetik,ketik_hp,sfx_28_ketik_hp.mp3,-16,0.60010
+29,48.240,mengetik,ketik_hp,sfx_29_ketik_hp.mp3,-16,0.60010
+30,48.750,Sep,kirim_komentar,sfx_30_kirim_komentar.mp3,-12,0.34661
+31,51.220,gift,hujan_gift,sfx_31_hujan_gift.mp3,-10,0.27877
+32,51.500,karedok,gift_koin,sfx_32_gift_koin.mp3,-13,0.60010
+33,52.800,Toko Material,gift_koin,sfx_33_gift_koin.mp3,-15,0.60010
+34,55.200,tahu-tahu,ketawa_hihihi,sfx_34_ketawa_hihihi.mp3,-22,0.07728
+35,59.300,tidur,ngorok,sfx_35_ngorok.mp3,-14,0.35673
+36,61.200,ngelantur,ngorok,sfx_36_ngorok.mp3,-16,0.29522
+37,66.800,menelepon,nada_sambung,sfx_37_nada_sambung.mp3,-18,0.05258
+38,69.600,menolak,telepon_ditolak,sfx_38_telepon_ditolak.mp3,-13,0.30940
+39,74.500,Vario,motor_vario,sfx_39_motor_vario.mp3,-11,0.33572
+40,85.300,gift,gift_koin,sfx_40_gift_koin.mp3,-16,0.60010
+41,88.400,valio,motor_vario,sfx_41_motor_vario.mp3,-16,0.18700
+42,90.900,menunduk,hoodie_gesek,sfx_42_hoodie_gesek.mp3,-14,0.29619
+43,93.250,dalang,kendang_dung,sfx_43_kendang_dung.mp3,-10,0.60010
+44,93.550,wayang,kendang_tak,sfx_44_kendang_tak.mp3,-13,0.60010
+45,94.100,Jekjeknong,kendang_dung,sfx_45_kendang_dung.mp3,-10,0.60010
+46,97.900,menoleh,hoodie_gesek,sfx_46_hoodie_gesek.mp3,-13,0.28363
+47,98.600,pelan,detak_jantung,sfx_47_detak_jantung.mp3,-10,0.60010
+48,101.350,ternyata,lampu_nyala,sfx_48_lampu_nyala.mp3,-6,0.60010
+49,104.050,iuran sampah,buku_iuran,sfx_49_buku_iuran.mp3,-11,0.60010
+50,107.450,dibungakan,kalkulator,sfx_50_kalkulator.mp3,-14,0.60010
+51,107.600,dibungakan,kalkulator,sfx_51_kalkulator.mp3,-14,0.60010
+52,107.750,dibungakan,kalkulator,sfx_52_kalkulator.mp3,-14,0.60010
+53,110.840,komentar,komentar_masuk,sfx_53_komentar_masuk.mp3,-12,0.35009
+54,116.210,yang tadi,pintu_berderit,sfx_54_pintu_berderit.mp3,-14,0.60010
+55,119.960,gift,gift_mahal,sfx_55_gift_mahal.mp3,-9,0.28465
+56,120.210,paling mahal,gift_koin,sfx_56_gift_koin.mp3,-12,0.60010
+57,123.210,sekeras,kendang_dung,sfx_57_kendang_dung.mp3,-9,0.60010
+58,123.430,burok,kendang_tak,sfx_58_kendang_tak.mp3,-12,0.60010
+59,123.710,burok,terompet_toa,sfx_59_terompet_toa.mp3,-12,0.11744
+60,126.210,@666,bisikan_samar,sfx_60_bisikan_samar.mp3,-19,0.10871
+61,131.810,kamera depan,kamera_dibalik,sfx_61_kamera_dibalik.mp3,-9,0.60010
+62,135.310,bukan,detak_jantung,sfx_62_detak_jantung.mp3,-9,0.60010
+63,137.310,voice note,voice_note,sfx_63_voice_note.mp3,-13,0.18367
+64,148.460,batu,batu_jatuh,sfx_64_batu_jatuh.mp3,-8,0.60010
+65,152.110,membangun,bata_disusun,sfx_65_bata_disusun.mp3,-14,0.60010
+66,152.330,membangun,bata_disusun,sfx_66_bata_disusun.mp3,-14,0.60010
+67,152.550,membangun,bata_disusun,sfx_67_bata_disusun.mp3,-14,0.60010
+68,152.770,membangun,bata_disusun,sfx_68_bata_disusun.mp3,-14,0.60010
+69,153.060,masjid,toa_masjid,sfx_69_toa_masjid.mp3,-14,0.09328
+70,155.710,kepanasan,uap_panas,sfx_70_uap_panas.mp3,-18,0.07277
+71,160.910,panas,mendesis,sfx_71_mendesis.mp3,-22,0.22574
+72,163.610,badan,asap,sfx_72_asap.mp3,-20,0.09213
+73,167.710,suasana,serangga_malam,sfx_73_serangga_malam.mp3,-24,0.09702
+74,168.660,lari-larian,langkah_lari,sfx_74_langkah_lari.mp3,-16,0.58928
+75,168.930,lari-larian,langkah_lari,sfx_75_langkah_lari.mp3,-16,0.55419
+76,169.200,lari-larian,langkah_lari,sfx_76_langkah_lari.mp3,-16,0.58928
+77,169.470,lari-larian,langkah_lari,sfx_77_langkah_lari.mp3,-16,0.55419
+78,169.740,lari-larian,langkah_lari,sfx_78_langkah_lari.mp3,-16,0.58928
+79,170.010,lari-larian,langkah_lari,sfx_79_langkah_lari.mp3,-16,0.55419
+80,170.280,lari-larian,langkah_lari,sfx_80_langkah_lari.mp3,-16,0.58928
+81,170.550,lari-larian,langkah_lari,sfx_81_langkah_lari.mp3,-16,0.55419
+82,170.820,lari-larian,langkah_lari,sfx_82_langkah_lari.mp3,-16,0.58928
+83,171.090,lari-larian,langkah_lari,sfx_83_langkah_lari.mp3,-16,0.55419
+84,171.910,melorot,celana_melorot,sfx_84_celana_melorot.mp3,-11,0.54671
+85,174.210,lari-larian,langkah_lari,sfx_85_langkah_lari.mp3,-16,0.58928
+86,174.480,lari-larian,langkah_lari,sfx_86_langkah_lari.mp3,-16,0.55419
+87,174.750,lari-larian,langkah_lari,sfx_87_langkah_lari.mp3,-16,0.58928
+88,175.020,lari-larian,langkah_lari,sfx_88_langkah_lari.mp3,-16,0.55419
+89,175.290,lari-larian,langkah_lari,sfx_89_langkah_lari.mp3,-16,0.58928
+90,175.560,lari-larian,langkah_lari,sfx_90_langkah_lari.mp3,-16,0.55419
+91,175.830,lari-larian,langkah_lari,sfx_91_langkah_lari.mp3,-16,0.58928
+92,176.360,gedar-gedor,gedor_pintu,sfx_92_gedor_pintu.mp3,-7,0.60010
+93,176.610,gedar-gedor,gedor_pintu,sfx_93_gedor_pintu.mp3,-7,0.60010
+94,176.860,gedar-gedor,gedor_pintu,sfx_94_gedor_pintu.mp3,-7,0.60010
+95,177.110,gedar-gedor,gedor_pintu,sfx_95_gedor_pintu.mp3,-7,0.60010
+96,177.930,tok,ketuk_pintu,sfx_96_ketuk_pintu.mp3,-7,0.60010
+97,178.270,tok,ketuk_pintu,sfx_97_ketuk_pintu.mp3,-7,0.60010
+98,178.390,tok,ketuk_pintu,sfx_98_ketuk_pintu.mp3,-7,0.60010
+99,184.330,live,notif_live,sfx_99_notif_live.mp3,-11,0.22746
+100,193.970,berteriak,hp_hampir_jatuh,sfx_100_hp_hampir_jatuh.mp3,-14,0.27157
+101,195.990,suasana,kipas_angin_siang,sfx_101_kipas_angin_siang.mp3,-27,0.06976
+102,200.560,video call,video_call_masuk,sfx_102_video_call_masuk.mp3,-14,0.15903

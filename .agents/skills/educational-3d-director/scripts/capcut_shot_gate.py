@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Track truthful shot-by-shot CapCut handoff and enforce editorial gate.
+"""DEPRECATED since 2026-12-26: assembly moved to Editor Video (references/editor-video.md). Kept for old projects only.
+
+Track truthful shot-by-shot CapCut handoff and enforce editorial gate.
 
 This script does NOT control CapCut. Import/edit statuses require explicit manual confirmation.
 """

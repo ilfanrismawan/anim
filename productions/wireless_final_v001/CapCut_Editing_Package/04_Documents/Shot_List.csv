@@ -1,0 +1,12 @@
+﻿scene,judul,file_video,global_start_frame,global_end_frame_inclusive,local_start_frame,frame_count,timeline_start_seconds,timeline_end_seconds_exclusive,duration_seconds,fps,overlay,narration
+SC01,Hook: baterai terisi tanpa colokan ponsel,SC01_1080x1920_30fps.mp4,1,295,1,295,0.0,9.833333333333334,9.833333333333334,30,none,"ipon ieu teu dicolok kabel. Innamma Syududu!! Tapi batrena terisi. Listrikna masuk lewat mana?
+
+Innamaqolli Innama Qolla."
+SC02,Sumber energi yang tetap berkabel,SC02_1080x1920_30fps.mp4,296,486,1,191,9.833333333333334,16.2,6.366666666666666,30,none,Charger-nya tetap terhubung ka listrik. Sambungan tanpa kabel cuma ada antara charger dan iPhone.
+SC03,Pemancar: arus bolak-balik,SC03_1080x1920_30fps.mp4,487,708,1,222,16.2,23.6,7.4,30,none,"Di dalam charger ada kumparan. Rangkaian elektronik mengalirkan arus bolak-balik, menghasilkan medan magnet yang terus berubah."
+SC04,Reveal: kumparan penerima,SC04_1080x1920_30fps.mp4,709,955,1,247,23.6,31.833333333333332,8.233333333333333,30,none,"Medan ieu menjangkau kumparan penerima di balik bodi ipon, lalu menimbulkan tegangan. Kedua kumparannya bahkan nggak saling bersentuhan."
+SC05,Dari AC menuju daya pengisian,SC05_1080x1920_30fps.mp4,956,1182,1,227,31.833333333333332,39.4,7.566666666666666,30,none,"Penye-arah mengubah listrik bolak-balik tadi menjadi arus searah. Lalu, rangkaian pengisian mengatur daya yang masuk ke baterai."
+SC06,Baterai menyimpan energi,SC06_1080x1920_30fps.mp4,1183,1430,1,248,39.4,47.666666666666664,8.266666666666667,30,none,"Listrikna kemudian disimpan secara kimia. Jadi, bukan elektron yang melompat dari charger, menyeberang celah, langsung masuk ke baterai."
+SC07,Peran magnet MagSafe,SC07_1080x1920_30fps.mp4,1431,1676,1,246,47.666666666666664,55.86666666666667,8.2,30,none,Magnet MagSafe membantu kedua kumparan tetap sejajar. Tugasnya menjaga posisi. Listrik pengisiannya tetap berasal dari listrik charger.
+SC08,Kenapa terasa hangat,SC08_1080x1920_30fps.mp4,1677,1847,1,171,55.86666666666667,61.56666666666667,5.7,30,none,Sebagian energi berubah menjadi panas. Posisi yang kurang pas juga bisa mengganggu transfer.
+SC09,Resolusi kembali ke keseharian,SC09_1080x1920_30fps.mp4,1848,2020,1,173,61.56666666666667,67.33333333333333,5.766666666666667,30,none,Kabel berhenti di charger. Medan magnet meneruskan transfer energinya. KEPROK ATUHH!!

@@ -1,0 +1,19 @@
+{
+  "shot_id": "SHOT_05",
+  "status": "RENDERED_QA_PASSED_WAITING_FOR_CAPCUT",
+  "engine": "BLENDER_EEVEE",
+  "blender_version": "5.2.3 LTS",
+  "resolution": "1080x1920",
+  "fps": 60,
+  "frames": 192,
+  "source_frame_range": "733-924",
+  "duration_seconds": 3.2,
+  "samples": 32,
+  "codec": "H.264 / yuv420p",
+  "video_file": "S05_holder_motor_full_1080x1920_60fps.mp4",
+  "scene_file": "shot_05_full_60fps_1080.blend",
+  "cutaway": "Shot-local rear panel opening reveals the existing Cameras mesh; source phone asset preserved.",
+  "scientific_caveat": "Camera cluster is used as a visual reference. No internal OIS mechanism or exact iPhone-specific construction is asserted.",
+  "audio": "none; narration and sound remain in CapCut",
+  "capcut_import_confirmed": false
+}

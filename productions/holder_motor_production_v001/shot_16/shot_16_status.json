@@ -1,0 +1,33 @@
+{
+  "shot_id": "SHOT_16",
+  "status": "RENDERED_QA_PASSED_WAITING_FOR_CAPCUT",
+  "engine": "BLENDER_EEVEE",
+  "blender_version": "5.2.3 LTS",
+  "resolution": "1080x1920",
+  "fps": 60,
+  "frames": 246,
+  "source_frame_range": "3349-3594",
+  "duration_seconds": 4.1,
+  "codec": "h264 / yuv420p",
+  "video_file": "S16_holder_motor_full_1080x1920_60fps.mp4",
+  "scene_file": "shot_16_full_60fps_1080.blend",
+  "build_script": "build_shot_16.py",
+  "narration": "Akibatnna, hasil foto atau video bisa menjadi kurang jelas.",
+  "qa": {
+    "png_frames": 246,
+    "continuous": true,
+    "png_sizes": [
+      [
+        1080,
+        1920
+      ]
+    ],
+    "mp4_frames": 246,
+    "mp4_fps": "60/1",
+    "audio_embedded": false
+  },
+  "scientific_caveat": "Gerak dan ukuran diperjelas untuk edukasi; bukan rekaman atau pengukuran produk asli.",
+  "audio": "none; narration and SFX remain in CapCut",
+  "text_embedded": false,
+  "capcut_import_confirmed": false
+}

@@ -1,0 +1,94 @@
+{
+  "project": "foto-continuity-set-horor",
+  "phase": "asset",
+  "blender_version": "5.2.3 LTS",
+  "render": {
+    "engine": "BLENDER_EEVEE",
+    "resolution": "1080x1920 project files; previews rendered in lineup/portrait framing",
+    "fps": 60,
+    "world_volume_haze": false
+  },
+  "assets": [
+    {
+      "id": "anonymous_clay_character_library",
+      "file": "assets/characters_library.blend",
+      "preview": "previews/character_lineup.png",
+      "contents": [
+        "CHR_Actor_Anonymous",
+        "CHR_Wardrobe_Crew",
+        "named hand attachment empties",
+        "tailored clay outfit, continuous tapered sleeves and trouser legs without round joint balls",
+        "separate upper/lower garment colors, minimal facial features, procedural clay roughness"
+      ],
+      "identity_policy": "generic fictional designs; not modeled after a named real person"
+    },
+    {
+      "id": "film_set_cemetery_continuity",
+      "file": "assets/film_set_cemetery_continuity.blend",
+      "preview": "previews/film_set_cemetery_continuity.png",
+      "contents": [
+        "studio cemetery set with foam gravestones and fence",
+        "clapperboard with support stand, softbox, oriented tripod camera, phone prop at crew hand",
+        "anonymous clay actor and generic wardrobe crew"
+      ],
+      "notes": "set dressing is a stylized reconstruction; blank grave plaques contain no names or dates"
+    },
+    {
+      "id": "continuity_phone_photo_reveal",
+      "file": "assets/phone_photo_reveal.blend",
+      "generator": "assets/build_phone_photo.py",
+      "preview": "previews/phone_photo_reveal.png",
+      "contents": [
+        "generic portrait phone with finely textured graphite shell, tactile side buttons, USB-C port, and speaker perforations",
+        "organized appendable root collection with hardware, UI, and photo reconstruction child collections",
+        "gallery UI with readable title and no brand marks",
+        "fictional continuity photo reconstruction featuring anonymous clay actor",
+        "vague grey shape partly overlapping actor silhouette",
+        "diegetic REKONSTRUKSI label; no brand marks or real source photo"
+      ],
+      "notes": "illustrative 3D prop only; not a documentary photograph or evidence"
+    },
+    {
+      "id": "character_pose_variants",
+      "file": "assets/character_pose_variants.blend",
+      "preview": [
+        "previews/pose_01_continuity.png",
+        "previews/pose_02_geser.png",
+        "previews/pose_03_bisik_reaksi.png"
+      ],
+      "contents": [
+        "Three reusable paired static pose variants from the anonymous actor and wardrobe crew masters",
+        "continuity-photo neutral pose",
+        "actor shift with crew hand gesture",
+        "crew whisper with hand near face and slight actor reaction"
+      ],
+      "notes": "Duplicated from existing character library with independent mesh data; original master library left unchanged. Static posed variants, not an armature rig."
+    },
+    {
+      "id": "film_set_morning_whisper",
+      "file": "assets/film_set_morning_whisper.blend",
+      "preview": "previews/film_set_morning_whisper.png",
+      "contents": [
+        "Existing cemetery film set with character positions tightened for morning conversation",
+        "warm broad morning key, cool soft rim, readable facial fill",
+        "wardrobe crew posed whispering toward the actor"
+      ],
+      "notes": "Non-destructive derivative of film_set_cemetery_continuity.blend; base set retained unchanged."
+    },
+    {
+      "id": "film_set_phone_reveal_insert",
+      "file": "assets/film_set_phone_reveal_insert.blend",
+      "preview": "previews/film_set_phone_reveal_insert.png",
+      "contents": [
+        "Linked hero phone and fictional continuity-photo reconstruction in the wardrobe crew hand",
+        "portrait macro insert camera focused on screen",
+        "original morning whisper set and phone master preserved"
+      ],
+      "notes": "Non-destructive insert derivative using linked ASSET_Phone_Photo_Reveal collection. Screen carries REKONSTRUKSI label; not a documentary image."
+    }
+  ],
+  "source_assets_reviewed_not_reused": [
+    "assets/Woman_01.blend (generic female mesh/camera scene; retained unchanged)"
+  ],
+  "stage_status": "Reusable master assets plus three paired static character pose variants, a next-morning whisper set, and an integrated phone-photo insert created. Previews rendered and inspected. No final shot animation or render produced."
+}

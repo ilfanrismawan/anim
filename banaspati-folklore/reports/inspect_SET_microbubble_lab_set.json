@@ -1,0 +1,1060 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "blend_path": "d:\\Anim\\banaspati-folklore\\assets\\SET_microbubble_lab_set.blend",
+  "scenes": [
+    "Scene"
+  ],
+  "collections": [
+    "SET_microbubble_lab_set"
+  ],
+  "objects": [
+    {
+      "name": "ANCHOR_BubbleA",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.059,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Bubble_A",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_BubbleB",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.048,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Bubble_B",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_BubblePairCenter",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.05,
+        0.0,
+        -0.48
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Root",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_SparkGap",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.01,
+        0.0,
+        -0.48
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Root",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_WaterMeniscus",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Root",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ENV_WaterMeniscus",
+      "type": "MESH",
+      "dimensions": [
+        6.0,
+        6.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Root",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_MicroRimLeft",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -1.8,
+        -0.8,
+        0.4
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Root",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_MicroRimRight",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        1.8,
+        0.6,
+        -0.2
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Root",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_00",
+      "type": "MESH",
+      "dimensions": [
+        0.095993,
+        0.095993,
+        0.095993
+      ],
+      "location": [
+        0.734807,
+        1.65106,
+        -0.288664
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_01",
+      "type": "MESH",
+      "dimensions": [
+        0.079868,
+        0.079868,
+        0.079868
+      ],
+      "location": [
+        -1.598568,
+        2.158603,
+        -0.170773
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_02",
+      "type": "MESH",
+      "dimensions": [
+        0.217301,
+        0.217301,
+        0.217301
+      ],
+      "location": [
+        0.867207,
+        0.717195,
+        0.082105
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_03",
+      "type": "MESH",
+      "dimensions": [
+        0.146533,
+        0.146533,
+        0.146533
+      ],
+      "location": [
+        -1.282086,
+        0.726307,
+        -0.864327
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_04",
+      "type": "MESH",
+      "dimensions": [
+        0.176234,
+        0.176234,
+        0.176234
+      ],
+      "location": [
+        0.89241,
+        0.951108,
+        -0.657637
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_05",
+      "type": "MESH",
+      "dimensions": [
+        0.208192,
+        0.208192,
+        0.208192
+      ],
+      "location": [
+        1.539924,
+        2.107472,
+        -0.082464
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_06",
+      "type": "MESH",
+      "dimensions": [
+        0.15192,
+        0.15192,
+        0.15192
+      ],
+      "location": [
+        -0.465694,
+        2.063874,
+        -0.137541
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_07",
+      "type": "MESH",
+      "dimensions": [
+        0.187668,
+        0.187668,
+        0.187668
+      ],
+      "location": [
+        -0.933832,
+        1.027351,
+        -0.858546
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_08",
+      "type": "MESH",
+      "dimensions": [
+        0.139093,
+        0.139093,
+        0.139093
+      ],
+      "location": [
+        0.718717,
+        1.220338,
+        0.364719
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_09",
+      "type": "MESH",
+      "dimensions": [
+        0.193358,
+        0.193358,
+        0.193358
+      ],
+      "location": [
+        -0.711151,
+        1.909613,
+        -0.160993
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_10",
+      "type": "MESH",
+      "dimensions": [
+        0.138472,
+        0.138472,
+        0.138472
+      ],
+      "location": [
+        -0.562839,
+        1.342321,
+        0.122852
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_11",
+      "type": "MESH",
+      "dimensions": [
+        0.168219,
+        0.168219,
+        0.168219
+      ],
+      "location": [
+        0.609163,
+        1.82338,
+        -0.179753
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_12",
+      "type": "MESH",
+      "dimensions": [
+        0.195974,
+        0.195974,
+        0.195974
+      ],
+      "location": [
+        0.829619,
+        1.824763,
+        0.194878
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_13",
+      "type": "MESH",
+      "dimensions": [
+        0.094138,
+        0.094138,
+        0.094138
+      ],
+      "location": [
+        -0.498354,
+        1.493142,
+        -0.132432
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_14",
+      "type": "MESH",
+      "dimensions": [
+        0.153663,
+        0.153663,
+        0.153663
+      ],
+      "location": [
+        -0.704184,
+        1.163333,
+        -0.437868
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_15",
+      "type": "MESH",
+      "dimensions": [
+        0.16578,
+        0.165781,
+        0.165781
+      ],
+      "location": [
+        0.533093,
+        1.077308,
+        -0.548595
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_16",
+      "type": "MESH",
+      "dimensions": [
+        0.163587,
+        0.163587,
+        0.163587
+      ],
+      "location": [
+        -1.125128,
+        1.194116,
+        0.03438
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_17",
+      "type": "MESH",
+      "dimensions": [
+        0.145347,
+        0.145347,
+        0.145347
+      ],
+      "location": [
+        0.996646,
+        1.48561,
+        -0.168839
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_18",
+      "type": "MESH",
+      "dimensions": [
+        0.158203,
+        0.158203,
+        0.158203
+      ],
+      "location": [
+        0.922243,
+        1.182189,
+        -0.584673
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_19",
+      "type": "MESH",
+      "dimensions": [
+        0.100854,
+        0.100854,
+        0.100854
+      ],
+      "location": [
+        -0.566763,
+        1.539163,
+        -0.020154
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_20",
+      "type": "MESH",
+      "dimensions": [
+        0.155921,
+        0.155921,
+        0.155921
+      ],
+      "location": [
+        -0.944755,
+        0.872299,
+        -0.332366
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_21",
+      "type": "MESH",
+      "dimensions": [
+        0.157332,
+        0.157332,
+        0.157332
+      ],
+      "location": [
+        0.84687,
+        1.050604,
+        -0.885434
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_22",
+      "type": "MESH",
+      "dimensions": [
+        0.172099,
+        0.172099,
+        0.172099
+      ],
+      "location": [
+        -0.974719,
+        0.870554,
+        -0.679415
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubble_23",
+      "type": "MESH",
+      "dimensions": [
+        0.090473,
+        0.090473,
+        0.090473
+      ],
+      "location": [
+        0.740016,
+        1.052019,
+        0.261849
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_AmbientBubbles",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_AmbientBubbles",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Root",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_Bubble_A",
+      "type": "MESH",
+      "dimensions": [
+        0.72,
+        0.72,
+        0.72
+      ],
+      "location": [
+        -0.499,
+        0.0,
+        -0.48
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Root",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_Bubble_B",
+      "type": "MESH",
+      "dimensions": [
+        0.44,
+        0.44,
+        0.44
+      ],
+      "location": [
+        0.388,
+        0.0,
+        -0.48
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "MICRO_Root",
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICRO_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "SET_microbubble_lab_set"
+      ],
+      "custom_properties": [
+        "bubble_approach",
+        "ambient_glow"
+      ]
+    }
+  ],
+  "missing_images": []
+}

@@ -1,0 +1,13 @@
+{
+  "shot": "F_measurement",
+  "qa": "Three final keyframes and nine-frame motion contact sheet inspected. Existing matrix response and centroid visible. Peripheral TOUCH diagnostics hidden only in this working-copy shot; no geometry, shader or controller data changes.",
+  "seconds_per_frame": 6.4379251268174915,
+  "decoded_frame_count_verified": 45,
+  "frames": 45,
+  "source_unchanged": true,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "render_seconds": 289.7066307067871
+}

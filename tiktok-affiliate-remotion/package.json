@@ -1,0 +1,24 @@
+{
+  "name": "tiktok-affiliate-remotion",
+  "version": "1.0.0",
+  "description": "2D Horror-Comedy Meme TikTok Affiliate Video Generator with Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "build": "remotion render src/index.ts HorrorComedyAffiliate out/video.mp4",
+    "build:bakso": "remotion render src/index.ts DeadpanBaksoAffiliate out/bakso-video.mp4",
+    "build:editorial": "remotion render src/index.ts EditorialPuppetAffiliate out/editorial-video.mp4",
+    "build:jule": "remotion render src/index.ts JuleBrainrot60fps out/jule-brainrot-60fps.mp4",
+    "preview-frame": "remotion still src/index.ts HorrorComedyAffiliate out/preview.png --frame=90"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.7",
+    "typescript": "^5.6.3"
+  }
+}

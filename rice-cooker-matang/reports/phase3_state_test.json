@@ -1,0 +1,38 @@
+{
+ "att1_ex0": {
+  "magnet_to_disc_gap_mm": 0.0,
+  "contact_gap_mm": 0.0,
+  "pushrod_top_z": 0.062,
+  "cap_top_z": 0.063,
+  "spring_scale_z": 1.0,
+  "rod_bottom_z": 0.022,
+  "arm_rear_top_z": 0.0217
+ },
+ "att0.5_ex0": {
+  "magnet_to_disc_gap_mm": 4.5,
+  "contact_gap_mm": 3.81,
+  "pushrod_top_z": 0.0674,
+  "cap_top_z": 0.063,
+  "spring_scale_z": 0.786,
+  "rod_bottom_z": 0.0175,
+  "arm_rear_top_z": 0.0276
+ },
+ "att0_ex0": {
+  "magnet_to_disc_gap_mm": 9.0,
+  "contact_gap_mm": 7.63,
+  "pushrod_top_z": 0.0725,
+  "cap_top_z": 0.063,
+  "spring_scale_z": 0.571,
+  "rod_bottom_z": 0.013,
+  "arm_rear_top_z": 0.0334
+ },
+ "att1_ex1": {
+  "magnet_to_disc_gap_mm": 20.0,
+  "contact_gap_mm": 0.0,
+  "pushrod_top_z": 0.062,
+  "cap_top_z": 0.113,
+  "spring_scale_z": 1.0,
+  "rod_bottom_z": 0.034,
+  "arm_rear_top_z": 0.0217
+ }
+}

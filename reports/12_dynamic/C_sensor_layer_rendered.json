@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "C_sensor_layer",
+    "revision": 2,
+    "first": 424,
+    "last": 468,
+    "source_first": 424,
+    "mode": "sensor",
+    "direction": [
+      0.75,
+      -1.2,
+      1.1
+    ],
+    "end_direction": [
+      0.45,
+      -1.1,
+      1.3
+    ],
+    "purpose": "Reveal the existing sensor film by hiding only the occluding cover glass in this independent cutaway shot"
+  },
+  "file": "D:\\Anim\\exports\\12_dynamic\\C_sensor_layer.mp4",
+  "bytes": 2209610,
+  "sha256": "aa7ba579bbea4dfb256e150530273b7f479d22f561d868cac9495891cf63128c",
+  "frames": 45,
+  "source_sha256": "dba82bdaff7c1ef0a7f18944f6412849dd57640d504361ab3cc5ae1565774d8c",
+  "next_action": "Upload this clip and save it into the existing CapCut draft before the next render."
+}

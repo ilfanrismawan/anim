@@ -1,0 +1,87 @@
+{
+ "brief": {
+  "concept": "A simple, educational 3D model of a computer mouse that is easy to understand and visually appealing",
+  "style": "warm stylized-realistic, soft 3 mm bevels, matte painted plastic",
+  "dimensions_cm": {
+   "width": 10,
+   "depth": 10,
+   "height": 15
+  },
+  "silhouette": "rectangular body with a round base and a cylindrical scroll wheel",
+  "parts": [
+   {
+    "name": "Body",
+    "shape": "box",
+    "size_cm": "10x10x15",
+    "material": "plastic",
+    "color": "#C0C0C0"
+   },
+   {
+    "name": "Base",
+    "shape": "box",
+    "size_cm": "10x10x1",
+    "material": "plastic",
+    "color": "#C0C0C0"
+   },
+   {
+    "name": "ScrollWheel",
+    "shape": "cylinder",
+    "size_cm": "r2 depth 5",
+    "material": "plastic",
+    "color": "#C0C0C0"
+   },
+   {
+    "name": "Buttons",
+    "shape": "arc",
+    "size_cm": "r1 depth 2",
+    "material": "plastic",
+    "color": "#C0C0C0"
+   },
+   {
+    "name": "Wires",
+    "shape": "rod",
+    "size_cm": "r0.5 length 10",
+    "material": "metal",
+    "color": "#808080"
+   }
+  ],
+  "palette": [
+   {
+    "hex": "#C0C0C0",
+    "role": "dominant",
+    "use": "body, base, scroll wheel, buttons"
+   },
+   {
+    "hex": "#808080",
+    "role": "secondary",
+    "use": "wires"
+   },
+   {
+    "hex": "#FFFFFF",
+    "role": "accent",
+    "use": "none"
+   }
+  ],
+  "focal_detail": "buttons with a slight wear pattern and the scroll wheel with a small bump",
+  "imperfections": [
+   "paint slightly worn on the buttons",
+   "scroll wheel with a small scratch"
+  ],
+  "educational_notes": [
+   "buttons are separate objects so they can be highlighted or cut away",
+   "scale is accurate"
+  ],
+  "avoid": [
+   "scroll wheel floating above the body",
+   "buttons without a slight wear pattern"
+  ]
+ },
+ "raw": null,
+ "skill_sections": [
+  "asset-contract.md › Coordinates",
+  "asset-contract.md › Scientific honesty",
+  "science-and-story.md › Mechanical processes",
+  "SKILL.md › Phase selection"
+ ],
+ "seconds": 550.2
+}

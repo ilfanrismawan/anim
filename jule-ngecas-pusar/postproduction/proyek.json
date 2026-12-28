@@ -1,0 +1,101 @@
+{
+ "nama": "jule",
+ "vo": "voice over.mp3",
+ "dur": 115.409,
+ "masuk": "renders/jule_preview.mp4",
+ "keluar": "renders/jule_FINAL.mp4",
+ "teks": {
+  "baris": [
+   [
+    "@0.00 Jangan @0.38 pernah @0.75 kamu @1.13 mengecas @1.50 HP @1.96 di @2.25 pusar @2.54 teman-teman.",
+    3.08
+   ],
+   [
+    "@3.30 Soalnya, @4.32 tubuh @4.75 manusia @5.18 bisa @5.42 berubah @5.80 fungsi @6.24 jadi @6.46 power @6.74 bank @7.06 berkapasitas @7.64 Kkajhe.",
+    8.48
+   ],
+   [
+    "@8.76 Seperti @9.24 yang @9.38 dialami @9.82 seorang @10.16 pria @10.54 bernama @10.94 Abel @11.44 Gehu.",
+    11.9
+   ],
+   [
+    "@12.30 Malam @12.60 itu, @13.18 HP @13.76 Abel @14.12 Gehu @14.50 tinggal @14.84 satu @15.12 persen, @15.74 padahal @16.26 jam @16.46 7 @16.66 pagi @17.00 itu @17.20 masih @17.40 malam.",
+    17.9
+   ],
+   [
+    "@18.24 Chargernya @19.11 hilang, @19.98 terakhir @20.43 kelihatan @20.89 dipinjamkan @21.34 oleh @21.54 Jule @21.92 tahun @22.24 2004 @22.64 setengah.",
+    23.42
+   ],
+   [
+    "@23.68 Jadi @24.32 Abel @24.52 Gehu @25.01 mencolokkan @25.50 kabel @25.86 ke @26.14 pusar @26.42 teman-temannya.",
+    26.95
+   ],
+   [
+    "@27.04 Tepat @27.74 di @28.22 tengah-tengah @28.70 malam, @29.17 pusar @29.65 Jule @30.12 menyala @30.48 pink @30.85 kecokelatan.",
+    31.46
+   ],
+   [
+    "@31.70 Terangnya @32.35 seperti @33.00 layar @33.30 HP @33.61 kamu @33.91 saat @34.22 dibuka @34.58 jam @34.78 3 @34.98 subuh @35.49 malam, @36.00 tingkat @36.40 kecerahan @36.82 full, @37.48 spakbor @38.14 mulus, @38.94 minus @39.38 kalau @39.60 dipasangkan @40.12 ke @40.24 guling @40.56 suka @40.89 ngambek.",
+    41.48
+   ],
+   [
+    "@41.82 Tapi @42.16 bukannya @42.64 HP-nya @43.12 yang @43.46 menyala @43.81 seperti @44.15 wajah @44.49 kamu, @44.84 tetangga @45.18 satu @45.44 RT @45.88 malah @46.33 mencolokkan @46.78 power @47.02 bank @47.32 pakai @47.62 kekuatan @47.92 Thor.",
+    48.48
+   ],
+   [
+    "@48.80 Pak @49.14 Wowo @49.48 mencolokkan @49.82 tiga, @50.16 soalnya @50.84 lagi @51.10 sunatan.",
+    51.56
+   ],
+   [
+    "@52.06 Lalu @52.34 perut @52.77 Asep @53.20 Stum, @53.63 Jule, @54.06 dan @54.36 teman-teman @54.66 lainnya @55.14 mengalami @55.70 ajeb-ajeb.",
+    56.5
+   ],
+   [
+    "@56.62 Dari @56.94 ban @57.19 dalam @57.44 perutnya, @57.99 terdengar @58.54 suara:",
+    58.9
+   ],
+   [
+    "@59.22 Asep... @60.65 Jule... @62.08 Ini @62.78 teman-temanmu @63.48 Kunti @63.83 Baddie.",
+    64.44
+   ],
+   [
+    "@64.80 INNAMAA @65.32 SYUDUDUU!!",
+    66.04
+   ],
+   [
+    "@66.42 Ternyata @66.92 itu @67.22 suara @67.58 voice @67.86 note @68.08 helikopter @68.72 yang @68.88 sedang @69.16 gentayangan.",
+    69.82
+   ],
+   [
+    "@70.08 Jule @70.64 dan @71.00 Asep @71.35 Stum @71.71 beserta @72.06 teman-teman @72.42 lainnya @72.82 parno, @73.54 menyerap @74.02 energi @74.42 Pak @74.69 Wowo, @74.96 dan @75.26 matanya @75.70 berubah @76.30 menjadi @76.58 lampu @76.94 sein @77.12 motor.",
+    77.52
+   ],
+   [
+    "@80.78 Keesokan @81.22 harinya, @81.67 Asep @82.13 Stum @82.58 dan @82.90 Jule @83.22 ditemukan @83.62 terdampar @84.38 di @84.54 depan @84.78 konter @85.01 pulsa @85.25 listrik @85.49 Thor @85.73 milik @85.96 Kkajhe.",
+    86.45
+   ],
+   [
+    "@86.60 Keluarga @87.52 satu @87.74 kampung @88.22 menolak @88.56 membawa @88.89 Asep @89.22 Stum @89.56 dan @89.78 Jule @90.00 ke @90.22 tukang @90.44 material, @91.16 karena @91.38 di @91.56 material @91.96 sedang @92.32 ada @92.50 promo @92.82 sewa @93.06 PS @93.29 5.",
+    93.78
+   ],
+   [
+    "@94.04 Setelah @94.44 itu, @95.02 pada @95.52 jam @95.70 7 @96.00 pas @96.36 lebih @96.60 10 @96.82 jam, @97.42 HP @97.76 Abel @98.10 Gehu @98.52 akhirnya @99.13 penuh @99.74 100 @100.11 biji @100.47 dikali @100.84 10 @101.24 ditambah @101.74 4 @102.14 dikurangi @102.54 5 @102.88 sama @103.16 dengan @103.42 2 @103.68 juta @103.98 rupiah @104.36 diskon @104.84 10% @105.52 plus @105.84 garansi @106.25 seadanya.",
+    106.92
+   ],
+   [
+    "@107.14 Maka @107.50 dari @107.60 itu, @108.26 pelajaran @108.68 yang @108.86 bisa @109.18 kita @109.46 petik @109.78 hari @110.16 ini: @110.53 jangan @110.91 durhaka @111.28 menuntut @111.66 orang @112.03 tua, @112.41 nanti @112.78 keesokan @113.16 harinya @113.77 tiba-tiba @114.38 jadi @114.44 mie @114.50 ayam.",
+    114.6
+   ]
+  ],
+  "kartu": [
+   [
+    77.86,
+    80.61999999999999,
+    "اَلْقِطُّ يَنَامُ فَوْقَ الثَّلَّاجَةِ",
+    "Al-qiththu yanaamu fauqats-tsallaajah"
+   ]
+  ],
+  "hook": [],
+  "y": null
+ }
+}

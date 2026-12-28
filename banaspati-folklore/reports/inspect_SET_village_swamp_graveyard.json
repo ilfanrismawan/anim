@@ -1,0 +1,3643 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "blend_path": "d:\\Anim\\banaspati-folklore\\assets\\SET_village_swamp_graveyard.blend",
+  "scenes": [
+    "Scene"
+  ],
+  "collections": [
+    "SET_village_swamp_graveyard"
+  ],
+  "objects": [
+    {
+      "name": "ANCHOR_BushPeek",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -1.1,
+        -3.2,
+        1.25
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_FirefliesZone",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        1.8,
+        1.7,
+        0.95
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_GraveyardHero",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.2,
+        4.9,
+        0.829714
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_ObserverStand",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.55,
+        -4.6,
+        0.261725
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_OrbSpawn",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.8,
+        0.95
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_SwampCenter",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_Waterline",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.8,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ENV_SwampWater",
+      "type": "MESH",
+      "dimensions": [
+        32.0,
+        32.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ENV_Terrain",
+      "type": "MESH",
+      "dimensions": [
+        32.0,
+        32.0,
+        1.433087
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EXT_MoonDisc",
+      "type": "MESH",
+      "dimensions": [
+        2.1,
+        2.1,
+        2.1
+      ],
+      "location": [
+        -1.4,
+        26.0,
+        14.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_NightMistSheet_0",
+      "type": "MESH",
+      "dimensions": [
+        9.0,
+        7.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.2,
+        0.16
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_NightMistSheet_1",
+      "type": "MESH",
+      "dimensions": [
+        11.0,
+        8.0,
+        0.0
+      ],
+      "location": [
+        0.344907,
+        1.4,
+        0.38
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_NightMistSheet_2",
+      "type": "MESH",
+      "dimensions": [
+        13.0,
+        9.0,
+        0.0
+      ],
+      "location": [
+        0.117246,
+        3.0,
+        0.62
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_MoonKey",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -4.0,
+        14.0,
+        11.0
+      ],
+      "rotation_euler": [
+        1.012291,
+        -0.261799,
+        -2.827433
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_NightFill",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        3.5,
+        -7.5,
+        5.5
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_ForegroundBranch",
+      "type": "CURVE",
+      "dimensions": [
+        0.497574,
+        0.122498,
+        0.844443
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_SwampReeds_Group",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_ForegroundLeaf_0",
+      "type": "MESH",
+      "dimensions": [
+        0.239667,
+        0.09,
+        0.117
+      ],
+      "location": [
+        -1.35,
+        -2.88,
+        1.46
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.4,
+        0.5,
+        0.65
+      ],
+      "parent": "PROP_SwampReeds_Group",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_ForegroundLeaf_1",
+      "type": "MESH",
+      "dimensions": [
+        0.213037,
+        0.08,
+        0.104
+      ],
+      "location": [
+        -1.27,
+        -2.89,
+        1.19
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.4,
+        0.5,
+        0.65
+      ],
+      "parent": "PROP_SwampReeds_Group",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_ForegroundLeaf_2",
+      "type": "MESH",
+      "dimensions": [
+        0.186407,
+        0.07,
+        0.091
+      ],
+      "location": [
+        -1.42,
+        -2.9,
+        1.32
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.4,
+        0.5,
+        0.65
+      ],
+      "parent": "PROP_SwampReeds_Group",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_Grave_01",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -1.6,
+        4.4,
+        0.487893
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.15
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_Grave_02",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.2,
+        4.9,
+        0.479714
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.08
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_Grave_03",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        1.9,
+        4.3,
+        0.420351
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.22
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_Grave_04",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.8,
+        6.4,
+        0.559332
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_Grave_05",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        1.3,
+        6.7,
+        0.403509
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.1
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_Grave_06",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -2.9,
+        5.7,
+        0.593273
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.28
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_GraveMound_01",
+      "type": "MESH",
+      "dimensions": [
+        0.72675,
+        1.58175,
+        0.2565
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.15
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_01",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_GraveMound_02",
+      "type": "MESH",
+      "dimensions": [
+        0.80325,
+        1.748248,
+        0.2835
+      ],
+      "location": [
+        -0.0,
+        0.0,
+        0.02
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.08
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_02",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_GraveMound_03",
+      "type": "MESH",
+      "dimensions": [
+        0.6885,
+        1.4985,
+        0.243
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.22
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_03",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_GraveMound_04",
+      "type": "MESH",
+      "dimensions": [
+        0.765,
+        1.664999,
+        0.27
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.18
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_04",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_GraveMound_05",
+      "type": "MESH",
+      "dimensions": [
+        0.6732,
+        1.4652,
+        0.2376
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.1
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_05",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_GraveMound_06",
+      "type": "MESH",
+      "dimensions": [
+        0.7038,
+        1.5318,
+        0.2484
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.28
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_06",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_01_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.266,
+        0.133,
+        0.133
+      ],
+      "location": [
+        0.0,
+        -0.5225,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_01",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_01_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.266,
+        0.133,
+        0.133
+      ],
+      "location": [
+        0.0,
+        0.5225,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_01",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_02_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.294,
+        0.147,
+        0.147
+      ],
+      "location": [
+        -0.0,
+        -0.5775,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_02",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_02_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.294,
+        0.147,
+        0.147
+      ],
+      "location": [
+        -0.0,
+        0.5775,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_02",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_03_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.252,
+        0.126,
+        0.126
+      ],
+      "location": [
+        0.0,
+        -0.495,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_03",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_03_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.252,
+        0.126,
+        0.126
+      ],
+      "location": [
+        0.0,
+        0.495,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_03",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_04_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.28,
+        0.14,
+        0.14
+      ],
+      "location": [
+        0.0,
+        -0.55,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_04",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_04_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.28,
+        0.14,
+        0.14
+      ],
+      "location": [
+        0.0,
+        0.55,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_04",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_05_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.2464,
+        0.1232,
+        0.1232
+      ],
+      "location": [
+        0.0,
+        -0.483999,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_05",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_05_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.2464,
+        0.1232,
+        0.1232
+      ],
+      "location": [
+        0.0,
+        0.484001,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_05",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_06_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.2576,
+        0.1288,
+        0.1288
+      ],
+      "location": [
+        0.0,
+        -0.506,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_06",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBase_06_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.2576,
+        0.1288,
+        0.1288
+      ],
+      "location": [
+        0.0,
+        0.506,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_06",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_01_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.171,
+        0.0855,
+        0.28728
+      ],
+      "location": [
+        0.0,
+        -0.5225,
+        0.25784
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_01",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_01_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.171,
+        0.0855,
+        0.399
+      ],
+      "location": [
+        0.0,
+        0.5225,
+        0.327
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_01",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_02_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.189,
+        0.0945,
+        0.31752
+      ],
+      "location": [
+        -0.0,
+        -0.5775,
+        0.27656
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_02",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_02_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.189,
+        0.0945,
+        0.441
+      ],
+      "location": [
+        -0.0,
+        0.5775,
+        0.353
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_02",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_03_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.162,
+        0.081,
+        0.27216
+      ],
+      "location": [
+        0.0,
+        -0.495,
+        0.24848
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_03",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_03_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.162,
+        0.081,
+        0.378
+      ],
+      "location": [
+        0.0,
+        0.495,
+        0.314
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_03",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_04_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.18,
+        0.09,
+        0.3024
+      ],
+      "location": [
+        0.0,
+        -0.55,
+        0.2672
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_04",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_04_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.18,
+        0.09,
+        0.42
+      ],
+      "location": [
+        0.0,
+        0.55,
+        0.34
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_04",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_05_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.1584,
+        0.0792,
+        0.266112
+      ],
+      "location": [
+        0.0,
+        -0.483999,
+        0.244736
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_05",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_05_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.1584,
+        0.0792,
+        0.3696
+      ],
+      "location": [
+        0.0,
+        0.484001,
+        0.3088
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_05",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_06_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.1656,
+        0.0828,
+        0.278208
+      ],
+      "location": [
+        0.0,
+        -0.506,
+        0.252224
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_06",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanBody_06_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.1656,
+        0.0828,
+        0.3864
+      ],
+      "location": [
+        0.0,
+        0.506,
+        0.3192
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_Grave_06",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_01_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.175974,
+        0.099275,
+        0.207575
+      ],
+      "location": [
+        0.0,
+        -0.5225,
+        0.40832
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_01",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_01_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.175974,
+        0.099275,
+        0.207575
+      ],
+      "location": [
+        0.0,
+        0.5225,
+        0.536
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_01",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_02_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.194498,
+        0.109725,
+        0.229425
+      ],
+      "location": [
+        -0.0,
+        -0.5775,
+        0.44288
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_02",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_02_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.194498,
+        0.109725,
+        0.229425
+      ],
+      "location": [
+        -0.0,
+        0.5775,
+        0.584
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_02",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_03_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.166713,
+        0.09405,
+        0.19665
+      ],
+      "location": [
+        0.0,
+        -0.495,
+        0.39104
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_03",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_03_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.166713,
+        0.09405,
+        0.19665
+      ],
+      "location": [
+        0.0,
+        0.495,
+        0.512
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_03",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_04_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.185236,
+        0.1045,
+        0.2185
+      ],
+      "location": [
+        0.0,
+        -0.55,
+        0.4256
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_04",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_04_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.185236,
+        0.1045,
+        0.2185
+      ],
+      "location": [
+        0.0,
+        0.55,
+        0.56
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_04",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_05_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.163008,
+        0.09196,
+        0.19228
+      ],
+      "location": [
+        0.0,
+        -0.483999,
+        0.384128
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_05",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_05_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.163008,
+        0.09196,
+        0.19228
+      ],
+      "location": [
+        0.0,
+        0.484001,
+        0.5024
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_05",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_06_Foot",
+      "type": "MESH",
+      "dimensions": [
+        0.170417,
+        0.09614,
+        0.20102
+      ],
+      "location": [
+        0.0,
+        -0.506,
+        0.397952
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_06",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_NisanCap_06_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.170417,
+        0.09614,
+        0.20102
+      ],
+      "location": [
+        0.0,
+        0.506,
+        0.5216
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.55,
+        1.15
+      ],
+      "parent": "PROP_Grave_06",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SwampReeds",
+      "type": "MESH",
+      "dimensions": [
+        7.498939,
+        5.61925,
+        1.824911
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_SwampReeds_Group",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SwampReeds_Group",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -5.5,
+        9.0,
+        0.425752
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L_Leaf_0_0",
+      "type": "MESH",
+      "dimensions": [
+        2.249044,
+        2.30008,
+        1.193156
+      ],
+      "location": [
+        1.658285,
+        0.014185,
+        5.817329
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L_Leaf_0_1",
+      "type": "MESH",
+      "dimensions": [
+        2.385207,
+        2.415522,
+        1.26484
+      ],
+      "location": [
+        2.104333,
+        0.275814,
+        5.76205
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L_Leaf_0_2",
+      "type": "MESH",
+      "dimensions": [
+        2.229863,
+        2.282121,
+        1.182796
+      ],
+      "location": [
+        2.017245,
+        0.079369,
+        5.709369
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L_Leaf_1_0",
+      "type": "MESH",
+      "dimensions": [
+        2.52736,
+        2.530875,
+        1.332986
+      ],
+      "location": [
+        -2.018603,
+        1.860385,
+        5.982747
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L_Leaf_1_1",
+      "type": "MESH",
+      "dimensions": [
+        2.173454,
+        2.226652,
+        1.153178
+      ],
+      "location": [
+        -2.19727,
+        1.872679,
+        5.751395
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L_Leaf_1_2",
+      "type": "MESH",
+      "dimensions": [
+        2.55681,
+        2.556707,
+        1.346442
+      ],
+      "location": [
+        -2.300776,
+        1.578906,
+        5.972298
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L_Leaf_2_0",
+      "type": "MESH",
+      "dimensions": [
+        2.079513,
+        2.127066,
+        1.106779
+      ],
+      "location": [
+        -0.362882,
+        -1.779278,
+        5.916727
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L_Leaf_2_1",
+      "type": "MESH",
+      "dimensions": [
+        2.838829,
+        2.866863,
+        1.488042
+      ],
+      "location": [
+        -0.252578,
+        -1.537316,
+        5.947729
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L_Leaf_2_2",
+      "type": "MESH",
+      "dimensions": [
+        2.667409,
+        2.662069,
+        1.398576
+      ],
+      "location": [
+        -0.315551,
+        -1.632418,
+        5.957159
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_L_Trunks",
+      "type": "CURVE",
+      "dimensions": [
+        3.985428,
+        3.577663,
+        5.81741
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_TreeBack_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        5.4,
+        8.6,
+        0.442996
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R_Leaf_0_0",
+      "type": "MESH",
+      "dimensions": [
+        2.623586,
+        2.61571,
+        1.377872
+      ],
+      "location": [
+        1.635133,
+        -0.540827,
+        5.293032
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R_Leaf_0_1",
+      "type": "MESH",
+      "dimensions": [
+        1.926518,
+        1.946966,
+        1.030124
+      ],
+      "location": [
+        1.916554,
+        -0.4703,
+        5.461496
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R_Leaf_0_2",
+      "type": "MESH",
+      "dimensions": [
+        1.893965,
+        1.913876,
+        1.013793
+      ],
+      "location": [
+        1.847551,
+        -0.243667,
+        5.325647
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R_Leaf_1_0",
+      "type": "MESH",
+      "dimensions": [
+        2.004802,
+        2.032809,
+        1.071277
+      ],
+      "location": [
+        -1.018104,
+        1.585864,
+        5.413275
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R_Leaf_1_1",
+      "type": "MESH",
+      "dimensions": [
+        2.283734,
+        2.331317,
+        1.21216
+      ],
+      "location": [
+        -1.404683,
+        1.759935,
+        5.572342
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R_Leaf_1_2",
+      "type": "MESH",
+      "dimensions": [
+        2.72298,
+        2.724106,
+        1.42554
+      ],
+      "location": [
+        -1.268384,
+        1.518606,
+        5.290723
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R_Leaf_2_0",
+      "type": "MESH",
+      "dimensions": [
+        2.593495,
+        2.589389,
+        1.363666
+      ],
+      "location": [
+        -0.789177,
+        -1.889518,
+        5.467391
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R_Leaf_2_1",
+      "type": "MESH",
+      "dimensions": [
+        2.032468,
+        2.068094,
+        1.084345
+      ],
+      "location": [
+        -1.336585,
+        -1.74071,
+        5.577609
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R_Leaf_2_2",
+      "type": "MESH",
+      "dimensions": [
+        1.990055,
+        2.01681,
+        1.064371
+      ],
+      "location": [
+        -0.815592,
+        -2.126258,
+        5.512587
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeBack_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeBack_R_Trunks",
+      "type": "CURVE",
+      "dimensions": [
+        2.917134,
+        3.977289,
+        5.396619
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_TreeBack_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -3.1,
+        4.8,
+        0.463521
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L_Leaf_0_0",
+      "type": "MESH",
+      "dimensions": [
+        1.468746,
+        1.473678,
+        0.772319
+      ],
+      "location": [
+        1.557422,
+        0.178061,
+        3.708461
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L_Leaf_0_1",
+      "type": "MESH",
+      "dimensions": [
+        1.334532,
+        1.351045,
+        0.70417
+      ],
+      "location": [
+        1.581742,
+        0.176258,
+        4.000731
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L_Leaf_0_2",
+      "type": "MESH",
+      "dimensions": [
+        1.514457,
+        1.519865,
+        0.799098
+      ],
+      "location": [
+        1.162467,
+        0.072507,
+        3.922258
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L_Leaf_1_0",
+      "type": "MESH",
+      "dimensions": [
+        1.535484,
+        1.54204,
+        0.812232
+      ],
+      "location": [
+        -1.101745,
+        0.675606,
+        3.870596
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L_Leaf_1_1",
+      "type": "MESH",
+      "dimensions": [
+        1.359287,
+        1.373282,
+        0.716195
+      ],
+      "location": [
+        -1.323013,
+        0.763072,
+        3.740673
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L_Leaf_1_2",
+      "type": "MESH",
+      "dimensions": [
+        1.815584,
+        1.82846,
+        0.973524
+      ],
+      "location": [
+        -0.806309,
+        0.973065,
+        3.881268
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L_Leaf_2_0",
+      "type": "MESH",
+      "dimensions": [
+        1.535873,
+        1.542431,
+        0.812462
+      ],
+      "location": [
+        -0.673202,
+        -1.550677,
+        3.786957
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L_Leaf_2_1",
+      "type": "MESH",
+      "dimensions": [
+        1.609207,
+        1.618224,
+        0.859043
+      ],
+      "location": [
+        -0.442796,
+        -1.863796,
+        3.803001
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L_Leaf_2_2",
+      "type": "MESH",
+      "dimensions": [
+        1.297189,
+        1.317199,
+        0.68621
+      ],
+      "location": [
+        -0.71447,
+        -1.850904,
+        3.896792
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_L_Trunks",
+      "type": "CURVE",
+      "dimensions": [
+        2.578719,
+        2.356738,
+        3.733305
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_TreeKamboja_L",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        3.2,
+        4.5,
+        0.275132
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R_Leaf_0_0",
+      "type": "MESH",
+      "dimensions": [
+        1.167211,
+        1.19495,
+        0.617152
+      ],
+      "location": [
+        1.857777,
+        0.052004,
+        3.647841
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R_Leaf_0_1",
+      "type": "MESH",
+      "dimensions": [
+        1.478209,
+        1.48284,
+        0.777434
+      ],
+      "location": [
+        1.486918,
+        -0.137999,
+        3.508764
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R_Leaf_0_2",
+      "type": "MESH",
+      "dimensions": [
+        1.323919,
+        1.341479,
+        0.699063
+      ],
+      "location": [
+        1.762541,
+        0.131988,
+        3.654847
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R_Leaf_1_0",
+      "type": "MESH",
+      "dimensions": [
+        1.526962,
+        1.533427,
+        0.807149
+      ],
+      "location": [
+        -0.697783,
+        1.203834,
+        3.594946
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R_Leaf_1_1",
+      "type": "MESH",
+      "dimensions": [
+        1.401979,
+        1.412054,
+        0.737596
+      ],
+      "location": [
+        -0.774781,
+        1.022079,
+        3.415194
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R_Leaf_1_2",
+      "type": "MESH",
+      "dimensions": [
+        1.620966,
+        1.630878,
+        0.866093
+      ],
+      "location": [
+        -0.081817,
+        1.040843,
+        3.333895
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R_Leaf_2_0",
+      "type": "MESH",
+      "dimensions": [
+        1.288183,
+        1.309462,
+        0.68185
+      ],
+      "location": [
+        0.066633,
+        -0.946846,
+        3.331088
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R_Leaf_2_1",
+      "type": "MESH",
+      "dimensions": [
+        1.21671,
+        1.24557,
+        0.645106
+      ],
+      "location": [
+        -0.514988,
+        -0.825647,
+        3.364662
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R_Leaf_2_2",
+      "type": "MESH",
+      "dimensions": [
+        1.660875,
+        1.67489,
+        0.890006
+      ],
+      "location": [
+        -0.478153,
+        -0.929803,
+        3.393229
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeKamboja_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeKamboja_R_Trunks",
+      "type": "CURVE",
+      "dimensions": [
+        1.923209,
+        2.475324,
+        3.425095
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_TreeKamboja_R",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.5,
+        10.2,
+        0.448913
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SET_Root",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center_Leaf_0_0",
+      "type": "MESH",
+      "dimensions": [
+        3.148652,
+        3.196913,
+        1.658809
+      ],
+      "location": [
+        2.44941,
+        0.173954,
+        6.297592
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeMid_Center",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center_Leaf_0_1",
+      "type": "MESH",
+      "dimensions": [
+        2.888562,
+        2.924877,
+        1.516902
+      ],
+      "location": [
+        2.489677,
+        -0.027766,
+        6.48289
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeMid_Center",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center_Leaf_0_2",
+      "type": "MESH",
+      "dimensions": [
+        3.12427,
+        3.168505,
+        1.644894
+      ],
+      "location": [
+        2.40858,
+        0.33944,
+        6.651537
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeMid_Center",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center_Leaf_1_0",
+      "type": "MESH",
+      "dimensions": [
+        2.318218,
+        2.361067,
+        1.230716
+      ],
+      "location": [
+        -2.067764,
+        1.522538,
+        6.383359
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeMid_Center",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center_Leaf_1_1",
+      "type": "MESH",
+      "dimensions": [
+        3.043516,
+        3.085152,
+        1.601978
+      ],
+      "location": [
+        -1.636106,
+        2.153583,
+        6.655033
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeMid_Center",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center_Leaf_1_2",
+      "type": "MESH",
+      "dimensions": [
+        2.519765,
+        2.524127,
+        1.329483
+      ],
+      "location": [
+        -1.62445,
+        2.338489,
+        6.563362
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeMid_Center",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center_Leaf_2_0",
+      "type": "MESH",
+      "dimensions": [
+        2.356377,
+        2.392592,
+        1.250315
+      ],
+      "location": [
+        -1.24048,
+        -1.657006,
+        6.395643
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeMid_Center",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center_Leaf_2_1",
+      "type": "MESH",
+      "dimensions": [
+        3.180524,
+        3.237508,
+        1.677638
+      ],
+      "location": [
+        -1.753585,
+        -2.287113,
+        6.558914
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeMid_Center",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center_Leaf_2_2",
+      "type": "MESH",
+      "dimensions": [
+        2.544837,
+        2.546267,
+        1.340993
+      ],
+      "location": [
+        -1.233611,
+        -1.859725,
+        6.628454
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.18,
+        1.18,
+        0.62
+      ],
+      "parent": "PROP_TreeMid_Center",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_TreeMid_Center_Trunks",
+      "type": "CURVE",
+      "dimensions": [
+        4.190179,
+        3.993076,
+        6.425876
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "PROP_TreeMid_Center",
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "SET_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "SET_village_swamp_graveyard"
+      ],
+      "custom_properties": [
+        "moon_intensity",
+        "darkness_mode",
+        "mist_opacity",
+        "wind_phase"
+      ]
+    }
+  ],
+  "missing_images": []
+}

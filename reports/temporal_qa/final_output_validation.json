@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "native_pngs_verified": 98,
+  "native_and_comparison_videos_verified": 8,
+  "exact_slow4x_videos": {
+    "before_shot02_explode_32": {
+      "frames": 48,
+      "seconds": 1.6
+    },
+    "before_shot04_approach_32": {
+      "frames": 64,
+      "seconds": 2.133333
+    },
+    "before_shot06_press_32": {
+      "frames": 24,
+      "seconds": 0.8
+    },
+    "before_shot06_open_32": {
+      "frames": 152,
+      "seconds": 5.066667
+    },
+    "after_shot04_approach_32": {
+      "frames": 64,
+      "seconds": 2.133333
+    },
+    "after_shot06_open_64": {
+      "frames": 32,
+      "seconds": 1.066667
+    },
+    "comparison_field_before_after": {
+      "frames": 64,
+      "seconds": 2.133333
+    },
+    "comparison_ui_32_64": {
+      "frames": 32,
+      "seconds": 1.066667
+    }
+  },
+  "boundary_same_frame_comparison": {
+    "1260": {
+      "mean_absolute_same_frame_rgb_difference_0_255": 0.20535542052469136,
+      "note": "Same-frame32/64 difference measures sample-pattern change; boundary motion was also checked against source state and adjacent32-sample frames."
+    },
+    "1289": {
+      "mean_absolute_same_frame_rgb_difference_0_255": 0.2163302147633745,
+      "note": "Same-frame32/64 difference measures sample-pattern change; boundary motion was also checked against source state and adjacent32-sample frames."
+    }
+  },
+  "protected_sources_unchanged": 64,
+  "full_final_render_started": false
+}

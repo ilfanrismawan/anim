@@ -1,0 +1,126 @@
+{
+  "source": "VO utama = vo1_keul_rapat.wav (voice over (1).mp3 dengan jeda 'ke-ul' 13,355-13,425 dibuang + crossfade 18 ms, 0.088 dtk lebih pendek; waktu > 13.39 dtk digeser -0.088). Whisper asli: whisper_vo1.json",
+  "fps": 60,
+  "frame_rule": "frame = round(detik * 60) + 1",
+  "end_sec": 73.912,
+  "beats": {
+    "S01": [
+      0.0,
+      "Kalo manih kegugurin"
+    ],
+    "S02": [
+      2.76,
+      "jangan langsung manggil damkar"
+    ],
+    "S03": [
+      5.94,
+      "Coba manih datengkin"
+    ],
+    "S04": [
+      9.4,
+      "Disitu ayah Kunti"
+    ],
+    "S05": [
+      15.032,
+      "Al-Bakorotu (Arab)"
+    ],
+    "S06": [
+      18.292,
+      "Tapi bandstum nyatih"
+    ],
+    "S07": [
+      25.852,
+      "Jolweh, Guru BK"
+    ],
+    "S08": [
+      30.072,
+      "Suaranya siga"
+    ],
+    "S09": [
+      36.112,
+      "INNAMAA SYUDUDUU (36.2-38.2)"
+    ],
+    "S10": [
+      38.532,
+      "Nyahonya-nyah"
+    ],
+    "S11": [
+      42.912,
+      "Makannya"
+    ],
+    "S12": [
+      47.112,
+      "Nanti ciloknya"
+    ],
+    "S13": [
+      52.732,
+      "Padahal admin menfes"
+    ],
+    "S14": [
+      57.012,
+      "Makanya jangan ngepel"
+    ],
+    "S15": [
+      64.052,
+      "Jadi kesimpulannya"
+    ],
+    "S16": [
+      68.232,
+      "santeweh"
+    ],
+    "S17": [
+      71.552,
+      "Sampai jumpa"
+    ]
+  },
+  "anchors_note": "[offset kunci lama dari awal beat (frame), detik VO]: titik kunci yang harus jatuh tepat di kata",
+  "anchors": {
+    "S08": [
+      [
+        110,
+        31.332,
+        "cut ke HP: 'alarm'"
+      ],
+      [
+        230,
+        33.752,
+        "whip ke kalender: 'Padahal'"
+      ]
+    ],
+    "S10": [
+      [
+        120,
+        40.972,
+        "pita finis putus: 'juara'"
+      ]
+    ],
+    "S12": [
+      [
+        120,
+        49.072,
+        "mulai berubah: 'Terus jadi'"
+      ],
+      [
+        235,
+        50.272,
+        "pindah ke ring: 'kostum'"
+      ]
+    ],
+    "S14": [
+      [
+        215,
+        61.952,
+        "bulu masuk mata: 'cerika'"
+      ],
+      [
+        240,
+        62.592,
+        "menangis penuh"
+      ]
+    ]
+  },
+  "unplaced": {
+    "voice over (2).mp3": "1.31 dtk, 'di CHAMPING!' - belum dipakai; menunggu keputusan pemilik"
+  },
+  "vo_file": "postproduction/vo_fix/vo1_keul_rapat.wav"
+}

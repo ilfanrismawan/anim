@@ -1,0 +1,248 @@
+{
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Charger tetap terhubung ke sumber daya; sambungan tanpa kontak berada antara pad dan ponsel.",
+      "status": "verified",
+      "confidence": "Tinggi",
+      "source_ids": [
+        "S2"
+      ],
+      "sources": [
+        {
+          "id": "S2",
+          "publisher": "Apple",
+          "title": "How to wirelessly charge your iPhone",
+          "url": "https://support.apple.com/en-us/108377",
+          "publication_date": "2024-04-24",
+          "inspection": "Halaman penuh diperiksa; setup, induction, alignment, panas.",
+          "accessed": "2026-11-10"
+        }
+      ],
+      "shots": [
+        "SC01",
+        "SC02",
+        "SC09"
+      ],
+      "caveat": "Bukan listrik gratis atau pengisian jarak jauh.",
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "C2",
+      "claim": "Arus bolak-balik pada pemancar menghasilkan medan magnet berubah; pada penerima timbul tegangan induksi.",
+      "status": "verified",
+      "confidence": "Tinggi",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "publisher": "Wireless Power Consortium",
+          "title": "Principle of Inductive Power",
+          "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/principle-of-inductive-power/",
+          "publication_date": null,
+          "inspection": "Halaman penuh diperiksa; bagian prinsip induksi dan coupling.",
+          "accessed": "2026-11-10"
+        },
+        {
+          "id": "S2",
+          "publisher": "Apple",
+          "title": "How to wirelessly charge your iPhone",
+          "url": "https://support.apple.com/en-us/108377",
+          "publication_date": "2024-04-24",
+          "inspection": "Halaman penuh diperiksa; setup, induction, alignment, panas.",
+          "accessed": "2026-11-10"
+        }
+      ],
+      "shots": [
+        "SC03",
+        "SC04"
+      ],
+      "caveat": "Kedua kumparan tidak saling menyentuh. Detail winding dan posisi internal Apple tidak dipastikan.",
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "C3",
+      "claim": "Sistem penerima memerlukan penyearahan dan pengondisian daya untuk pengisian baterai.",
+      "status": "qualified",
+      "confidence": "Tinggi untuk prinsip, bukan identitas komponen Apple",
+      "source_ids": [
+        "S3"
+      ],
+      "sources": [
+        {
+          "id": "S3",
+          "publisher": "Texas Instruments",
+          "title": "BQ51051B wireless power receiver and battery charger",
+          "url": "https://www.ti.com/product/BQ51051B",
+          "publication_date": null,
+          "inspection": "Halaman penuh diperiksa; AC-DC, charge control, dan komunikasi. Contoh IC umum, bukan identifikasi chip iPhone.",
+          "accessed": "2026-11-10"
+        }
+      ],
+      "shots": [
+        "SC05"
+      ],
+      "caveat": "Contoh TI mendukung blok fungsi umum. Tidak menyatakan iPhone memakai BQ51051B atau topologi persisnya.",
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "C4",
+      "claim": "Baterai menyimpan energi secara kimia.",
+      "status": "verified",
+      "confidence": "Tinggi",
+      "source_ids": [
+        "S5"
+      ],
+      "sources": [
+        {
+          "id": "S5",
+          "publisher": "US Department of Energy",
+          "title": "DOE Explains Batteries",
+          "url": "https://www.energy.gov/science/doe-explainsbatteries",
+          "publication_date": null,
+          "inspection": "Halaman penuh diperiksa; penyimpanan energi kimia dan jalur ion/elektron.",
+          "accessed": "2026-11-10"
+        }
+      ],
+      "shots": [
+        "SC06"
+      ],
+      "caveat": "Bentuk casing boleh reuse; internal kimia Apple tidak direkonstruksi.",
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "C5",
+      "claim": "Magnet MagSafe membantu menyelaraskan ponsel dan charger; sumber energi tetap daya listrik charger.",
+      "status": "verified",
+      "confidence": "Tinggi",
+      "source_ids": [
+        "S4",
+        "S1"
+      ],
+      "sources": [
+        {
+          "id": "S4",
+          "publisher": "Apple",
+          "title": "How to use your MagSafe Charger with iPhone",
+          "url": "https://support.apple.com/en-ca/105047",
+          "publication_date": "2026-09-18",
+          "inspection": "Halaman penuh diperiksa; penyelarasan magnet, kompatibilitas, daya bergantung kondisi.",
+          "accessed": "2026-11-10"
+        },
+        {
+          "id": "S1",
+          "publisher": "Wireless Power Consortium",
+          "title": "Principle of Inductive Power",
+          "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/principle-of-inductive-power/",
+          "publication_date": null,
+          "inspection": "Halaman penuh diperiksa; bagian prinsip induksi dan coupling.",
+          "accessed": "2026-11-10"
+        }
+      ],
+      "shots": [
+        "SC07"
+      ],
+      "caveat": "Cincin magnet statis berbeda dari medan berubah yang dibuat kumparan. Fitur MagSafe bergantung model.",
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "C6",
+      "claim": "Sebagian energi menjadi panas; posisi dan kondisi sistem memengaruhi transfer.",
+      "status": "qualified",
+      "confidence": "Tinggi untuk gejala; tanpa angka rugi",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sources": [
+        {
+          "id": "S1",
+          "publisher": "Wireless Power Consortium",
+          "title": "Principle of Inductive Power",
+          "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/principle-of-inductive-power/",
+          "publication_date": null,
+          "inspection": "Halaman penuh diperiksa; bagian prinsip induksi dan coupling.",
+          "accessed": "2026-11-10"
+        },
+        {
+          "id": "S2",
+          "publisher": "Apple",
+          "title": "How to wirelessly charge your iPhone",
+          "url": "https://support.apple.com/en-us/108377",
+          "publication_date": "2024-04-24",
+          "inspection": "Halaman penuh diperiksa; setup, induction, alignment, panas.",
+          "accessed": "2026-11-10"
+        },
+        {
+          "id": "S4",
+          "publisher": "Apple",
+          "title": "How to use your MagSafe Charger with iPhone",
+          "url": "https://support.apple.com/en-ca/105047",
+          "publication_date": "2026-09-18",
+          "inspection": "Halaman penuh diperiksa; penyelarasan magnet, kompatibilitas, daya bergantung kondisi.",
+          "accessed": "2026-11-10"
+        }
+      ],
+      "shots": [
+        "SC08"
+      ],
+      "caveat": "Tidak ada persentase efisiensi, temperatur, atau klaim selalu lebih panas daripada kabel.",
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "C7",
+      "claim": "Daya dan kompatibilitas pengisian bervariasi menurut model iPhone, charger, adaptor, dan kondisi.",
+      "status": "verified",
+      "confidence": "Tinggi",
+      "source_ids": [
+        "S4"
+      ],
+      "sources": [
+        {
+          "id": "S4",
+          "publisher": "Apple",
+          "title": "How to use your MagSafe Charger with iPhone",
+          "url": "https://support.apple.com/en-ca/105047",
+          "publication_date": "2026-09-18",
+          "inspection": "Halaman penuh diperiksa; penyelarasan magnet, kompatibilitas, daya bergantung kondisi.",
+          "accessed": "2026-11-10"
+        }
+      ],
+      "shots": [
+        "SC01",
+        "SC07"
+      ],
+      "caveat": "Tidak memakai watt maksimum universal. Bentuk model 3D belum dikunci sebagai SKU tertentu.",
+      "visualization_type": "conceptual"
+    },
+    {
+      "id": "C8",
+      "claim": "Sistem Qi dapat memakai komunikasi dan kendali untuk mengatur transfer daya.",
+      "status": "qualified",
+      "confidence": "Tinggi untuk sistem contoh",
+      "source_ids": [
+        "S3"
+      ],
+      "sources": [
+        {
+          "id": "S3",
+          "publisher": "Texas Instruments",
+          "title": "BQ51051B wireless power receiver and battery charger",
+          "url": "https://www.ti.com/product/BQ51051B",
+          "publication_date": null,
+          "inspection": "Halaman penuh diperiksa; AC-DC, charge control, dan komunikasi. Contoh IC umum, bukan identifikasi chip iPhone.",
+          "accessed": "2026-11-10"
+        }
+      ],
+      "shots": [
+        "SC05"
+      ],
+      "caveat": "Tidak mengajarkan urutan handshake atau protokol MagSafe proprietary; di luar fokus VO.",
+      "visualization_type": "conceptual"
+    }
+  ]
+}

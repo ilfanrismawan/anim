@@ -1,0 +1,8 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_tech_02\\iter_02\\asset.py",
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_tech_02\\iter_02\\asset.py\", line 36, in <module>\n    screen = am3d.box(\"Screen\", (screen_x, screen_y, screen_z), loc=(0, 0, lid_depth + screen_thickness / 2), mat=screen_mat, bevel=0.001)\n                                                                           ^^^^^^^^^\nNameError: name 'lid_depth' is not defined\n",
+ "checks": {},
+ "renders": [],
+ "blender": "5.2.3 LTS"
+}

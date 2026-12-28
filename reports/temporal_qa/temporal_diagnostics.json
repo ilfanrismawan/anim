@@ -1,0 +1,148 @@
+{
+  "static_electrode_roi": {
+    "roi_xyxy": [
+      550,
+      250,
+      950,
+      600
+    ],
+    "consecutive_mean_abs_rgb_differences": [
+      0.00014523809659294784,
+      0.00017619047139305621,
+      0.00010238095273962244,
+      0.00010476190800545737,
+      8.57142877066508e-05,
+      9.999999747378752e-05,
+      0.00014047618606127799,
+      0.00012619046901818365,
+      9.047619096236303e-05,
+      8.333333244081587e-05,
+      6.904762267367914e-05,
+      9.999999747378752e-05,
+      0.00010238095273962244,
+      4.28571438533254e-05,
+      7.857142918510363e-05
+    ],
+    "maximum_mean_difference_0_255": 0.00017619047139305621,
+    "interpretation": "Stable electrode region, excluding moving finger and local field response. Tiny values distinguish thumbnail aliasing from actual native-resolution flicker."
+  },
+  "before_shot06_open_32": {
+    "roi_xyxy": [
+      695,
+      974,
+      740,
+      986
+    ],
+    "frames": [
+      1269,
+      1270,
+      1271,
+      1272,
+      1273,
+      1274,
+      1275,
+      1276
+    ],
+    "alpha": [
+      0.784,
+      0.7407407,
+      0.6952593,
+      0.648,
+      0.5994074,
+      0.5499259,
+      0.5,
+      0.4500741
+    ],
+    "residual_rms_0_255": 1.4276529282497321,
+    "method": "Per-pixel RGB linear regression against recorded icon opacity, over a stationary clock-tile patch. Residual includes sampling noise and nonlinear display blending; not a universal flicker metric."
+  },
+  "after_shot06_open_64": {
+    "roi_xyxy": [
+      695,
+      974,
+      740,
+      986
+    ],
+    "frames": [
+      1269,
+      1270,
+      1271,
+      1272,
+      1273,
+      1274,
+      1275,
+      1276
+    ],
+    "alpha": [
+      0.784,
+      0.7407407,
+      0.6952593,
+      0.648,
+      0.5994074,
+      0.5499259,
+      0.5,
+      0.4500741
+    ],
+    "residual_rms_0_255": 1.075377693388989,
+    "method": "Per-pixel RGB linear regression against recorded icon opacity, over a stationary clock-tile patch. Residual includes sampling noise and nonlinear display blending; not a universal flicker metric."
+  },
+  "ui_residual_reduction_percent": 24.675131321491705,
+  "before_shot06_press_32_events": {
+    "1227": {
+      "state": "IDLE",
+      "open_progress": 0.0,
+      "press_progress": 0.0,
+      "app_id": -1
+    },
+    "1229": {
+      "state": "PRESSED",
+      "open_progress": 0.0,
+      "press_progress": 0.0,
+      "app_id": -1
+    },
+    "1232": {
+      "state": "PRESSED",
+      "open_progress": 0.0,
+      "press_progress": 0.648,
+      "app_id": -1
+    }
+  },
+  "before_shot06_open_32_events": {
+    "1254": {
+      "state": "RELEASED",
+      "open_progress": 0.0,
+      "press_progress": 1.0,
+      "app_id": 0
+    },
+    "1260": {
+      "state": "OPENING",
+      "open_progress": 0.0,
+      "press_progress": 0.0,
+      "app_id": 0
+    },
+    "1269": {
+      "state": "OPENING",
+      "open_progress": 0.216,
+      "press_progress": 0.0,
+      "app_id": 0
+    },
+    "1276": {
+      "state": "OPENING",
+      "open_progress": 0.5499259259259259,
+      "press_progress": 0.0,
+      "app_id": 0
+    },
+    "1290": {
+      "state": "APP_OPEN",
+      "open_progress": 1.0,
+      "press_progress": 0.0,
+      "app_id": 0
+    },
+    "1291": {
+      "state": "APP_OPEN",
+      "open_progress": 1.0,
+      "press_progress": 0.0,
+      "app_id": 0
+    }
+  }
+}

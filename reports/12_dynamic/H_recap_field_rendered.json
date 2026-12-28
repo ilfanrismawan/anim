@@ -1,0 +1,26 @@
+{
+  "shot": {
+    "id": "H_recap_field",
+    "first": 1396,
+    "last": 1440,
+    "source_first": 841,
+    "mode": "field",
+    "direction": [
+      -0.95,
+      -0.3,
+      1.15
+    ],
+    "end_direction": [
+      -0.55,
+      -0.15,
+      1.25
+    ],
+    "purpose": "Narration recap: illustrative replay of the same original coupling event, beginning before the field lines fade"
+  },
+  "file": "D:\\Anim\\exports\\12_dynamic\\H_recap_field.mp4",
+  "bytes": 5183987,
+  "sha256": "367722edd9e9066fdd2b07399c2c4cf89ede9736233e7c060684fa519fd9197f",
+  "frames": 45,
+  "source_sha256": "dba82bdaff7c1ef0a7f18944f6412849dd57640d504361ab3cc5ae1565774d8c",
+  "next_action": "Upload this clip and save it into the existing CapCut draft before the next render."
+}

@@ -1,0 +1,1 @@
+SRT opsional, tidak dibakar ke video. Timing mengikuti segmen ASR rekaman asli, bukan estimasi jumlah kata. Teks dikoreksi menggunakan naskah yang disetujui; Penye-arah dinormalkan menjadi Penyearah. Periksa ulang pengucapan Sunda/ad-lib saat editing. Tidak mengubah audio.

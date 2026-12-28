@@ -1,0 +1,261 @@
+{
+  "passed": false,
+  "source_unchanged": true,
+  "source_sha256": "a172a1d03d699d80548ae083e0512b5d02fd73b498e88d77f179b362b639192e",
+  "tolerance": 0.0001,
+  "frames_in_test_order": [
+    163,
+    435,
+    688,
+    937,
+    1149,
+    1229,
+    1237,
+    1254,
+    1269,
+    1290,
+    1686,
+    435,
+    937,
+    1
+  ],
+  "mesh_datablocks_compared": 178,
+  "curve_font_datablocks_compared": 295,
+  "metadata_compared": [
+    "object_names",
+    "collection_membership",
+    "parent_hierarchy",
+    "armature_rest_bones",
+    "action_keyframes",
+    "root_specifications",
+    "timeline",
+    "audio_strips"
+  ],
+  "errors": [
+    {
+      "path": "frame_937.state.sensor.valid",
+      "original": true,
+      "optimized": false
+    },
+    {
+      "path": "frame_937.state.sensor.y_normalized",
+      "original": 0.660110481368513,
+      "optimized": null
+    },
+    {
+      "path": "frame_937.state.sensor.total_weight",
+      "original": 2.5845973789968326,
+      "optimized": 0
+    },
+    {
+      "path": "frame_937.state.sensor.x_normalized",
+      "original": 0.2000065777415193,
+      "optimized": null
+    },
+    {
+      "path": "frame_937.state.sensor.meaningful_nodes",
+      "original": 12,
+      "optimized": 0
+    },
+    {
+      "path": "frame_937.state.sensor.y_local",
+      "original": 0.6403878720621827,
+      "optimized": null
+    },
+    {
+      "path": "frame_937.state.sensor.x_local",
+      "original": -0.5563327042055303,
+      "optimized": null
+    },
+    {
+      "path": "frame_1149.state.sensor.valid",
+      "original": true,
+      "optimized": false
+    },
+    {
+      "path": "frame_1149.state.sensor.y_normalized",
+      "original": 0.6600919950906354,
+      "optimized": null
+    },
+    {
+      "path": "frame_1149.state.sensor.total_weight",
+      "original": 2.6020292046243245,
+      "optimized": 0
+    },
+    {
+      "path": "frame_1149.state.sensor.x_normalized",
+      "original": 0.19990936263458603,
+      "optimized": null
+    },
+    {
+      "path": "frame_1149.state.sensor.meaningful_nodes",
+      "original": 12,
+      "optimized": 0
+    },
+    {
+      "path": "frame_1149.state.sensor.y_local",
+      "original": 0.640313933191653,
+      "optimized": null
+    },
+    {
+      "path": "frame_1149.state.sensor.x_local",
+      "original": -0.5565129879694963,
+      "optimized": null
+    },
+    {
+      "path": "frame_937.state.sensor.valid",
+      "original": true,
+      "optimized": false
+    },
+    {
+      "path": "frame_937.state.sensor.y_normalized",
+      "original": 0.660110481368513,
+      "optimized": null
+    },
+    {
+      "path": "frame_937.state.sensor.total_weight",
+      "original": 2.5845973789968326,
+      "optimized": 0
+    },
+    {
+      "path": "frame_937.state.sensor.x_normalized",
+      "original": 0.2000065777415193,
+      "optimized": null
+    },
+    {
+      "path": "frame_937.state.sensor.meaningful_nodes",
+      "original": 12,
+      "optimized": 0
+    },
+    {
+      "path": "frame_937.state.sensor.y_local",
+      "original": 0.6403878720621827,
+      "optimized": null
+    },
+    {
+      "path": "frame_937.state.sensor.x_local",
+      "original": -0.5563327042055303,
+      "optimized": null
+    },
+    {
+      "path": "geometry.CURVE:FIELD_BaselineArcs_Data.sha256",
+      "original": "6a9dd16496a811edf15d27fb616bf385facbe2b6f14346720e7bdaf885130c64",
+      "optimized": "8f8381edad0192dd8be6ab691de2d7113b07304c7c48887efff69c1919aef031"
+    },
+    {
+      "path": "geometry.TOUCH_ResponseMatrix_Mesh.sha256",
+      "original": "36fcf0fa9bbdf821374ad19b2d640f9870617252ed41d98c38bbd7ec6a07c72e",
+      "optimized": "72c70d8539a6b263a478463fc1cd6cc53e369ff71570675651a0b206c5615c26"
+    },
+    {
+      "path": "geometry.CURVE:FIELD_CouplingValue_Font.sha256",
+      "original": "6b853044989bb96cb4015842abc305d13a745d11b543600241623be9dbd996fb",
+      "optimized": "efbbabc574b802f328e489fc7ae87b916edfc7914e862c162fdc8b1d2475c70b"
+    },
+    {
+      "path": "geometry.CURVE:TOUCH_CurrentValue_Font.sha256",
+      "original": "523a7d81f9dc903f64520ed7bb060d53f7b42409d4cf17e16bde5a304bf3f184",
+      "optimized": "17141c406d8e401349f6adae2d0bc18bc5492a5178845d0c15b6b172e6d3df60"
+    },
+    {
+      "path": "geometry.CURVE:PREVIEW_06_Value_Font.sha256",
+      "original": "954cdf1c850c67573ce72c91db570c729305877a6b2774782eeda5616403aa75",
+      "optimized": "226f727659957e414e6a0038bf1c876f3c57efba384e5f4c0d05483b3d457233"
+    },
+    {
+      "path": "geometry.CURVE:FIELD_AttenuatedCouplingArcs_Data.sha256",
+      "original": "3b84d3ba21074ba666358497a1918266702d9babd81c6bb775bfccef124767f0",
+      "optimized": "e5563e4ce9ff670571f38e44b4b5612956983366d1bb0f5566ef383bf55ff225"
+    },
+    {
+      "path": "geometry.CURVE:TOUCH_DebugReadout_Font.sha256",
+      "original": "bb6990b1799980ff62333580aaa54f71afd61c821a704241995e5c9a3ad5d20e",
+      "optimized": "8b7dbc9ca1e4d29b7f69d079a29500817cedb04825a19cf483bbbd0c1f1d7f6e"
+    },
+    {
+      "path": "geometry.CURVE:TOUCH_CoordinateReadout_Font.sha256",
+      "original": "71b02eca3da6b1bedb5f5c75694d72dbdf92a62ddbf4820ab78a1aaa1c8a577d",
+      "optimized": "32208a215d99565763456d0c95bc3638e11495674a488afe326429e61d3cc64b"
+    },
+    {
+      "path": "geometry.CURVE:TOUCH_ChangeValue_Font.sha256",
+      "original": "4933b850f52b6b2df40edf0dad6a2f2210bfdca459e07d5535469ad4ce75b7df",
+      "optimized": "1201b2b90ee376dae827e94892d1b2b9699eca87744f5e86caaa58706d29f506"
+    },
+    {
+      "path": "geometry.CURVE:TOUCH_RXCurrentWaveform_Data.sha256",
+      "original": "355c7751a400f3acf985a7511890be2b9943160bec9d51ec2b30fc9fe8792aba",
+      "optimized": "618fd4108820020546b646d48343a1a06c21b2ca02953b7f19502ea36bec16b2"
+    },
+    {
+      "path": "geometry.CURVE:FIELD_DebugReadout_Font.sha256",
+      "original": "e4ef7ed4a9dbeb24e6999889af8a4c2cc7c2bf19e231c89fadb567b6894b55b2",
+      "optimized": "c84f4b77d747709911ebe0aed5a6ba7b1297d2751dba87d5465fad2468e0c4e8"
+    }
+  ],
+  "original_near_clip": [
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513,
+    0.0010000000474974513
+  ],
+  "optimized_near_clip": [
+    0.6132165789604187,
+    1.0,
+    1.0,
+    0.7090938687324524,
+    0.71283358335495,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.7090938687324524,
+    1.0
+  ],
+  "original_evaluation_seconds": [
+    0.8506991000031121,
+    1.19874369999161,
+    1.185395599983167,
+    1.5595996999763884,
+    1.4792618000064977,
+    1.0688827999983914,
+    1.0511482000001706,
+    1.1944678999716416,
+    1.4515648999949917,
+    1.9908208000124432,
+    1.401640399999451,
+    2.11020140000619,
+    2.5745866999495775,
+    1.8835667000385001
+  ],
+  "optimized_evaluation_seconds": [
+    1.3344091000035405,
+    1.5487293000333011,
+    1.6240852000191808,
+    2.021520799957216,
+    2.4367055000038818,
+    1.7362578999600373,
+    1.6828072000062093,
+    1.241345899994485,
+    1.2833761000074446,
+    1.2261158999754116,
+    1.1971880000201054,
+    1.4975459999986924,
+    1.3967653999570757,
+    1.3587617999874055
+  ],
+  "note": "Evaluation timings here include an explicit second evaluation and are validation overhead, not benchmark per-frame totals."
+}

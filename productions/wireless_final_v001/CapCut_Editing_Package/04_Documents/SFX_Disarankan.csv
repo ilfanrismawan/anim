@@ -1,0 +1,10 @@
+﻿scene,timeline_seconds,rekomendasi,kata_kunci,level_awal,catatan
+SC01,2.1666666666666665,Foley sentuhan lembut ponsel di pad,soft phone placement / soft plastic tap,-24 dB,"Opsional; kontak visual di frame global 66 (2,167 detik), jangan pakai bunyi charging keras."
+SC02,9.83,Whoosh lembut mengikuti cut kamera,soft short whoosh,-28 dB,"Efek editorial, bukan suara listrik."
+SC03,16.2,Whoosh reveal pendek,subtle reveal whoosh,-28 dB,Jangan menambahkan dengung keras seolah medan magnet terdengar.
+SC04,23.6,Air sweep sangat tipis,soft air sweep,-28 dB,"Dukung exploded reveal, jangan menutupi ucapan."
+SC05,31.83,Tick lembut perpindahan proses,soft digital tick,-28 dB,Opsional satu aksen; jangan bunyi percikan listrik.
+SC06,39.4,Tidak perlu SFX,none,mute,Prioritaskan penjelasan penyimpanan kimia.
+SC07,51.733333333333334,Klik halus ketika alignment tercapai,soft magnetic snap / soft click,-26 dB,"Sinkronkan ke posisi sejajar; efek ilustratif, bukan klaim suara perangkat."
+SC08,55.9,Tidak perlu SFX panas,none,mute,"Hindari mendesis, api, alarm atau bunyi bahaya."
+SC09,61.6,Whoosh penutup tipis,subtle short whoosh,-30 dB,Biarkan ad-lib terakhir terdengar jelas tanpa tambahan CTA.

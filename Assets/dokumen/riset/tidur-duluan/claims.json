@@ -1,0 +1,117 @@
+{
+  "round": "tidur-duluan_2026-12-17",
+  "claims": [
+    {
+      "id": "td-c01",
+      "topic_id": "tidur-duluan",
+      "status": "qualified",
+      "claim": "Di Indonesia beredar mitos bahwa roh orang tidur bisa tidak mengenali tubuhnya dan tidak kembali kalau wajahnya dicoret (atau masih memakai riasan).",
+      "sources": [
+        {
+          "id": "s01",
+          "url": "https://muhammadiqbalbasri.blogspot.com/2017/07/mitos-atau-fakta-muka-orang-dicoret.html",
+          "publisher": "Blog Muhammad Iqbal Basri (30 Jul 2017)",
+          "title": "Mitos atau Fakta Muka Orang Dicoret-coret Ketika Tidur Ruh Tidak Akan Kembali?",
+          "accessed": "2026-12-17",
+          "inspected": "halaman dibaca (web-fetch); blog pribadi, membantah mitos secara agama, tanpa asal-usul"
+        },
+        {
+          "id": "s02",
+          "url": "https://ameera.republika.co.id/berita/s80tup414/apa-betul-tidur-dengan-make-up-bikin-roh-tak-kenali-jasad",
+          "publisher": "Republika Ameera (30 Jan 2024)",
+          "title": "Apa Betul Tidur dengan Make Up Bikin Roh tak Kenali Jasad?",
+          "accessed": "2026-12-17",
+          "inspected": "halaman dibaca (web-fetch); versi makeup, dari unggahan viral, tanpa pakar"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "notes": "Bukti keberadaan mitos, bukan kebenarannya. Asal-usul tidak diketahui: wajib 'cenah', jangan sebut daerah atau tahun."
+    },
+    {
+      "id": "td-c02",
+      "topic_id": "tidur-duluan",
+      "status": "verified",
+      "claim": "Sesaat setelah bangun ada masa transisi (sleep inertia) dengan rasa kantuk, disorientasi, dan kemampuan berpikir yang menurun.",
+      "sources": [
+        {
+          "id": "s03",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6710480",
+          "publisher": "Nature and Science of Sleep 11:155-165 (2019)",
+          "title": "Hilditch & McHill - Sleep inertia: current insights",
+          "accessed": "2026-12-17",
+          "inspected": "dibaca sebagian (±36% teks); definisi, durasi, dan bagian mekanisme terbaca"
+        },
+        {
+          "id": "s04",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337178",
+          "publisher": "Sleep Medicine Reviews 35:76-84 (2017)",
+          "title": "Trotti - Waking up is the hardest thing I do all day: Sleep inertia and sleep drunkenness",
+          "accessed": "2026-12-17",
+          "inspected": "paruh pertama dibaca, sisanya hanya diringkas"
+        },
+        {
+          "id": "s05",
+          "url": "https://www.alodokter.com/sleep-inertia",
+          "publisher": "Alodokter (diperbarui 10 Jun 2026)",
+          "title": "Sleep inertia",
+          "accessed": "2026-12-17",
+          "inspected": "halaman dibaca (web-fetch); tidak memakai istilah 'nyawa belum terkumpul'"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "notes": "Menjelaskan linglungnya. Tidak membuktikan atau membantah urusan roh. Tidak mengenali muka sendiri di cerita adalah dramatisasi: linglung + lampu baru nyala + muka penuh coretan."
+    },
+    {
+      "id": "td-c03",
+      "topic_id": "tidur-duluan",
+      "status": "qualified",
+      "claim": "Setelah bangun, bagian depan otak (prefrontal) lebih lambat pulih dibanding bagian lain.",
+      "sources": [
+        {
+          "id": "s03",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6710480",
+          "publisher": "Nature and Science of Sleep 11:155-165 (2019)",
+          "title": "Hilditch & McHill - Sleep inertia: current insights",
+          "accessed": "2026-12-17",
+          "inspected": "dibaca sebagian (±36% teks); definisi, durasi, dan bagian mekanisme terbaca"
+        }
+      ],
+      "visualization_type": "conceptual",
+      "notes": "VO: 'bagian otak yang tukang mikir masih narik simut'. Penyederhanaan; jangan bilang bagian itu masih tidur total."
+    },
+    {
+      "id": "td-c04",
+      "topic_id": "tidur-duluan",
+      "status": "qualified",
+      "claim": "Linglung sesudah bangun umumnya mereda sendiri, tetapi lamanya bervariasi dari beberapa menit sampai lebih dari satu jam.",
+      "sources": [
+        {
+          "id": "s03",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6710480",
+          "publisher": "Nature and Science of Sleep 11:155-165 (2019)",
+          "title": "Hilditch & McHill - Sleep inertia: current insights",
+          "accessed": "2026-12-17",
+          "inspected": "dibaca sebagian (±36% teks); definisi, durasi, dan bagian mekanisme terbaca"
+        },
+        {
+          "id": "s04",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337178",
+          "publisher": "Sleep Medicine Reviews 35:76-84 (2017)",
+          "title": "Trotti - Waking up is the hardest thing I do all day: Sleep inertia and sleep drunkenness",
+          "accessed": "2026-12-17",
+          "inspected": "paruh pertama dibaca, sisanya hanya diringkas"
+        },
+        {
+          "id": "s05",
+          "url": "https://www.alodokter.com/sleep-inertia",
+          "publisher": "Alodokter (diperbarui 10 Jun 2026)",
+          "title": "Sleep inertia",
+          "accessed": "2026-12-17",
+          "inspected": "halaman dibaca (web-fetch); tidak memakai istilah 'nyawa belum terkumpul'"
+        }
+      ],
+      "visualization_type": "illustrative",
+      "notes": "VO: 'biasanya'. Jangan beri angka. Kaitan dengan bangun dari tidur dalam hasil studinya campur, jadi tidak disebut. Padanan 'nyawa belum kumpul' adalah istilah sehari-hari, bukan istilah medis."
+    }
+  ]
+}

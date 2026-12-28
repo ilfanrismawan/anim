@@ -1,0 +1,287 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Kata,Arial Black,84,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,0,0,1,8,3,5,60,60,0,1
+Style: Arab,Arial,96,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Hook,Arial Black,30,&H00FFFFFF,&H00FFFFFF,&H00141414,&H80000000,0,0,0,0,100,100,0,0,1,9,4,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:00.28,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}PAKET{\c&HFFFFFF&} KAMU NYASAR
+Dialogue: 0,0:00:00.28,0:00:00.50,Kata,,0,0,0,,{\pos(540,1385)}PAKET {\c&H33D6FF&}KAMU{\c&HFFFFFF&} NYASAR
+Dialogue: 0,0:00:00.50,0:00:00.81,Kata,,0,0,0,,{\pos(540,1385)}PAKET KAMU {\c&H33D6FF&}NYASAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.81,0:00:00.95,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KE{\c&HFFFFFF&} RUMAH MANTAN!
+Dialogue: 0,0:00:00.95,0:00:01.21,Kata,,0,0,0,,{\pos(540,1385)}KE {\c&H33D6FF&}RUMAH{\c&HFFFFFF&} MANTAN!
+Dialogue: 0,0:00:01.21,0:00:01.51,Kata,,0,0,0,,{\pos(540,1385)}KE RUMAH {\c&H33D6FF&}MANTAN!{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.89,0:00:02.51,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}GARA-GARANYA,{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.51,0:00:02.83,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MESIN{\c&HFFFFFF&} DI GUDANG
+Dialogue: 0,0:00:02.83,0:00:03.01,Kata,,0,0,0,,{\pos(540,1385)}MESIN {\c&H33D6FF&}DI{\c&HFFFFFF&} GUDANG
+Dialogue: 0,0:00:03.01,0:00:03.38,Kata,,0,0,0,,{\pos(540,1385)}MESIN DI {\c&H33D6FF&}GUDANG{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.38,0:00:03.63,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}NGGAK{\c&HFFFFFF&} BISA BACA
+Dialogue: 0,0:00:03.63,0:00:03.85,Kata,,0,0,0,,{\pos(540,1385)}NGGAK {\c&H33D6FF&}BISA{\c&HFFFFFF&} BACA
+Dialogue: 0,0:00:03.85,0:00:04.06,Kata,,0,0,0,,{\pos(540,1385)}NGGAK BISA {\c&H33D6FF&}BACA{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.06,0:00:04.39,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TULISAN{\c&HFFFFFF&} KAMU,
+Dialogue: 0,0:00:04.39,0:00:04.80,Kata,,0,0,0,,{\pos(540,1385)}TULISAN {\c&H33D6FF&}KAMU,{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.80,0:00:05.02,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}YANG{\c&HFFFFFF&} KAYAK CEKER
+Dialogue: 0,0:00:05.02,0:00:05.28,Kata,,0,0,0,,{\pos(540,1385)}YANG {\c&H33D6FF&}KAYAK{\c&HFFFFFF&} CEKER
+Dialogue: 0,0:00:05.28,0:00:05.54,Kata,,0,0,0,,{\pos(540,1385)}YANG KAYAK {\c&H33D6FF&}CEKER{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.54,0:00:05.76,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}AYAM.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.14,0:00:06.41,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}JADI{\c&HFFFFFF&} ALAMATNYA
+Dialogue: 0,0:00:06.41,0:00:06.92,Kata,,0,0,0,,{\pos(540,1385)}JADI {\c&H33D6FF&}ALAMATNYA{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.92,0:00:07.18,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAMU{\c&HFFFFFF&} GANTI JADI
+Dialogue: 0,0:00:07.18,0:00:07.49,Kata,,0,0,0,,{\pos(540,1385)}KAMU {\c&H33D6FF&}GANTI{\c&HFFFFFF&} JADI
+Dialogue: 0,0:00:07.49,0:00:07.76,Kata,,0,0,0,,{\pos(540,1385)}KAMU GANTI {\c&H33D6FF&}JADI{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.76,0:00:08.07,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}GARIS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.76,0:00:09.41,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}HITAM,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.41,0:00:10.06,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}PUTIH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.06,0:00:10.71,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TEBAL,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.71,0:00:11.60,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TIPIS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.60,0:00:11.88,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MESIN{\c&HFFFFFF&} CUMA PERLU
+Dialogue: 0,0:00:11.88,0:00:12.12,Kata,,0,0,0,,{\pos(540,1385)}MESIN {\c&H33D6FF&}CUMA{\c&HFFFFFF&} PERLU
+Dialogue: 0,0:00:12.12,0:00:12.40,Kata,,0,0,0,,{\pos(540,1385)}MESIN CUMA {\c&H33D6FF&}PERLU{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.40,0:00:12.73,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}BEDAIN{\c&HFFFFFF&} GELAP SAMA
+Dialogue: 0,0:00:12.73,0:00:13.01,Kata,,0,0,0,,{\pos(540,1385)}BEDAIN {\c&H33D6FF&}GELAP{\c&HFFFFFF&} SAMA
+Dialogue: 0,0:00:13.01,0:00:13.25,Kata,,0,0,0,,{\pos(540,1385)}BEDAIN GELAP {\c&H33D6FF&}SAMA{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.25,0:00:13.58,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TERANG.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.27,0:00:14.52,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAMU{\c&HFFFFFF&} UDAH PUNYA
+Dialogue: 0,0:00:14.52,0:00:14.78,Kata,,0,0,0,,{\pos(540,1385)}KAMU {\c&H33D6FF&}UDAH{\c&HFFFFFF&} PUNYA
+Dialogue: 0,0:00:14.78,0:00:15.08,Kata,,0,0,0,,{\pos(540,1385)}KAMU UDAH {\c&H33D6FF&}PUNYA{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.08,0:00:15.48,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}BARCODE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.91,0:00:16.13,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TAPI{\c&HFFFFFF&} GARIS CUMA
+Dialogue: 0,0:00:16.13,0:00:16.40,Kata,,0,0,0,,{\pos(540,1385)}TAPI {\c&H33D6FF&}GARIS{\c&HFFFFFF&} CUMA
+Dialogue: 0,0:00:16.40,0:00:16.63,Kata,,0,0,0,,{\pos(540,1385)}TAPI GARIS {\c&H33D6FF&}CUMA{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.63,0:00:16.85,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}BISA{\c&HFFFFFF&} DIBACA KE
+Dialogue: 0,0:00:16.85,0:00:17.16,Kata,,0,0,0,,{\pos(540,1385)}BISA {\c&H33D6FF&}DIBACA{\c&HFFFFFF&} KE
+Dialogue: 0,0:00:17.16,0:00:17.31,Kata,,0,0,0,,{\pos(540,1385)}BISA DIBACA {\c&H33D6FF&}KE{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.31,0:00:17.66,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SAMPING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.35,0:00:18.70,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MUATNYA{\c&HFFFFFF&} CUMA DUA
+Dialogue: 0,0:00:18.70,0:00:18.94,Kata,,0,0,0,,{\pos(540,1385)}MUATNYA {\c&H33D6FF&}CUMA{\c&HFFFFFF&} DUA
+Dialogue: 0,0:00:18.94,0:00:19.12,Kata,,0,0,0,,{\pos(540,1385)}MUATNYA CUMA {\c&H33D6FF&}DUA{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.12,0:00:19.48,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}PULUHAN{\c&HFFFFFF&} HURUF.
+Dialogue: 0,0:00:19.48,0:00:20.04,Kata,,0,0,0,,{\pos(540,1385)}PULUHAN {\c&H33D6FF&}HURUF.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.04,0:00:20.43,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}PADAHAL{\c&HFFFFFF&} ALAMAT
+Dialogue: 0,0:00:20.43,0:00:20.78,Kata,,0,0,0,,{\pos(540,1385)}PADAHAL {\c&H33D6FF&}ALAMAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.78,0:00:21.23,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAMU:{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.23,0:00:21.57,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SEBELAH{\c&HFFFFFF&} WARUNG
+Dialogue: 0,0:00:21.57,0:00:21.87,Kata,,0,0,0,,{\pos(540,1385)}SEBELAH {\c&H33D6FF&}WARUNG{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.87,0:00:22.37,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SEBLAK,{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.37,0:00:22.71,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}PAGAR{\c&HFFFFFF&} HIJAU,
+Dialogue: 0,0:00:22.71,0:00:23.23,Kata,,0,0,0,,{\pos(540,1385)}PAGAR {\c&H33D6FF&}HIJAU,{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.23,0:00:23.43,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}ADA{\c&HFFFFFF&} KUCING GALAK.
+Dialogue: 0,0:00:23.43,0:00:23.77,Kata,,0,0,0,,{\pos(540,1385)}ADA {\c&H33D6FF&}KUCING{\c&HFFFFFF&} GALAK.
+Dialogue: 0,0:00:23.77,0:00:24.06,Kata,,0,0,0,,{\pos(540,1385)}ADA KUCING {\c&H33D6FF&}GALAK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.75,0:00:25.23,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}BARCODE-NYA{\c&HFFFFFF&} JADI
+Dialogue: 0,0:00:25.23,0:00:25.46,Kata,,0,0,0,,{\pos(540,1385)}BARCODE-NYA {\c&H33D6FF&}JADI{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.46,0:00:25.90,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SEPANJANG{\c&HFFFFFF&} SPANDUK
+Dialogue: 0,0:00:25.90,0:00:26.26,Kata,,0,0,0,,{\pos(540,1385)}SEPANJANG {\c&H33D6FF&}SPANDUK{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.26,0:00:26.53,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}CALEG.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.96,0:00:27.18,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}JADI{\c&HFFFFFF&} GARISNYA
+Dialogue: 0,0:00:27.18,0:00:27.57,Kata,,0,0,0,,{\pos(540,1385)}JADI {\c&H33D6FF&}GARISNYA{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.57,0:00:27.80,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAMU{\c&HFFFFFF&} POTONG JADI
+Dialogue: 0,0:00:27.80,0:00:28.10,Kata,,0,0,0,,{\pos(540,1385)}KAMU {\c&H33D6FF&}POTONG{\c&HFFFFFF&} JADI
+Dialogue: 0,0:00:28.10,0:00:28.33,Kata,,0,0,0,,{\pos(540,1385)}KAMU POTONG {\c&H33D6FF&}JADI{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.33,0:00:29.01,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KOTAK-KOTAK,{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.01,0:00:29.45,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}DISUSUN{\c&HFFFFFF&} KE
+Dialogue: 0,0:00:29.45,0:00:29.63,Kata,,0,0,0,,{\pos(540,1385)}DISUSUN {\c&H33D6FF&}KE{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.63,0:00:30.06,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SAMPING,{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.06,0:00:30.34,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SAMA{\c&HFFFFFF&} KE BAWAH.
+Dialogue: 0,0:00:30.34,0:00:30.52,Kata,,0,0,0,,{\pos(540,1385)}SAMA {\c&H33D6FF&}KE{\c&HFFFFFF&} BAWAH.
+Dialogue: 0,0:00:30.52,0:00:30.86,Kata,,0,0,0,,{\pos(540,1385)}SAMA KE {\c&H33D6FF&}BAWAH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.55,0:00:31.81,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAYAK{\c&HFFFFFF&} RAK SANDAL
+Dialogue: 0,0:00:31.81,0:00:32.00,Kata,,0,0,0,,{\pos(540,1385)}KAYAK {\c&H33D6FF&}RAK{\c&HFFFFFF&} SANDAL
+Dialogue: 0,0:00:32.00,0:00:32.31,Kata,,0,0,0,,{\pos(540,1385)}KAYAK RAK {\c&H33D6FF&}SANDAL{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.31,0:00:32.46,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}DI{\c&HFFFFFF&} MASJID.
+Dialogue: 0,0:00:32.46,0:00:32.76,Kata,,0,0,0,,{\pos(540,1385)}DI {\c&H33D6FF&}MASJID.{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.47,0:00:33.94,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SEKARANG{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.94,0:00:34.46,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}ALAMATNYA{\c&HFFFFFF&} MUAT.
+Dialogue: 0,0:00:34.46,0:00:34.74,Kata,,0,0,0,,{\pos(540,1385)}ALAMATNYA {\c&H33D6FF&}MUAT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.17,0:00:35.42,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TAPI{\c&HFFFFFF&} PAKETNYA
+Dialogue: 0,0:00:35.42,0:00:35.84,Kata,,0,0,0,,{\pos(540,1385)}TAPI {\c&H33D6FF&}PAKETNYA{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.84,0:00:36.14,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}LEWAT{\c&HFFFFFF&} KEBALIK.
+Dialogue: 0,0:00:36.14,0:00:36.52,Kata,,0,0,0,,{\pos(540,1385)}LEWAT {\c&H33D6FF&}KEBALIK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.21,0:00:37.73,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MESINNYA{\c&HFFFFFF&} PUSING,
+Dialogue: 0,0:00:37.73,0:00:38.15,Kata,,0,0,0,,{\pos(540,1385)}MESINNYA {\c&H33D6FF&}PUSING,{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.15,0:00:38.50,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MALAH{\c&HFFFFFF&} NGOMONG:
+Dialogue: 0,0:00:38.50,0:00:39.28,Kata,,0,0,0,,{\pos(540,1385)}MALAH {\c&H33D6FF&}NGOMONG:{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.28,0:00:41.74,Arab,,0,0,0,,{\pos(540,1315)\fad(100,80)}اَلْخَرُوفُ يَنْتَظِرُ الْحَافِلَةَ
+Dialogue: 0,0:00:39.28,0:00:41.74,Kata,,0,0,0,,{\pos(540,1430)\fs50\fad(100,80)}Al-kharuufu yantazhirul-haafilah
+Dialogue: 0,0:00:41.74,0:00:42.02,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}JADI{\c&HFFFFFF&} DI TIGA
+Dialogue: 0,0:00:42.02,0:00:42.20,Kata,,0,0,0,,{\pos(540,1385)}JADI {\c&H33D6FF&}DI{\c&HFFFFFF&} TIGA
+Dialogue: 0,0:00:42.20,0:00:42.49,Kata,,0,0,0,,{\pos(540,1385)}JADI DI {\c&H33D6FF&}TIGA{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.49,0:00:42.98,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}POJOKNYA,{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.98,0:00:43.26,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAMU{\c&HFFFFFF&} CAP KOTAK
+Dialogue: 0,0:00:43.26,0:00:43.50,Kata,,0,0,0,,{\pos(540,1385)}KAMU {\c&H33D6FF&}CAP{\c&HFFFFFF&} KOTAK
+Dialogue: 0,0:00:43.50,0:00:43.83,Kata,,0,0,0,,{\pos(540,1385)}KAMU CAP {\c&H33D6FF&}KOTAK{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.83,0:00:44.12,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}GEDE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.81,0:00:45.14,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KENAPA{\c&HFFFFFF&} NGGAK
+Dialogue: 0,0:00:45.14,0:00:45.43,Kata,,0,0,0,,{\pos(540,1385)}KENAPA {\c&H33D6FF&}NGGAK{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.43,0:00:45.72,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}EMPAT?{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.42,0:00:46.72,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SOALNYA{\c&HFFFFFF&} POJOK
+Dialogue: 0,0:00:46.72,0:00:46.95,Kata,,0,0,0,,{\pos(540,1385)}SOALNYA {\c&H33D6FF&}POJOK{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.95,0:00:47.15,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}YANG{\c&HFFFFFF&} KOSONG ITU
+Dialogue: 0,0:00:47.15,0:00:47.41,Kata,,0,0,0,,{\pos(540,1385)}YANG {\c&H33D6FF&}KOSONG{\c&HFFFFFF&} ITU
+Dialogue: 0,0:00:47.41,0:00:47.58,Kata,,0,0,0,,{\pos(540,1385)}YANG KOSONG {\c&H33D6FF&}ITU{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.58,0:00:47.79,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}YANG{\c&HFFFFFF&} NGASIH TAHU
+Dialogue: 0,0:00:47.79,0:00:48.08,Kata,,0,0,0,,{\pos(540,1385)}YANG {\c&H33D6FF&}NGASIH{\c&HFFFFFF&} TAHU
+Dialogue: 0,0:00:48.08,0:00:48.30,Kata,,0,0,0,,{\pos(540,1385)}YANG NGASIH {\c&H33D6FF&}TAHU{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.30,0:00:48.63,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}ARAHNYA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.06,0:00:49.27,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TAPI{\c&HFFFFFF&} DI KARDUSNYA
+Dialogue: 0,0:00:49.27,0:00:49.40,Kata,,0,0,0,,{\pos(540,1385)}TAPI {\c&H33D6FF&}DI{\c&HFFFFFF&} KARDUSNYA
+Dialogue: 0,0:00:49.40,0:00:49.80,Kata,,0,0,0,,{\pos(540,1385)}TAPI DI {\c&H33D6FF&}KARDUSNYA{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.80,0:00:50.09,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}BANYAK{\c&HFFFFFF&} GAMBAR
+Dialogue: 0,0:00:50.09,0:00:50.38,Kata,,0,0,0,,{\pos(540,1385)}BANYAK {\c&H33D6FF&}GAMBAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.38,0:00:50.63,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KOTAK{\c&HFFFFFF&} JUGA.
+Dialogue: 0,0:00:50.63,0:00:50.84,Kata,,0,0,0,,{\pos(540,1385)}KOTAK {\c&H33D6FF&}JUGA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.53,0:00:51.94,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MESINNYA{\c&HFFFFFF&} MALAH
+Dialogue: 0,0:00:51.94,0:00:52.22,Kata,,0,0,0,,{\pos(540,1385)}MESINNYA {\c&H33D6FF&}MALAH{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.22,0:00:52.66,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MELOTOTIN{\c&HFFFFFF&} BUNGKUS
+Dialogue: 0,0:00:52.66,0:00:53.03,Kata,,0,0,0,,{\pos(540,1385)}MELOTOTIN {\c&H33D6FF&}BUNGKUS{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.03,0:00:53.46,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MI.{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.46,0:00:53.69,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}JADI{\c&HFFFFFF&} KOTAK
+Dialogue: 0,0:00:53.69,0:00:53.96,Kata,,0,0,0,,{\pos(540,1385)}JADI {\c&H33D6FF&}KOTAK{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.96,0:00:54.35,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}POJOKNYA{\c&HFFFFFF&} KAMU
+Dialogue: 0,0:00:54.35,0:00:54.58,Kata,,0,0,0,,{\pos(540,1385)}POJOKNYA {\c&H33D6FF&}KAMU{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.58,0:00:54.85,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KASIH{\c&HFFFFFF&} IRAMA:
+Dialogue: 0,0:00:54.85,0:00:55.34,Kata,,0,0,0,,{\pos(540,1385)}KASIH {\c&H33D6FF&}IRAMA:{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.34,0:00:56.01,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SATU,{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.01,0:00:56.67,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SATU,{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.67,0:00:57.34,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TIGA,{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.34,0:00:58.00,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SATU,{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.00,0:00:58.67,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SATU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.36,0:00:59.59,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}IRAMA{\c&HFFFFFF&} YANG PALING
+Dialogue: 0,0:00:59.59,0:00:59.80,Kata,,0,0,0,,{\pos(540,1385)}IRAMA {\c&H33D6FF&}YANG{\c&HFFFFFF&} PALING
+Dialogue: 0,0:00:59.80,0:01:00.07,Kata,,0,0,0,,{\pos(540,1385)}IRAMA YANG {\c&H33D6FF&}PALING{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.07,0:01:00.35,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}JARANG{\c&HFFFFFF&} ADA DI
+Dialogue: 0,0:01:00.35,0:01:00.51,Kata,,0,0,0,,{\pos(540,1385)}JARANG {\c&H33D6FF&}ADA{\c&HFFFFFF&} DI
+Dialogue: 0,0:01:00.51,0:01:00.64,Kata,,0,0,0,,{\pos(540,1385)}JARANG ADA {\c&H33D6FF&}DI{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.64,0:01:00.92,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}BARANG{\c&HFFFFFF&} CETAKAN.
+Dialogue: 0,0:01:00.92,0:01:01.23,Kata,,0,0,0,,{\pos(540,1385)}BARANG {\c&H33D6FF&}CETAKAN.{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.93,0:01:02.24,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MESIN{\c&HFFFFFF&} LANGSUNG
+Dialogue: 0,0:01:02.24,0:01:02.68,Kata,,0,0,0,,{\pos(540,1385)}MESIN {\c&H33D6FF&}LANGSUNG{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.68,0:01:02.93,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TAHU.{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.36,0:01:03.81,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}PAKETNYA{\c&HFFFFFF&} DIANTER
+Dialogue: 0,0:01:03.81,0:01:04.22,Kata,,0,0,0,,{\pos(540,1385)}PAKETNYA {\c&H33D6FF&}DIANTER{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.22,0:01:04.38,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SI{\c&HFFFFFF&} ASEP.
+Dialogue: 0,0:01:04.38,0:01:04.64,Kata,,0,0,0,,{\pos(540,1385)}SI {\c&H33D6FF&}ASEP.{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.33,0:01:05.52,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TAPI{\c&HFFFFFF&} ASEP
+Dialogue: 0,0:01:05.52,0:01:05.70,Kata,,0,0,0,,{\pos(540,1385)}TAPI {\c&H33D6FF&}ASEP{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.70,0:01:06.08,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}NGANTERNYA{\c&HFFFFFF&} SAMBIL
+Dialogue: 0,0:01:06.08,0:01:06.33,Kata,,0,0,0,,{\pos(540,1385)}NGANTERNYA {\c&H33D6FF&}SAMBIL{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.33,0:01:06.54,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MAKAN{\c&HFFFFFF&} SEBLAK.
+Dialogue: 0,0:01:06.54,0:01:06.79,Kata,,0,0,0,,{\pos(540,1385)}MAKAN {\c&H33D6FF&}SEBLAK.{\c&HFFFFFF&}
+Dialogue: 0,0:01:07.49,0:01:07.86,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KUAHNYA{\c&HFFFFFF&} MUNCRAT
+Dialogue: 0,0:01:07.86,0:01:08.24,Kata,,0,0,0,,{\pos(540,1385)}KUAHNYA {\c&H33D6FF&}MUNCRAT{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.24,0:01:08.39,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KE{\c&HFFFFFF&} KODENYA.
+Dialogue: 0,0:01:08.39,0:01:08.76,Kata,,0,0,0,,{\pos(540,1385)}KE {\c&H33D6FF&}KODENYA.{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.19,0:01:09.79,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}INNAMAA{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.79,0:01:10.79,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SYUDUDUU!!{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.79,0:01:11.25,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TERNYATA{\c&HFFFFFF&} MASIH
+Dialogue: 0,0:01:11.25,0:01:11.57,Kata,,0,0,0,,{\pos(540,1385)}TERNYATA {\c&H33D6FF&}MASIH{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.57,0:01:11.93,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KEBACA.{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.46,0:01:12.91,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KENAPA{\c&HFFFFFF&} BISA?
+Dialogue: 0,0:01:12.91,0:01:13.24,Kata,,0,0,0,,{\pos(540,1385)}KENAPA {\c&H33D6FF&}BISA?{\c&HFFFFFF&}
+Dialogue: 0,0:01:13.93,0:01:14.27,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SOALNYA{\c&HFFFFFF&} DARI AWAL
+Dialogue: 0,0:01:14.27,0:01:14.49,Kata,,0,0,0,,{\pos(540,1385)}SOALNYA {\c&H33D6FF&}DARI{\c&HFFFFFF&} AWAL
+Dialogue: 0,0:01:14.49,0:01:14.70,Kata,,0,0,0,,{\pos(540,1385)}SOALNYA DARI {\c&H33D6FF&}AWAL{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.70,0:01:14.92,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAMU{\c&HFFFFFF&} UDAH
+Dialogue: 0,0:01:14.92,0:01:15.14,Kata,,0,0,0,,{\pos(540,1385)}KAMU {\c&H33D6FF&}UDAH{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.14,0:01:15.51,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}NYELIPIN{\c&HFFFFFF&} DATA
+Dialogue: 0,0:01:15.51,0:01:15.73,Kata,,0,0,0,,{\pos(540,1385)}NYELIPIN {\c&H33D6FF&}DATA{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.73,0:01:16.11,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}CADANGAN.{\c&HFFFFFF&}
+Dialogue: 0,0:01:16.81,0:01:17.00,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TIAP{\c&HFFFFFF&} KELAS PASTI
+Dialogue: 0,0:01:17.00,0:01:17.22,Kata,,0,0,0,,{\pos(540,1385)}TIAP {\c&H33D6FF&}KELAS{\c&HFFFFFF&} PASTI
+Dialogue: 0,0:01:17.22,0:01:17.44,Kata,,0,0,0,,{\pos(540,1385)}TIAP KELAS {\c&H33D6FF&}PASTI{\c&HFFFFFF&}
+Dialogue: 0,0:01:17.44,0:01:17.60,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}ADA{\c&HFFFFFF&} SATU ORANG
+Dialogue: 0,0:01:17.60,0:01:17.79,Kata,,0,0,0,,{\pos(540,1385)}ADA {\c&H33D6FF&}SATU{\c&HFFFFFF&} ORANG
+Dialogue: 0,0:01:17.79,0:01:18.01,Kata,,0,0,0,,{\pos(540,1385)}ADA SATU {\c&H33D6FF&}ORANG{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.01,0:01:18.20,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}YANG{\c&HFFFFFF&} CONTEKANNYA
+Dialogue: 0,0:01:18.20,0:01:18.62,Kata,,0,0,0,,{\pos(540,1385)}YANG {\c&H33D6FF&}CONTEKANNYA{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.62,0:01:18.98,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}DITITIPIN{\c&HFFFFFF&} KE
+Dialogue: 0,0:01:18.98,0:01:19.10,Kata,,0,0,0,,{\pos(540,1385)}DITITIPIN {\c&H33D6FF&}KE{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.10,0:01:19.32,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TEMAN{\c&HFFFFFF&} SEBANGKU.
+Dialogue: 0,0:01:19.32,0:01:19.92,Kata,,0,0,0,,{\pos(540,1385)}TEMAN {\c&H33D6FF&}SEBANGKU.{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.92,0:01:20.35,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SEBAGIAN{\c&HFFFFFF&} HILANG,
+Dialogue: 0,0:01:20.35,0:01:20.91,Kata,,0,0,0,,{\pos(540,1385)}SEBAGIAN {\c&H33D6FF&}HILANG,{\c&HFFFFFF&}
+Dialogue: 0,0:01:20.91,0:01:21.27,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SISANYA{\c&HFFFFFF&} MASIH
+Dialogue: 0,0:01:21.27,0:01:21.54,Kata,,0,0,0,,{\pos(540,1385)}SISANYA {\c&H33D6FF&}MASIH{\c&HFFFFFF&}
+Dialogue: 0,0:01:21.54,0:01:21.77,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}BISA{\c&HFFFFFF&} NEBAK
+Dialogue: 0,0:01:21.77,0:01:22.04,Kata,,0,0,0,,{\pos(540,1385)}BISA {\c&H33D6FF&}NEBAK{\c&HFFFFFF&}
+Dialogue: 0,0:01:22.04,0:01:22.52,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}JAWABANNYA.{\c&HFFFFFF&}
+Dialogue: 0,0:01:22.95,0:01:23.22,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TAPI{\c&HFFFFFF&} KADANG,
+Dialogue: 0,0:01:23.22,0:01:23.59,Kata,,0,0,0,,{\pos(540,1385)}TAPI {\c&H33D6FF&}KADANG,{\c&HFFFFFF&}
+Dialogue: 0,0:01:23.59,0:01:23.90,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KOTAK{\c&HFFFFFF&} PUTIHNYA
+Dialogue: 0,0:01:23.90,0:01:24.37,Kata,,0,0,0,,{\pos(540,1385)}KOTAK {\c&H33D6FF&}PUTIHNYA{\c&HFFFFFF&}
+Dialogue: 0,0:01:24.37,0:01:24.78,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}NGUMPUL{\c&HFFFFFF&} SEMUA.
+Dialogue: 0,0:01:24.78,0:01:25.10,Kata,,0,0,0,,{\pos(540,1385)}NGUMPUL {\c&H33D6FF&}SEMUA.{\c&HFFFFFF&}
+Dialogue: 0,0:01:25.79,0:01:26.26,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MESINNYA{\c&HFFFFFF&} NYASAR,
+Dialogue: 0,0:01:26.26,0:01:26.85,Kata,,0,0,0,,{\pos(540,1385)}MESINNYA {\c&H33D6FF&}NYASAR,{\c&HFFFFFF&}
+Dialogue: 0,0:01:26.85,0:01:27.08,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAYAK{\c&HFFFFFF&} KAMU NYARI
+Dialogue: 0,0:01:27.08,0:01:27.27,Kata,,0,0,0,,{\pos(540,1385)}KAYAK {\c&H33D6FF&}KAMU{\c&HFFFFFF&} NYARI
+Dialogue: 0,0:01:27.27,0:01:27.50,Kata,,0,0,0,,{\pos(540,1385)}KAYAK KAMU {\c&H33D6FF&}NYARI{\c&HFFFFFF&}
+Dialogue: 0,0:01:27.50,0:01:27.77,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SINYAL{\c&HFFFFFF&} DI GUNUNG.
+Dialogue: 0,0:01:27.77,0:01:27.89,Kata,,0,0,0,,{\pos(540,1385)}SINYAL {\c&H33D6FF&}DI{\c&HFFFFFF&} GUNUNG.
+Dialogue: 0,0:01:27.89,0:01:28.43,Kata,,0,0,0,,{\pos(540,1385)}SINYAL DI {\c&H33D6FF&}GUNUNG.{\c&HFFFFFF&}
+Dialogue: 0,0:01:28.43,0:01:28.66,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}JADI{\c&HFFFFFF&} WARNANYA
+Dialogue: 0,0:01:28.66,0:01:29.05,Kata,,0,0,0,,{\pos(540,1385)}JADI {\c&H33D6FF&}WARNANYA{\c&HFFFFFF&}
+Dialogue: 0,0:01:29.05,0:01:29.27,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAMU{\c&HFFFFFF&} BALIK
+Dialogue: 0,0:01:29.27,0:01:29.54,Kata,,0,0,0,,{\pos(540,1385)}KAMU {\c&H33D6FF&}BALIK{\c&HFFFFFF&}
+Dialogue: 0,0:01:29.54,0:01:30.32,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SELANG-SELING,{\c&HFFFFFF&}
+Dialogue: 0,0:01:30.32,0:01:30.61,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAYAK{\c&HFFFFFF&} PAPAN
+Dialogue: 0,0:01:30.61,0:01:30.90,Kata,,0,0,0,,{\pos(540,1385)}KAYAK {\c&H33D6FF&}PAPAN{\c&HFFFFFF&}
+Dialogue: 0,0:01:30.90,0:01:31.18,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}CATUR.{\c&HFFFFFF&}
+Dialogue: 0,0:01:31.87,0:01:32.12,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TERUS{\c&HFFFFFF&} POLANYA
+Dialogue: 0,0:01:32.12,0:01:32.44,Kata,,0,0,0,,{\pos(540,1385)}TERUS {\c&H33D6FF&}POLANYA{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.44,0:01:32.76,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}DICATAT{\c&HFFFFFF&} DI
+Dialogue: 0,0:01:32.76,0:01:32.90,Kata,,0,0,0,,{\pos(540,1385)}DICATAT {\c&H33D6FF&}DI{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.90,0:01:33.45,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}PINGGIR,{\c&HFFFFFF&}
+Dialogue: 0,0:01:33.45,0:01:33.73,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SUPAYA{\c&HFFFFFF&} MESIN BISA
+Dialogue: 0,0:01:33.73,0:01:33.98,Kata,,0,0,0,,{\pos(540,1385)}SUPAYA {\c&H33D6FF&}MESIN{\c&HFFFFFF&} BISA
+Dialogue: 0,0:01:33.98,0:01:34.19,Kata,,0,0,0,,{\pos(540,1385)}SUPAYA MESIN {\c&H33D6FF&}BISA{\c&HFFFFFF&}
+Dialogue: 0,0:01:34.19,0:01:34.63,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}NGEBALIKIN{\c&HFFFFFF&} LAGI.
+Dialogue: 0,0:01:34.63,0:01:34.84,Kata,,0,0,0,,{\pos(540,1385)}NGEBALIKIN {\c&H33D6FF&}LAGI.{\c&HFFFFFF&}
+Dialogue: 0,0:01:35.42,0:01:36.18,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SELAMAT,{\c&HFFFFFF&}
+Dialogue: 0,0:01:36.18,0:01:36.42,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}KAMU{\c&HFFFFFF&} UDAH BIKIN
+Dialogue: 0,0:01:36.42,0:01:36.66,Kata,,0,0,0,,{\pos(540,1385)}KAMU {\c&H33D6FF&}UDAH{\c&HFFFFFF&} BIKIN
+Dialogue: 0,0:01:36.66,0:01:36.95,Kata,,0,0,0,,{\pos(540,1385)}KAMU UDAH {\c&H33D6FF&}BIKIN{\c&HFFFFFF&}
+Dialogue: 0,0:01:36.95,0:01:37.10,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}QR{\c&HFFFFFF&} CODE.
+Dialogue: 0,0:01:37.10,0:01:37.34,Kata,,0,0,0,,{\pos(540,1385)}QR {\c&H33D6FF&}CODE.{\c&HFFFFFF&}
+Dialogue: 0,0:01:37.87,0:01:38.12,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}DULU{\c&HFFFFFF&} DIBIKIN DI
+Dialogue: 0,0:01:38.12,0:01:38.51,Kata,,0,0,0,,{\pos(540,1385)}DULU {\c&H33D6FF&}DIBIKIN{\c&HFFFFFF&} DI
+Dialogue: 0,0:01:38.51,0:01:38.67,Kata,,0,0,0,,{\pos(540,1385)}DULU DIBIKIN {\c&H33D6FF&}DI{\c&HFFFFFF&}
+Dialogue: 0,0:01:38.67,0:01:39.01,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}JEPANG,{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.01,0:01:39.26,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}BUAT{\c&HFFFFFF&} NGELACAK
+Dialogue: 0,0:01:39.26,0:01:39.69,Kata,,0,0,0,,{\pos(540,1385)}BUAT {\c&H33D6FF&}NGELACAK{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.69,0:01:40.12,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}ONDERDIL{\c&HFFFFFF&} MOBIL.
+Dialogue: 0,0:01:40.12,0:01:40.42,Kata,,0,0,0,,{\pos(540,1385)}ONDERDIL {\c&H33D6FF&}MOBIL.{\c&HFFFFFF&}
+Dialogue: 0,0:01:41.11,0:01:41.67,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SEKARANG,{\c&HFFFFFF&}
+Dialogue: 0,0:01:41.67,0:01:41.99,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}BUAT{\c&HFFFFFF&} BAYAR
+Dialogue: 0,0:01:41.99,0:01:42.38,Kata,,0,0,0,,{\pos(540,1385)}BUAT {\c&H33D6FF&}BAYAR{\c&HFFFFFF&}
+Dialogue: 0,0:01:42.38,0:01:42.82,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}SEBLAK.{\c&HFFFFFF&}
+Dialogue: 0,0:01:43.30,0:01:43.54,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}PAKET{\c&HFFFFFF&} KAMU
+Dialogue: 0,0:01:43.54,0:01:43.75,Kata,,0,0,0,,{\pos(540,1385)}PAKET {\c&H33D6FF&}KAMU{\c&HFFFFFF&}
+Dialogue: 0,0:01:43.75,0:01:44.11,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}AKHIRNYA{\c&HFFFFFF&} BALIK
+Dialogue: 0,0:01:44.11,0:01:44.36,Kata,,0,0,0,,{\pos(540,1385)}AKHIRNYA {\c&H33D6FF&}BALIK{\c&HFFFFFF&}
+Dialogue: 0,0:01:44.36,0:01:44.57,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}DARI{\c&HFFFFFF&} RUMAH
+Dialogue: 0,0:01:44.57,0:01:44.82,Kata,,0,0,0,,{\pos(540,1385)}DARI {\c&H33D6FF&}RUMAH{\c&HFFFFFF&}
+Dialogue: 0,0:01:44.82,0:01:45.10,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}MANTAN.{\c&HFFFFFF&}
+Dialogue: 0,0:01:45.79,0:01:45.95,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}DI{\c&HFFFFFF&} DALAMNYA ADA
+Dialogue: 0,0:01:45.95,0:01:46.37,Kata,,0,0,0,,{\pos(540,1385)}DI {\c&H33D6FF&}DALAMNYA{\c&HFFFFFF&} ADA
+Dialogue: 0,0:01:46.37,0:01:46.57,Kata,,0,0,0,,{\pos(540,1385)}DI DALAMNYA {\c&H33D6FF&}ADA{\c&HFFFFFF&}
+Dialogue: 0,0:01:46.57,0:01:47.18,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}TITIPAN:{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.18,0:01:47.65,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}UNDANGAN{\c&HFFFFFF&} NIKAH.
+Dialogue: 0,0:01:47.65,0:01:47.97,Kata,,0,0,0,,{\pos(540,1385)}UNDANGAN {\c&H33D6FF&}NIKAH.{\c&HFFFFFF&}
+Dialogue: 0,0:01:48.67,0:01:49.07,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}LENGKAP{\c&HFFFFFF&} SAMA QR
+Dialogue: 0,0:01:49.07,0:01:49.33,Kata,,0,0,0,,{\pos(540,1385)}LENGKAP {\c&H33D6FF&}SAMA{\c&HFFFFFF&} QR
+Dialogue: 0,0:01:49.33,0:01:49.50,Kata,,0,0,0,,{\pos(540,1385)}LENGKAP SAMA {\c&H33D6FF&}QR{\c&HFFFFFF&}
+Dialogue: 0,0:01:49.50,0:01:49.99,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}AMPLOPNYA.{\c&HFFFFFF&}
+Dialogue: 0,0:01:50.47,0:01:50.78,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}BESOK{\c&HFFFFFF&} AKU BAHAS
+Dialogue: 0,0:01:50.78,0:01:51.00,Kata,,0,0,0,,{\pos(540,1385)}BESOK {\c&H33D6FF&}AKU{\c&HFFFFFF&} BAHAS
+Dialogue: 0,0:01:51.00,0:01:51.31,Kata,,0,0,0,,{\pos(540,1385)}BESOK AKU {\c&H33D6FF&}BAHAS{\c&HFFFFFF&}
+Dialogue: 0,0:01:51.31,0:01:51.53,Kata,,0,0,0,,{\pos(540,1385)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H33D6FF&}APA{\c&HFFFFFF&} LAGI?
+Dialogue: 0,0:01:51.53,0:01:51.80,Kata,,0,0,0,,{\pos(540,1385)}APA {\c&H33D6FF&}LAGI?{\c&HFFFFFF&}

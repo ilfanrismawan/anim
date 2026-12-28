@@ -1,0 +1,32 @@
+{
+ "file": "D:\\Anim\\rice-cooker-matang\\assets\\steam_fx.blend",
+ "blender": "5.2.3 LTS",
+ "engine": "BLENDER_EEVEE",
+ "collections": [
+  "ASSET_SteamFX"
+ ],
+ "objects": 33,
+ "meshes": 30,
+ "anchors": [],
+ "roots": [
+  "STEAM_Root"
+ ],
+ "controls": {
+  "STEAM_Root.steam": {
+   "default": 0.0,
+   "min": 0.0,
+   "max": 1.0,
+   "desc": "Steam amount 0-1 (puff size + opacity)"
+  },
+  "STEAM_Root.inner": {
+   "default": 1.0,
+   "min": 0.0,
+   "max": 1.0,
+   "desc": "1 = also show steam rising inside the pot (cutaway shots)"
+  }
+ },
+ "drivers": 210,
+ "missing_material": [],
+ "issues": [],
+ "scrub_deterministic": true
+}

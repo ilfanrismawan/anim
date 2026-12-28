@@ -1,0 +1,520 @@
+{
+ "durasi": 112.755,
+ "baris": [
+  {
+   "id": "01",
+   "a": 0.0,
+   "z": 1.57,
+   "seg": [
+    {
+     "a": 0.02,
+     "z": 1.51,
+     "vo": "Paket maneh nyasar ka imah mantan!",
+     "sub": "Paket kamu nyasar ke rumah mantan!"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "a": 1.87,
+   "z": 5.825,
+   "seg": [
+    {
+     "a": 1.89,
+     "z": 3.379,
+     "vo": "Gara-garanyah, mesin di gudang",
+     "sub": "Gara-garanya, mesin di gudang"
+    },
+    {
+     "a": 3.379,
+     "z": 4.608,
+     "vo": "teu bisa baca tulisan maneh,",
+     "sub": "nggak bisa baca tulisan kamu,"
+    },
+    {
+     "a": 4.796,
+     "z": 5.765,
+     "vo": "yang kek ceker ayam.",
+     "sub": "yang kayak ceker ayam."
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "a": 6.125,
+   "z": 11.425,
+   "seg": [
+    {
+     "a": 6.145,
+     "z": 8.072,
+     "vo": "Jadi alamatnyah maneh ganti jadi garis.",
+     "sub": "Jadi alamatnya kamu ganti jadi garis."
+    },
+    {
+     "a": 8.761,
+     "z": 11.365,
+     "vo": "Hitam, putih, tebal, tipis.",
+     "sub": "Hitam, putih, tebal, tipis."
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "a": 11.575,
+   "z": 15.537,
+   "seg": [
+    {
+     "a": 11.595,
+     "z": 13.575,
+     "vo": "Mesin mah cuma perlu bedain gelap sama terang.",
+     "sub": "Mesin cuma perlu bedain gelap sama terang."
+    },
+    {
+     "a": 14.268,
+     "z": 15.477,
+     "vo": "Maneh udah punya barcode.",
+     "sub": "Kamu udah punya barcode."
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "a": 15.887,
+   "z": 19.815,
+   "seg": [
+    {
+     "a": 15.907,
+     "z": 17.657,
+     "vo": "Tapi garis cuma bisa dibaca ke samping.",
+     "sub": "Tapi garis cuma bisa dibaca ke samping."
+    },
+    {
+     "a": 18.348,
+     "z": 19.755,
+     "vo": "Muatnyah cuma dua puluh hurufan.",
+     "sub": "Muatnya cuma dua puluhan huruf."
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "a": 20.015,
+   "z": 26.59,
+   "seg": [
+    {
+     "a": 20.035,
+     "z": 21.035,
+     "vo": "Padahal alamat maneh:",
+     "sub": "Padahal alamat kamu:"
+    },
+    {
+     "a": 21.232,
+     "z": 22.17,
+     "vo": "sebelah warung seblak,",
+     "sub": "sebelah warung seblak,"
+    },
+    {
+     "a": 22.368,
+     "z": 23.045,
+     "vo": "pager ijo,",
+     "sub": "pagar hijau,"
+    },
+    {
+     "a": 23.232,
+     "z": 24.055,
+     "vo": "aya ucing galak.",
+     "sub": "ada kucing galak."
+    },
+    {
+     "a": 24.749,
+     "z": 26.53,
+     "vo": "Barcode-nyah jadi sepanjang spanduk caleg.",
+     "sub": "Barcode-nya jadi sepanjang spanduk caleg."
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "a": 26.94,
+   "z": 34.797,
+   "seg": [
+    {
+     "a": 26.96,
+     "z": 28.794,
+     "vo": "Jadi garisnyah maneh potong jadi kotak-kotak,",
+     "sub": "Jadi garisnya kamu potong jadi kotak-kotak,"
+    },
+    {
+     "a": 29.012,
+     "z": 30.856,
+     "vo": "disusun ke samping, sama ke bawah.",
+     "sub": "disusun ke samping, sama ke bawah."
+    },
+    {
+     "a": 31.546,
+     "z": 32.765,
+     "vo": "Kek rak sendal di masjid.",
+     "sub": "Kayak rak sandal di masjid."
+    },
+    {
+     "a": 33.467,
+     "z": 34.737,
+     "vo": "Sekarang alamatnyah muat.",
+     "sub": "Sekarang alamatnya muat."
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "a": 35.147,
+   "z": 39.032,
+   "seg": [
+    {
+     "a": 35.167,
+     "z": 36.522,
+     "vo": "Tapi paketnyah lewat kebalik.",
+     "sub": "Tapi paketnya lewat kebalik."
+    },
+    {
+     "a": 37.211,
+     "z": 38.972,
+     "vo": "Mesinnyah pusieur, malah ngomong:",
+     "sub": "Mesinnya pusing, malah ngomong:"
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "a": 39.282,
+   "z": 41.27,
+   "seg": [
+    {
+     "a": 39.302,
+     "z": 41.21,
+     "vo": "اَلْخَرُوفُ يَنْتَظِرُ الْحَافِلَةَ",
+     "sub": "اَلْخَرُوفُ يَنْتَظِرُ الْحَافِلَةَ"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "a": 41.72,
+   "z": 48.687,
+   "seg": [
+    {
+     "a": 41.74,
+     "z": 44.115,
+     "vo": "Jadi di tiga pojoknyah, maneh cap kotak gede.",
+     "sub": "Jadi di tiga pojoknya, kamu cap kotak gede."
+    },
+    {
+     "a": 44.806,
+     "z": 45.723,
+     "vo": "Kenaha teu opat?",
+     "sub": "Kenapa nggak empat?"
+    },
+    {
+     "a": 46.419,
+     "z": 47.575,
+     "vo": "Soalnyah pojok yang kosong itu",
+     "sub": "Soalnya pojok yang kosong itu"
+    },
+    {
+     "a": 47.575,
+     "z": 48.627,
+     "vo": "yang ngasih tau arahnyah.",
+     "sub": "yang ngasih tahu arahnya."
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "a": 49.037,
+   "z": 53.238,
+   "seg": [
+    {
+     "a": 49.057,
+     "z": 50.838,
+     "vo": "Tapi di dusnyah banyak gambar kotak juge.",
+     "sub": "Tapi di kardusnya banyak gambar kotak juga."
+    },
+    {
+     "a": 51.532,
+     "z": 53.178,
+     "vo": "Mesinnyah malah melototin bungkus mi.",
+     "sub": "Mesinnya malah melototin bungkus mi."
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "a": 53.438,
+   "z": 62.993,
+   "seg": [
+    {
+     "a": 53.458,
+     "z": 55.124,
+     "vo": "Jadi kotak pojoknyah maneh kasih irama:",
+     "sub": "Jadi kotak pojoknya kamu kasih irama:"
+    },
+    {
+     "a": 55.343,
+     "z": 58.666,
+     "vo": "satu, satu, tiga, satu, satu.",
+     "sub": "satu, satu, tiga, satu, satu."
+    },
+    {
+     "a": 59.356,
+     "z": 61.231,
+     "vo": "Irama yang paling jarang aya di barang cetakan.",
+     "sub": "Irama yang paling jarang ada di barang cetakan."
+    },
+    {
+     "a": 61.933,
+     "z": 62.933,
+     "vo": "Mesin langsung nyaho.",
+     "sub": "Mesin langsung tahu."
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "a": 63.343,
+   "z": 68.823,
+   "seg": [
+    {
+     "a": 63.363,
+     "z": 64.644,
+     "vo": "Paketnyah dianter si Asep.",
+     "sub": "Paketnya dianter si Asep."
+    },
+    {
+     "a": 65.334,
+     "z": 66.792,
+     "vo": "Tapi Asep nganternyah bari nyeblak.",
+     "sub": "Tapi Asep nganternya sambil makan seblak."
+    },
+    {
+     "a": 67.492,
+     "z": 68.763,
+     "vo": "Kuahnyah muncrat ke kodenyah.",
+     "sub": "Kuahnya muncrat ke kodenya."
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "a": 69.173,
+   "z": 70.516,
+   "seg": [
+    {
+     "a": 69.193,
+     "z": 70.456,
+     "vo": "INNAMAA SYUDUDUU!!",
+     "sub": "INNAMAA SYUDUDUU!!"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "a": 70.766,
+   "z": 71.992,
+   "seg": [
+    {
+     "a": 70.786,
+     "z": 71.932,
+     "vo": "Ternyata masih kebaca.",
+     "sub": "Ternyata masih kebaca."
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "a": 72.442,
+   "z": 79.699,
+   "seg": [
+    {
+     "a": 72.462,
+     "z": 73.243,
+     "vo": "Kenaha bisa?",
+     "sub": "Kenapa bisa?"
+    },
+    {
+     "a": 73.931,
+     "z": 76.108,
+     "vo": "Soalnyah dari awal maneh udah nyelipin data cadangan.",
+     "sub": "Soalnya dari awal kamu udah nyelipin data cadangan."
+    },
+    {
+     "a": 76.806,
+     "z": 78.014,
+     "vo": "Tiap kelas pasti aya satu orang",
+     "sub": "Tiap kelas pasti ada satu orang"
+    },
+    {
+     "a": 78.014,
+     "z": 79.639,
+     "vo": "yang contekannyah dititipin ke sabangku.",
+     "sub": "yang contekannya dititipin ke teman sebangku."
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "a": 79.899,
+   "z": 82.583,
+   "seg": [
+    {
+     "a": 79.919,
+     "z": 80.69,
+     "vo": "Sebagian ilang,",
+     "sub": "Sebagian hilang,"
+    },
+    {
+     "a": 80.909,
+     "z": 82.523,
+     "vo": "sisanyah masih bisa nebak jawabannyah.",
+     "sub": "sisanya masih bisa nebak jawabannya."
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "a": 82.933,
+   "z": 88.213,
+   "seg": [
+    {
+     "a": 82.953,
+     "z": 85.099,
+     "vo": "Tapi kadang, kotak putihnyah ngumpul semua.",
+     "sub": "Tapi kadang, kotak putihnya ngumpul semua."
+    },
+    {
+     "a": 85.789,
+     "z": 86.633,
+     "vo": "Mesinnyah nyasar,",
+     "sub": "Mesinnya nyasar,"
+    },
+    {
+     "a": 86.851,
+     "z": 88.153,
+     "vo": "kek maneh nyari sinyal di gunung.",
+     "sub": "kayak kamu nyari sinyal di gunung."
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "a": 88.413,
+   "z": 94.902,
+   "seg": [
+    {
+     "a": 88.433,
+     "z": 90.09,
+     "vo": "Jadi warnanyah maneh balik selang-seling,",
+     "sub": "Jadi warnanya kamu balik selang-seling,"
+    },
+    {
+     "a": 90.319,
+     "z": 91.183,
+     "vo": "kek papan catur.",
+     "sub": "kayak papan catur."
+    },
+    {
+     "a": 91.873,
+     "z": 93.217,
+     "vo": "Terus polanyah dicatet di pinggir,",
+     "sub": "Terus polanya dicatat di pinggir,"
+    },
+    {
+     "a": 93.446,
+     "z": 94.842,
+     "vo": "ambeh mesin bisa ngebalikin deui.",
+     "sub": "supaya mesin bisa ngebalikin lagi."
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "a": 95.402,
+   "z": 97.398,
+   "seg": [
+    {
+     "a": 95.422,
+     "z": 95.995,
+     "vo": "Selamat,",
+     "sub": "Selamat,"
+    },
+    {
+     "a": 96.182,
+     "z": 97.338,
+     "vo": "maneh udah bikin QR code.",
+     "sub": "kamu udah bikin QR code."
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "a": 97.848,
+   "z": 102.878,
+   "seg": [
+    {
+     "a": 97.868,
+     "z": 100.421,
+     "vo": "Dulu dibikin di Jepang, buat ngelacak onderdil mobil.",
+     "sub": "Dulu dibikin di Jepang, buat ngelacak onderdil mobil."
+    },
+    {
+     "a": 101.11,
+     "z": 102.818,
+     "vo": "Sekarang, buat bayar seblak.",
+     "sub": "Sekarang, buat bayar seblak."
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "a": 103.278,
+   "z": 110.052,
+   "seg": [
+    {
+     "a": 103.298,
+     "z": 105.101,
+     "vo": "Paket maneh akhirnyah balik ti imah mantan.",
+     "sub": "Paket kamu akhirnya balik dari rumah mantan."
+    },
+    {
+     "a": 105.79,
+     "z": 106.946,
+     "vo": "Di dalemnyah aya titipan:",
+     "sub": "Di dalamnya ada titipan:"
+    },
+    {
+     "a": 107.176,
+     "z": 107.967,
+     "vo": "undangan kawin.",
+     "sub": "undangan nikah."
+    },
+    {
+     "a": 108.669,
+     "z": 109.992,
+     "vo": "Lengkap sama QR amplopnyah.",
+     "sub": "Lengkap sama QR amplopnya."
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "a": 110.452,
+   "z": 111.855,
+   "seg": [
+    {
+     "a": 110.472,
+     "z": 111.795,
+     "vo": "Besok aing bahas naon lagih?",
+     "sub": "Besok aku bahas apa lagi?"
+    }
+   ]
+  }
+ ]
+}

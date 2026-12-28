@@ -1,0 +1,56 @@
+{
+  "A_original": {
+    "1": "Reference: complete UI, source framing, no editorial header; denoised skin.",
+    "2": "Reference: separated layers visible but dark, with residual grain in glass.",
+    "3": "Reference: full TX/RX grid and outline remain legible.",
+    "4": "Reference: fingertip and faint local field curves visible; existing hand faceting retained.",
+    "5": "Reference: diagnostic matrix, output values and normalized XY .200/.660 visible.",
+    "6": "Reference: Gallery opening panel is visible, with source home-screen fade and finger motion.",
+    "7": "Reference: full Gallery screen, clean closing composition, no editorial header."
+  },
+  "B_eevee32": {
+    "1": "Rejected for final: BLENDED sorting hides some home-screen tiles/labels.",
+    "2": "Rejected for final cutaway: noisy stochastic transmissive layers; grain stronger at 16 samples.",
+    "3": "Grid remains complete at this representative frame; lighting differs slightly from Cycles.",
+    "4": "Scientific geometry remains visible; skin and soft-shadow noise exceed denoised Cycles.",
+    "5": "Diagnostic panel is readable; numerical content and matrix preserved.",
+    "6": "Rejected for final: Gallery panel and several home-screen elements disappear under BLENDED sorting.",
+    "7": "Rejected for final: Gallery title and some elements occluded by alpha sorting."
+  },
+  "C_eevee16": {
+    "1": "Rejected for final: BLENDED sorting hides some home-screen tiles/labels.",
+    "2": "Rejected for final cutaway: noisy stochastic transmissive layers; grain stronger at 16 samples.",
+    "3": "Grid remains complete at this representative frame; lighting differs slightly from Cycles.",
+    "4": "Scientific geometry remains visible; skin and soft-shadow noise exceed denoised Cycles.",
+    "5": "Diagnostic panel is readable; numerical content and matrix preserved.",
+    "6": "Rejected for final: Gallery panel and several home-screen elements disappear under BLENDED sorting.",
+    "7": "Rejected for final: Gallery title and some elements occluded by alpha sorting."
+  },
+  "D_540": {
+    "1": "Same Cycles composition and behavior as reference, with reduced native detail at 540x960. UI letters and nail edges soften.",
+    "2": "Same Cycles composition and behavior as reference, with reduced native detail at 540x960. Layers retained; glass shading remains physically closer to original.",
+    "3": "Same Cycles composition and behavior as reference, with reduced native detail at 540x960. Grid complete; fine electrode edges receive fewer pixels.",
+    "4": "Same Cycles composition and behavior as reference, with reduced native detail at 540x960. Field curves are thinner/less distinct at reduced resolution.",
+    "5": "Same Cycles composition and behavior as reference, with reduced native detail at 540x960. Small diagnostic text loses readability compared with native 1080p.",
+    "6": "Same Cycles composition and behavior as reference, with reduced native detail at 540x960. Opening panel and source transition remain present.",
+    "7": "Same Cycles composition and behavior as reference, with reduced native detail at 540x960. Gallery retained; fine typography reduced."
+  },
+  "E_simplified": {
+    "1": "Rejected alone: depth-writing UI retains tiles but original .001 near clip causes triangular holes.",
+    "2": "Thin-glass approximation is brighter/less refractive; soft-shadow grain remains at 16 samples.",
+    "3": "Original near-clip precision and retained layer dependencies need final runtime correction.",
+    "4": "Field and fingertip visible; 16-sample shadow noise remains.",
+    "5": "Diagnostic matrix and XY preserved under original evaluation ordering.",
+    "6": "Rejected alone: Gallery appears, but depth conflicts damage surrounding icon tiles and labels.",
+    "7": "Rejected alone: depth conflicts cut holes in Gallery elements."
+  },
+  "F_optimized": {
+    "1": "Accepted still: complete home UI, no triangular holes after near-clip fix; source framing retained. Skin lighting differs from Cycles.",
+    "2": "Accepted educational approximation: bright separated thin-glass layers; reduced physical refraction, some soft-shadow grain.",
+    "3": "Accepted still: complete, legible TX/RX grid; original dependency ordering retained.",
+    "4": "Accepted still: local field curves and fingertip restored to reference behavior; direct-light/shadow grain differs from denoised Cycles.",
+    "5": "Accepted still: original matrix, response values and normalized XY .200/.660 restored.",
+    "6": "Accepted still: Gallery panel and surrounding UI complete; fading icon tiles show stochastic noise at 32 samples. Native-size and temporal review advised before final rendering.",
+    "7": "Accepted still: Gallery elements complete, source closing composition preserved, no permanent top overlay."
+  }
+}

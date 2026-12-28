@@ -1,0 +1,254 @@
+{
+  "round": "tukang-ledeng_2026-12-27",
+  "claims": [
+    {
+      "id": "tl-c01",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Pada malam 8 Februari 1983 petugas Dyno-Rod datang ke 23 Cranley Gardens, Muswell Hill, London, karena saluran mampet.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "s02 menyebut 18.15. s09 menulis 7 Feb dan s07 menulis 5 Feb; ikuti s01. VO cukup 'malam, Februari 1983'."
+    },
+    {
+      "id": "tl-c02",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Petugas itu bernama Michael Cattran.",
+      "sources": [
+        "s02",
+        "s05",
+        "s06",
+        "s07"
+      ],
+      "notes": "Umur 29 hanya dari s05. Nama tidak perlu di VO; penonton memainkan perannya."
+    },
+    {
+      "id": "tl-c03",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Di dalam saluran ia menemukan gumpalan mirip daging.",
+      "sources": [
+        "s01",
+        "s02",
+        "s03"
+      ],
+      "notes": "Tulang kecil pada malam pertama: s02. VO cukup 'sesuatu yang mirip daging'."
+    },
+    {
+      "id": "tl-c04",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Nilsen sendiri ikut mengeluhkan saluran mampet itu lewat surat.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "SUMBER BERBEDA soal tanggal: 8 Feb (s01) atau 4 Feb (s02). s03 hanya menyebut salah satu penghuni yang menelepon. Jangan bilang 'dia yang memanggil tukang ledeng'; katakan 'dia ikut protes'."
+    },
+    {
+      "id": "tl-c05",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Nilsen ada di antara penghuni saat temuan dibicarakan, dan berkata mungkin ada yang membuang ayam goreng KFC ke toilet.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "s03 juga menempatkannya di lokasi. Merek jangan dibacakan; pakai 'ayam goreng'."
+    },
+    {
+      "id": "tl-c06",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Pemeriksaan ditunda sampai besok pagi.",
+      "sources": [
+        "s01",
+        "s02",
+        "s03"
+      ],
+      "notes": "Alasan 'sudah gelap' hanya dari s02."
+    },
+    {
+      "id": "tl-c07",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Malam itu Nilsen turun, membuka tutup saluran, dan mengambil sebagian besar isinya.",
+      "sources": [
+        "s01",
+        "s03"
+      ],
+      "notes": "s02 hanya menyebut saluran sudah bersih paginya. Jamnya tidak diketahui; jangan tulis 'tengah malam'."
+    },
+    {
+      "id": "tl-c08",
+      "topic_id": "tukang-ledeng",
+      "status": "qualified",
+      "claim": "Penghuni lain menyadari gerak-geriknya malam itu.",
+      "sources": [
+        "s03",
+        "s06"
+      ],
+      "notes": "Versinya berbeda: terlihat penghuni bawah (s03) atau terdengar langkah naik turun tangga ke lantai atas (s06, mutu rendah). Kalau dipakai, beri 'cenah'."
+    },
+    {
+      "id": "tl-c09",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Besok paginya petugas kembali bersama atasannya dan mendapati sebagian besar isi saluran sudah hilang.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "Pukul 07.30 hanya dari s02."
+    },
+    {
+      "id": "tl-c10",
+      "topic_id": "tukang-ledeng",
+      "status": "qualified",
+      "claim": "Petugas menemukan sisa daging dan empat tulang di pipa yang terhubung ke flat paling atas.",
+      "sources": [
+        "s02"
+      ],
+      "notes": "s01 mendukung ada sisa daging dan tulang; jumlah empat dan arah pipa dari s02."
+    },
+    {
+      "id": "tl-c11",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Polisi dipanggil, dan sisa itu dipastikan milik manusia.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "Pemeriksa: patolog David Bowen (s02)."
+    },
+    {
+      "id": "tl-c12",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Polisi menunggu penghuni flat atas pulang kerja. DCI Peter Jay menemuinya pada 9 Februari 1983 dan bilang ia datang soal saluran.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "Pukul 17.40 dari s01."
+    },
+    {
+      "id": "tl-c13",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Nilsen bertanya sejak kapan polisi mengurusi saluran mampet, lalu ditanya di mana sisa jasadnya.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "Susunan kalimat sedikit berbeda antar sumber; parafrasakan."
+    },
+    {
+      "id": "tl-c14",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Ia mengaku dengan tenang dan menyebut 15 atau 16 korban sejak 1978.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "s01: 'Sixteen'. s02: 'Fifteen or sixteen'."
+    },
+    {
+      "id": "tl-c15",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Ia pegawai negeri di kantor penempatan kerja (Jobcentre) dan tinggal di flat paling atas.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "Jobcentre dari s02 dan s09."
+    },
+    {
+      "id": "tl-c16",
+      "topic_id": "tukang-ledeng",
+      "status": "qualified",
+      "claim": "Penghuni lain tidak terlalu mengenalnya.",
+      "sources": [
+        "s03"
+      ],
+      "notes": "Hanya s03/s04 (teks sama). Sosok 'tetangga ramah' TIDAK didukung sumber."
+    },
+    {
+      "id": "tl-c17",
+      "topic_id": "tukang-ledeng",
+      "status": "qualified",
+      "claim": "Jumlah korban minimal 12 pria dan anak laki-laki, 1978-1983.",
+      "sources": [
+        "s02",
+        "s08"
+      ],
+      "notes": "Ia mengaku 15-16, lalu tahun 1992 menarik tiga di antaranya. Korban pertama yang teridentifikasi berumur 14 tahun. Angka hanya di caption."
+    },
+    {
+      "id": "tl-c18",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Pada 4 November 1983 ia dinyatakan bersalah atas enam pembunuhan dan dua percobaan pembunuhan, dihukum seumur hidup dengan anjuran minimal 25 tahun.",
+      "sources": [
+        "s02",
+        "s08"
+      ],
+      "notes": "Putusan mayoritas (s02, s03). Jangan tulis 'divonis atas 12/15 pembunuhan'."
+    },
+    {
+      "id": "tl-c19",
+      "topic_id": "tukang-ledeng",
+      "status": "verified",
+      "claim": "Ia meninggal pada 12 Mei 2018.",
+      "sources": [
+        "s08"
+      ],
+      "notes": "Umur 72 muncul di beberapa hasil pencarian."
+    },
+    {
+      "id": "tl-c20",
+      "topic_id": "tukang-ledeng",
+      "status": "lemah",
+      "claim": "Ia membunuh karena kesepian.",
+      "sources": [
+        "s02"
+      ],
+      "notes": "Berasal dari ceritanya sendiri. Juri menolak pembelaan soal tanggung jawab yang berkurang. Jangan disajikan sebagai fakta atau dibuat simpatik."
+    },
+    {
+      "id": "tl-c21",
+      "topic_id": "tukang-ledeng",
+      "status": "lemah",
+      "claim": "Ia berencana mengganti isi saluran dengan potongan ayam.",
+      "sources": [],
+      "notes": "Tidak ditemukan sumbernya. Jangan dipakai."
+    },
+    {
+      "id": "tl-c22",
+      "topic_id": "tukang-ledeng",
+      "status": "qualified",
+      "claim": "Di alamat lamanya ia punya akses halaman dan membakar sisa korban di sana; flat loteng di Cranley Gardens tidak punya akses halaman, dan sisa korban dibuang lewat toilet.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "s01 mendukung pembakaran di alamat lama. Tidak adanya halaman di Cranley Gardens dari s02. VO hanya menyebut halaman, tidak menyebut pembakaran."
+    },
+    {
+      "id": "tl-c23",
+      "topic_id": "tukang-ledeng",
+      "status": "qualified",
+      "claim": "Hukumannya diubah menjadi seumur hidup penuh pada Desember 1994. Ia tetap dipenjara sampai meninggal di York Hospital pada 12 Mei 2018.",
+      "sources": [
+        "s02"
+      ],
+      "notes": "Jangan tulis \"meninggal di penjara\"; ia meninggal di rumah sakit saat masih menjalani hukuman."
+    }
+  ]
+}

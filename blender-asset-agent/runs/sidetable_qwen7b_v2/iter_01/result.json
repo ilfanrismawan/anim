@@ -1,0 +1,38 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b_v2\\iter_01\\asset.py",
+ "ok": true,
+ "error": null,
+ "checks": {
+  "objects": 10,
+  "meshes": 7,
+  "faces": 326,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.3,
+   -0.23,
+   0.0
+  ],
+  "bbox_max": [
+   0.3,
+   0.2,
+   0.8
+  ],
+  "dims_m": [
+   0.6,
+   0.43,
+   0.8
+  ],
+  "no_material": [],
+  "issues": []
+ },
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b_v2\\iter_01\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b_v2\\iter_01\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b_v2\\iter_01\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b_v2\\iter_01\\view_top34.png"
+ ],
+ "blender": "5.2.3 LTS",
+ "exec_seconds": 0.41,
+ "blend": "D:\\Anim\\blender-asset-agent\\runs\\sidetable_qwen7b_v2\\iter_01\\asset.blend",
+ "total_seconds": 21.24
+}

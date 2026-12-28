@@ -1,0 +1,17 @@
+{
+  "preview": "D:\\Anim\\productions\\wireless_story_v002\\wireless_story_v002_preview_with_VO.mp4",
+  "png_frames_verified": 691,
+  "timeline_frames": 2020,
+  "fps": 30,
+  "duration_seconds": 67.33333333333333,
+  "visual_sampling_fps": 10,
+  "dimensions": [
+    360,
+    640
+  ],
+  "samples": 8,
+  "audio": "Original VO, unretimed",
+  "full_decode_passed": true,
+  "final_rendered": false,
+  "status": "Technical preview complete; editorial review pending"
+}

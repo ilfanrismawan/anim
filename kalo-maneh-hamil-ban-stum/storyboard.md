@@ -1,0 +1,70 @@
+# Storyboard v2: "Kalo Maneh Hamil Ban Stum"
+
+Status: **blocking plan v2 (19 Des 2026), 17 beat, ±73,5 dtk @ 60 fps (±4.410 frame).** Mengikuti `script_vo.md` v3 (teks pemilik). Versi sebelumnya: `storyboard_v1.md`. Timing masih estimasi; kunci ulang ke rekaman VO lewat Whisper sebelum scene build.
+
+- **Bentuk produksi belum diputuskan.** Pilihannya True One-Shot seperti mie ayam, atau per shot. Beat di bawah ditulis sebagai satu kamera yang terus mengikuti ban stum, jadi bisa dipakai untuk keduanya. Untuk one-shot, transisi antar lokasi memakai whip-pan atau ban stum yang lewat menutupi lensa.
+- Semua subtitle dibuat di CapCut. **Tanpa teks hook.** Teks di dalam frame hanya layar HP, buku PR, spanduk, dan lencana TOP GLOBAL (generik).
+- Tanpa gore atau jumpscare. Keguguran divisualkan murni sebagai benda: silinder besi lepas lalu menggelinding.
+
+## S01: gerbang detik 0 (wajib, aturan 1)
+- **Konflik frame 1:** ban stum **sudah setengah lepas** dari perut maneh (shape key `hamil` ±0,5, ban stum terlihat jelas keluar dari perut). Maneh dalam `POSE_Panik` dengan mata melotot dan tangan menggapai. Gerakan sudah berjalan: ban stum miring dan mulai jatuh. Tanpa fade-in.
+- **Konflik VO ≤2 dtk:** "kalo maneh **kegugurin**…" (kata ke-3, ±1 dtk).
+- **Tes screenshot:** tanpa suara terbaca "perut mie ayamnya copot ban besi".
+
+## Beat
+| Beat | Waktu (dtk) | Frame | VO (ringkas) | Visual | Maneh (aksi mengejar) | Kamera | Aset |
+|---|---|---|---|---|---|---|---|
+| S01 | 0,0–3,4 | 1–204 | kalo maneh kegugurin… ban stum | Frame 1 = ban stum setengah lepas. "Plok" jatuh, memantul (`squash`), menggelinding keluar pintu kamar | Panik, menggapai, perut kempes (`hamil` 0,5→0) | Medium close-up rendah three-quarter, push-in lalu ikut ban turun | maneh_hamil (`POSE_Panik`), ban_stum, SET_bedroom |
+| S02 | 3,4–6,0 | 205–360 | jangan langsung manggil damkar, kalemin weh | Insert HP: jempol di "113". Di kata **"damkar"** cut ke kamar: mobil damkar clay berwajah ngerem di depan jendela (wajahnya pas di bingkai jendela), sirene merah-biru menyapu kamar, meriam air dari mulutnya menyemprot muka maneh. Di **"kalemin weh"** semprot & sirene mati, mobil mundur pergi | Panik menghadap jendela, basah disemprot; tenang di "kalemin", lalu lari ke pintu (`POSE_Panik` → `POSE_Lari`, transisi halus) | Close-up HP → over-the-shoulder ke jendela (20 mm) → cut lebar ikut maneh ke pintu | PROP_HP_Damkar, PROP_Damkar (`assets/damkar/`) |
+| S03 | 6,0–10,1 | 361–606 | datengkin tangkal toge… lumah Abel Gehu | Gang kampung sore. Pohon toge bergoyang; Abel melambai sambil memegang gehu hidup (`wave`, `smile`). Ban stum memantul di akar toge | Nyaris menangkap, lolos | Tracking rendah di belakang ban stum | SET_PohonToge_AbelGehu (+ `ENV_LatarKampung`), CHR_Abel (`POSE_Lambai`) |
+| S04 | 10,1–16,2 | 607–972 | Kunti Baddie cama Isteulinyah Sundel Baddie… bawa Dajjal ke cekoyah | Ban stum berhenti di kaki Dajjal. Dajjal memungutnya, berjalan digandeng Kunti dan Sundel v2 (lubang tembus perut Sundel terbaca saat lewat kamera) | Terlambat sedetik, menangkap angin | Low angle dari belakang ban → pull-back bertiga | dajjal_bocil, Kunti Baddie (mie ayam), Sundel Baddie v2 |
+| S05 | 16,2–19,0 | 973–1140 | Al-baqaratu tasyrabusy-syaaya fil-mathbakh! | Kantin: sapi menyeruput teh (`seruput`), matanya mengikuti maneh | Lewat terengah-engah | Lateral truck sejajar konter | ENV_Kantin, CHR_SapiTeh |
+| S06 | 19,0–25,8 | 1141–1548 | diinjem Dajjal buat ngagaleuy PR… rata-ratanyah beneran rata | Dajjal mendorong ban stum di atas buku PR (`gepeng` 0→1) | Merebut, ban lepas ke lantai | Top-down → level meja | ENV_Kelas, PROP_BukuPR, dajjal_bocil |
+| S07 | 25,8–30,4 | 1549–1824 | Jol weh guru BK nyah ngambek… bel cekoyah | Guru BK menggembung, "puff", jadi bel (`marah` 1) | Terpaku | Medium, tilt-up ke bel | CHR_BelGuruBK |
+| S08 | 30,4–36,8 | 1825–2208 | alarm subuh yg ngga tiasa di dnd, padahal inih hari taun depan kemarin | Bel berdering (`dentang`), semua menutup telinga. Insert HP alarm: toggle "Jangan Ganggu" ditekan, alarm tetap bunyi. Kalender dinding menyobek sendiri, lembarnya maju-mundur | Menutup telinga, ban terlepas lagi | Shake kecil per dentang → insert HP → whip ke kalender | CHR_BelGuruBK, PROP_HP_AlarmDND, PROP_KalenderSobek |
+| S09 | 36,8–38,4 | 2209–2304 | INNAMAA SYUDUDUU!! | Dentang terakhir melempar ban stum tinggi; hening di puncak, langit siang | Melongo ke atas | Worm's-eye | ban_stum, `ENV_Latar` (`BG_Langit_Siang`) |
+| S10 | 38,4–43,0 | 2305–2580 | Nyaho-nyaho nyah… juara hiji lomba balap karung | Ban stum memutus pita finis (`putus`), mendahului 3 karung (`lompat_1/2/3`), konfeti (`konfeti`), piala jatuh di atas ban | Tersandung karung | Low tracking di garis finis → crane-up | SET_Props_Lomba, ENV_DepanSekolah |
+| S11 | 43,0–46,7 | 2581–2802 | jangan sehiji-hiji nitipin ban stum ke tukang cilok | Ban stum + piala terdorong ke luar pagar, mendarat di gerobak cilok | Tertahan pagar | Medium, ban masuk frame dari atas | PROP_GerobakCilok |
+| S12 | 46,7–52,8 | 2803–3168 | ciloknyah jualan seblak… kostum dr doom buat ngelawan dr doom | Cilok mengaduk panci seblak merah berasap. Di "terus jadi": cilok memanjang di balik awan puff → **berubah jadi Kkajhe** (nama KKAJHE di sabuk). Kkajhe memakai topeng tutup panci + jubah terpal (`kkajhe_kostum`), lalu berhadapan dengan Dr. Doom generik di ring, kuda-kuda | Bingung di pinggir ring, menoleh kiri-kanan | Close-up panci → medium transformasi → wide ring simetris | CHR_Cilok, PROP_PanciSeblak, CHR_Kkajhe + FX transformasi, CHR_DoomGenerik, RING_Pos (ring ukuran penuh di file Kkajhe; tokoh berdiri di z 0,55) |
+| S13 | 52,8–56,5 | 3169–3390 | admin menfess cekoyah udah nyaho… dari tibaheula | Layar HP: base sekolah, kiriman lama "3 thn" berisi foto cilok | (tangan maneh memegang HP) | Phone POV, scroll pelan | PROP_HP_Menfess (tekstur v2 boleh dipakai; balasan "editan AI?" jadi lelucon visual saja) |
+| S14 | 56,5–63,8 | 3391–3828 | ngepel kelas pake seblak level lima… ceurik kapeureumpeunan… | Pel seblak menyeret ban stum di genangan merah; sehelai bulu keriting (PROP_Bulu) melayang masuk ke mata ban stum, ia menangis (`cry` 1) | Berlutut memeluk ban stum (`POSE_Peluk`) | Floor-level side → push-in ke wajah ban stum | PROP_SeblakPel, ENV_Kelas, ban_stum |
+| S15 | 63,8–67,9 | 3829–4074 | kalo ban stum maneh gugur di pertempuran | Ban stum lepas, menggelinding ke lapangan berasap tipis, terguling pelan dramatis di depan tank baja (`roll` melambat) | Mengejar lalu berhenti | Slow push-in, low angle | PROP_TankBaja, FX_AsapTipis |
+| S16 | 67,9–71,3 | 4075–4278 | Santai weh, sambil eueut oli samping tank baja | Maneh duduk bersandar di roda rantai tank, menyeruput kaleng oli pakai sedotan | Santai (`POSE_DudukSantai`), `smile` | Medium wide, locked | PROP_KalengOli, maneh `POSE_DudukSantai` |
+| S17 | 71,3–73,5 | 4279–4410 | Sampai jumpa di minggu kemarin! | Potong ke komposisi persis S01: ban stum di perut, di frame terakhir mulai bergeser lepas (`hamil` 1→0,5) | Wajah mulai panik | Locked, sama dengan S01 | sama dengan S01 |
+
+## Ritme dan aturan
+- **Re-hook:** lokasi atau kejadian berganti tiap 3–7 dtk; blok terpanjang ±7 dtk (S14).
+- **Tangga gagal-menangkap:** S03 akar toge, S04 diambil Dajjal, S06 lepas dari meja, S08 bel, S10 karung, S11 pagar. Berhasil di S14, lepas lagi di S15.
+- **INNAMAA 1×** di S09 (50%), langsung disusul pembalik S10. **Kalimat Arab** di S05 (dtk 16).
+- **Perbandingan sehari-hari** di S08 (dtk ±31).
+- **Pemicu share implisit** di S12–S13 (dtk 47–56, 64–76%).
+- **Loop:** S17 = S01.
+
+## Aset storyboard
+| Aset | Untuk | Status |
+|---|---|---|
+| maneh `POSE_Lari`, `POSE_Peluk` | S02–S14 | ✅ `assets/maneh_hamil/` |
+| SET_Props_Lomba (karung, pita, piala, konfeti) | S10 | ✅ `assets/lomba_props/` |
+| Layar menfess v2 | S13 | ✅ (balasan "editan AI?" tidak lagi disebut VO, tetap boleh dipakai) |
+| SET_bedroom | S01, S17 | ✅ reuse `ketindihan/assets/SET_bedroom.blend` (meter, lantai z 0, pintu 2 m di x −1,75; atur scene 60 fps) |
+| CHR_Abel, Sundel Baddie v2 | S03, S04 | ✅ |
+| PROP_HP_AlarmDND | S08 | ✅ `HP_AlarmDND` di `SET_Props_BanStum.blend` (tekstur `hp_alarm_dnd.png`: Jangan Ganggu AKTIF, alarm 04.30 tetap bunyi, tombol Matikan dicoret) |
+| PROP_KalenderSobek | S08 | ✅ `assets/props_v3/SET_Props_V3.blend`, kontrol `sobek`. Lembar atas "TAHUN DEPAN 32 KEMARIN", lembar bawah "MINGGU 0 KEMARIN" (callback penutup) |
+| PROP_PanciSeblak | S12 | ✅ file yang sama, kontrol `aduk` (centong berputar, isi ikut berputar) dan `uap`. Letakkan menggantikan dandang gerobak |
+| KOSTUM_TutupPanci_A/B | S12 | ✅ file yang sama, generik: topeng **tutup panci** aluminium (lubang mata, kenop jadi hidung) + tudung/jubah **terpal hijau** diikat tali rafia, kontrol `jubah_kibar`. Pas untuk cilok r 0,15 di z 0,16; geser ke posisi cilok di scene. `REF_CilokUkur` hanya bola ukur, jangan di-append |
+| PROP_TankBaja | S15–S16 | ✅ file yang sama, ±2,6 × 1,7 m, tanpa lambang. Kontrol `tank_roda`. Ada `Tank_SireneDamkar_Opsional` (tersembunyi, kontrol `sirene`) untuk tambalan callback damkar |
+| FX_AsapTipis | S15 | ✅ file yang sama, kontrol `asap` (0 tipis di tanah, 1 naik & melebar) |
+| CHR_Kkajhe + transformasi | S12 | ✅ `assets/kkajhe/CHR_Kkajhe_Doom.blend`. Di "terus jadi", cilok **berubah** menjadi Kkajhe (petinju Muay Thai, ±1,75 m): `UBAH_CilokMorph` memanjang jadi siluet badan (`berubah`) sambil `FX_PuffBerubah` meledak (`puff`), lalu Kkajhe muncul (`kkajhe_muncul`, boleh overshoot 1,15) dan awan menghilang (`puff_hilang`). Penanda identitas: nama **KKAJHE** di sabuk celana Muay Thai, mongkhon, pra jiad, sarung tinju merah. Wajah gaya karakter channel, bukan tiruan wajah asli. Kostum Dr. Doom buatan sendiri di-toggle `kkajhe_kostum` |
+| CHR_DoomGenerik | S12 | ✅ file yang sama, lawan "Dr. Doom": zirah abu, topeng besi polos dengan mata hijau menyala, tudung + tunik + jubah hijau, tanpa logo. Pose `DOOM_POSE_Kuda2` |
+| RING tinju ukuran penuh | S12 | ✅ `assets/kkajhe/CHR_Kkajhe_Doom.blend` (`RING_Pos`, x 8): sisi dalam 4,8 m, panggung 0,55 m, tali 0,5/0,9/1,3 m di atas kanvas (pinggang–dada Kkajhe & Doom), bantal sudut, tangga. Ring mini 1,2 m di `SET_Props_V3` tidak dipakai lagi |
+| PROP_Damkar | S02 | ✅ `assets/damkar/PROP_Damkar.blend` (`scripts/build_damkar.py`): mobil damkar clay berwajah, tulisan DAMKAR/113 (font bawaan), kontrol `lampu_merah`, `lampu_biru`, `semprot`, `roda`; meriam air menyembul dari mulut, diarahkan per scene lewat `Damkar_Meriam` + panjang `Damkar_Arah` |
+| PROP_Bulu ×3 | S14 | ✅ file yang sama, bulu keriting generik, kontrol `melayang`; diterbangkan ke mata ban stum |
+| PROP_KalengOli | S16 | ✅ file yang sama, kaleng hitam-kuning tanpa tulisan + sedotan belang |
+| maneh `POSE_DudukSantai` | S16 | ✅ `assets/maneh_hamil/`. Kaleng ditempel ke tulang `hand.R` di scene |
+| Tidak terpakai lagi oleh VO | – | PROP_HP_TopGlobal, helm damkar + selang kuah cilok, spanduk class meeting. Disimpan; bisa dipakai untuk tambalan callback damkar (risiko 5) |
+
+## Gate berikutnya
+1. Pemilik channel memutuskan risiko di `script_vo.md` v3 (semua sudah diputuskan: bulu momok dipakai, kkajhe dikonfirmasi, penutup sengaja divariasikan) dan bentuk produksi (one-shot atau per shot).
+2. ✅ VO direkam (`voice over (1).mp3`, 73,7 dtk) dan di-align dengan Whisper (19 Des): `postproduction/vo_alignment/beat_timing.json` (awal tiap beat + anchor kata). `build_blocking.py` me-remap semua kunci ke timing ini; animatic `renders/animatic_blocking.mp4` (`scripts/make_animatic.py`). INNAMAA jatuh di 36,2 dtk (49%). `voice over (2).mp3` ("di CHAMPING!", 1,3 dtk) belum dipakai.
+4. 🔄 Animasi lapis 1 (19 Des): `scripts/build_anim.py` → `scenes/anim/Sxx_anim.blend` (siklus lari/jalan dari jarak tempuh, napas idle, kedip otomatis, sway rambut/rok/mi/jubah, drum & roda stum menggelinding sesuai jarak, drum S10 melompat gaya balap karung, kamera handheld halus). Preview `renders/anim_preview.mp4` (`render_preview.py` + `make_preview.py`). Arah hadap maneh S02/S03/S04/S14/S15 & trio S04 dibetulkan (dulu lari mundur). Lapis 2 (19 Des): akting wajah per kata VO (bukan lip-sync, VO = narator) di tabel `FACE` build_anim.py, kunci jatuh di kata Whisper (maneh: panik/worry/kaget/terengah saat lari, senyum santai S16, S17 lega lalu panik lagi = sama dengan frame 1 S01; Abel, Gehu, Kunti, Sundel, Dajjal, Kkajhe ikut bereaksi); kelopak istirahat maneh 0,18 dipertahankan; transisi S14 Lari→berlutut Peluk 30 frame (rig ganti tak terlihat); S09 drum copot = pop squash, berputar, wajah ditundukkan ke kamera, badan stum terhentak & berguling. Belum: setelan render final, lighting polish, preflight Vast.ai.
+3. ✅ Blocking v1 per beat (19 Des): `scripts/build_blocking.py` → `scenes/blocking/Sxx_blocking.blend`, contact sheet `qa/blocking/`. Timing masih estimasi; geser kunci setelah VO dikunci. Revisi 19 Des: bel S07/S08 di depan papan tulis + push-in, maneh terlihat di S03/S11, ban di perut S01/S17. Revisi 19 Des (2): stum v2 = mesin gilas utuh; S01/S17 maneh hamil besar (sudut 3/4) dan stum mini nyelonong keluar dari bawah perut, plok ke lantai, perut kempes kayak balon (keguguran dibuat absurd); S04 stum mengikuti di belakang Dajjal (tidak dipegang, tidak tembus badan); S07 guru BK tampil dulu, membentak sambil menunjuk, menggembung, tertutup puff, lalu jadi bel. Revisi 19 Des (3): stum ukuran asli (skala 3, ±2 m); di S01 keluar kecil dari perut lalu membesar setelah jatuh. Di S09 drum copot dari stum di langit, badan stum terbang menjauh; mulai S10 ("nyaho-nyaho nyah") sampai S17 yang tersisa hanya ban (drum berwajah, `PROP_BanStum_v1_silinder.blend`, skala 1,6). Revisi 19 Des (4) anti-tembus: `scripts/check_tembus.py` (cek tabrakan mesh tiap 5–15 frame). Jalur stum S03/S04 dipindah ke jalan (y ≤ -1,45), maneh mengejar di belakang stum, Abel keluar dari pot, trio Dajjal di luar pagar, S01 stum membesar skala 2,4 di depan lemari lalu mundur keluar kamar, S06 stum skala 1,6 melompati kursi, maneh digeser di S05/S06/S12/S14/S16. Sisa kontak = disengaja (peluk ban, bulu ke mata, kaleng di tangan, kaki di lantai).

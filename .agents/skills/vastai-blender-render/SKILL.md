@@ -7,6 +7,8 @@ description: Automatically rent a cost-effective Vast.ai GPU instance, render Bl
 
 This skill automates the full lifecycle: **Search → Create → Setup → Upload → Parallel Render → Download → Auto-Destroy**.
 
+> `<project>/assets` and other old asset paths are junctions into `Assets/` (single library). Plain `tar` packs a junction as an empty link: use `tools/vast_render/make_bundle.sh` (packs textures into the scenes) or `tar -h`. Never `rm -rf` those paths.
+
 ## Prerequisites
 - `VAST_API_KEY` is stored in Windows User environment variables.
 - `vastai` CLI (`v1.12.0+`) is installed at `C:\Users\user\.local\bin\vastai.exe`.
@@ -58,3 +60,6 @@ vastai destroy instance <INSTANCE_ID>
 vastai show instances
 ```
 Confirm `0 instances` remain and report the final credit balance (`vastai show user`).
+
+## Step 7: Load into Editor Video
+After QA of the downloaded shots, run `python tools/post/masuk_editor.py <project> --buka` (add `--shot renders/<folder>` if they are not in `renders/final/`). See `.agents/skills/educational-3d-director/references/editor-video.md`.

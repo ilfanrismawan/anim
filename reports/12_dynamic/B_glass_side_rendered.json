@@ -1,0 +1,27 @@
+{
+  "shot": {
+    "id": "B_glass_side",
+    "revision": 2,
+    "first": 328,
+    "last": 366,
+    "source_first": 328,
+    "mode": "layers",
+    "direction": [
+      -1.7,
+      -1.1,
+      0.8
+    ],
+    "end_direction": [
+      -1.45,
+      -1.25,
+      0.95
+    ],
+    "purpose": "Behind the glass: side view separates existing layers, framed along screen height for portrait"
+  },
+  "file": "D:\\Anim\\exports\\12_dynamic\\B_glass_side.mp4",
+  "bytes": 3416775,
+  "sha256": "f4a7ef94e3ba28ff01e360485b99b5271b84cda2069e3c9bf825b94b75ada1cf",
+  "frames": 39,
+  "source_sha256": "dba82bdaff7c1ef0a7f18944f6412849dd57640d504361ab3cc5ae1565774d8c",
+  "next_action": "Upload this clip and save it into the existing CapCut draft before the next render."
+}

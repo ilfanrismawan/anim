@@ -1,0 +1,63 @@
+{
+ "shot": "SHOT_09",
+ "file": "SHOT_09.blend",
+ "engine": "BLENDER_EEVEE",
+ "resolution": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "samples": 32,
+ "frame_range": [
+  1,
+  126
+ ],
+ "markers": {
+  "IN": 7,
+  "OUT": 120
+ },
+ "camera": "CAM_SHOT_09",
+ "lens_mm": 35.0,
+ "clip": [
+  0.0005000000237487257,
+  300.0
+ ],
+ "dof": {
+  "on": false,
+  "focus": null,
+  "fstop": 2.799999952316284
+ },
+ "cam_in": [
+  5.2349,
+  -4.1751,
+  -1.8633
+ ],
+ "target_in": [
+  5.3156,
+  -3.6669,
+  -1.9497
+ ],
+ "cam_out": [
+  1.8557,
+  -23.5029,
+  3.7137
+ ],
+ "target_out": [
+  0.0358,
+  -0.0247,
+  -0.0131
+ ],
+ "moving": true,
+ "sets": [
+  "SET_OrbitScale",
+  "CAMERA_LIGHTS"
+ ],
+ "libraries": [
+  "//..\\..\\assets\\orbital_station_generic.blend"
+ ],
+ "lights": [
+  "LGT_Sun"
+ ],
+ "text_objects": [],
+ "exposure": -0.20000000298023224
+}

@@ -1,0 +1,29 @@
+{
+  "video": "azab-apantat",
+  "checked": "2026-12-18",
+  "claims": [
+    {
+      "id": "ap-c01",
+      "claim": "Kata seperti 'hah?' untuk minta orang mengulang bentuknya sangat mirip di banyak bahasa di dunia (10 bahasa dibandingkan langsung, data terbitan 31 bahasa).",
+      "vo_wording": "Kata 'hah?' mirip di puluhan bahasa di dunia",
+      "status": "verified",
+      "sources": [
+        "Dingemanse, Torreira & Enfield 2013, PLOS ONE 8(11): e78273, doi:10.1371/journal.pone.0078273 — https://pmc.ncbi.nlm.nih.gov/articles/PMC3832628",
+        "Max Planck Institute press release — https://www.mpg.de/7605822/universals-conversation"
+      ],
+      "caveat": "Penulisnya menyebut klaimnya 'qualified': yang universal adalah fungsinya plus batasan bentuknya. Jangan bilang 'sama persis di semua bahasa'."
+    },
+    {
+      "id": "ap-c02",
+      "claim": "'Hah?/apa?' adalah alat perbaikan percakapan (other-initiated repair) yang dimiliki semua bahasa, dan dibentuk oleh kebutuhan percakapan, bukan bawaan lahir; tetap kata yang dipelajari.",
+      "vo_wording": "'Apa?' itu tombol darurat obrolan; kalau dipencet, mulut biasanya langsung ngulang",
+      "status": "verified (fungsi); inferensi (refleks 'langsung ngulang sebelum curiga')",
+      "sources": ["sama dengan ap-c01"],
+      "caveat": "Kalimat 'sebelum otak sempat curiga' adalah penyederhanaan cerita, bukan temuan studi. Di VO diberi kata 'biasana'."
+    }
+  ],
+  "not_used": [
+    "Ig Nobel untuk studi huh: tidak ditemukan di hasil pencarian, jangan disebut.",
+    "Echoic memory 2–4 dtk: terverifikasi tapi tidak dipakai setelah konsep diganti ke apantat (18 Des)."
+  ]
+}

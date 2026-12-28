@@ -1,0 +1,366 @@
+{
+  "schema_version": "1.0",
+  "project": "jamur-yang-mengendalikan-semut-jadi-zombie-ophiocordyceps",
+  "assets": [
+    {
+      "id": "CHR_ant",
+      "path": "assets/CHR_ant.blend",
+      "collection": "CHR_ant",
+      "builder": "scripts/build_ant.py",
+      "anchors": {
+        "rig": "RIG_ant",
+        "head_back_stalk": "ATT_head_back",
+        "brain": "ATT_brain_center",
+        "body": "ATT_body_center",
+        "mandible_tips": "ATT_mandible_tip.L/.R",
+        "feet": "ATT_leg_tip_<front|mid|hind>.<L|R>"
+      },
+      "controls": {
+        "RIG_ant['mandible_open']": "0 tertutup/terkunci .. 1 terbuka (rest 0.35)",
+        "RIG_ant['antenna_lift']": "-1..1",
+        "RIG_ant['gaster_tilt']": "-1..1",
+        "RIG_ant['infection']": "0 sehat .. 1 kusam/bercak pucat (driver ke semua part)"
+      },
+      "shots": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S12",
+        "S13",
+        "S14",
+        "S16"
+      ],
+      "notes": "Master semut pekerja Camponotus bergaya realistis-stilisasi, 28 bone, part rigid di-parent ke bone (belum skinning). Varian infected/cutaway/dead_stalk = Fase 3-4 sebagai turunan non-destruktif (link/append), bukan edit file ini. Crowd sehat = instance koleksi ini dengan infection=0.",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "preview": "previews/assets/",
+      "source_sha256": "de7c390365944b2ece154b166d08f1cfc511101b82a65ba97bb28e61ff0399a7",
+      "scale": "1 BU = 1 cm nyata; Z up; tanah Z=0"
+    },
+    {
+      "id": "PROP_sapling",
+      "path": "assets/PROP_sapling.blend",
+      "collection": "PROP_sapling",
+      "builder": "scripts/build_sapling.py",
+      "anchors": {
+        "root": "PROP_sapling_root",
+        "bite_point": "ATT_bite_vein (z=25.05 BU, klaim c03)",
+        "stem_base": "ATT_stem_base",
+        "target_leaf": "LEAF_target (+ _midrib, _vein_*)"
+      },
+      "shots": [
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S13",
+        "S14"
+      ],
+      "notes": "Semai ~38 cm, 7 daun. Urat daun utama & sekunder berupa geometri nyata di sisi bawah (abaksial). PROP_leaf_vein_closeup di shot plan dipenuhi oleh LEAF_target (tidak perlu aset terpisah).",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "preview": "previews/assets/",
+      "source_sha256": "779751148611ee9dc919de47fd4bdd5365336b68369bbb3669396ad2a6c1ff3b",
+      "scale": "1 BU = 1 cm nyata; Z up; tanah Z=0"
+    },
+    {
+      "id": "PROP_ruler",
+      "path": "assets/PROP_ruler.blend",
+      "collection": "PROP_ruler",
+      "builder": "scripts/build_ruler.py",
+      "anchors": {
+        "zero_mark": "ruler_body origin x=0",
+        "mark_25cm": "x=25"
+      },
+      "shots": [
+        "S06"
+      ],
+      "notes": "Penggaris kayu 30 cm, tick mm/cm dan angka 0-30 sebagai mesh (prop diegetik, bukan overlay).",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "preview": "previews/assets/",
+      "source_sha256": "cde27cc1bc566bff8266143167579fdea2db24033297ea17eae1f972bcaf31f3",
+      "scale": "1 BU = 1 cm nyata; Z up; tanah Z=0"
+    },
+    {
+      "id": "SET_forest_floor",
+      "path": "assets/SET_forest_floor.blend",
+      "collection": "SET_forest_floor",
+      "builder": "scripts/build_forest_floor.py",
+      "anchors": {
+        "trail_path": "PATH_ant_trail",
+        "trail_start": "ATT_trail_start",
+        "trail_end": "ATT_trail_end",
+        "nest": "ATT_nest_entrance",
+        "sapling_spot": "ATT_sapling_spot (8, 6)"
+      },
+      "shots": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "notes": "Patch lantai hutan 1x1 m detail tinggi + collection SET_rainforest_bg (tanah lanjutan, 10 batang berbanir, liana, pakis) untuk kedalaman. Jalur semut bersih dari serasah. LGT_preview_sun & WORLD_forest_preview hanya untuk preview; pencahayaan milik Fase 7. SET_rainforest_bg di shot plan = collection di file ini.",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "preview": "previews/assets/",
+      "source_sha256": "f50d61e422f3d4f6d0c34762421df151348bbe6da00db9e2bf94c151d7d121c9",
+      "scale": "1 BU = 1 cm nyata; Z up; tanah Z=0"
+    },
+    {
+      "id": "CHR_ant_cutaway",
+      "path": "assets/CHR_ant_cutaway.blend",
+      "collection": "CHR_ant + CHR_ant_internal",
+      "builder": "scripts/build_ant_cutaway.py",
+      "depends_on": [
+        "CHR_ant (appended; sumber tidak diubah, sha256 tetap)"
+      ],
+      "anchors": {
+        "rig": "RIG_ant",
+        "brain": "ASSET_ant_brain (collection)",
+        "fungus": "FX_fungus_cells (collection)",
+        "mandible_muscles": "ant_mandible_muscle.L/.R",
+        "apodemes": "ant_apodeme.L/.R"
+      },
+      "controls": {
+        "RIG_ant['shell_reveal']": "0..1 cangkang x-ray",
+        "RIG_ant['explode']": "0..1 cangkang tubuh membuka (S09)",
+        "RIG_ant['fungus_amount']": "0..1 sel jamur terlihat",
+        "RIG_ant['muscle_atrophy']": "0..1 otot rahang mengecil 42% & menggelap (c05)",
+        "RIG_ant['brain_glow']": "0..1 otak berpendar biru (S11)",
+        "(semua kontrol CHR_ant tetap ada)": ""
+      },
+      "claims": [
+        "c05",
+        "c06",
+        "c07",
+        "c17"
+      ],
+      "shots": [
+        "S08",
+        "S09",
+        "S11",
+        "S12"
+      ],
+      "notes": "Otot rahang (2x~110 serat), otot femur & toraks, otak 10 lobus, saluran cerna, ~1.300 sel jamur. Terverifikasi 0 dari 58.864 vertex sel jamur berada di dalam otak. Sel jamur digambar ~10x ukuran asli (ilustratif).",
+      "phase": "03-mechanism-components",
+      "status": "complete",
+      "preview": "previews/mechanism/",
+      "source_sha256": "e336a9b478b9037d5844313a800d237825ae3186fcd6d146502b1ca3abce80a2",
+      "scale": "1 BU = 1 cm nyata; Z up"
+    },
+    {
+      "id": "ASSET_ant_brain",
+      "path": "assets/CHR_ant_cutaway.blend",
+      "collection": "ASSET_ant_brain",
+      "builder": "scripts/build_ant_cutaway.py",
+      "anchors": {
+        "center": "brain_central"
+      },
+      "claims": [
+        "c06",
+        "c17"
+      ],
+      "shots": [
+        "S11"
+      ],
+      "notes": "Bukan file terpisah: collection di dalam CHR_ant_cutaway, menempel ke bone 'head'. Lobus: central body, 4 calyx mushroom body, optic L/R, antennal L/R, subesofagus.",
+      "phase": "03-mechanism-components",
+      "status": "complete",
+      "preview": "previews/mechanism/",
+      "source_sha256": "e336a9b478b9037d5844313a800d237825ae3186fcd6d146502b1ca3abce80a2",
+      "scale": "1 BU = 1 cm nyata; Z up"
+    },
+    {
+      "id": "ASSET_muscle_fungus_network",
+      "path": "assets/ASSET_muscle_fungus_network.blend",
+      "collection": "ASSET_muscle_fungus_network",
+      "builder": "scripts/build_muscle_network.py",
+      "anchors": {
+        "control": "CTRL_network",
+        "camera_rail": "PATH_flythrough (di atas permukaan berkas)",
+        "window": "ATT_window (serat F2 terbuka, sel di dalam)",
+        "bundle": "ATT_bundle_start/end"
+      },
+      "controls": {
+        "CTRL_network['network_growth']": "0 kosong -> 0.6 semua sel -> 1 + tabung penghubung",
+        "CTRL_network['cell_glow']": "0..1"
+      },
+      "claims": [
+        "c06"
+      ],
+      "shots": [
+        "S10"
+      ],
+      "notes": "Set mikro, SKALA 1 BU = 1 um. 6 serat otot (~20 um, garis sarkomer 2,5 um), 1.006 sel, 422 tabung penghubung; 60% sel tersambung (paper 59%); porsi volume jamur 13,3% (paper median 10%, rentang 4-38%). Ilustratif, bukan data scan.",
+      "phase": "03-mechanism-components",
+      "status": "complete",
+      "preview": "previews/mechanism/",
+      "source_sha256": "9b3b9e8982804c6ff648a61e1671e0905c357dcef5be473fb3a98a6e1679fe79",
+      "scale": "1 BU = 1 mikrometer"
+    },
+    {
+      "id": "CHR_ant_actions",
+      "path": "assets/CHR_ant_actions.blend",
+      "collection": "CHR_ant",
+      "builder": "scripts/build_ant_actions.py",
+      "depends_on": [
+        "CHR_ant (appended)"
+      ],
+      "actions": {
+        "ACT_walk_cycle": "24f cyclic, S14/S16",
+        "ACT_walk_erratic": "96f jalan sempoyongan, S01/S04 (c02)",
+        "ACT_convulse_fall": "40f kejang-jatuh-bangkit, S04 (c02)",
+        "ACT_climb_cycle": "24f cyclic, S05 (rig diputar ke batang)",
+        "ACT_bite_lock": "60f rahang terbuka lalu terkunci, S07/S08 (c03,c05)",
+        "ACT_dead_hang": "pose mati, S13"
+      },
+      "shots": [
+        "S01",
+        "S04",
+        "S05",
+        "S07",
+        "S08",
+        "S13",
+        "S14",
+        "S16"
+      ],
+      "claims": [
+        "c02",
+        "c03",
+        "c05"
+      ],
+      "notes": "Aksi in-place (tanpa perpindahan root); perpindahan di shot assembly lewat PATH_ant_trail / batang semai. Blender 5 slotted actions: assign action + action_slot = slots[0].",
+      "phase": "04-behavior-effects",
+      "status": "complete",
+      "preview": "previews/motion/",
+      "source_sha256": "901b4524556d81dfaa3ffd7c1a163c96d407efda67354d1aaa401eaf7c99a83d",
+      "scale": "1 BU = 1 cm nyata; Z up"
+    },
+    {
+      "id": "CHR_ant_dead_stalk",
+      "path": "assets/CHR_ant_dead_stalk.blend",
+      "collection": "SET_hero_deadant",
+      "builder": "scripts/build_dead_stalk.py",
+      "depends_on": [
+        "CHR_ant",
+        "CHR_ant_actions (ACT_dead_hang)",
+        "PROP_sapling"
+      ],
+      "anchors": {
+        "placement": "PLACE_ant_bite (matriks rig untuk shot gigitan hidup S07/S08)",
+        "spore_source": "ATT_ascoma (arah -Z = ke bawah)"
+      },
+      "controls": {
+        "RIG_ant['fungus_stage']": "0 baru mati -> 0.3 benang jamur di sambungan -> 0.75 tangkai -> 1 bantalan spora"
+      },
+      "shots": [
+        "S13",
+        "S14"
+      ],
+      "claims": [
+        "c03",
+        "c05",
+        "c08",
+        "c09"
+      ],
+      "notes": "Semut terbalik di bawah daun, rahang tepat di ATT_bite_vein (jarak 0,0 BU, tinggi 25,05 cm), tubuh menggantung 55 derajat. Tangkai 2,4 BU berakar tepat di ATT_head_back. Tanpa gore. Bantalan spora (ascoma) = ilustratif, tidak dinarasikan (c19).",
+      "phase": "04-behavior-effects",
+      "status": "complete",
+      "preview": "previews/motion/",
+      "source_sha256": "d9265a9b1a45d7727df165323bd2d9ed42ae87bffdde7356382c260a91af7fd0",
+      "scale": "1 BU = 1 cm nyata; Z up"
+    },
+    {
+      "id": "FX_spores",
+      "path": "assets/FX_spores.blend",
+      "collection": "FX_spores",
+      "builder": "scripts/build_fx_spores.py",
+      "controls": {
+        "<emitter>['spore_time']": "detik; driver ke input Time GN_spores",
+        "GN input Floor": "lantai relatif emitter; spora mendarat & diam"
+      },
+      "shots": [
+        "S03",
+        "S14"
+      ],
+      "claims": [
+        "c09",
+        "c18"
+      ],
+      "notes": "Geometry Nodes deterministik. FX_spores_discharge: ditembak ke bawah, mendarat ~2-3 dtk di Floor -23,5. FX_spores_drift: spora melayang untuk S03 tanpa menggambarkan rute masuk (c18 unverified). Blender 5.2: input modifier = modifiers[...].properties.inputs.Socket_N.value.",
+      "phase": "04-behavior-effects",
+      "status": "complete",
+      "preview": "previews/motion/",
+      "source_sha256": "4a2a3ce5f11acf3fade15d0e4161287e81ef0b70ffe9fb6eda142f76e04adddd",
+      "scale": "1 BU = 1 cm nyata; Z up"
+    },
+    {
+      "id": "CHR_ant_signal",
+      "path": "assets/CHR_ant_signal.blend",
+      "collection": "CHR_ant + CHR_ant_internal + FX_signal_pulse",
+      "builder": "scripts/build_signal_daynight.py",
+      "depends_on": [
+        "CHR_ant_cutaway (appended)"
+      ],
+      "controls": {
+        "RIG_ant['pulse_t']": "0..1.2 muka denyut dada -> ujung kaki",
+        "RIG_ant['doubt']": "0..1 denyut pecah/berkedip di ujung (mekanisme belum diketahui)"
+      },
+      "shots": [
+        "S12"
+      ],
+      "claims": [
+        "c07"
+      ],
+      "notes": "Denyut berasal dari jaringan jamur DADA (0 jalur menempel ke kepala/otak). Ilustrasi hipotesis kendali periferal (c07 qualified); VO wajib 'ilmuwan masih nyari tau'. Glow butuh bloom/glare di Fase 7.",
+      "phase": "04-behavior-effects",
+      "status": "complete",
+      "preview": "previews/motion/",
+      "source_sha256": "5c32043b89b87579aadb181816904de0c45ea5744f583b9f5acb9578f62fad47",
+      "scale": "1 BU = 1 cm nyata; Z up"
+    },
+    {
+      "id": "FX_daynight",
+      "path": "assets/FX_daynight.blend",
+      "collection": "LGT_daynight",
+      "builder": "scripts/build_signal_daynight.py",
+      "controls": {
+        "CTRL_daynight['day_time']": "hari (0 malam, 0.5 siang, 1.5 siang berikutnya)",
+        "CTRL_daynight['sun_heading']": "rad"
+      },
+      "shots": [
+        "S07",
+        "S13"
+      ],
+      "claims": [
+        "c04"
+      ],
+      "notes": "Matahari 7 derajat dari zenit saat tengah hari (cue S07 'pas tengah hari'), bulan biru lemah di malam hari, warna world ikut berubah. Pencahayaan sinematik tetap milik Fase 7.",
+      "phase": "04-behavior-effects",
+      "status": "complete",
+      "preview": "previews/motion/",
+      "source_sha256": "c1ac8ccd5de6922aa40bae4df4afacfc91b52b9604d6f48e885c699abec15de0",
+      "scale": "1 BU = 1 cm nyata; Z up"
+    }
+  ],
+  "notes": "Fase 2-4 selesai 28-29 Nov 2026. Hash = sha256 file .blend saat selesai; jangan menimpa, buat file turunan baru.",
+  "pending": {
+    "phase5_6": "tidak relevan terpisah (tidak ada kontroler/UI); perilaku teramati sudah tercakup di aksi & FX Fase 4 - lihat README",
+    "phase7": [
+      "look-dev & pencahayaan per shot, bloom/glare untuk denyut & spora, latar hemolimfa S10, sudut kamera S11 agar otak terbaca bersih"
+    ],
+    "later": [
+      "CHR_hiker_feet (S15)"
+    ]
+  }
+}

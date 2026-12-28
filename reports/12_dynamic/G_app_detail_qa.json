@@ -1,0 +1,13 @@
+{
+  "seconds_per_frame": 8.335793097813925,
+  "decoded_frame_count_verified": 45,
+  "source_unchanged": true,
+  "qa": "Three final keyframes and nine-frame motion contact sheet inspected. Original Gallery UI complete; native notch and tiles retained. No overlay, geometry or UI gesture changes.",
+  "frames": 45,
+  "render_seconds": 375.1106894016266,
+  "shot": "G_app_detail",
+  "resolution": [
+    1080,
+    1920
+  ]
+}

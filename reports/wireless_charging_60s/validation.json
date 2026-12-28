@@ -1,0 +1,17 @@
+{
+  "shots": 9,
+  "frames": 1800,
+  "seconds": 60,
+  "narration_words": 133,
+  "no_frame_gaps_or_overlaps": true,
+  "all_claim_refs_resolve": true,
+  "all_12_blends_read": true,
+  "all_source_hashes_unchanged": true,
+  "source_images_missing": [
+    "D:\\Anim\\Assets\\Woman_01.blend"
+  ],
+  "timing_verified_with_audio": false,
+  "visual_qa_performed": false,
+  "new_blend_created": false,
+  "render_performed": false
+}

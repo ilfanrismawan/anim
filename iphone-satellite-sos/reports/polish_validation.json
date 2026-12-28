@@ -1,0 +1,88 @@
+{
+ "env_mountain": {
+  "errors": [],
+  "notes": [
+   "new info properties (not controls of old assets): ['ENV_GrassTufts.count', 'ENV_Outcrops.count']"
+  ],
+  "control_tests": 3,
+  "compared_values": 7542,
+  "differing_values": 0,
+  "objects_before": 835,
+  "objects_after": 1654,
+  "triangles_before": 40620,
+  "triangles_after": 42704,
+  "status": "PASS"
+ },
+ "char_hiker": {
+  "errors": [],
+  "notes": [],
+  "control_tests": 2,
+  "compared_values": 372,
+  "differing_values": 0,
+  "objects_before": 63,
+  "objects_after": 92,
+  "triangles_before": 3558,
+  "triangles_after": 5674,
+  "status": "PASS"
+ },
+ "char_operator": {
+  "errors": [],
+  "notes": [],
+  "control_tests": 0,
+  "compared_values": 0,
+  "differing_values": 0,
+  "objects_before": 34,
+  "objects_after": 58,
+  "triangles_before": 1776,
+  "triangles_after": 3816,
+  "status": "PASS"
+ },
+ "space_set": {
+  "errors": [],
+  "notes": [],
+  "control_tests": 4,
+  "compared_values": 960,
+  "differing_values": 0,
+  "objects_before": 80,
+  "objects_after": 127,
+  "triangles_before": 37892,
+  "triangles_after": 42590,
+  "status": "PASS"
+ },
+ "fx_concepts": {
+  "errors": [],
+  "notes": [],
+  "control_tests": 10,
+  "compared_values": 4020,
+  "differing_values": 0,
+  "objects_before": 106,
+  "objects_after": 181,
+  "triangles_before": 3732,
+  "triangles_after": 8528,
+  "status": "PASS"
+ },
+ "relay_room": {
+  "errors": [],
+  "notes": [],
+  "control_tests": 2,
+  "compared_values": 798,
+  "differing_values": 0,
+  "objects_before": 132,
+  "objects_after": 352,
+  "triangles_before": 3388,
+  "triangles_after": 10908,
+  "status": "PASS"
+ },
+ "phone_ui_sos": {
+  "errors": [],
+  "notes": [],
+  "control_tests": 15,
+  "compared_values": 6570,
+  "differing_values": 0,
+  "objects_before": 92,
+  "objects_after": 137,
+  "triangles_before": 6360,
+  "triangles_after": 8684,
+  "status": "PASS"
+ }
+}

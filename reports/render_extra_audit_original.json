@@ -1,0 +1,22 @@
+{
+  "file_textures": [
+    {
+      "name": "14 pro max screen.png",
+      "available": true,
+      "packed": true
+    },
+    {
+      "name": "UI_ActualDisplayFootprintMask",
+      "available": true,
+      "packed": true
+    }
+  ],
+  "world_volume_links": {
+    "FIELD_StudioWorld": false,
+    "WORLD08_Everyday": false,
+    "WORLD08_Product": false,
+    "WORLD08_Technical": false
+  },
+  "shader_material_count": 90,
+  "local_adapters": []
+}

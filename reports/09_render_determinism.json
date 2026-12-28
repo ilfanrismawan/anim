@@ -1,0 +1,20 @@
+{
+  "frame": 1237,
+  "scrub_paths": [
+    [
+      1,
+      1237
+    ],
+    [
+      1700,
+      1237
+    ]
+  ],
+  "rgb_pixel_identical": true,
+  "maximum_channel_difference": 0,
+  "resolution": [
+    270,
+    480
+  ],
+  "fix": "Absolute reset to stored hand base location before contact offset calculation."
+}

@@ -1,11 +1,18 @@
 ---
 name: educational-3d-director
-description: "Research and fact-check surprising educational topics; plan, build, animate, validate, and render reusable 60 fps Blender 5.2+ Eevee 3D explainers across niches with anti-repeat-QC guardrails; prepare FFmpeg and CapCut Pro post-production handoffs. Use for unknown facts, topic discovery/ranking, storyboard, asset reuse, phased bpy production, cinematic TikTok/Reels video, contact-sheet QA, and editorial handoff. Do not use for simple text-only questions or basic image edits."
+description: "Research and fact-check surprising educational topics; plan, build, animate, validate, and render reusable 60 fps Blender 5.2+ Eevee 3D explainers across niches with anti-repeat-QC guardrails; load finished shots, VO, subtitles and SFX into the channel's own Editor Video app. Use for unknown facts, topic discovery/ranking, storyboard, asset reuse, phased bpy production, cinematic TikTok/Reels video, contact-sheet QA, and editorial handoff. Do not use for simple text-only questions or basic image edits."
 ---
 
-# Educational 3D Director v5.2 — Virtual Cinematography → Eevee 5.2+ → CapCut-First
+# Educational 3D Director v5.2 — Virtual Cinematography → Eevee 5.2+ → Editor Video
 
 Build **mechanism-first educational animations** (default **9:16, 1080×1920, 60 fps**) using Blender and Python (`bpy`) with independent, reusable assets, strict contact-sheet QC, and phase gates. This skill works in Gemini Chat, Codex, and Claude Code and must adapt to the *actual* installed Blender version and workspace.
+
+## CRITICAL: SINGLE ASSET LIBRARY (repo `D:\Anim`, overrides any other asset location rule)
+
+- Before modeling, sourcing audio, or researching, search the library: `python tools/library/library.py cari <keyword>` or read `Assets/README.md`. Reuse or derive from what exists; build new only when nothing fits, and name what you checked.
+- Store results in the library: models/textures `Assets/<project>/assets/`, voice `Assets/<project>/vo/`, SFX `Assets/<project>/sfx/`, research `Assets/dokumen/riset/<project>/`, lessons `Assets/dokumen/learnings/`.
+- Scripts may still write to `<project>/assets` or `<project>/research`; then run `python tools/library/library.py pindah --jalankan`, `katalog`, and `cek`.
+- Old paths are junctions into the library. Never delete them recursively (`rm -rf`, `Remove-Item -Recurse`): that erases library content.
 
 ## CRITICAL v5 VIRTUAL CINEMATOGRAPHY UPGRADE
 
@@ -14,15 +21,23 @@ Build **mechanism-first educational animations** (default **9:16, 1080×1920, 60
 - Each shot must record a specific new reveal, focal target, angle, camera move, movement purpose, shot size, beginning/ending composition, transition rationale, and any geometry/scale trick. A camera alone cannot move through opaque material and reveal internals; use shot-scoped cutaway or visibility controls or a matched scaled set. Do not destructively edit previous assets.
 - Mix spectacular shots with orientation/locked-off shots, and vary shot angle, size, axis, and movement. Never fill time with repeated phone orbit/zoom or arbitrary camera motion. Render a contact sheet and short motion tests **before** full-resolution Eevee shot production.
 - Run `scripts/validate_shot_diversity.py` AND `scripts/validate_virtual_cinematography.py` on `shot_plan.json`, then generate per-shot execution guides with `scripts/build_camera_briefs.py` when running in local script-capable environments (otherwise apply these checks manually). Warnings require creative review, not blind autofilling.
-- **Preserve v4 CapCut rules:** Eevee-only, clean shots without baked editorial overlays, one independent shot MP4 at a time, CapCut for all assembly/VO/word-by-word subtitles/transitions/SFX. Never stitch shots in Blender/FFmpeg and never claim native CapCut editing without verified capability.
+- **Assembly rules:** Eevee-only, clean shots without baked editorial overlays, one independent MP4 per shot. Assembly, VO, word-by-word subtitles and SFX live in **Editor Video**, the channel's own app; CapCut is no longer used. Read `references/editor-video.md`. Never stitch shots in Blender/FFmpeg.
+
+## CRITICAL COMPOSITION & FRAMING (v5.3, overrides "center the subject" habits)
+
+- Read `references/composition-framing.md` **before placing any camera**. Frame like a cinematographer: rule of thirds (eyes on the upper-third line, subject on a vertical third with look/lead room), deliberate center/symmetry only with a written reason (confrontation, deadpan comedy, symmetric POV corridor), foreground–midground–background depth, leading lines, frame-within-frame, and visual hierarchy through light/contrast/focus.
+- Respect the 1080×1920 TikTok map: key subject inside `x 0.06–0.86, y 0.34–0.91` (normalized, y from bottom); keep faces, screens and diegetic text out of the channel subtitle band (`y 0.234–0.323`), the bottom caption zone and the right button column.
+- Do **not** aim cameras with a plain `look_at`/`TRACK_TO` at the subject (that always centers it). Use `scripts/compose_camera.py`: `aim_at_screen(cam, target, *UPPER_RIGHT)` (or another thirds/phi point), `key_composed(...)` for moving cameras so start **and** end compositions are framed, `distance_for_height(...)` to size CU/MCU, and `setup_guides(cam)` for viewport thirds/safe areas.
+- Vary lens family (wide 18–24, normal 35–50, long 85–135), camera height and angle by meaning (low = threat, high = vulnerable, eye level = relatable POV); never default every shot to 35mm from chest height. Mix ≈60% MCU/CU/ECU, 30% MS/MLS, 10% WS. Never crop at joints; avoid tangents and background mergers. Keep the 180° and 30° rules between shots.
+- Before rendering: `blender -b file.blend -P scripts/compose_camera.py -- --check --targets <objs> --frames <f,...>`; on contact sheets use `-- --overlay in.png out.png` to draw thirds + subtitle/UI zones. Record `shot_size, angle, lens_mm, subject_screen_pos, composition_rule, foreground, negative_space` per shot and fill the QC Komposisi checklist.
 
 ## CRITICAL v4 STOP RULES (override all earlier broad production language)
 
-- **NEVER assemble or concatenate completed shots inside Blender, Blender VSE, Blender compositor, or FFmpeg.** Blender produces **only** independent 3D shots; FFmpeg may encode a **single** shot into MP4. Final film assembly happens **only in CapCut Pro**.
-- **Per-shot editorial gate:** render ONE shot using Eevee → QA → encode that shot MP4 → prepare handoff → STOP and require actual CapCut import/edit confirmation before proceeding to next shot by default. Do not claim a clip was inserted into or edited in CapCut unless a user confirmed it or a genuinely connected graphical operator performed and verified it. No native CapCut automation is bundled.
+- **NEVER assemble or concatenate completed shots inside Blender, Blender VSE, Blender compositor, or FFmpeg.** Blender produces **only** independent 3D shots; FFmpeg may encode a **single** shot into MP4. Final assembly happens **only in Editor Video**, and the owner does the export.
+- **Delivery gate:** render → QA each shot → once **all** shots pass, run `python tools/post/masuk_editor.py <project> --buka` as part of the render task, without waiting to be asked. It places shots, VO, subtitles, SFX and BGM on the timeline. If it prints `BELUM MASUK`, nothing was written: fix the cause. Never claim the project is in the editor unless the command succeeded; report its counts. Batch rendering is the default; there is no per-shot confirmation stop.
 - **Dynamic storyboard & shot pacing (4–7s/shot):** choose shot count from narrative: typically **12–20 distinct shots for ~60–85 seconds**, targeting **4–7 seconds per shot**. Never hold a single static angle for 10–13 seconds; split long narration beats into sub-shots (`S02A/S02B`, `S05A/S05B`, etc.) with distinct rooms, exterior establishing context, or camera scales. Each shot reveals new information; more cuts alone do not guarantee engagement.
-- **No Blender overlay:** do not burn captions, labels, arrows, technical diagrams as 2D overlays, watermarks, or debug screens; actual 3D mechanisms and diegetic phone/device UI are allowed. Word-by-word subtitles and other editorial finishes are added **inside CapCut**.
-- **VO-first editing:** write natural Indonesian matched to the target audience (default ~7-year-old plain language unless overridden by an active channel-specific style guide), avoid ambiguous loanwords that confuse viewers (e.g., replace *"trans"* with *"setengah sadar"* or *"kayak kesurupan"*), record/select approved VO, align real word timing, and make/adjust per-shot durations to narration. Subtitles, transitions, scene SFX, transition SFX, and BGM/ducking belong only to CapCut finishing.
+- **No Blender overlay:** do not burn captions, labels, arrows, technical diagrams as 2D overlays, watermarks, or debug screens; actual 3D mechanisms and diegetic phone/device UI are allowed. Word-by-word subtitles are added **inside Editor Video**.
+- **VO-first editing:** write natural Indonesian matched to the target audience (default ~7-year-old plain language unless overridden by an active channel-specific style guide), avoid ambiguous loanwords that confuse viewers (e.g., replace *"trans"* with *"setengah sadar"* or *"kayak kesurupan"*), record/select approved VO, align real word timing, and make/adjust per-shot durations to narration. Subtitles, transitions, scene SFX, transition SFX, and BGM/ducking belong only to Editor Video.
 - If these rules conflict with older project prompts, phase docs, or inherited Blender master timelines, follow THIS section. A Blender master timeline is allowed strictly as a technical preview/reference, **never as final stitched movie**.
 
 ## Blender EEVEE 5.2+ & Anti-Repeat-QC Guardrails
@@ -76,8 +91,8 @@ Apply these technical constraints on every generated `bpy` asset script, shot sc
 9. **Validate actual outputs.** Inspect representative renders and contact sheets if image access exists, reopen generated `.blend`, verify objects, animation controls, shot framing, scene links, and frame/output files. Do not claim validation or final video production unless checks were executed.
 10. **Eevee-only rendering + clean frames.** All final 3D frames must use Blender Eevee, rendering separate shots; no explanatory/text/subtitle/debug overlay baked into Blender. Preserve scene-native UI where narratively relevant. Do not switch to Cycles without explicit user-requested policy change.
 11. **Cost/performance:** render blocking stills/contact sheets first, short motion tests second, full low-resolution preview third, and final PNG sequence/MP4 only after QA. Preserve resumable frame sequences and do not overwrite valid outputs unnecessarily.
-12. **Incremental CapCut Pro delivery.** Every finished, verified shot must immediately generate its own CapCut-ready MP4 and handoff entry. Final editing in CapCut Pro includes **word-by-word subtitles**, transitions, scene SFX and transition SFX, VO/music. Word timing requires actual recorded audio/aligned timestamps or manual verification. Do not claim automatic CapCut project manipulation.
-13. **Post-production:** Blender separate shot frames → FFmpeg encode *each individual shot* → confirmed CapCut Pro editorial handoff. Generate EDL CSV and word-level SRT only from verified word timing data. Do not claim native CapCut project creation or CapCut GUI automation.
+12. **Editor Video delivery.** When every shot is verified, load the project into Editor Video with `tools/post/masuk_editor.py` (see `references/editor-video.md`): separate shot MP4s, VO, **word-by-word subtitles**, SFX and optional BGM. Word timing requires actual recorded audio/aligned timestamps or manual verification. For a revised shot, replace the MP4 under the same name and run it again; the owner's edits are kept. Ask before `--timpa` or `--teks-baru`, which discard edits.
+13. **Post-production:** Blender separate shot frames → FFmpeg encode *each individual shot* → `postproduction/capcut_handoff/` (legacy folder name) → Editor Video. Generate word-level SRT only from verified word timing data. Do not export or build a joined video unless asked.
 14. **Completion response:** summarize completed scope, actual file paths, preview status, validation findings, blockers, and next stage. Never pretend background work is happening.
 
 ## Trigger examples
@@ -88,7 +103,7 @@ Apply these technical constraints on every generated `bpy` asset script, shot sc
 - "Lanjutkan tahap berikutnya dari proyek penjelasan layar sentuh".
 - "Perbaiki Blender scene yang broken tanpa mengubah source assets".
 - "Cari fakta unik yang benar-benar terbukti, pilih yang menarik untuk animasi 3D".
-- "Buat EDL, subtitle SRT dan paket editing CapCut Pro dari shot Blender".
+- "Masukkan shot, VO, subtitle, dan SFX yang sudah jadi ke Editor Video".
 
 ## Phase selection
 
@@ -101,7 +116,7 @@ Apply these technical constraints on every generated `bpy` asset script, shot sc
 | 4 Behavior/effects | physical/chemical/mechanical abstracted mechanism | cause → effect, deterministic control |
 | 5 Data/logic | controller, signal, process, procedural sequence as needed | measured vs conceptual distinguished |
 | 6 Observable response | UI, motion result, output state, environmental change | consistent with upstream mechanism |
-| 7 Cinematography | lighting, set, cameras, composition | mobile-readable shot renders |
+| 7 Cinematography | lighting, set, cameras, composition (`references/composition-framing.md`, `compose_camera.py --check`) | mobile-readable shot renders with thirds/safe-zone overlay QA |
 | 8 Assembly | linked assets, timing, audio and shots | continuity/end-to-end events validated |
 | 9 Final | contact-sheet QA, PNG frames, encode, report | all output paths verified |
 
@@ -124,9 +139,9 @@ These are **adaptable phase types**, not mandatory fixed steps. A masonry explai
 
 When asked "cari fakta unik", start with a sourced and scored candidate list; do not immediately model. Treat `research_required` as a stop before factual animation. Cite actual sources in research handoffs, not guessed URLs.
 
-## FFmpeg + CapCut Pro mode
+## FFmpeg + Editor Video mode
 
-When user has CapCut Pro, prefer Blender for 3D + FFmpeg for mechanical video encoding + CapCut Pro for editorial pace, VO, SFX, BGM and subtitles. Supply timed word-level SRT only from real audio-derived word timings or verified drafts. Do not fabricate VO files or native CapCut projects.
+Use Blender for 3D, FFmpeg for mechanical per-shot encoding, and Editor Video for pace, VO, SFX, BGM and subtitles. Supply timed word-level SRT only from real audio-derived word timings or verified drafts. Do not fabricate VO files. In a workspace without `tools/editor/`, deliver the per-shot MP4s and handoff folder and say that assembly is still to do.
 
 ## Mandatory v5.2 production gate
 
@@ -135,8 +150,8 @@ Before committing any new episode, confirm:
 2. Storyboard pacing stays dynamic (**4–7s/shot**) with dressed sets, verified prop orientations/grounding, unified human silhouettes, and readable hero prop markers.
 3. Blender shot renders use Eevee 5.2+ at `60 fps` (`9:16`, `1080×1920`) with time-based keyframes (`f_at(sec)`), `USE_VOLUME_HAZE = False`, OLED anti-glare diegetic screens, `visible_shadow = False` on moving flashlight housings, no doorway light blocking, no white blowout, no body/door camera clipping, and zero baked explanatory overlays.
 4. Contact-sheet QC (`preview_SXX.png`/`contact_SXX.png` at `0%, 25%, 50%, 75%, 100%` + `contact_MASTER_ALL.png`) is generated and inspected before full-resolution shot rendering.
-5. Every finished shot is rendered to PNG via absolute Windows paths, separately encoded via external FFmpeg, and placed in a CapCut handoff folder with transition/SFX cue sheets.
-6. Word-by-word subtitle output is created only from trustworthy audio-derived timings, and a finished shot is never treated as imported into CapCut without direct confirmation.
+5. Every finished shot is rendered to PNG via absolute Windows paths, separately encoded via external FFmpeg into `renders/final/<ID>.mp4`, with subtitle and SFX files in the handoff folder.
+6. Word-by-word subtitle output is created only from trustworthy audio-derived timings, and the project counts as delivered only after `masuk_editor.py` succeeds and its shot/text/SFX counts match the storyboard.
 
 ## Guardrail QC Terbaru (Anti-Error Berulang)
 - **VO & Whisper (Windows/Python 3.14):** Gunakan `faster-whisper` (`small`, `cpu`, `int8`) dengan dekode MP3 lewat FFmpeg ke PCM `float32` mono `16kHz` (bypass `av.open`). Kunci *frame range* 60 fps ke timestamp Whisper asli dan deteksi `blender.exe` otomatis dari `C:\Program Files\Blender Foundation\Blender*\blender.exe`.

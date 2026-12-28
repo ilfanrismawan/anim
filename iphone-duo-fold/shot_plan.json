@@ -1,0 +1,1165 @@
+{
+  "fps": 60,
+  "total_frames": 4779,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "voiceover": "audio/voice_over.mp3",
+  "timing_status": "shot cuts from audio-derived word timings (faster-whisper medium + script alignment); cut 0.12 s before each shot's first word",
+  "shots": [
+    {
+      "id": "SHOT_01",
+      "beat": "hook",
+      "start_frame": 1,
+      "end_frame": 307,
+      "duration_seconds": 5.117,
+      "purpose": "Ponsel ini bisa dilipat",
+      "new_information": "Ponsel ini bisa dilipat",
+      "narration": "ieu ipon Duo. Layarnyahh bisa dibuka dan dilipat seperti buku.",
+      "subject": "Tangan membuka iPhone Duo dari setengah terlipat sampai rata",
+      "assets": [
+        "duo_exterior_v2",
+        "Assets/02_human_hand.blend (user model; append, do not recreate)",
+        "Assets/08_cinematic_environment.blend: ENV_EverydayDesk + LIGHT_Everyday + WORLD08_Everyday (appended, scale 0.07)"
+      ],
+      "controls": {
+        "fold": [
+          0.6,
+          0.0
+        ],
+        "inner_glow": [
+          1.2,
+          1.2
+        ]
+      },
+      "shot_size": "medium",
+      "angle_family": "low-angle hero",
+      "camera_move": "dolly-push",
+      "movement_family": "dolly",
+      "camera_angle_reason": "Sudut rendah membuat ponsel terasa besar dan menjadi tokoh utama",
+      "camera_movement_reason": "Dorongan pelan mengikuti gerak membuka, berhenti saat layar rata",
+      "focal_target": "ANCHOR_Hinge",
+      "movement_start": "Ponsel setengah terlipat di tangan, engsel di tengah bawah bingkai",
+      "movement_end": "Layar rata memenuhi dua pertiga bingkai",
+      "camera_rig": "CAM_SHOT_01",
+      "lens_mm_or_ortho": "50",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Tangan dan dua paruh layar",
+      "transition_intent": "Potong langsung ke tampak atas tepat saat layar rata",
+      "claim_ids": [
+        "duo-01"
+      ],
+      "visualization_type": "illustrative",
+      "scientific_disclaimer": "",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 0.0,
+      "vo_end_s": 5.12,
+      "script_lines": [
+        1
+      ],
+      "scene_file": "scenes/shots/SHOT_01.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_01.mp4",
+      "environment": "oak desk set from the user's 08_cinematic_environment"
+    },
+    {
+      "id": "SHOT_02",
+      "beat": "question",
+      "start_frame": 308,
+      "end_frame": 490,
+      "duration_seconds": 3.05,
+      "purpose": "Ada satu bagian layar yang harus ikut melengkung",
+      "new_information": "Ada satu bagian layar yang harus ikut melengkung",
+      "narration": "Coba liat bagian tengahnyah, tempat layar ditekuk.",
+      "subject": "Garis tengah layar di atas engsel",
+      "assets": [
+        "duo_exterior_v2",
+        "Assets/08_cinematic_environment.blend: ENV_EverydayDesk + LIGHT_Everyday + WORLD08_Everyday (appended, scale 0.07)"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          0.0
+        ]
+      },
+      "shot_size": "close-up",
+      "angle_family": "high-angle over-table",
+      "camera_move": "lateral-truck",
+      "movement_family": "truck",
+      "camera_angle_reason": "Dari atas, garis lipat terlihat lurus dari ujung ke ujung",
+      "camera_movement_reason": "Geser menyusuri garis lipat agar mata mengikuti panjangnya",
+      "focal_target": "DUO_HingeStrip",
+      "movement_start": "Garis lipat masuk dari bawah bingkai",
+      "movement_end": "Garis lipat keluar di atas bingkai",
+      "camera_rig": "CAM_SHOT_02",
+      "lens_mm_or_ortho": "65",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Dua paruh layar kiri-kanan",
+      "transition_intent": "Potong ke tampak tiga perempat saat garis lipat di tengah",
+      "claim_ids": [],
+      "visualization_type": "illustrative",
+      "scientific_disclaimer": "",
+      "fact_status": "no factual claim",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 5.12,
+      "vo_end_s": 8.16,
+      "script_lines": [
+        2
+      ],
+      "scene_file": "scenes/shots/SHOT_02.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_02.mp4",
+      "environment": "oak desk set from the user's 08_cinematic_environment"
+    },
+    {
+      "id": "SHOT_03",
+      "beat": "question",
+      "start_frame": 491,
+      "end_frame": 628,
+      "duration_seconds": 2.3,
+      "purpose": "Pertanyaan utama video: layar melengkung tapi utuh",
+      "new_information": "Pertanyaan utama video: layar melengkung tapi utuh",
+      "narration": "Kenapa layarnya tidak pecah saat dilipat?",
+      "subject": "Ponsel membeku setengah terlipat",
+      "assets": [
+        "duo_exterior_v2",
+        "Assets/08_cinematic_environment.blend: ENV_EverydayDesk + LIGHT_Everyday + WORLD08_Everyday (appended, scale 0.07)"
+      ],
+      "controls": {
+        "fold": [
+          0.5,
+          0.5
+        ]
+      },
+      "shot_size": "medium",
+      "angle_family": "eye-level three-quarter",
+      "camera_move": "small-orbit",
+      "movement_family": "orbit",
+      "camera_angle_reason": "Tiga perempat menunjukkan dua paruh dan sudut lipatnya sekaligus",
+      "camera_movement_reason": "Busur kecil di sekitar momen yang dibekukan memberi waktu untuk bertanya",
+      "focal_target": "CAM_Target_Duo",
+      "movement_start": "Paruh kiri di depan",
+      "movement_end": "Paruh kanan di depan, engsel menghadap kamera",
+      "camera_rig": "CAM_SHOT_03",
+      "lens_mm_or_ortho": "45",
+      "reveal_technique": "bullet_time_orbit",
+      "reveal_reason": "Membekukan momen lipat supaya penonton fokus pada bagian yang melengkung",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Engsel tetap di tengah bingkai",
+      "transition_intent": "Potong ke tampak samping yang diam sebagai jangkar arah",
+      "claim_ids": [],
+      "visualization_type": "illustrative",
+      "scientific_disclaimer": "",
+      "fact_status": "no factual claim",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 8.16,
+      "vo_end_s": 10.46,
+      "script_lines": [
+        3
+      ],
+      "scene_file": "scenes/shots/SHOT_03.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_03.mp4",
+      "environment": "oak desk set from the user's 08_cinematic_environment"
+    },
+    {
+      "id": "SHOT_04",
+      "beat": "map",
+      "start_frame": 629,
+      "end_frame": 954,
+      "duration_seconds": 5.433,
+      "purpose": "Dua tempat yang akan dijelajahi: engsel di bawah dan layar di dalam V",
+      "new_information": "Dua tempat yang akan dijelajahi: engsel di bawah dan layar di dalam V",
+      "narration": "INNAMMAA SYUDUDUU!! Rahasianyah ada di dua tempat! Eskoli inaskalay!!",
+      "subject": "Ponsel dari samping, bentuk V terbuka",
+      "assets": [
+        "duo_exterior_v2",
+        "Assets/08_cinematic_environment.blend: ENV_EverydayDesk + LIGHT_Everyday + WORLD08_Everyday (appended, scale 0.07)"
+      ],
+      "controls": {
+        "fold": [
+          0.5,
+          0.5
+        ]
+      },
+      "shot_size": "medium",
+      "angle_family": "side-on cross-section",
+      "camera_move": "locked",
+      "movement_family": "locked",
+      "camera_angle_reason": "Dari samping, engsel dan tebal layar terlihat dalam satu bingkai",
+      "camera_movement_reason": "Kamera diam setelah busur; jangkar arah sebelum pindah skala",
+      "focal_target": "ANCHOR_Hinge",
+      "movement_start": "Bentuk V di tengah",
+      "movement_end": "Sama (diam)",
+      "camera_rig": "CAM_SHOT_04",
+      "lens_mm_or_ortho": "60",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Tabung engsel di bawah bingkai",
+      "transition_intent": "Cocokkan bentuk tabung engsel dengan penutup engsel besar di shot berikut (portal di CapCut)",
+      "claim_ids": [],
+      "visualization_type": "illustrative",
+      "scientific_disclaimer": "",
+      "fact_status": "no factual claim",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 10.46,
+      "vo_end_s": 15.9,
+      "script_lines": [
+        4,
+        5
+      ],
+      "scene_file": "scenes/shots/SHOT_04.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_04.mp4",
+      "environment": "oak desk set from the user's 08_cinematic_environment"
+    },
+    {
+      "beat": "map",
+      "purpose": "Dua tempat yang akan dijelajahi ditunjuk satu per satu: engsel, lalu layar",
+      "new_information": "Urutan cerita: pertama engsel, kedua lapisan layar",
+      "subject": "Ponsel setengah terlipat; kamera menoleh dari engsel ke layar",
+      "assets": [
+        "duo_exterior_v2",
+        "Assets/08_cinematic_environment.blend: ENV_EverydayDesk + LIGHT_Everyday + WORLD08_Everyday (appended, scale 0.07)"
+      ],
+      "controls": {
+        "fold": [
+          0.5,
+          0.5
+        ]
+      },
+      "shot_size": "close-up",
+      "angle_family": "eye-level three-quarter",
+      "camera_move": "pan-tilt",
+      "movement_family": "pan-tilt",
+      "camera_angle_reason": "Tiga perempat dekat: engsel dan permukaan layar ada dalam satu bingkai",
+      "camera_movement_reason": "Menoleh dari engsel ke layar mengikuti hitungan 1 dan 2 di narasi",
+      "focal_target": "ANCHOR_Hinge",
+      "movement_start": "Engsel di tengah bingkai",
+      "movement_end": "Layar kanan di tengah bingkai",
+      "camera_rig": "CAM_SHOT_05",
+      "lens_mm_or_ortho": "55",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Engsel di bawah bingkai",
+      "transition_intent": "Potong ke model engsel besar dari atas",
+      "claim_ids": [],
+      "visualization_type": "illustrative",
+      "scientific_disclaimer": "",
+      "fact_status": "no factual claim",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender",
+      "id": "SHOT_05",
+      "start_frame": 955,
+      "end_frame": 1177,
+      "duration_seconds": 3.717,
+      "vo_start_s": 15.9,
+      "vo_end_s": 19.62,
+      "narration": "1. engsel, dan 2. lapisan layarnya.",
+      "script_lines": [
+        6
+      ],
+      "scene_file": "scenes/shots/SHOT_05.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_05.mp4",
+      "environment": "oak desk set from the user's 08_cinematic_environment"
+    },
+    {
+      "id": "SHOT_06",
+      "beat": "hinge",
+      "start_frame": 1178,
+      "end_frame": 1396,
+      "duration_seconds": 3.65,
+      "purpose": "Engsel bukan satu batang, tapi banyak bagian",
+      "new_information": "Engsel bukan satu batang, tapi banyak bagian",
+      "narration": "Engsel ini dibuat dari lebih dari seratus bagian kecil.",
+      "subject": "Model engsel besar terbuka, roda gigi dan penopang terlihat",
+      "assets": [
+        "hinge_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          0.0
+        ]
+      },
+      "shot_size": "wide",
+      "angle_family": "top-down orthographic",
+      "camera_move": "crane-down",
+      "movement_family": "pedestal",
+      "camera_angle_reason": "Dari atas, banyak bagian terlihat berjajar tanpa saling menutupi",
+      "camera_movement_reason": "Turun dari jauh ke dekat menunjukkan jumlah bagian",
+      "focal_target": "CAM_Target_Hinge",
+      "movement_start": "Penutup engsel memenuhi bingkai seperti tabung engsel shot 4",
+      "movement_end": "Seluruh deretan roda gigi dan magnet terlihat",
+      "camera_rig": "CAM_SHOT_06",
+      "lens_mm_or_ortho": "35",
+      "reveal_technique": "portal_matchcut",
+      "reveal_reason": "Menghubungkan tabung engsel kecil dengan model engsel besar yang bisa dibedah",
+      "geometry_visibility_strategy": "Set terpisah: hinge_concept_v2 diskalakan besar; ponsel tidak terlihat",
+      "scale_transition_strategy": "Pindah skala lewat bentuk tabung yang sama, dipotong di CapCut",
+      "orientation_anchor": "Penutup engsel setengah lingkaran di bawah",
+      "transition_intent": "Potong langsung",
+      "claim_ids": [
+        "duo-02"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 19.62,
+      "vo_end_s": 23.26,
+      "script_lines": [
+        7
+      ],
+      "scene_file": "scenes/shots/SHOT_06.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_06.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_07",
+      "beat": "hinge",
+      "start_frame": 1397,
+      "end_frame": 1657,
+      "duration_seconds": 4.35,
+      "purpose": "Bagian tengah ditopang supaya rata saat terbuka",
+      "new_information": "Bagian tengah ditopang supaya rata saat terbuka",
+      "narration": "Saat ponsel terbuka, engsel menahan bagian tengah layar tetap rata.",
+      "subject": "Penopang tengah terangkat rata dengan dua pelat",
+      "assets": [
+        "hinge_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          0.0
+        ]
+      },
+      "shot_size": "medium",
+      "angle_family": "side-on orthographic",
+      "camera_move": "locked",
+      "movement_family": "locked",
+      "camera_angle_reason": "Tampak samping agak tinggi memperlihatkan permukaan rata dari kiri ke kanan",
+      "camera_movement_reason": "Diam supaya garis rata mudah dinilai",
+      "focal_target": "HINGE_CentreSupport",
+      "movement_start": "Pelat kiri, penopang, pelat kanan dalam satu garis",
+      "movement_end": "Sama (diam)",
+      "camera_rig": "CAM_SHOT_07",
+      "lens_mm_or_ortho": "ortho",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "Cutaway khusus shot: sembunyikan kedua tutup ujung (HINGE_CoverCap_S/N) dan semua roda gigi beserta giginya (HINGE_Gear_*, HINGE_Tooth_*) di scene shot ini saja, agar permukaan rata pelat-penopang-pelat terbaca; roda gigi sudah tampil di SHOT_05 dan SHOT_07. File aset tidak diubah",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Penutup engsel di bawah",
+      "transition_intent": "Potong ke makro roda gigi",
+      "claim_ids": [
+        "duo-02"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 23.26,
+      "vo_end_s": 27.62,
+      "script_lines": [
+        8
+      ],
+      "scene_file": "scenes/shots/SHOT_07.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_07.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_08",
+      "beat": "hinge",
+      "start_frame": 1658,
+      "end_frame": 1882,
+      "duration_seconds": 3.75,
+      "purpose": "Kedua sisi engsel bergerak serempak",
+      "new_information": "Kedua sisi engsel bergerak serempak",
+      "narration": "Saat ditutup, bagian-bagian ini ikut bergerak bersama.",
+      "subject": "Pasangan roda gigi emas dan perak di ujung engsel berputar berlawanan saat engsel menutup",
+      "assets": [
+        "hinge_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          1.0
+        ]
+      },
+      "shot_size": "extreme-macro",
+      "angle_family": "profile macro",
+      "camera_move": "follow-target",
+      "movement_family": "follow",
+      "camera_angle_reason": "Profil makro memperlihatkan gigi yang saling mengait",
+      "camera_movement_reason": "Kamera mengikuti pasangan gigi tengah dengan batas kecepatan",
+      "focal_target": "HINGE_Gear_L1",
+      "movement_start": "Gigi saling kait di tengah bingkai, pelat rata",
+      "movement_end": "Pelat tegak, gigi masih saling kait",
+      "camera_rig": "CAM_SHOT_08",
+      "lens_mm_or_ortho": "85",
+      "reveal_technique": "extreme_macro_track",
+      "reveal_reason": "Gigi saling kait hanya terbaca dari dekat",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Sumbu roda gigi",
+      "transition_intent": "Potong ke magnet saat pelat hampir tegak",
+      "claim_ids": [
+        "duo-02"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 27.62,
+      "vo_end_s": 31.36,
+      "script_lines": [
+        9
+      ],
+      "scene_file": "scenes/shots/SHOT_08.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_08.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_09",
+      "beat": "hinge",
+      "start_frame": 1883,
+      "end_frame": 2039,
+      "duration_seconds": 2.617,
+      "purpose": "Magnet ikut membantu menutup",
+      "new_information": "Magnet ikut membantu menutup",
+      "narration": "Ada juga magnet yang membantu ponsel menutup.",
+      "subject": "Deretan magnet di ujung pelat saling mendekat dan menyala lembut",
+      "assets": [
+        "hinge_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          0.7,
+          1.0
+        ],
+        "magnet_glow": [
+          0.0,
+          1.5
+        ]
+      },
+      "shot_size": "close-up",
+      "angle_family": "low-angle hero",
+      "camera_move": "dolly-push",
+      "movement_family": "dolly",
+      "camera_angle_reason": "Dari bawah, dua deret magnet terlihat bertemu",
+      "camera_movement_reason": "Dorongan pelan sampai magnet berhadapan",
+      "focal_target": "ANCHOR_PlateEdge_R",
+      "movement_start": "Dua tepi pelat dengan celah lebar",
+      "movement_end": "Magnet berhadapan, celah kecil",
+      "camera_rig": "CAM_SHOT_09",
+      "lens_mm_or_ortho": "50",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Ujung pelat",
+      "transition_intent": "Potong ke ponsel tertutup dari belakang",
+      "claim_ids": [
+        "duo-03"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 31.36,
+      "vo_end_s": 33.98,
+      "script_lines": [
+        10
+      ],
+      "scene_file": "scenes/shots/SHOT_09.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_09.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_10",
+      "beat": "hinge",
+      "start_frame": 2040,
+      "end_frame": 2322,
+      "duration_seconds": 4.717,
+      "purpose": "Bahan penutup engsel",
+      "new_information": "Bahan penutup engsel",
+      "narration": "Penutup engselnya dibuat dengan printer 3D, dari titanium daur ulang.",
+      "subject": "Penutup engsel titanium pada ponsel tertutup, cahaya miring",
+      "assets": [
+        "duo_exterior_v2",
+        "Assets/08_cinematic_environment.blend: ENV_EverydayDesk + LIGHT_Everyday + WORLD08_Everyday (appended, scale 0.07)"
+      ],
+      "controls": {
+        "fold": [
+          1.0,
+          1.0
+        ]
+      },
+      "shot_size": "extreme-macro",
+      "angle_family": "rear 3/4",
+      "camera_move": "lateral-truck",
+      "movement_family": "truck",
+      "camera_angle_reason": "Dari belakang serong, tekstur logam terkena cahaya miring",
+      "camera_movement_reason": "Geser menyusuri penutup memperlihatkan permukaannya",
+      "focal_target": "DUO_HingeCover",
+      "movement_start": "Ujung bawah penutup",
+      "movement_end": "Ruas tengah penutup",
+      "camera_rig": "CAM_SHOT_10",
+      "lens_mm_or_ortho": "90",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Ponsel tertutup",
+      "transition_intent": "Potong ke ponsel terbuka untuk pindah ke layar",
+      "claim_ids": [
+        "duo-04"
+      ],
+      "visualization_type": "illustrative",
+      "scientific_disclaimer": "",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 33.98,
+      "vo_end_s": 38.7,
+      "script_lines": [
+        11
+      ],
+      "scene_file": "scenes/shots/SHOT_10.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_10.mp4",
+      "environment": "oak desk set from the user's 08_cinematic_environment"
+    },
+    {
+      "id": "SHOT_11",
+      "beat": "layers",
+      "start_frame": 2323,
+      "end_frame": 2461,
+      "duration_seconds": 2.317,
+      "purpose": "Kita masuk ke dalam tebal layar",
+      "new_information": "Kita masuk ke dalam tebal layar",
+      "narration": "Sekarang, intip layarnya dari samping.",
+      "subject": "Kamera mendekati tepi layar sampai tebalnya memenuhi bingkai",
+      "assets": [
+        "duo_exterior_v2",
+        "Assets/08_cinematic_environment.blend: ENV_EverydayDesk + LIGHT_Everyday + WORLD08_Everyday (appended, scale 0.07)"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          0.0
+        ]
+      },
+      "shot_size": "extreme-macro",
+      "angle_family": "eye-level three-quarter",
+      "camera_move": "dolly-push",
+      "movement_family": "dolly",
+      "camera_angle_reason": "Sejajar permukaan layar agar tepinya terlihat sebagai garis",
+      "camera_movement_reason": "Dorongan masuk mengantar perpindahan skala",
+      "focal_target": "ANCHOR_ScreenCenter_R",
+      "movement_start": "Ponsel terbuka, tepi layar di tengah",
+      "movement_end": "Tepi layar memenuhi bingkai",
+      "camera_rig": "CAM_SHOT_11",
+      "lens_mm_or_ortho": "50",
+      "reveal_technique": "micro_flythrough",
+      "reveal_reason": "Lapisan terlalu tipis untuk dilihat tanpa pindah ke model besar",
+      "geometry_visibility_strategy": "Akhir shot berpindah ke set fold_layers_concept_v2 (set terpisah)",
+      "scale_transition_strategy": "Potong cocok: tepi layar ponsel -> potongan lapisan besar dengan arah dan warna sama",
+      "orientation_anchor": "Tepi layar horizontal",
+      "transition_intent": "Potong cocok di CapCut ke potongan lapisan",
+      "claim_ids": [],
+      "visualization_type": "illustrative",
+      "scientific_disclaimer": "",
+      "fact_status": "no factual claim",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 38.7,
+      "vo_end_s": 41.02,
+      "script_lines": [
+        12
+      ],
+      "scene_file": "scenes/shots/SHOT_11.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_11.mp4",
+      "environment": "oak desk set from the user's 08_cinematic_environment"
+    },
+    {
+      "id": "SHOT_12",
+      "beat": "layers",
+      "start_frame": 2462,
+      "end_frame": 2732,
+      "duration_seconds": 4.517,
+      "purpose": "Layar terdiri dari banyak lapisan",
+      "new_information": "Layar terdiri dari banyak lapisan",
+      "narration": "Ternyata, layarnya bukan satu lembar. Ada banyak lapisan tipis.",
+      "subject": "Potongan tumpukan lapisan rata",
+      "assets": [
+        "fold_layers_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          0.0
+        ]
+      },
+      "shot_size": "close-up",
+      "angle_family": "profile macro",
+      "camera_move": "pedestal-up",
+      "movement_family": "pedestal",
+      "camera_angle_reason": "Profil memperlihatkan semua lapisan sebagai garis berwarna",
+      "camera_movement_reason": "Naik pelan memperlihatkan lapisan satu per satu",
+      "focal_target": "ANCHOR_FoldCentre",
+      "movement_start": "Lapisan bawah di tengah bingkai",
+      "movement_end": "Seluruh tumpukan terlihat",
+      "camera_rig": "CAM_SHOT_12",
+      "lens_mm_or_ortho": "55",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Tumpukan horizontal",
+      "transition_intent": "Potong langsung",
+      "claim_ids": [
+        "duo-05",
+        "duo-07"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 41.02,
+      "vo_end_s": 45.54,
+      "script_lines": [
+        13
+      ],
+      "scene_file": "scenes/shots/SHOT_12.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_12.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_13",
+      "beat": "layers",
+      "start_frame": 2733,
+      "end_frame": 2996,
+      "duration_seconds": 4.4,
+      "purpose": "Lapisan terbawah dan teratas",
+      "new_information": "Lapisan terbawah dan teratas",
+      "narration": "Paling bawah ada pelat titanium. Paling atas ada lapisan pelindung.",
+      "subject": "Pelat titanium sikat di bawah, pelindung buram di atas",
+      "assets": [
+        "fold_layers_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          0.0
+        ]
+      },
+      "shot_size": "medium",
+      "angle_family": "diagonal reveal",
+      "camera_move": "tilt",
+      "movement_family": "pan-tilt",
+      "camera_angle_reason": "Diagonal memperlihatkan permukaan atas dan sisi potongan sekaligus",
+      "camera_movement_reason": "Mendongak dari bawah ke atas mengikuti urutan kalimat",
+      "focal_target": "FOLD_TitaniumPlate",
+      "movement_start": "Pelat titanium",
+      "movement_end": "Lapisan pelindung",
+      "camera_rig": "CAM_SHOT_13",
+      "lens_mm_or_ortho": "45",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Tumpukan diagonal",
+      "transition_intent": "Potong ke tampak lurus",
+      "claim_ids": [
+        "duo-07"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 45.54,
+      "vo_end_s": 49.94,
+      "script_lines": [
+        14
+      ],
+      "scene_file": "scenes/shots/SHOT_13.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_13.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_14",
+      "beat": "layers",
+      "start_frame": 2997,
+      "end_frame": 3239,
+      "duration_seconds": 4.05,
+      "purpose": "Panel dilindungi kaca di kedua sisi",
+      "new_information": "Panel dilindungi kaca di kedua sisi",
+      "narration": "Di atas dan di bawah panel layar, ada kaca yang sangat kuat.",
+      "subject": "Panel biru menyala di antara dua kaca cyan",
+      "assets": [
+        "fold_layers_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          0.0
+        ],
+        "panel_glow": [
+          1.0,
+          1.0
+        ]
+      },
+      "shot_size": "close-up",
+      "angle_family": "front-on symmetry",
+      "camera_move": "locked",
+      "movement_family": "locked",
+      "camera_angle_reason": "Simetris lurus: panel di tengah, kaca di atas dan bawahnya",
+      "camera_movement_reason": "Diam supaya urutan lapisan mudah dibaca",
+      "focal_target": "FOLD_FoldingPanel",
+      "movement_start": "Panel di tengah",
+      "movement_end": "Sama (diam)",
+      "camera_rig": "CAM_SHOT_14",
+      "lens_mm_or_ortho": "ortho",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Panel biru di tengah",
+      "transition_intent": "Potong ke makro lem",
+      "claim_ids": [
+        "duo-05"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 49.94,
+      "vo_end_s": 53.98,
+      "script_lines": [
+        15
+      ],
+      "scene_file": "scenes/shots/SHOT_14.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_14.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_15",
+      "beat": "layers",
+      "start_frame": 3240,
+      "end_frame": 3367,
+      "duration_seconds": 2.133,
+      "purpose": "Ada lem di antara lapisan",
+      "new_information": "Ada lem di antara lapisan",
+      "narration": "Di antara lapisan, ada lem khusus.",
+      "subject": "Lapisan lem amber menyala pelan",
+      "assets": [
+        "fold_layers_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          0.0
+        ],
+        "adhesive_glow": [
+          0.6,
+          2.0
+        ]
+      },
+      "shot_size": "extreme-macro",
+      "angle_family": "profile macro",
+      "camera_move": "locked",
+      "movement_family": "locked",
+      "camera_angle_reason": "Profil sangat dekat agar lapisan lem yang tipis terlihat",
+      "camera_movement_reason": "Diam; yang bergerak hanya nyala lem",
+      "focal_target": "FOLD_Adhesive_2",
+      "movement_start": "Lem redup",
+      "movement_end": "Lem menyala",
+      "camera_rig": "CAM_SHOT_15",
+      "lens_mm_or_ortho": "85",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Lapisan lem horizontal",
+      "transition_intent": "Potong ke tampak samping lebar",
+      "claim_ids": [
+        "duo-06"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 53.98,
+      "vo_end_s": 56.12,
+      "script_lines": [
+        16
+      ],
+      "scene_file": "scenes/shots/SHOT_15.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_15.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_16",
+      "beat": "layers",
+      "start_frame": 3368,
+      "end_frame": 3628,
+      "duration_seconds": 4.35,
+      "purpose": "Saat dilipat, lapisan bergeser satu sama lain",
+      "new_information": "Saat dilipat, lapisan bergeser satu sama lain",
+      "narration": "Lem ini membuat lapisan bisa bergeser sedikit saat layar dilipat.",
+      "subject": "Tumpukan melengkung dari rata sampai bentuk U",
+      "assets": [
+        "fold_layers_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          1.0
+        ]
+      },
+      "shot_size": "wide",
+      "angle_family": "side-on orthographic",
+      "camera_move": "locked",
+      "movement_family": "locked",
+      "camera_angle_reason": "Tampak samping lurus: seluruh lengkungan dan ujung lapisan dalam satu bingkai",
+      "camera_movement_reason": "Diam; mekanisme penting butuh pandangan stabil",
+      "focal_target": "ANCHOR_FoldCentre",
+      "movement_start": "Tumpukan rata",
+      "movement_end": "Tumpukan bentuk U, ujung kanan bertingkat",
+      "camera_rig": "CAM_SHOT_16",
+      "lens_mm_or_ortho": "ortho",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Ujung kiri tetap rata",
+      "transition_intent": "Potong ke ujung lapisan",
+      "claim_ids": [
+        "duo-06"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 56.12,
+      "vo_end_s": 60.46,
+      "script_lines": [
+        17
+      ],
+      "scene_file": "scenes/shots/SHOT_16.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_16.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_17",
+      "beat": "layers",
+      "start_frame": 3629,
+      "end_frame": 3846,
+      "duration_seconds": 3.633,
+      "purpose": "Besar geseran berbeda per lapisan",
+      "new_information": "Besar geseran berbeda per lapisan",
+      "narration": "Lihat ujungnya. Tiap lapisan bergeser tidak sama jauh.",
+      "subject": "Ujung kanan lapisan bertingkat seperti tangga, garis penanda tidak lagi sejajar",
+      "assets": [
+        "fold_layers_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          1.0,
+          1.0
+        ]
+      },
+      "shot_size": "close-up",
+      "angle_family": "diagonal reveal",
+      "camera_move": "dolly-along",
+      "movement_family": "truck",
+      "camera_angle_reason": "Diagonal memperlihatkan tangga ujung lapisan",
+      "camera_movement_reason": "Menyusuri ujung dari lapisan dalam ke luar",
+      "focal_target": "FOLD_PolymerCover",
+      "movement_start": "Ujung lapisan dalam",
+      "movement_end": "Ujung lapisan luar",
+      "camera_rig": "CAM_SHOT_17",
+      "lens_mm_or_ortho": "60",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Lengkungan U di belakang",
+      "transition_intent": "Potong ke tampak atas",
+      "claim_ids": [
+        "duo-06"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 60.46,
+      "vo_end_s": 64.1,
+      "script_lines": [
+        18
+      ],
+      "scene_file": "scenes/shots/SHOT_17.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_17.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_18",
+      "beat": "analogy",
+      "start_frame": 3847,
+      "end_frame": 4085,
+      "duration_seconds": 3.983,
+      "purpose": "Geseran itu kembali saat layar dibuka, seperti halaman buku",
+      "new_information": "Geseran itu kembali saat layar dibuka, seperti halaman buku",
+      "narration": "Mirip halaman buku tebal yang ditekuk. Halamannya ikut bergeser.",
+      "subject": "Tumpukan dibuka kembali: garis penanda kembali sejajar",
+      "assets": [
+        "fold_layers_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          1.0,
+          0.0
+        ]
+      },
+      "shot_size": "medium",
+      "angle_family": "high-angle over-table",
+      "camera_move": "locked",
+      "movement_family": "locked",
+      "camera_angle_reason": "Dari atas serong, permukaan atas dan ujung semua lapisan terlihat bersama sehingga garis penanda bisa dibandingkan",
+      "camera_movement_reason": "Diam; perubahan ada pada lapisan",
+      "focal_target": "ANCHOR_FoldCentre",
+      "movement_start": "Bentuk U, garis tidak sejajar",
+      "movement_end": "Rata, garis sejajar lagi",
+      "camera_rig": "CAM_SHOT_18",
+      "lens_mm_or_ortho": "ortho",
+      "reveal_technique": "reverse_causality",
+      "reveal_reason": "Membuka kembali lipatan memperlihatkan bahwa geseran bisa kembali",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Garis penanda vertikal",
+      "transition_intent": "Potong ke lipatan dari dekat",
+      "claim_ids": [
+        "duo-06"
+      ],
+      "visualization_type": "illustrative",
+      "scientific_disclaimer": "",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 64.1,
+      "vo_end_s": 68.08,
+      "script_lines": [
+        19
+      ],
+      "scene_file": "scenes/shots/SHOT_18.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_18.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_19",
+      "beat": "result",
+      "start_frame": 4086,
+      "end_frame": 4309,
+      "duration_seconds": 3.733,
+      "purpose": "Akibat geseran: tarikan pada layar berkurang",
+      "new_information": "Akibat geseran: tarikan pada layar berkurang",
+      "narration": "Karena bisa bergeser, layar tidak terlalu tegang saat ditekuk.",
+      "subject": "Lengkungan panel dari belakang serong sambil menekuk",
+      "assets": [
+        "fold_layers_concept_v2"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          1.0
+        ]
+      },
+      "shot_size": "close-up",
+      "angle_family": "rear 3/4",
+      "camera_move": "dolly-pull",
+      "movement_family": "dolly",
+      "camera_angle_reason": "Dari belakang serong, panel biru di tengah lengkungan terlihat utuh",
+      "camera_movement_reason": "Mundur pelan memperlihatkan lengkungan penuh",
+      "focal_target": "FOLD_FoldingPanel",
+      "movement_start": "Panel di tengah lengkungan",
+      "movement_end": "Seluruh bentuk U",
+      "camera_rig": "CAM_SHOT_19",
+      "lens_mm_or_ortho": "55",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Lengkungan U",
+      "transition_intent": "Potong ke ponsel menutup (kembali ke dunia nyata)",
+      "claim_ids": [
+        "duo-06"
+      ],
+      "visualization_type": "conceptual",
+      "scientific_disclaimer": "Ilustrasi konseptual: Apple tidak merilis bentuk dalam engsel atau tebal lapisan.",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 68.08,
+      "vo_end_s": 71.82,
+      "script_lines": [
+        20
+      ],
+      "scene_file": "scenes/shots/SHOT_19.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_19.mp4",
+      "environment": "dark neutral studio (assets/preview_lighting.blend)"
+    },
+    {
+      "id": "SHOT_20",
+      "beat": "resolution",
+      "start_frame": 4310,
+      "end_frame": 4554,
+      "duration_seconds": 4.083,
+      "purpose": "Dua rahasia bekerja dalam satu gerakan",
+      "new_information": "Dua rahasia bekerja dalam satu gerakan",
+      "narration": "Jadi, engsel dan lapisan yang bisa bergeser bekerja bersama.",
+      "subject": "Ponsel menutup penuh, strip layar melengkung di engsel",
+      "assets": [
+        "duo_exterior_v2",
+        "Assets/08_cinematic_environment.blend: ENV_EverydayDesk + LIGHT_Everyday + WORLD08_Everyday (appended, scale 0.07)"
+      ],
+      "controls": {
+        "fold": [
+          0.0,
+          1.0
+        ]
+      },
+      "shot_size": "medium",
+      "angle_family": "eye-level three-quarter",
+      "camera_move": "locked",
+      "movement_family": "locked",
+      "camera_angle_reason": "Tiga perempat setinggi mata: kembali ke sudut yang akrab",
+      "camera_movement_reason": "Diam supaya gerak menutup jelas",
+      "focal_target": "CAM_Target_Duo",
+      "movement_start": "Ponsel terbuka",
+      "movement_end": "Ponsel tertutup",
+      "camera_rig": "CAM_SHOT_20",
+      "lens_mm_or_ortho": "50",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Engsel di bawah tengah",
+      "transition_intent": "Potong ke tangan memegang ponsel",
+      "claim_ids": [
+        "duo-02",
+        "duo-06"
+      ],
+      "visualization_type": "illustrative",
+      "scientific_disclaimer": "",
+      "fact_status": "verified (lihat claim_ids)",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 71.82,
+      "vo_end_s": 75.9,
+      "script_lines": [
+        21
+      ],
+      "scene_file": "scenes/shots/SHOT_20.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_20.mp4",
+      "environment": "oak desk set from the user's 08_cinematic_environment"
+    },
+    {
+      "id": "SHOT_21",
+      "beat": "resolution",
+      "start_frame": 4555,
+      "end_frame": 4779,
+      "duration_seconds": 3.75,
+      "purpose": "Kembali ke benda sehari-hari",
+      "new_information": "Kembali ke benda sehari-hari",
+      "narration": "Itulah rahasia layar yang bisa dilipat. KEPROK ATUHH!!",
+      "subject": "Tangan memegang ponsel tertutup",
+      "assets": [
+        "duo_exterior_v2",
+        "Assets/02_human_hand.blend (user model; append, do not recreate)",
+        "Assets/08_cinematic_environment.blend: ENV_EverydayDesk + LIGHT_Everyday + WORLD08_Everyday (appended, scale 0.07)"
+      ],
+      "controls": {
+        "fold": [
+          1.0,
+          1.0
+        ]
+      },
+      "shot_size": "wide",
+      "angle_family": "wide establishing",
+      "camera_move": "dolly-pull",
+      "movement_family": "dolly",
+      "camera_angle_reason": "Lebar: ponsel kembali kecil di tangan",
+      "camera_movement_reason": "Mundur menutup cerita",
+      "focal_target": "CAM_Target_Duo",
+      "movement_start": "Ponsel tertutup di tangan, dekat",
+      "movement_end": "Tangan dan ponsel di tengah, ruang kosong di atas",
+      "camera_rig": "CAM_SHOT_21",
+      "lens_mm_or_ortho": "40",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "Tangan",
+      "transition_intent": "Akhir video",
+      "claim_ids": [],
+      "visualization_type": "illustrative",
+      "scientific_disclaimer": "",
+      "fact_status": "no factual claim",
+      "render_engine": "BLENDER_EEVEE",
+      "overlays_in_blender": "none",
+      "qa": "Subjek terbaca di 9:16; tanpa teks/label/panah di Blender; kontrol aset hanya dalam rentang manifest",
+      "vo_start_s": 75.9,
+      "vo_end_s": 79.647,
+      "script_lines": [
+        22,
+        23
+      ],
+      "scene_file": "scenes/shots/SHOT_21.blend",
+      "render_file": "postproduction/capcut_handoff/SHOT_21.mp4",
+      "environment": "oak desk set from the user's 08_cinematic_environment"
+    }
+  ]
+}

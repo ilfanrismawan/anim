@@ -1,0 +1,65 @@
+{
+ "shot": "SHOT_06",
+ "file": "SHOT_06.blend",
+ "engine": "BLENDER_EEVEE",
+ "resolution": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "samples": 32,
+ "frame_range": [
+  1,
+  125
+ ],
+ "markers": {
+  "IN": 7,
+  "OUT": 119
+ },
+ "camera": "CAM_SHOT_06",
+ "lens_mm": 28.0,
+ "clip": [
+  0.05000000074505806,
+  60.0
+ ],
+ "dof": {
+  "on": false,
+  "focus": null,
+  "fstop": 2.799999952316284
+ },
+ "cam_in": [
+  -0.7918,
+  -2.35,
+  5.0
+ ],
+ "target_in": [
+  0.0003,
+  0.0,
+  4.95
+ ],
+ "cam_out": [
+  0.3918,
+  -2.35,
+  5.0
+ ],
+ "target_out": [
+  0.0497,
+  0.0,
+  4.95
+ ],
+ "moving": true,
+ "sets": [
+  "SET_Elevator",
+  "ACTORS",
+  "CAMERA_LIGHTS"
+ ],
+ "libraries": [
+  "//..\\..\\assets\\elevator_analogy_set.blend"
+ ],
+ "lights": [
+  "LGT_ShaftRim",
+  "LGT_FrontSoft"
+ ],
+ "text_objects": [],
+ "exposure": 0.0
+}

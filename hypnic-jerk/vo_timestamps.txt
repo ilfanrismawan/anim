@@ -1,0 +1,20 @@
+Total Durasi : 79.569 detik
+Total Frame  : 4774 frames (@60 fps)
+------------------------------------------------------------
+[01]   0.00s -   2.88s (f0000-f0173) | Maneh pernah te, baru aja merem mau tidur.
+[02]   3.08s -   6.04s (f0185-f0362) | Eh, tiba-tiba kerasa kayak jatuh dari gedung tinggi.
+[03]   6.36s -  11.08s (f0382-f0665) | Sampai kaki maneh langsung nyentak keras, melek, terus jantung dek-dekan parah.
+[04]  11.48s -  16.60s (f0689-f0996) | Tenang, itu bukan diganggu jin atau arwah maneh baru balik jalan-jalan, coh.
+[05]  16.72s -  22.22s (f1003-f1333) | Menurut data Cleveland Clinic, 60-70 persen manusia pernah ngalamin ini.
+[06]  22.56s -  25.16s (f1354-f1510) | Otok sujami lunjid dan aliyawma.
+[07]  25.16s -  30.68s (f1510-f1841) | Di dunia medis, kejadian ia namanya hypnic jerk, alias kedutan tidur.
+[08]  30.92s -  37.62s (f1855-f2257) | Jadi kee, pas maneh baru masuk fase transisi dari sadar ke tidur, otot-otot badan mulai lemes banget.
+[09]  38.04s -  43.34s (f2282-f2600) | Detak jantung melambat, napas jadi pelan, badan maneh udah siap masuk mode tidur.
+[10]  43.68s -  49.04s (f2621-f2942) | Nah, pas otot tiba-tiba relax drastis, otak maneh malah panik dan salah paham.
+[11]  49.32s -  50.68s (f2959-f3041) | Innama shududu!
+[12]  51.24s -  55.20s (f3074-f3312) | Si otak nyirab badan maneh beneran lagi jatuh dari pohon atau ketinggian.
+[13]  55.54s -  62.02s (f3332-f3721) | Langsung deh batang otak nembakin sinyal listrik darurat ke otot kaki, biar maneh reflex nangkep diri sendiri.
+[14]  62.50s -  68.82s (f3750-f4129) | Biasana ini teh makin sering kejadian kalau maneh kurang tidur, kebanyakan ngopi atau lagi stres berat.
+[15]  69.16s -  73.42s (f4150-f4405) | Jadi, itu cuma alarem palsu di si otak, sama sekali terbahaya.
+[16]  73.78s -  76.60s (f4427-f4596) | Coba komen, maneh paling sering kerasa jatuh dari mana?
+[17]  77.08s -  79.30s (f4625-f4758) | Kasur, tangga, apa jurang?

@@ -1,0 +1,9 @@
+{
+ "shot": "SHOT_11",
+ "notes": "Phase-7 time-lapse x60 Earth turn kept as the subject motion.",
+ "animated_objects": [
+  "ORBIT_EarthTurn"
+ ],
+ "time_lapse": "x60",
+ "fps": 30
+}

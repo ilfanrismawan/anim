@@ -1,0 +1,63 @@
+{
+ "CHR_ant.blend": {
+  "engine": "BLENDER_EEVEE",
+  "res": [
+   1080,
+   1920
+  ],
+  "fps": 30,
+  "missing_collections": [],
+  "missing_objects": [],
+  "missing_props": [],
+  "objects": 163,
+  "verts": 10304,
+  "missing_images": [],
+  "bones": 28,
+  "drivers": 5,
+  "mandible_tip_moves_bu": 0.0975,
+  "ground_min_z": -0.006
+ },
+ "PROP_sapling.blend": {
+  "engine": "BLENDER_EEVEE",
+  "res": [
+   1080,
+   1920
+  ],
+  "fps": 30,
+  "missing_collections": [],
+  "missing_objects": [],
+  "missing_props": [],
+  "objects": 123,
+  "verts": 4949,
+  "missing_images": [],
+  "bite_height_bu": 25.05
+ },
+ "PROP_ruler.blend": {
+  "engine": "BLENDER_EEVEE",
+  "res": [
+   1080,
+   1920
+  ],
+  "fps": 30,
+  "missing_collections": [],
+  "missing_objects": [],
+  "missing_props": [],
+  "objects": 3,
+  "verts": 6232,
+  "missing_images": []
+ },
+ "SET_forest_floor.blend": {
+  "engine": "BLENDER_EEVEE",
+  "res": [
+   1080,
+   1920
+  ],
+  "fps": 30,
+  "missing_collections": [],
+  "missing_objects": [],
+  "missing_props": [],
+  "objects": 1617,
+  "verts": 361870,
+  "missing_images": []
+ }
+}

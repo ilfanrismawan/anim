@@ -1,0 +1,310 @@
+{
+  "sources": [
+    {
+      "id": "S01",
+      "publisher": "Microchip",
+      "title": "Introduction to Peripheral Touch Controller",
+      "url": "https://developerhelp.microchip.com/xwiki/bin/view/applications/touch/ptc/",
+      "inspection": "Halaman dibuka; bagian Mutual-Capacitance Method diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S02",
+      "publisher": "Apple",
+      "title": "About Face ID advanced technology",
+      "url": "https://support.apple.com/en-us/102381",
+      "inspection": "Isi hasil pencarian diperiksa; buka langsung kemudian terkena HTTP 429.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S03",
+      "publisher": "Wireless Power Consortium",
+      "title": "Principle of Inductive Power",
+      "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/principle-of-inductive-power/",
+      "inspection": "Halaman dibuka; penjelasan dua kumparan dan coupling diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S04",
+      "publisher": "Apple",
+      "title": "How to use your MagSafe Charger",
+      "url": "https://support.apple.com/en-ca/105047",
+      "inspection": "Kutipan substantif hasil pencarian diperiksa; locale NZ gagal dibuka.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S05",
+      "publisher": "Apple",
+      "title": "About Super Retina and Super Retina XDR",
+      "url": "https://support.apple.com/en-ca/109039",
+      "inspection": "Halaman dibuka dan hasil pencarian diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S06",
+      "publisher": "Apple",
+      "title": "Charge and maintain your iPhone battery",
+      "url": "https://support.apple.com/en-gb/105105?os=ios",
+      "inspection": "Kutipan hasil pencarian tentang pengurangan arus dan suhu dingin diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S07",
+      "publisher": "Microchip",
+      "title": "Capacitive Touch Sensor Design Guide",
+      "url": "https://www.microchip.com/content/dam/mchp/documents/TXFG/ApplicationNotes/ApplicationNotes/Capacitive-Touch-Sensor-Design-Guide-DS00002934-B.pdf",
+      "inspection": "Kutipan PDF hasil pencarian tentang air dan false touch diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S08",
+      "publisher": "Apple",
+      "title": "iPhone battery and performance",
+      "url": "https://support.apple.com/en-euro/101575",
+      "inspection": "Kutipan substantif hasil pencarian tentang kapasitas, impedansi, dan tegangan diperiksa; buka langsung HTTP 429.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S09",
+      "publisher": "Apple",
+      "title": "If your iPhone or iPad gets too hot or too cold",
+      "url": "https://support.apple.com/en-au/118431",
+      "inspection": "Cuplikan hasil pencarian diperiksa; buka langsung HTTP 429.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S10",
+      "publisher": "Apple",
+      "title": "Charge Limit and Optimised Battery Charging",
+      "url": "https://support.apple.com/en-ie/108055",
+      "inspection": "Isi substantif hasil pencarian diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S11",
+      "publisher": "Apple",
+      "title": "iPhone 15 Pro technical specifications",
+      "url": "https://support.apple.com/en-au/111829",
+      "inspection": "Kutipan spesifikasi sensor-shift diperiksa; buka langsung HTTP 429.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S12",
+      "publisher": "Texas Instruments",
+      "title": "Haptics: Touch Feedback that Really Moves You",
+      "url": "https://www.ti.com/kr/lit/pdf/slyt418",
+      "inspection": "Kutipan hasil pencarian membedakan ERM dan sistem massa-pegas LRA; PDF penuh belum berhasil dibuka.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S13",
+      "publisher": "Apple",
+      "title": "Apple introduces dual camera iPhone 11",
+      "url": "https://www.apple.com/newsroom/2019/09/apple-introduces-dual-camera-iphone-11/",
+      "inspection": "Halaman dibuka; bagian kamera, Night mode, dan Deep Fusion diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S14",
+      "publisher": "Apple",
+      "title": "Use Night mode on your iPhone",
+      "url": "https://support.apple.com/en-ie/102519",
+      "inspection": "Isi hasil pencarian tentang capture time dan kestabilan diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S15",
+      "publisher": "Apple",
+      "title": "Batteries: Why Lithium-ion?",
+      "url": "https://www.apple.com/batteries/why-lithium-ion/",
+      "inspection": "Halaman dibuka; pengisian dan definisi siklus diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S16",
+      "publisher": "US Department of Energy",
+      "title": "DOE Explains Batteries",
+      "url": "https://www.energy.gov/science/doe-explainsbatteries",
+      "inspection": "Isi hasil pencarian tentang energi kimia, ion, elektron diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S17",
+      "publisher": "Apple",
+      "title": "Apple introduces iPhone 12 Pro and Pro Max",
+      "url": "https://www.apple.com/newsroom/2020/10/apple-introduces-iphone-12-pro-and-iphone-12-pro-max-with-5g/",
+      "inspection": "Halaman dibuka; LiDAR, sensor-shift, dan pemakaian kamera diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S18",
+      "publisher": "STMicroelectronics",
+      "title": "How MEMS sensors work",
+      "url": "https://www.st.com/content/st_com/en/support/learning/essentials-and-insights/mems/how-does-a-mems-sensor-work.html",
+      "inspection": "Isi hasil pencarian tentang proof mass, pegas, kapasitansi diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S19",
+      "publisher": "Apple",
+      "title": "Core Motion",
+      "url": "https://developer.apple.com/documentation/CoreMotion",
+      "inspection": "Isi substantif hasil pencarian tentang sensor dan data gerak diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S20",
+      "publisher": "STMicroelectronics",
+      "title": "LPR5150AL datasheet",
+      "url": "https://www.st.com/resource/en/datasheet/cd00237211.pdf",
+      "inspection": "PDF dibuka; halaman 1 menjelaskan massa berosilasi dan prinsip Coriolis. Dokumen 2009; contoh prinsip, bukan identifikasi part iPhone.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S21",
+      "publisher": "Apple",
+      "title": "Magnetometer magneticField",
+      "url": "https://developer.apple.com/documentation/coremotion/cmmagnetometerdata/magneticfield",
+      "inspection": "Kutipan hasil pencarian tentang medan bumi ditambah bias diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S22",
+      "publisher": "Apple",
+      "title": "CMAltimeter",
+      "url": "https://developer.apple.com/documentation/coremotion/cmaltimeter",
+      "inspection": "Isi hasil pencarian; ketersediaan relatif/absolut diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S23",
+      "publisher": "Apple",
+      "title": "Nearby Interaction",
+      "url": "https://developer.apple.com/documentation/nearbyinteraction",
+      "inspection": "Isi hasil pencarian tentang jarak dan arah pada perangkat UWB diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S24",
+      "publisher": "Qorvo",
+      "title": "Ultra-Wideband Enables Smart Factory of the Future",
+      "url": "https://www.qorvo.com/-/media/files/qorvopublic/white-papers/qorvo-ultra-wideband-uwb-enables-smart-factory-of-the-future-white-paper.pdf",
+      "inspection": "Kutipan PDF hasil pencarian tentang time of flight diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S25",
+      "publisher": "Apple",
+      "title": "Background Tag Reading",
+      "url": "https://developer.apple.com/documentation/corenfc/adding-support-for-background-tag-reading",
+      "inspection": "Isi hasil pencarian tentang iPhone XS dan batas operasi diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S26",
+      "publisher": "NXP",
+      "title": "NTAG I2C plus applications",
+      "url": "https://www.nxp.com/docs/en/brochure/75017701.pdf",
+      "inspection": "Kutipan PDF hasil pencarian tentang passive tags diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S27",
+      "publisher": "GPS.gov",
+      "title": "Trilateration",
+      "url": "https://www.gps.gov/trilateration",
+      "inspection": "Isi substantif hasil pencarian tentang waktu tempuh dan geometri diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S28",
+      "publisher": "Samsung Display",
+      "title": "Learn Display 42: Evaporation",
+      "url": "https://global.samsungdisplay.com/29396/",
+      "inspection": "Isi hasil pencarian tentang RGB, vakum, dan FMM diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S29",
+      "publisher": "Samsung Display",
+      "title": "Learn Display 50: Thin Film Encapsulation",
+      "url": "https://global.samsungdisplay.com/29678",
+      "inspection": "Isi hasil pencarian tentang hambatan oksigen/kelembapan diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S30",
+      "publisher": "Apple",
+      "title": "iPhone 12 and mini in purple",
+      "url": "https://www.apple.com/au/newsroom/2021/04/apple-introduces-iphone-12-and-iphone-12-mini-in-a-stunning-new-purple/",
+      "inspection": "Kutipan hasil pencarian tentang nano-ceramic crystals diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S31",
+      "publisher": "Corning",
+      "title": "Gorilla Glass FAQ",
+      "url": "https://www.corning.com/gorillaglass/worldwide/en/faqs.html",
+      "inspection": "Isi substantif hasil pencarian tentang pertukaran Na/K dan kompresi diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S32",
+      "publisher": "ASML",
+      "title": "How microchips are made",
+      "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+      "inspection": "Isi substantif hasil pencarian tentang resist, litografi, etching, dan pengulangan lapisan diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S33",
+      "publisher": "Apple",
+      "title": "Splash, water and dust resistance",
+      "url": "https://support.apple.com/en-nz/108039",
+      "inspection": "Kutipan hasil pencarian tentang ketahanan yang tidak permanen diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    },
+    {
+      "id": "S34",
+      "publisher": "Apple",
+      "title": "Thermally Limited Charging",
+      "url": "https://support.apple.com/en-in/guide/iphone/iph3006fbee4/27/ios/27",
+      "inspection": "Isi substantif hasil pencarian tentang pembatasan panas/dingin diperiksa.",
+      "accessed": "2026-11-10",
+      "publication_date": null
+    }
+  ]
+}

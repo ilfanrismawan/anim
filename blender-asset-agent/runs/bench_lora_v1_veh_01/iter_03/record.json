@@ -1,0 +1,74 @@
+{
+ "time": "2026-11-23T21:27:03",
+ "run": "bench_lora_v1_veh_01",
+ "iter": 3,
+ "prompt": "a simple toy car with four wheels, windows and headlights",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\n\nroot = am3d.new_asset(\"ToyCar\")\n\n# Dimensions\nbody_length = 0.6\nbody_width = 0.25\nbody_height = 0.15\nwheel_radius = 0.04\nwindow_height = 0.1\nheadlight_diameter = 0.08\n\n# Materials\nbody_mat = am3d.mat_plastic(\"BodyPlastic\", color=(0.7, 0.2, 0.2))\nwheel_mat = am3d.mat_metal(\"WheelMetal\", color=(0.6, 0.6, 0.6), brushed=True)\nwindow_mat = am3d.mat_glass(\"WindowGlass\", tint=(1.0, 1.0, 1.0))\n\n# Body\nbody = am3d.box(\"Body\", (body_length, body_width, body_height), loc=(0, 0, body_height / 2), mat=body_mat, bevel=0.005)\n\n# Wheels\nfront_left_wheel = am3d.rod(\"FrontLeftWheel\", (-body_length / 4, -body_width / 4, 0), (0, 0, wheel_radius), radius=wheel_radius, mat=wheel_mat)\nfront_right_wheel = am3d.rod(\"FrontRightWheel\", (-body_length / 4, body_width / 4, 0), (0, 0, wheel_radius), radius=wheel_radius, mat=wheel_mat)\nrear_left_wheel = am3d.rod(\"RearLeftWheel\", (body_length / 4, -body_width / 4, 0), (0, 0, wheel_radius), radius=wheel_radius, mat=wheel_mat)\nrear_right_wheel = am3d.rod(\"RearRightWheel\", (body_length / 4, body_width / 4, 0), (0, 0, wheel_radius), radius=wheel_radius, mat=wheel_mat)\n\n# Windows\nfront_window = am3d.box(\"FrontWindow\", (body_length - 0.02, window_height, 0.01), loc=(0, 0, body_height / 2 + window_height / 2), mat=window_mat)\nrear_window = am3d.box(\"RearWindow\", (body_length - 0.02, window_height, 0.01), loc=(0, 0, body_height / 2 - window_height / 2), mat=window_mat)\n\n# Headlights\nfront_headlight = am3d.arc(\"FrontHeadlight\", (0, -body_width / 4 + headlight_diameter / 2, body_height / 2 + headlight_diameter / 2), radius=headlight_diameter / 2, thickness=headlight_diameter / 10, mat=am3d.mat_glass(\"HeadlightGlass\"))\nrear_headlight = am3d.arc(\"RearHeadlight\", (0, body_width / 4 - headlight_diameter / 2, body_height / 2 + headlight_diameter / 2), radius=headlight_diameter / 2, thickness=headlight_diameter / 10, mat=am3d.mat_glass(\"HeadlightGlass\"))\n\n# Move the object so that its lowest point is at z=0\nbody.location.z += 0.039\n\n# Anchors\nam3d.anchor(\"ANCHOR_FrontLeftWheel\", (-body_length / 4, -body_width / 4, wheel_radius))\nam3d.anchor(\"ANCHOR_FrontRightWheel\", (-body_length / 4, body_width / 4, wheel_radius))\nam3d.anchor(\"ANCHOR_RearLeftWheel\", (body_length / 4, -body_width / 4, wheel_radius))\nam3d.anchor(\"ANCHOR_RearRightWheel\", (body_length / 4, body_width / 4, wheel_radius))\n\n# Finish\nam3d.finish()",
+ "guard_problems": [],
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 14,
+  "meshes": 9,
+  "faces": 1022,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.3,
+   -0.125,
+   -0.0388
+  ],
+  "bbox_max": [
+   0.3,
+   0.125,
+   0.189
+  ],
+  "dims_m": [
+   0.6,
+   0.25,
+   0.2278
+  ],
+  "no_material": [],
+  "floating_parts": [],
+  "issues": [
+   "Asset does not rest on the ground: lowest point z=-0.039 m (should be 0). Shift the parts that reach z=-0.039 by +0.039 m in Z (move the parts, not the root)."
+  ]
+ },
+ "critique": {
+  "prompt_match": 2,
+  "proportions": 2,
+  "craft": 2,
+  "materials": 2,
+  "aesthetic": 2,
+  "issues": [
+   "The car does not have windows or headlights.",
+   "The wheels are not visible.",
+   "The car is missing details such as a hood, trunk, and other typical car features.",
+   "The car is missing any indication of a driver or passengers.",
+   "The car is missing any additional parts such as a roof or side mirrors."
+  ],
+  "fixes": [
+   "Add windows and headlights to the car.",
+   "Ensure the wheels are properly modeled and visible.",
+   "Add details such as a hood, trunk, and other typical car features.",
+   "Add a driver or passengers to the car.",
+   "Add a roof and side mirrors to the car."
+  ],
+  "source": "vlm"
+ },
+ "score": 1.5,
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_veh_01\\iter_03\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_veh_01\\iter_03\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_veh_01\\iter_03\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_veh_01\\iter_03\\view_top34.png"
+ ],
+ "review_sheet": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_veh_01\\iter_03\\review_sheet.png",
+ "feedback": "It ran. Dimensions (m): [0.6, 0.25, 0.2278], faces: 1022, meshes: 9.\n\nAutomatic checks found:\n- Asset does not rest on the ground: lowest point z=-0.039 m (should be 0). Shift the parts that reach z=-0.039 by +0.039 m in Z (move the parts, not the root).\n\nArt director notes:\n- The car does not have windows or headlights.\n- The wheels are not visible.\n- The car is missing details such as a hood, trunk, and other typical car features.\n- The car is missing any indication of a driver or passengers.\n- The car is missing any additional parts such as a roof or side mirrors.\n\nRequested fixes:\n- Add windows and headlights to the car.\n- Ensure the wheels are properly modeled and visible.\n- Add details such as a hood, trunk, and other typical car features.\n- Add a driver or passengers to the car.\n- Add a roof and side mirrors to the car.\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 47.6
+}

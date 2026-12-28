@@ -1,0 +1,40 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_kitch_03\\iter_02\\asset.py",
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 5,
+  "meshes": 2,
+  "faces": 576,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.3,
+   -0.4,
+   0.0
+  ],
+  "bbox_max": [
+   0.3,
+   0.3,
+   0.0305
+  ],
+  "dims_m": [
+   0.6,
+   0.7,
+   0.0305
+  ],
+  "no_material": [],
+  "floating_parts": [],
+  "issues": []
+ },
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_kitch_03\\iter_02\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_kitch_03\\iter_02\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_kitch_03\\iter_02\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_kitch_03\\iter_02\\view_top34.png"
+ ],
+ "blender": "5.2.3 LTS",
+ "exec_seconds": 0.11,
+ "blend": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_kitch_03\\iter_02\\asset.blend",
+ "total_seconds": 3.17
+}

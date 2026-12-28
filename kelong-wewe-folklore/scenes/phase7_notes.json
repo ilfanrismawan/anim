@@ -1,0 +1,22 @@
+{
+ "S01": "Frame 1 sudah aksi: bola menggelinding ke lensa, anak berlari mengejar; kamera rendah mundur pelan.",
+ "S02": "OTS bahu kiri anak; ibu melambai memanggil di pintu (glow pintu diturunkan 1.0 -> 0.4).",
+ "S03": "Dolly push wajah->mata; siluet samar muncul pelan (presence 0->0.8) di samping semak ujung gang, blur DOF.",
+ "S04": "Waktu membeku: anak di tengah langkah, bola melayang; orbit kiri->kanan.",
+ "S05": "Crane up dari atap ke kampung utuh; hanya BAYANGAN panjang (caster tak terlihat) yang melintas ke arah anak-anak. Anak tambahan = instance koleksi.",
+ "S06": "Low angle tilt-up batang -> pucuk kawung melawan langit senja; pohon bergoyang pelan.",
+ "S07": "Lateral truck: gang kosong, bola diam, sandal anak berakhir di tengah frame.",
+ "S08": "Follow rear 3/4: tiga warga berjalan malam, senter + panci + tampah ditabuh (tangan bergantian).",
+ "S09": "Pagi berkabut, high-angle dolly push ke anak yang duduk diam di bawah pohon pisang; nisan di latar.",
+ "S10": "Locked front-on: anak menunduk lalu pelan mengangkat kepala dan menatap kamera (pertanyaan inti).",
+ "S11": "Push ke pupil kiri anak; potong tak terlihat di frame 22->23 (30fps) saat pupil hitam memenuhi layar, lanjut di set mata berskala (x38) menembus pupil -> retina menyala. Kornea/lensa disembunyikan saat dilewati.",
+ "S12": "Crane down top-down: ladang sel retina utuh -> kerucut berwarna & batang abu-abu jelas; garis cahaya turun. (Perspektif 35 mm, bukan ortho, supaya kedalaman terbaca.)",
+ "S13": "Dolly pull dari satu kerucut -> ladang terbagi, lalu 10 frame terakhir (30fps) dari dalam mata menatap keluar: pupil = lingkaran terang (match ke bohlam S14); garis siang/malam (sweep_pos) bergerak: kerucut meredup, batang menyala, pita senja keduanya menyala.",
+ "S14": "Portal match: dibuka dari bohlam lampu jalan (lingkaran terang = pupil dari dalam di akhir S13), mundur cepat lalu TERKUNCI. Purkinje: merah gelap dulu (f55), warna pudar (f100), samar (f150).",
+ "S15": "POV anak (tinggi mata 1 m), push pelan dengan goyang tangan halus; gang abu-abu & samar (vision 0.15).",
+ "S16": "OTS dari bahu warga: sorot senter menyapu dari kiri, lewat persis di atas anak yang meringkuk di balik daun pisang, lalu ke kanan.",
+ "S17": "Profil close-up: anak memeluk lutut, mata melirik saat namanya dipanggil (audio di CapCut), cahaya senter lewat di wajah; tetap diam.",
+ "S18": "Top-down crane up: dari anak di balik daun -> tiga jejak senter yang lewat 0.8-1.8 m dari tempat sembunyi; warga di ujung jejak. clip_start beranimasi: kanopi di atas ~3 m tidak dirender supaya kamera tidak menembus daun/kanopi.",
+ "S19": "Reverse dolly reveal: mulai rapat di bentuk gelap, mundur ke OTS anak; siluet memudar (presence 0.8->0) dan ternyata hanya semak yang bergoyang.",
+ "S20": "Anak memungut bola, lari masuk rumah berlampu hangat; kamera crane up dan tilt ke langit biru tua (loop ke S01)."
+}

@@ -1,0 +1,77 @@
+{
+  "scope": "File existence and existing manifest only; no Blender execution",
+  "assets": [
+    {
+      "path": "D:/Anim/Assets/01_existing_iphone_prepared.blend",
+      "opportunity": "Ponsel konteks semua episode",
+      "limits": "Ada di disk; manifest mencatat persiapan koordinat. Nama file model bukan bukti SKU Apple.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/iphone-14-max-blend/source/iPhone 14 Max.blend",
+      "opportunity": "Sumber model eksternal",
+      "limits": "Ada; manifest lama mencatat source hash dan skala belum terkalibrasi. Hash belum dihitung ulang pada audit ini.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/02_human_hand.blend",
+      "opportunity": "Sentuhan, memegang, konteks ukuran",
+      "limits": "Ada; manifest mencatat rig dan fingertip contact. Rig belum diuji ulang.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/02_hand_phone_alignment.blend",
+      "opportunity": "Penempatan tangan ke ponsel",
+      "limits": "Ada; kandidat adapter, belum diuji integrasi baru.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/03_touchscreen_layers.blend",
+      "opportunity": "Touchscreen, OLED, penampang kaca",
+      "limits": "Ada; manifest tersedia. Lapisan pedagogis bukan stack panel Apple yang terukur.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/04_capacitive_electrodes.blend",
+      "opportunity": "Sentuhan jari dan air",
+      "limits": "Ada; layout konseptual perlu dipertahankan sebagai konsep.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/05_electric_field_fx.blend",
+      "opportunity": "Kopling sentuhan",
+      "limits": "Ada; bukan otomatis aset medan magnet untuk charging. Shader boleh diadaptasi, fisika/geometri tidak disamakan.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/06_touch_controller.blend",
+      "opportunity": "Alur sensing ke koordinat",
+      "limits": "Ada; algoritme controller konseptual, bukan firmware Apple.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/07_touch_response_ui.blend",
+      "opportunity": "Respons UI dan grafis",
+      "limits": "Ada; ganti data/label per episode setelah audit dependensi.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/08_cinematic_environment.blend",
+      "opportunity": "Set, kamera, pencahayaan",
+      "limits": "Ada; perlu cek texture paths dan framing 9:16 saat produksi.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/iphone14-battery/iphone14-battery.blend",
+      "opportunity": "Casing baterai, charge, kesehatan",
+      "limits": "Ada; belum ada audit mesh/material atau verifikasi kimia internal.",
+      "exists": true
+    },
+    {
+      "path": "D:/Anim/Assets/Woman_01.blend",
+      "opportunity": "Konteks manusia atau wajah",
+      "limits": "Ada; rig wajah dan kesesuaian tampilan Face ID belum diperiksa.",
+      "exists": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "project": "ngaca-peuting",
+  "fps": 60,
+  "resolution": [1080, 1920],
+  "aspect": "9:16",
+  "engine": "BLENDER_EEVEE",
+  "samples_contact": 8,
+  "contact_scale_pct": 35,
+  "samples_final": 24,
+  "use_volume_haze": false,
+  "reused_assets": "SET_bedroom, CHR_kid, CHR_parent, ASSET_neuro disalin dari ketindihan/assets (sumber tidak diubah)",
+  "output": {
+    "png_sequence": "renders/final/<SHOT>/f####.png",
+    "mp4_per_shot": "renders/final/<SHOT>.mp4",
+    "ffmpeg": "ffmpeg -framerate 60 -i f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 18 -movflags +faststart -r 60 <SHOT>.mp4",
+    "never_concatenate": true
+  },
+  "capcut": {"project_fps": 60, "export": "1080x1920 H.264 60 fps + AAC, dari CapCut saja"}
+}

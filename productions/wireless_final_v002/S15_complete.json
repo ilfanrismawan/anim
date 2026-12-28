@@ -1,0 +1,30 @@
+{
+  "shot": {
+    "id": "S15",
+    "start_frame": 1131,
+    "end_frame": 1182,
+    "start_seconds": 37.666666666666664,
+    "end_seconds": 39.4,
+    "duration_seconds": 1.7333333333333334,
+    "title": "DC masuk melalui konektor baterai",
+    "narration": "yang masuk ke baterai.",
+    "visual_action": "Kamera mengikuti kabel DC sampai kontak emas baterai, bukan menembus sisi pouch.",
+    "focus_subjects": [
+      "POWER",
+      "BATTERY"
+    ],
+    "environment": "technical",
+    "samples": 32,
+    "samples_64_condition": "Only if final-resolution motion test shows unresolved shimmer/noise.",
+    "background_separation": "Keep relevant mechanism sharp; blur environment selectively. Literal f/1.4 may be used only where the required subject remains readable.",
+    "qa": "VO phrase must name the visible action/object; no fake measurements; no model recreation."
+  },
+  "video": "D:\\Anim\\productions\\wireless_final_v002\\scenes\\S15.mp4",
+  "frames_validated": 52,
+  "samples": 32,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30
+}

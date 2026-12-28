@@ -4,7 +4,7 @@ Pakai jalur ini kalau video **hanya untuk dinikmati**: tidak menjelaskan apa pun
 
 | Jenis | Rasa | Contoh di repo |
 |---|---|---|
-| **B1. Horor hantu nyata** | Teror, merinding, ada korban (fiktif) | `segmen-tong-dilanggar/`, `notif-kos-fiksi/`, kandidat di `horror-topics/research/round13_2026-12-20/` |
+| **B1. Horor hantu nyata** | Teror, merinding, ada korban (fiktif) | `segmen-tong-dilanggar/`, `notif-kos-fiksi/`, kandidat di `Assets/dokumen/riset/horror-topics/round13_2026-12-20/` |
 | **B2. Absurd / komedi** | "Ga nyambung" yang disengaja, logika dibelokkan | `ketika-maneh-jadi-mie-ayam/`, `jule-ngecas-pusar/`, `kalo-maneh-hamil-ban-stum/`, `santa-nyangkut-angin-angin/`, Jule v2 |
 
 Aturan umum di `SKILL.md` tetap berlaku: konflik detik 0, tanpa teks hook, VO dihijiin + subtitle Indonesia, INNAMAA 1×, Arab random berjarak, tanpa CTA, tanpa Part 2, tanpa makian, tanpa gore/jumpscare, 60 fps, Clay/Stylized, QC naskah.
@@ -14,9 +14,9 @@ Aturan umum di `SKILL.md` tetap berlaku: konflik detik 0, tanpa teks hook, VO di
 2. **Tidak menggurui.** Tanpa tips keselamatan, tanpa "makanya jangan…" yang serius, tanpa moral sungguhan. Pemilik channel bukan ahli dan tidak mau terdengar menasihati. Moral parodi (B2: "jangan durhaka, nanti jadi mie ayam") boleh karena jelas bercanda.
 3. **Riset minimal.** Cukup memastikan mitos/legenda yang dipakai memang beredar (1–2 sumber berita atau artikel), supaya "cenah"-nya terasa nyata. Tidak perlu `claims.json`; tulis sumbernya di bagian akhir naskah. Kalau cerita fiksi murni, tulis "fiksi, tanpa dasar kasus nyata".
 4. **Aturan No. 12 diganti:** yang ditahan sampai ≥70% durasi adalah **pengungkapan** (siapa sosoknya, apa maunya, siapa yang dia ambil, kenapa larangan itu ada), bukan jawaban sains.
-5. **Aturan No. 13 tetap:** tangga "tapi… → jadi…" minimal 4 siklus, tiap siklus berupa aksi maneh yang gagal. Bedanya, kegagalan dibayar oleh hantu atau keabsurdan, bukan oleh mekanisme.
+5. **Aturan No. 13 tetap:** tangga "tapi… → jadi…" minimal 4 siklus, tiap siklus berupa aksi maneh yang gagal. Bedanya, kegagalan dibayar oleh hantu atau keabsurdan, bukan oleh mekanisme. **Pengecualian B2 tanpa tujuan:** tangga boleh diganti rantai keanehan (lihat bagian B2).
 6. **Aturan No. 15, 18, 24 tidak berlaku** (tidak ada angka, sumber, atau penjelasan yang dibacakan).
-7. **Korban nyata tidak dipakai.** Tokoh = Maneh + tokoh seri (`docs/karakter/README.md`). Tragedi nyata (kecelakaan, tenggelam, bencana) tidak dijadikan bahan cerita.
+7. **Korban nyata tidak dipakai.** Tokoh = Maneh + tokoh seri (`Assets/dokumen/karakter/README.md`). Tragedi nyata (kecelakaan, tenggelam, bencana) tidak dijadikan bahan cerita.
 8. **Uji Gen Z tetap wajib** (skor ≥7), tapi pertanyaan 1 dibaca sebagai "**situasinya** dialami penonton" (nginep, live, sleep call, naik gunung bareng teman), bukan hantunya.
 
 ---
@@ -56,8 +56,13 @@ Isi 8 kotak dan struktur babak di `segmen-tong-dilanggar/TEMPLATE_NASKAH.md` seb
 Gaya mie ayam, Jule ngecas pusar, ban stum: dunia yang logikanya dibelokkan dengan serius.
 
 ### Aturan khusus
-- **Satu tujuan konkret sejak dtk ±3–5** (data mie ayam 18 Des): absurd boleh, tapi semua keanehan harus menggagalkan atau mendorong satu tujuan (HP penuh sebelum jam 7, kabur dari angin-angin).
-- **Gambar like tiap 6–10 dtk** (peta like 20 Des): dua hal tak nyambung + satu detail spesifik (merek generik, angka, jabatan, nama tokoh). Contoh terbukti: "sundel bawa helm bogo", "Vario 160 cc", "perangkat canggih Iron Man", "Godzilla jilid 2 di tujuh benua".
+Empat aturan pertama diperbarui 24 Des 2026 (keputusan pemilik channel) dari perbandingan mie ayam (1,1 juta) dengan ban stum (16,7K) dan Jule ngecas pusar (42,7K). Baru tiga video, jadi catat hasilnya di setiap video B2 berikutnya. Data: `Assets/dokumen/learnings/2026-12-24-lima-video-mie-ayam-sampai-jule.md` bagian 6a.
+
+- **Satu premis yang bisa diceritakan ulang dalam satu kalimat**, dan langsung dipahami dari frame 1 + kalimat pertama oleh orang yang belum pernah menonton channel. ✓ "Bangun tidur jadi mie ayam." ✗ "Keguguran ban stum" (butuh konteks video lain). Tokoh seri dan callback hanya bonus.
+- **Durasi target 55–60 dtk.** Kalau lebih panjang, tulis alasannya di QC.
+- **Keanehan baru tiap ±3–5 dtk**, dan yang pertama setelah hook muncul sebelum dtk 6. Tanpa narasi latar atau pengantar tokoh ("Seperti yang dialami seorang pria bernama…"); di Jule, retensi turun dari 59% ke 21% selama bagian itu (dtk 4–15).
+- **Tujuan konkret: opsional.** Kalau dipakai, sebutkan dalam satu kalimat pendek sambil kejadian berjalan, lalu susun sebagai tangga "tapi… → jadi…". Kalau tidak dipakai, susun sebagai rantai keanehan: tiap kejadian menyambung dari benda, tokoh, atau kata di kejadian sebelumnya.
+- **Bentuk keanehan yang memancing like** (peta like 20 Des): dua hal tak nyambung + satu detail spesifik (merek generik, angka, jabatan, nama tokoh). Contoh terbukti: "sundel bawa helm bogo", "Vario 160 cc", "perangkat canggih Iron Man", "Godzilla jilid 2 di tujuh benua". Ini bumbu; jumlah benjolan like tidak meramalkan like rate (data 24 Des).
 - **Logika birokrasi dibelokkan** juga memicu like: format kalimat resmi, isinya ngaco ("tidak ditanggung BPJS, melainkan oleh Indihome").
 - **Jangan mengulang lelucon** dari video lain (Pak Wowo + speaker masjid tidak dapat like saat diulang). Callback tokoh boleh, lelucon yang sama tidak.
 - **Sisipan meme maksimal 1–2 kata per sisipan.** Daftar panjang dan lirik lagu memutus tangga (data tidur duluan).
@@ -66,6 +71,9 @@ Gaya mie ayam, Jule ngecas pusar, ban stum: dunia yang logikanya dibelokkan deng
 - **Pagar:** tanpa lelucon yang menyasar identitas (mis. "jomok"), penyakit, atau kemiskinan sebagai punchline; tokoh agama/eskatologi dibuat tidak seram dan tanpa simbol agama; orang nyata hanya sebagai nama/tulisan.
 
 ### QC tambahan
-- Tulis: "Tujuan maneh: ___. Keanehan yang menggagalkannya: ___, ___, ___, ___."
-- Tandai ★ tiap gambar like; jarak antar ★ ≤10 dtk.
+- Tulis: "Premis dalam satu kalimat: ___." Baca ke orang yang tidak kenal channel; kalau perlu dijelaskan, ganti premisnya.
+- Tulis daftar keanehan beserta detiknya. Yang pertama setelah hook <6 dtk, dan tidak ada jeda >5 dtk tanpa keanehan baru.
+- Kalau memakai tujuan: "Tujuan maneh: ___. Keanehan yang menggagalkannya: ___, ___, ___, ___." Kalau tidak: tulis kata sambung antar kejadian.
+- Cek durasi terhadap target 55–60 dtk.
+- Tandai ★ baris yang diharapkan memancing like, untuk dicocokkan dengan grafik Suka setelah tayang.
 - Cek lelucon terhadap naskah video sebelumnya supaya tidak terulang.

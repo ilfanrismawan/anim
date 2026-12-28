@@ -1,0 +1,1998 @@
+{
+  "language": "id",
+  "duration": 133.329,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.86,
+      "text": " Maneh pernah nggak? Lagi santai di kamar, tiba-tiba lemari berat geser sendiri.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.4,
+          "word": " Maneh",
+          "probability": 0.5984793859533966
+        },
+        {
+          "start": 0.4,
+          "end": 0.66,
+          "word": " pernah",
+          "probability": 0.9621295928955078
+        },
+        {
+          "start": 0.66,
+          "end": 1.14,
+          "word": " nggak?",
+          "probability": 0.4712664484977722
+        },
+        {
+          "start": 1.28,
+          "end": 1.46,
+          "word": " Lagi",
+          "probability": 0.9612147808074951
+        },
+        {
+          "start": 1.46,
+          "end": 1.84,
+          "word": " santai",
+          "probability": 0.9959491193294525
+        },
+        {
+          "start": 1.84,
+          "end": 2.0,
+          "word": " di",
+          "probability": 0.9928368926048279
+        },
+        {
+          "start": 2.0,
+          "end": 2.62,
+          "word": " kamar,",
+          "probability": 0.9883898198604584
+        },
+        {
+          "start": 2.74,
+          "end": 2.92,
+          "word": " tiba",
+          "probability": 0.9685633182525635
+        },
+        {
+          "start": 2.92,
+          "end": 3.08,
+          "word": "-tiba",
+          "probability": 0.9777291417121887
+        },
+        {
+          "start": 3.08,
+          "end": 3.5,
+          "word": " lemari",
+          "probability": 0.991150975227356
+        },
+        {
+          "start": 3.5,
+          "end": 4.02,
+          "word": " berat",
+          "probability": 0.9626534581184387
+        },
+        {
+          "start": 4.02,
+          "end": 4.28,
+          "word": " geser",
+          "probability": 0.9917709827423096
+        },
+        {
+          "start": 4.28,
+          "end": 4.86,
+          "word": " sendiri.",
+          "probability": 0.9879928827285767
+        }
+      ]
+    },
+    {
+      "start": 5.4,
+      "end": 12.36,
+      "text": " Ia kisah nyata di 284 Green Street, Enfield, England, Agustus 1977.",
+      "words": [
+        {
+          "start": 5.4,
+          "end": 5.62,
+          "word": " Ia",
+          "probability": 0.7238296270370483
+        },
+        {
+          "start": 5.62,
+          "end": 5.94,
+          "word": " kisah",
+          "probability": 0.9886995156606039
+        },
+        {
+          "start": 5.94,
+          "end": 6.3,
+          "word": " nyata",
+          "probability": 0.9895974099636078
+        },
+        {
+          "start": 6.3,
+          "end": 6.66,
+          "word": " di",
+          "probability": 0.9865174889564514
+        },
+        {
+          "start": 6.66,
+          "end": 7.88,
+          "word": " 284",
+          "probability": 0.9791683554649353
+        },
+        {
+          "start": 7.88,
+          "end": 8.14,
+          "word": " Green",
+          "probability": 0.9306448101997375
+        },
+        {
+          "start": 8.14,
+          "end": 8.54,
+          "word": " Street,",
+          "probability": 0.9078429937362671
+        },
+        {
+          "start": 8.82,
+          "end": 9.16,
+          "word": " Enfield,",
+          "probability": 0.8908651471138
+        },
+        {
+          "start": 9.16,
+          "end": 9.66,
+          "word": " England,",
+          "probability": 0.8357123136520386
+        },
+        {
+          "start": 10.08,
+          "end": 10.72,
+          "word": " Agustus",
+          "probability": 0.8549520572026571
+        },
+        {
+          "start": 10.72,
+          "end": 12.36,
+          "word": " 1977.",
+          "probability": 0.9611409902572632
+        }
+      ]
+    },
+    {
+      "start": 13.06,
+      "end": 17.22,
+      "text": " Awalnya, Peggy Hodson ngira dua anaknya, Margaret sama Janet,",
+      "words": [
+        {
+          "start": 13.06,
+          "end": 13.66,
+          "word": " Awalnya,",
+          "probability": 0.9825849831104279
+        },
+        {
+          "start": 13.92,
+          "end": 14.12,
+          "word": " Peggy",
+          "probability": 0.9864687621593475
+        },
+        {
+          "start": 14.12,
+          "end": 14.56,
+          "word": " Hodson",
+          "probability": 0.6948415040969849
+        },
+        {
+          "start": 14.56,
+          "end": 14.98,
+          "word": " ngira",
+          "probability": 0.7857575118541718
+        },
+        {
+          "start": 14.98,
+          "end": 15.26,
+          "word": " dua",
+          "probability": 0.8526999354362488
+        },
+        {
+          "start": 15.26,
+          "end": 15.94,
+          "word": " anaknya,",
+          "probability": 0.9912151396274567
+        },
+        {
+          "start": 16.14,
+          "end": 16.5,
+          "word": " Margaret",
+          "probability": 0.8900514841079712
+        },
+        {
+          "start": 16.5,
+          "end": 16.82,
+          "word": " sama",
+          "probability": 0.7330015301704407
+        },
+        {
+          "start": 16.82,
+          "end": 17.22,
+          "word": " Janet,",
+          "probability": 0.9855514764785767
+        }
+      ]
+    },
+    {
+      "start": 17.46,
+      "end": 22.72,
+      "text": " cuma becanda pas ngeluh kasur Manehna goyang dan ayah suara ketukan keras dari balik dinding.",
+      "words": [
+        {
+          "start": 17.46,
+          "end": 17.64,
+          "word": " cuma",
+          "probability": 0.7975064516067505
+        },
+        {
+          "start": 17.64,
+          "end": 18.28,
+          "word": " becanda",
+          "probability": 0.8703628778457642
+        },
+        {
+          "start": 18.28,
+          "end": 18.54,
+          "word": " pas",
+          "probability": 0.9866818189620972
+        },
+        {
+          "start": 18.54,
+          "end": 18.86,
+          "word": " ngeluh",
+          "probability": 0.9850346843401591
+        },
+        {
+          "start": 18.86,
+          "end": 19.22,
+          "word": " kasur",
+          "probability": 0.9953735768795013
+        },
+        {
+          "start": 19.22,
+          "end": 19.64,
+          "word": " Manehna",
+          "probability": 0.7340704835951328
+        },
+        {
+          "start": 19.64,
+          "end": 20.12,
+          "word": " goyang",
+          "probability": 0.9810296297073364
+        },
+        {
+          "start": 20.12,
+          "end": 20.46,
+          "word": " dan",
+          "probability": 0.7281161546707153
+        },
+        {
+          "start": 20.46,
+          "end": 20.76,
+          "word": " ayah",
+          "probability": 0.8369227349758148
+        },
+        {
+          "start": 20.76,
+          "end": 21.0,
+          "word": " suara",
+          "probability": 0.992691308259964
+        },
+        {
+          "start": 21.0,
+          "end": 21.38,
+          "word": " ketukan",
+          "probability": 0.9561886787414551
+        },
+        {
+          "start": 21.38,
+          "end": 21.86,
+          "word": " keras",
+          "probability": 0.9957109689712524
+        },
+        {
+          "start": 21.86,
+          "end": 22.08,
+          "word": " dari",
+          "probability": 0.9761027097702026
+        },
+        {
+          "start": 22.08,
+          "end": 22.32,
+          "word": " balik",
+          "probability": 0.9877161681652069
+        },
+        {
+          "start": 22.32,
+          "end": 22.72,
+          "word": " dinding.",
+          "probability": 0.9946891963481903
+        }
+      ]
+    },
+    {
+      "start": 25.14,
+      "end": 31.38,
+      "text": " Tapi pas si Peggy ngeliat langsung lemari laci berat eta geser di lantai tanpa ada yang nyentuh,",
+      "words": [
+        {
+          "start": 25.14,
+          "end": 25.82,
+          "word": " Tapi",
+          "probability": 0.005441464949399233
+        },
+        {
+          "start": 25.82,
+          "end": 26.5,
+          "word": " pas",
+          "probability": 0.36335116624832153
+        },
+        {
+          "start": 26.5,
+          "end": 26.7,
+          "word": " si",
+          "probability": 0.6261926889419556
+        },
+        {
+          "start": 26.7,
+          "end": 26.86,
+          "word": " Peggy",
+          "probability": 0.7984596490859985
+        },
+        {
+          "start": 26.86,
+          "end": 27.22,
+          "word": " ngeliat",
+          "probability": 0.9322281281153361
+        },
+        {
+          "start": 27.22,
+          "end": 27.74,
+          "word": " langsung",
+          "probability": 0.9771452248096466
+        },
+        {
+          "start": 27.74,
+          "end": 28.1,
+          "word": " lemari",
+          "probability": 0.986430436372757
+        },
+        {
+          "start": 28.1,
+          "end": 28.36,
+          "word": " laci",
+          "probability": 0.6735314428806305
+        },
+        {
+          "start": 28.36,
+          "end": 28.68,
+          "word": " berat",
+          "probability": 0.9929055273532867
+        },
+        {
+          "start": 28.68,
+          "end": 28.96,
+          "word": " eta",
+          "probability": 0.28745293617248535
+        },
+        {
+          "start": 28.96,
+          "end": 29.5,
+          "word": " geser",
+          "probability": 0.9884719550609589
+        },
+        {
+          "start": 29.5,
+          "end": 29.64,
+          "word": " di",
+          "probability": 0.91501384973526
+        },
+        {
+          "start": 29.64,
+          "end": 30.02,
+          "word": " lantai",
+          "probability": 0.9921750426292419
+        },
+        {
+          "start": 30.02,
+          "end": 30.46,
+          "word": " tanpa",
+          "probability": 0.9874554872512817
+        },
+        {
+          "start": 30.46,
+          "end": 30.62,
+          "word": " ada",
+          "probability": 0.9913108348846436
+        },
+        {
+          "start": 30.62,
+          "end": 30.74,
+          "word": " yang",
+          "probability": 0.9843387603759766
+        },
+        {
+          "start": 30.74,
+          "end": 31.38,
+          "word": " nyentuh,",
+          "probability": 0.9840290943781534
+        }
+      ]
+    },
+    {
+      "start": 31.48,
+      "end": 33.58,
+      "text": " dia langsung panik dan manggil polisi.",
+      "words": [
+        {
+          "start": 31.48,
+          "end": 31.6,
+          "word": " dia",
+          "probability": 0.9643115401268005
+        },
+        {
+          "start": 31.6,
+          "end": 31.94,
+          "word": " langsung",
+          "probability": 0.998052179813385
+        },
+        {
+          "start": 31.94,
+          "end": 32.4,
+          "word": " panik",
+          "probability": 0.9683602154254913
+        },
+        {
+          "start": 32.4,
+          "end": 32.56,
+          "word": " dan",
+          "probability": 0.9865836501121521
+        },
+        {
+          "start": 32.56,
+          "end": 32.82,
+          "word": " manggil",
+          "probability": 0.921052893002828
+        },
+        {
+          "start": 32.82,
+          "end": 33.58,
+          "word": " polisi.",
+          "probability": 0.987237960100174
+        }
+      ]
+    },
+    {
+      "start": 33.76,
+      "end": 37.22,
+      "text": " Jenggokil nateh, ia bukan cuma cerita keluarga wungkul.",
+      "words": [
+        {
+          "start": 33.76,
+          "end": 34.28,
+          "word": " Jenggokil",
+          "probability": 0.738332200050354
+        },
+        {
+          "start": 34.28,
+          "end": 34.94,
+          "word": " nateh,",
+          "probability": 0.7064415117104849
+        },
+        {
+          "start": 34.94,
+          "end": 35.2,
+          "word": " ia",
+          "probability": 0.7180530428886414
+        },
+        {
+          "start": 35.2,
+          "end": 35.48,
+          "word": " bukan",
+          "probability": 0.9919204711914062
+        },
+        {
+          "start": 35.48,
+          "end": 35.7,
+          "word": " cuma",
+          "probability": 0.9582501649856567
+        },
+        {
+          "start": 35.7,
+          "end": 36.06,
+          "word": " cerita",
+          "probability": 0.9918260276317596
+        },
+        {
+          "start": 36.06,
+          "end": 36.46,
+          "word": " keluarga",
+          "probability": 0.997120201587677
+        },
+        {
+          "start": 36.46,
+          "end": 37.22,
+          "word": " wungkul.",
+          "probability": 0.8067947924137115
+        }
+      ]
+    },
+    {
+      "start": 37.46,
+      "end": 41.92,
+      "text": " Polwan yang namanya Carolyn Heaps sampai tanda tangan pernyataan tertulis resmi.",
+      "words": [
+        {
+          "start": 37.46,
+          "end": 37.8,
+          "word": " Polwan",
+          "probability": 0.849044919013977
+        },
+        {
+          "start": 37.8,
+          "end": 38.02,
+          "word": " yang",
+          "probability": 0.9785394668579102
+        },
+        {
+          "start": 38.02,
+          "end": 38.38,
+          "word": " namanya",
+          "probability": 0.9934141635894775
+        },
+        {
+          "start": 38.38,
+          "end": 38.84,
+          "word": " Carolyn",
+          "probability": 0.7208508253097534
+        },
+        {
+          "start": 38.84,
+          "end": 39.32,
+          "word": " Heaps",
+          "probability": 0.5405910164117813
+        },
+        {
+          "start": 39.32,
+          "end": 39.84,
+          "word": " sampai",
+          "probability": 0.6574217677116394
+        },
+        {
+          "start": 39.84,
+          "end": 40.14,
+          "word": " tanda",
+          "probability": 0.9772854745388031
+        },
+        {
+          "start": 40.14,
+          "end": 40.4,
+          "word": " tangan",
+          "probability": 0.9384365677833557
+        },
+        {
+          "start": 40.4,
+          "end": 40.96,
+          "word": " pernyataan",
+          "probability": 0.9836755245923996
+        },
+        {
+          "start": 40.96,
+          "end": 41.3,
+          "word": " tertulis",
+          "probability": 0.9983531832695007
+        },
+        {
+          "start": 41.3,
+          "end": 41.92,
+          "word": " resmi.",
+          "probability": 0.997363954782486
+        }
+      ]
+    },
+    {
+      "start": 42.08,
+      "end": 48.52,
+      "text": " Dia lihat sendiri sebuah kursi geser lebih dari satu meter tanpa benang, kawat atau trik apapun.",
+      "words": [
+        {
+          "start": 42.08,
+          "end": 42.3,
+          "word": " Dia",
+          "probability": 0.9688771367073059
+        },
+        {
+          "start": 42.3,
+          "end": 42.62,
+          "word": " lihat",
+          "probability": 0.6243612170219421
+        },
+        {
+          "start": 42.62,
+          "end": 43.22,
+          "word": " sendiri",
+          "probability": 0.9934321641921997
+        },
+        {
+          "start": 43.22,
+          "end": 43.64,
+          "word": " sebuah",
+          "probability": 0.9642455379168192
+        },
+        {
+          "start": 43.64,
+          "end": 44.0,
+          "word": " kursi",
+          "probability": 0.9982623855272929
+        },
+        {
+          "start": 44.0,
+          "end": 44.46,
+          "word": " geser",
+          "probability": 0.9970372021198273
+        },
+        {
+          "start": 44.46,
+          "end": 44.66,
+          "word": " lebih",
+          "probability": 0.9948753714561462
+        },
+        {
+          "start": 44.66,
+          "end": 44.92,
+          "word": " dari",
+          "probability": 0.9834760427474976
+        },
+        {
+          "start": 44.92,
+          "end": 45.12,
+          "word": " satu",
+          "probability": 0.6202763319015503
+        },
+        {
+          "start": 45.12,
+          "end": 45.42,
+          "word": " meter",
+          "probability": 0.990971565246582
+        },
+        {
+          "start": 45.42,
+          "end": 46.02,
+          "word": " tanpa",
+          "probability": 0.9713278114795685
+        },
+        {
+          "start": 46.02,
+          "end": 46.6,
+          "word": " benang,",
+          "probability": 0.9815183579921722
+        },
+        {
+          "start": 46.84,
+          "end": 47.14,
+          "word": " kawat",
+          "probability": 0.9577427208423615
+        },
+        {
+          "start": 47.14,
+          "end": 47.52,
+          "word": " atau",
+          "probability": 0.5773134231567383
+        },
+        {
+          "start": 47.52,
+          "end": 47.8,
+          "word": " trik",
+          "probability": 0.9361168444156647
+        },
+        {
+          "start": 47.8,
+          "end": 48.52,
+          "word": " apapun.",
+          "probability": 0.9903116027514139
+        }
+      ]
+    },
+    {
+      "start": 48.66,
+      "end": 50.26,
+      "text": " Kasus ini makin gede, co.",
+      "words": [
+        {
+          "start": 48.66,
+          "end": 49.04,
+          "word": " Kasus",
+          "probability": 0.9845465123653412
+        },
+        {
+          "start": 49.04,
+          "end": 49.22,
+          "word": " ini",
+          "probability": 0.9955295920372009
+        },
+        {
+          "start": 49.22,
+          "end": 49.6,
+          "word": " makin",
+          "probability": 0.9915146231651306
+        },
+        {
+          "start": 49.6,
+          "end": 50.02,
+          "word": " gede,",
+          "probability": 0.9668643176555634
+        },
+        {
+          "start": 50.16,
+          "end": 50.26,
+          "word": " co.",
+          "probability": 0.26144060492515564
+        }
+      ]
+    },
+    {
+      "start": 50.26,
+      "end": 56.06,
+      "text": " Dua peneliti dari Society for Psychical Research, Morris Gross sama Guy Lyon Playfair,",
+      "words": [
+        {
+          "start": 50.26,
+          "end": 50.92,
+          "word": " Dua",
+          "probability": 0.8080406785011292
+        },
+        {
+          "start": 50.92,
+          "end": 51.42,
+          "word": " peneliti",
+          "probability": 0.9847868283589681
+        },
+        {
+          "start": 51.42,
+          "end": 51.68,
+          "word": " dari",
+          "probability": 0.9965517520904541
+        },
+        {
+          "start": 51.68,
+          "end": 52.24,
+          "word": " Society",
+          "probability": 0.7853890657424927
+        },
+        {
+          "start": 52.24,
+          "end": 52.5,
+          "word": " for",
+          "probability": 0.8949686288833618
+        },
+        {
+          "start": 52.5,
+          "end": 52.96,
+          "word": " Psychical",
+          "probability": 0.9461486637592316
+        },
+        {
+          "start": 52.96,
+          "end": 53.48,
+          "word": " Research,",
+          "probability": 0.9915745854377747
+        },
+        {
+          "start": 53.82,
+          "end": 54.06,
+          "word": " Morris",
+          "probability": 0.4325758218765259
+        },
+        {
+          "start": 54.06,
+          "end": 54.38,
+          "word": " Gross",
+          "probability": 0.8518470525741577
+        },
+        {
+          "start": 54.38,
+          "end": 54.74,
+          "word": " sama",
+          "probability": 0.7176228165626526
+        },
+        {
+          "start": 54.74,
+          "end": 55.04,
+          "word": " Guy",
+          "probability": 0.9876574277877808
+        },
+        {
+          "start": 55.04,
+          "end": 55.42,
+          "word": " Lyon",
+          "probability": 0.8968167304992676
+        },
+        {
+          "start": 55.42,
+          "end": 56.06,
+          "word": " Playfair,",
+          "probability": 0.7019117176532745
+        }
+      ]
+    },
+    {
+      "start": 56.34,
+      "end": 59.32,
+      "text": " sampai nginep dan neliti rumah itu lebih 18 bulan.",
+      "words": [
+        {
+          "start": 56.34,
+          "end": 56.48,
+          "word": " sampai",
+          "probability": 0.6244202256202698
+        },
+        {
+          "start": 56.48,
+          "end": 57.0,
+          "word": " nginep",
+          "probability": 0.9083246986071268
+        },
+        {
+          "start": 57.0,
+          "end": 57.18,
+          "word": " dan",
+          "probability": 0.9910316467285156
+        },
+        {
+          "start": 57.18,
+          "end": 57.48,
+          "word": " neliti",
+          "probability": 0.730889081954956
+        },
+        {
+          "start": 57.48,
+          "end": 57.74,
+          "word": " rumah",
+          "probability": 0.9968860745429993
+        },
+        {
+          "start": 57.74,
+          "end": 58.0,
+          "word": " itu",
+          "probability": 0.9953676462173462
+        },
+        {
+          "start": 58.0,
+          "end": 58.4,
+          "word": " lebih",
+          "probability": 0.98917156457901
+        },
+        {
+          "start": 58.4,
+          "end": 59.0,
+          "word": " 18",
+          "probability": 0.7400176525115967
+        },
+        {
+          "start": 59.0,
+          "end": 59.32,
+          "word": " bulan.",
+          "probability": 0.9956455826759338
+        }
+      ]
+    },
+    {
+      "start": 60.06,
+      "end": 64.48,
+      "text": " Didinya muncul suara serak berat dari mulut Janet pas lagi sigak kesurupan,",
+      "words": [
+        {
+          "start": 60.06,
+          "end": 60.52,
+          "word": " Didinya",
+          "probability": 0.8406642377376556
+        },
+        {
+          "start": 60.52,
+          "end": 61.0,
+          "word": " muncul",
+          "probability": 0.9304181635379791
+        },
+        {
+          "start": 61.0,
+          "end": 61.34,
+          "word": " suara",
+          "probability": 0.9949587285518646
+        },
+        {
+          "start": 61.34,
+          "end": 61.7,
+          "word": " serak",
+          "probability": 0.9747874438762665
+        },
+        {
+          "start": 61.7,
+          "end": 62.06,
+          "word": " berat",
+          "probability": 0.9961322546005249
+        },
+        {
+          "start": 62.06,
+          "end": 62.28,
+          "word": " dari",
+          "probability": 0.9915731549263
+        },
+        {
+          "start": 62.28,
+          "end": 62.62,
+          "word": " mulut",
+          "probability": 0.9994655549526215
+        },
+        {
+          "start": 62.62,
+          "end": 62.84,
+          "word": " Janet",
+          "probability": 0.9451212286949158
+        },
+        {
+          "start": 62.84,
+          "end": 63.14,
+          "word": " pas",
+          "probability": 0.9889106750488281
+        },
+        {
+          "start": 63.14,
+          "end": 63.38,
+          "word": " lagi",
+          "probability": 0.9969411492347717
+        },
+        {
+          "start": 63.38,
+          "end": 63.7,
+          "word": " sigak",
+          "probability": 0.7706879377365112
+        },
+        {
+          "start": 63.7,
+          "end": 64.48,
+          "word": " kesurupan,",
+          "probability": 0.971959114074707
+        }
+      ]
+    },
+    {
+      "start": 64.6,
+      "end": 69.24,
+      "text": " ngaku bernama Bill Wilkins, mantan pemhuni rumah yang udah die di ruang tamu.",
+      "words": [
+        {
+          "start": 64.6,
+          "end": 64.94,
+          "word": " ngaku",
+          "probability": 0.9759542942047119
+        },
+        {
+          "start": 64.94,
+          "end": 65.32,
+          "word": " bernama",
+          "probability": 0.9916713237762451
+        },
+        {
+          "start": 65.32,
+          "end": 65.66,
+          "word": " Bill",
+          "probability": 0.9910615086555481
+        },
+        {
+          "start": 65.66,
+          "end": 66.16,
+          "word": " Wilkins,",
+          "probability": 0.972754567861557
+        },
+        {
+          "start": 66.6,
+          "end": 66.82,
+          "word": " mantan",
+          "probability": 0.9945670068264008
+        },
+        {
+          "start": 66.82,
+          "end": 67.2,
+          "word": " pemhuni",
+          "probability": 0.6936913331349691
+        },
+        {
+          "start": 67.2,
+          "end": 67.5,
+          "word": " rumah",
+          "probability": 0.9912621974945068
+        },
+        {
+          "start": 67.5,
+          "end": 67.74,
+          "word": " yang",
+          "probability": 0.9935765862464905
+        },
+        {
+          "start": 67.74,
+          "end": 68.04,
+          "word": " udah",
+          "probability": 0.9072555303573608
+        },
+        {
+          "start": 68.04,
+          "end": 68.28,
+          "word": " die",
+          "probability": 0.3209482729434967
+        },
+        {
+          "start": 68.28,
+          "end": 68.48,
+          "word": " di",
+          "probability": 0.9825130701065063
+        },
+        {
+          "start": 68.48,
+          "end": 68.72,
+          "word": " ruang",
+          "probability": 0.9967139065265656
+        },
+        {
+          "start": 68.72,
+          "end": 69.24,
+          "word": " tamu.",
+          "probability": 0.9963828921318054
+        }
+      ]
+    },
+    {
+      "start": 69.38,
+      "end": 73.12,
+      "text": " Nggak cuma suara, fotografer koran Daily Mirror, Graham Morris,",
+      "words": [
+        {
+          "start": 69.38,
+          "end": 69.5,
+          "word": " Nggak",
+          "probability": 0.8077549338340759
+        },
+        {
+          "start": 69.5,
+          "end": 69.72,
+          "word": " cuma",
+          "probability": 0.9485365748405457
+        },
+        {
+          "start": 69.72,
+          "end": 70.36,
+          "word": " suara,",
+          "probability": 0.9965736269950867
+        },
+        {
+          "start": 70.62,
+          "end": 71.14,
+          "word": " fotografer",
+          "probability": 0.96541628241539
+        },
+        {
+          "start": 71.14,
+          "end": 71.46,
+          "word": " koran",
+          "probability": 0.758880227804184
+        },
+        {
+          "start": 71.46,
+          "end": 71.76,
+          "word": " Daily",
+          "probability": 0.8503655791282654
+        },
+        {
+          "start": 71.76,
+          "end": 72.14,
+          "word": " Mirror,",
+          "probability": 0.9977676868438721
+        },
+        {
+          "start": 72.36,
+          "end": 72.54,
+          "word": " Graham",
+          "probability": 0.9506893157958984
+        },
+        {
+          "start": 72.54,
+          "end": 73.12,
+          "word": " Morris,",
+          "probability": 0.9951404333114624
+        }
+      ]
+    },
+    {
+      "start": 73.32,
+      "end": 78.22,
+      "text": " bahkan sempet motret momen pas Janet keliatan melayang di udara dari tempat tidur na.",
+      "words": [
+        {
+          "start": 73.32,
+          "end": 73.56,
+          "word": " bahkan",
+          "probability": 0.9959831833839417
+        },
+        {
+          "start": 73.56,
+          "end": 73.9,
+          "word": " sempet",
+          "probability": 0.9326901833216349
+        },
+        {
+          "start": 73.9,
+          "end": 74.38,
+          "word": " motret",
+          "probability": 0.9106281399726868
+        },
+        {
+          "start": 74.38,
+          "end": 74.78,
+          "word": " momen",
+          "probability": 0.7211534380912781
+        },
+        {
+          "start": 74.78,
+          "end": 75.0,
+          "word": " pas",
+          "probability": 0.9960054755210876
+        },
+        {
+          "start": 75.0,
+          "end": 75.32,
+          "word": " Janet",
+          "probability": 0.9982213377952576
+        },
+        {
+          "start": 75.32,
+          "end": 75.72,
+          "word": " keliatan",
+          "probability": 0.8951531052589417
+        },
+        {
+          "start": 75.72,
+          "end": 76.32,
+          "word": " melayang",
+          "probability": 0.9812228480974833
+        },
+        {
+          "start": 76.32,
+          "end": 76.5,
+          "word": " di",
+          "probability": 0.9950039982795715
+        },
+        {
+          "start": 76.5,
+          "end": 76.98,
+          "word": " udara",
+          "probability": 0.9977622032165527
+        },
+        {
+          "start": 76.98,
+          "end": 77.26,
+          "word": " dari",
+          "probability": 0.9613479971885681
+        },
+        {
+          "start": 77.26,
+          "end": 77.54,
+          "word": " tempat",
+          "probability": 0.9917411804199219
+        },
+        {
+          "start": 77.54,
+          "end": 78.06,
+          "word": " tidur",
+          "probability": 0.8947836756706238
+        },
+        {
+          "start": 78.06,
+          "end": 78.22,
+          "word": " na.",
+          "probability": 0.24012491106987
+        }
+      ]
+    },
+    {
+      "start": 80.12,
+      "end": 82.02,
+      "text": " Kehela, beneran hantu.",
+      "words": [
+        {
+          "start": 80.12,
+          "end": 80.88,
+          "word": " Kehela,",
+          "probability": 0.3028779213006298
+        },
+        {
+          "start": 81.08,
+          "end": 81.5,
+          "word": " beneran",
+          "probability": 0.9712534149487814
+        },
+        {
+          "start": 81.5,
+          "end": 82.02,
+          "word": " hantu.",
+          "probability": 0.9726827442646027
+        }
+      ]
+    },
+    {
+      "start": 82.4,
+      "end": 88.68,
+      "text": " Ilmuan skeptis dari CSICOP termasuk pesulap profesional Milborne Christopher langsung turun ngecek.",
+      "words": [
+        {
+          "start": 82.4,
+          "end": 82.78,
+          "word": " Ilmuan",
+          "probability": 0.6969313422838846
+        },
+        {
+          "start": 82.78,
+          "end": 83.26,
+          "word": " skeptis",
+          "probability": 0.8705163896083832
+        },
+        {
+          "start": 83.26,
+          "end": 83.58,
+          "word": " dari",
+          "probability": 0.9898842573165894
+        },
+        {
+          "start": 83.58,
+          "end": 84.74,
+          "word": " CSICOP",
+          "probability": 0.9248552918434143
+        },
+        {
+          "start": 84.74,
+          "end": 85.24,
+          "word": " termasuk",
+          "probability": 0.849842369556427
+        },
+        {
+          "start": 85.24,
+          "end": 85.64,
+          "word": " pesulap",
+          "probability": 0.9822040597597758
+        },
+        {
+          "start": 85.64,
+          "end": 86.22,
+          "word": " profesional",
+          "probability": 0.9780623316764832
+        },
+        {
+          "start": 86.22,
+          "end": 86.72,
+          "word": " Milborne",
+          "probability": 0.44795025885105133
+        },
+        {
+          "start": 86.72,
+          "end": 87.28,
+          "word": " Christopher",
+          "probability": 0.9648311734199524
+        },
+        {
+          "start": 87.28,
+          "end": 87.92,
+          "word": " langsung",
+          "probability": 0.9341689050197601
+        },
+        {
+          "start": 87.92,
+          "end": 88.18,
+          "word": " turun",
+          "probability": 0.996185302734375
+        },
+        {
+          "start": 88.18,
+          "end": 88.68,
+          "word": " ngecek.",
+          "probability": 0.968107541402181
+        }
+      ]
+    },
+    {
+      "start": 88.82,
+      "end": 89.4,
+      "text": " Hasil na?",
+      "words": [
+        {
+          "start": 88.82,
+          "end": 89.2,
+          "word": " Hasil",
+          "probability": 0.974619448184967
+        },
+        {
+          "start": 89.2,
+          "end": 89.4,
+          "word": " na?",
+          "probability": 0.02635079249739647
+        }
+      ]
+    },
+    {
+      "start": 89.66,
+      "end": 94.34,
+      "text": " Di beberapa kesempatan, Janet sama Margaret ke tangkep kamera nge-bengkokin sendok",
+      "words": [
+        {
+          "start": 89.66,
+          "end": 89.8,
+          "word": " Di",
+          "probability": 0.9639160633087158
+        },
+        {
+          "start": 89.8,
+          "end": 90.16,
+          "word": " beberapa",
+          "probability": 0.9982500970363617
+        },
+        {
+          "start": 90.16,
+          "end": 91.06,
+          "word": " kesempatan,",
+          "probability": 0.9956365525722504
+        },
+        {
+          "start": 91.32,
+          "end": 91.4,
+          "word": " Janet",
+          "probability": 0.9226171970367432
+        },
+        {
+          "start": 91.4,
+          "end": 91.66,
+          "word": " sama",
+          "probability": 0.9048437476158142
+        },
+        {
+          "start": 91.66,
+          "end": 92.1,
+          "word": " Margaret",
+          "probability": 0.9207959175109863
+        },
+        {
+          "start": 92.1,
+          "end": 92.3,
+          "word": " ke",
+          "probability": 0.36343029141426086
+        },
+        {
+          "start": 92.3,
+          "end": 92.68,
+          "word": " tangkep",
+          "probability": 0.8743582367897034
+        },
+        {
+          "start": 92.68,
+          "end": 93.08,
+          "word": " kamera",
+          "probability": 0.9799314141273499
+        },
+        {
+          "start": 93.08,
+          "end": 93.32,
+          "word": " nge",
+          "probability": 0.7780720293521881
+        },
+        {
+          "start": 93.32,
+          "end": 93.82,
+          "word": "-bengkokin",
+          "probability": 0.8364636540412903
+        },
+        {
+          "start": 93.82,
+          "end": 94.34,
+          "word": " sendok",
+          "probability": 0.9580166041851044
+        }
+      ]
+    },
+    {
+      "start": 94.34,
+      "end": 96.96,
+      "text": " dan bikin suara ketukan sendiri pake kaki.",
+      "words": [
+        {
+          "start": 94.34,
+          "end": 94.62,
+          "word": " dan",
+          "probability": 0.9254359602928162
+        },
+        {
+          "start": 94.62,
+          "end": 94.92,
+          "word": " bikin",
+          "probability": 0.9955224990844727
+        },
+        {
+          "start": 94.92,
+          "end": 95.18,
+          "word": " suara",
+          "probability": 0.9937468469142914
+        },
+        {
+          "start": 95.18,
+          "end": 95.52,
+          "word": " ketukan",
+          "probability": 0.9622255861759186
+        },
+        {
+          "start": 95.52,
+          "end": 96.04,
+          "word": " sendiri",
+          "probability": 0.9899991154670715
+        },
+        {
+          "start": 96.04,
+          "end": 96.36,
+          "word": " pake",
+          "probability": 0.7926275730133057
+        },
+        {
+          "start": 96.36,
+          "end": 96.96,
+          "word": " kaki.",
+          "probability": 0.996876984834671
+        }
+      ]
+    },
+    {
+      "start": 97.12,
+      "end": 99.94,
+      "text": " Bertahun-tahun kemudian, Janet akhirnya ngaku,",
+      "words": [
+        {
+          "start": 97.12,
+          "end": 97.52,
+          "word": " Bertahun",
+          "probability": 0.9170045057932535
+        },
+        {
+          "start": 97.52,
+          "end": 97.78,
+          "word": "-tahun",
+          "probability": 0.9894199818372726
+        },
+        {
+          "start": 97.78,
+          "end": 98.46,
+          "word": " kemudian,",
+          "probability": 0.9989667733510336
+        },
+        {
+          "start": 98.6,
+          "end": 98.96,
+          "word": " Janet",
+          "probability": 0.9978548884391785
+        },
+        {
+          "start": 98.96,
+          "end": 99.36,
+          "word": " akhirnya",
+          "probability": 0.8955481648445129
+        },
+        {
+          "start": 99.36,
+          "end": 99.94,
+          "word": " ngaku,",
+          "probability": 0.9233039319515228
+        }
+      ]
+    },
+    {
+      "start": 100.18,
+      "end": 103.66,
+      "text": " emang ayah sekitar 2% kejadian yang dia rekayasa",
+      "words": [
+        {
+          "start": 100.18,
+          "end": 100.42,
+          "word": " emang",
+          "probability": 0.9214188158512115
+        },
+        {
+          "start": 100.42,
+          "end": 100.84,
+          "word": " ayah",
+          "probability": 0.7466602623462677
+        },
+        {
+          "start": 100.84,
+          "end": 101.3,
+          "word": " sekitar",
+          "probability": 0.9773028194904327
+        },
+        {
+          "start": 101.3,
+          "end": 101.5,
+          "word": " 2",
+          "probability": 0.6642723083496094
+        },
+        {
+          "start": 101.5,
+          "end": 101.84,
+          "word": "%",
+          "probability": 0.8219598531723022
+        },
+        {
+          "start": 101.84,
+          "end": 102.38,
+          "word": " kejadian",
+          "probability": 0.9815049966176351
+        },
+        {
+          "start": 102.38,
+          "end": 102.64,
+          "word": " yang",
+          "probability": 0.9875390529632568
+        },
+        {
+          "start": 102.64,
+          "end": 102.94,
+          "word": " dia",
+          "probability": 0.8366075754165649
+        },
+        {
+          "start": 102.94,
+          "end": 103.66,
+          "word": " rekayasa",
+          "probability": 0.8291626771291097
+        }
+      ]
+    },
+    {
+      "start": 103.66,
+      "end": 107.24,
+      "text": " buat ngetes apakah para peneliti bisa nebak kebohongan mereka.",
+      "words": [
+        {
+          "start": 103.66,
+          "end": 104.02,
+          "word": " buat",
+          "probability": 0.8978174924850464
+        },
+        {
+          "start": 104.02,
+          "end": 104.56,
+          "word": " ngetes",
+          "probability": 0.916921854019165
+        },
+        {
+          "start": 104.56,
+          "end": 104.94,
+          "word": " apakah",
+          "probability": 0.9826453328132629
+        },
+        {
+          "start": 104.94,
+          "end": 105.22,
+          "word": " para",
+          "probability": 0.9981220364570618
+        },
+        {
+          "start": 105.22,
+          "end": 105.68,
+          "word": " peneliti",
+          "probability": 0.970323403676351
+        },
+        {
+          "start": 105.68,
+          "end": 105.98,
+          "word": " bisa",
+          "probability": 0.9938428401947021
+        },
+        {
+          "start": 105.98,
+          "end": 106.36,
+          "word": " nebak",
+          "probability": 0.984260767698288
+        },
+        {
+          "start": 106.36,
+          "end": 106.88,
+          "word": " kebohongan",
+          "probability": 0.9098575592041016
+        },
+        {
+          "start": 106.88,
+          "end": 107.24,
+          "word": " mereka.",
+          "probability": 0.9978620409965515
+        }
+      ]
+    },
+    {
+      "start": 107.24,
+      "end": 112.06,
+      "text": " Secara psikologis, tekanan perceraian orang tuanya juga diduga jadi pemicu.",
+      "words": [
+        {
+          "start": 107.24,
+          "end": 107.96,
+          "word": " Secara",
+          "probability": 0.8217167258262634
+        },
+        {
+          "start": 107.96,
+          "end": 108.72,
+          "word": " psikologis,",
+          "probability": 0.9440271556377411
+        },
+        {
+          "start": 108.88,
+          "end": 109.24,
+          "word": " tekanan",
+          "probability": 0.975835899511973
+        },
+        {
+          "start": 109.24,
+          "end": 109.78,
+          "word": " perceraian",
+          "probability": 0.8101815581321716
+        },
+        {
+          "start": 109.78,
+          "end": 110.06,
+          "word": " orang",
+          "probability": 0.9946931004524231
+        },
+        {
+          "start": 110.06,
+          "end": 110.38,
+          "word": " tuanya",
+          "probability": 0.7236809134483337
+        },
+        {
+          "start": 110.38,
+          "end": 110.68,
+          "word": " juga",
+          "probability": 0.8992310166358948
+        },
+        {
+          "start": 110.68,
+          "end": 111.14,
+          "word": " diduga",
+          "probability": 0.7616583704948425
+        },
+        {
+          "start": 111.14,
+          "end": 111.36,
+          "word": " jadi",
+          "probability": 0.9463916420936584
+        },
+        {
+          "start": 111.36,
+          "end": 112.06,
+          "word": " pemicu.",
+          "probability": 0.9555351138114929
+        }
+      ]
+    },
+    {
+      "start": 112.34,
+      "end": 118.42,
+      "text": " Tapi, Janet tetap negesin, 98% sisana beneran terjadi di luar kendali mereka.",
+      "words": [
+        {
+          "start": 112.34,
+          "end": 112.66,
+          "word": " Tapi,",
+          "probability": 0.9836837649345398
+        },
+        {
+          "start": 112.94,
+          "end": 113.02,
+          "word": " Janet",
+          "probability": 0.8691800832748413
+        },
+        {
+          "start": 113.02,
+          "end": 113.32,
+          "word": " tetap",
+          "probability": 0.8960713148117065
+        },
+        {
+          "start": 113.32,
+          "end": 113.84,
+          "word": " negesin,",
+          "probability": 0.6878711879253387
+        },
+        {
+          "start": 114.48,
+          "end": 114.86,
+          "word": " 98",
+          "probability": 0.9820373058319092
+        },
+        {
+          "start": 114.86,
+          "end": 115.42,
+          "word": "%",
+          "probability": 0.9189005494117737
+        },
+        {
+          "start": 115.42,
+          "end": 116.08,
+          "word": " sisana",
+          "probability": 0.8079819977283478
+        },
+        {
+          "start": 116.08,
+          "end": 116.76,
+          "word": " beneran",
+          "probability": 0.9733743270238241
+        },
+        {
+          "start": 116.76,
+          "end": 117.16,
+          "word": " terjadi",
+          "probability": 0.9973616302013397
+        },
+        {
+          "start": 117.16,
+          "end": 117.42,
+          "word": " di",
+          "probability": 0.6636902689933777
+        },
+        {
+          "start": 117.42,
+          "end": 117.7,
+          "word": " luar",
+          "probability": 0.9949465692043304
+        },
+        {
+          "start": 117.7,
+          "end": 118.0,
+          "word": " kendali",
+          "probability": 0.990598738193512
+        },
+        {
+          "start": 118.0,
+          "end": 118.42,
+          "word": " mereka.",
+          "probability": 0.997554361820221
+        }
+      ]
+    },
+    {
+      "start": 118.8,
+      "end": 123.54,
+      "text": " Nepika Ayena, rekaman audio aslinya masih tersimpan di arsip SPR London",
+      "words": [
+        {
+          "start": 118.8,
+          "end": 119.18,
+          "word": " Nepika",
+          "probability": 0.652773916721344
+        },
+        {
+          "start": 119.18,
+          "end": 119.72,
+          "word": " Ayena,",
+          "probability": 0.5995089411735535
+        },
+        {
+          "start": 120.0,
+          "end": 120.32,
+          "word": " rekaman",
+          "probability": 0.9898048937320709
+        },
+        {
+          "start": 120.32,
+          "end": 120.66,
+          "word": " audio",
+          "probability": 0.9896794557571411
+        },
+        {
+          "start": 120.66,
+          "end": 121.22,
+          "word": " aslinya",
+          "probability": 0.9960791865984598
+        },
+        {
+          "start": 121.22,
+          "end": 121.56,
+          "word": " masih",
+          "probability": 0.9849393367767334
+        },
+        {
+          "start": 121.56,
+          "end": 122.12,
+          "word": " tersimpan",
+          "probability": 0.9932235330343246
+        },
+        {
+          "start": 122.12,
+          "end": 122.32,
+          "word": " di",
+          "probability": 0.995795726776123
+        },
+        {
+          "start": 122.32,
+          "end": 122.6,
+          "word": " arsip",
+          "probability": 0.77750297387441
+        },
+        {
+          "start": 122.6,
+          "end": 123.22,
+          "word": " SPR",
+          "probability": 0.9508336186408997
+        },
+        {
+          "start": 123.22,
+          "end": 123.54,
+          "word": " London",
+          "probability": 0.9596684575080872
+        }
+      ]
+    },
+    {
+      "start": 123.54,
+      "end": 125.28,
+      "text": " dan belum ada jawaban pasti.",
+      "words": [
+        {
+          "start": 123.54,
+          "end": 124.0,
+          "word": " dan",
+          "probability": 0.8540478348731995
+        },
+        {
+          "start": 124.0,
+          "end": 124.32,
+          "word": " belum",
+          "probability": 0.9697825312614441
+        },
+        {
+          "start": 124.32,
+          "end": 124.58,
+          "word": " ada",
+          "probability": 0.999288022518158
+        },
+        {
+          "start": 124.58,
+          "end": 124.86,
+          "word": " jawaban",
+          "probability": 0.9891140162944794
+        },
+        {
+          "start": 124.86,
+          "end": 125.28,
+          "word": " pasti.",
+          "probability": 0.9958015084266663
+        }
+      ]
+    },
+    {
+      "start": 125.68,
+      "end": 131.54,
+      "text": " Jadi menurut Maneh, 98% ETA beneran gangguan gaib atau cuma akting paling rapi?",
+      "words": [
+        {
+          "start": 125.68,
+          "end": 125.86,
+          "word": " Jadi",
+          "probability": 0.9890291690826416
+        },
+        {
+          "start": 125.86,
+          "end": 126.3,
+          "word": " menurut",
+          "probability": 0.9226589202880859
+        },
+        {
+          "start": 126.3,
+          "end": 126.9,
+          "word": " Maneh,",
+          "probability": 0.6924265821774801
+        },
+        {
+          "start": 127.28,
+          "end": 127.64,
+          "word": " 98",
+          "probability": 0.9913849830627441
+        },
+        {
+          "start": 127.64,
+          "end": 128.18,
+          "word": "%",
+          "probability": 0.9891768097877502
+        },
+        {
+          "start": 128.18,
+          "end": 128.4,
+          "word": " ETA",
+          "probability": 0.5204699635505676
+        },
+        {
+          "start": 128.4,
+          "end": 128.84,
+          "word": " beneran",
+          "probability": 0.9965114593505859
+        },
+        {
+          "start": 128.84,
+          "end": 129.3,
+          "word": " gangguan",
+          "probability": 0.9910813371340433
+        },
+        {
+          "start": 129.3,
+          "end": 129.74,
+          "word": " gaib",
+          "probability": 0.9547494351863861
+        },
+        {
+          "start": 129.74,
+          "end": 130.12,
+          "word": " atau",
+          "probability": 0.7263022065162659
+        },
+        {
+          "start": 130.12,
+          "end": 130.4,
+          "word": " cuma",
+          "probability": 0.6086077690124512
+        },
+        {
+          "start": 130.4,
+          "end": 130.74,
+          "word": " akting",
+          "probability": 0.7003523260354996
+        },
+        {
+          "start": 130.74,
+          "end": 131.0,
+          "word": " paling",
+          "probability": 0.99885094165802
+        },
+        {
+          "start": 131.0,
+          "end": 131.54,
+          "word": " rapi?",
+          "probability": 0.9675034284591675
+        }
+      ]
+    },
+    {
+      "start": 131.84,
+      "end": 133.22,
+      "text": " Coba bayangin weh!",
+      "words": [
+        {
+          "start": 131.84,
+          "end": 132.16,
+          "word": " Coba",
+          "probability": 0.882375955581665
+        },
+        {
+          "start": 132.16,
+          "end": 132.94,
+          "word": " bayangin",
+          "probability": 0.992877463499705
+        },
+        {
+          "start": 132.94,
+          "end": 133.22,
+          "word": " weh!",
+          "probability": 0.8452922701835632
+        }
+      ]
+    }
+  ]
+}

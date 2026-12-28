@@ -1,0 +1,70 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "gltf_path": "D:\\Anim\\Assets\\indonesian_money_100k_rupiah_stacked\\scene.gltf",
+  "object_count": 3,
+  "mesh_count": 1,
+  "bbox": {
+    "min": [
+      -12.2553,
+      -5.5898,
+      -0.0
+    ],
+    "max": [
+      12.2553,
+      5.5898,
+      2.208
+    ],
+    "dimensions": [
+      24.5106,
+      11.1796,
+      2.208
+    ]
+  },
+  "objects": [
+    {
+      "name": "Sketchfab_model",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": null
+    },
+    {
+      "name": "100RibuStacked.obj.cleaner.materialmerger.gles",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "Sketchfab_model"
+    },
+    {
+      "name": "Object_2",
+      "type": "MESH",
+      "dimensions": [
+        24.5106,
+        2.208,
+        11.1796
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "100RibuStacked.obj.cleaner.materialmerger.gles"
+    }
+  ]
+}

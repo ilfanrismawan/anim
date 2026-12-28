@@ -1,0 +1,27 @@
+"""Sumber tunggal naskah. Tiap baris: id, jeda sesudahnya (dtk), [(VO, subtitle Indonesia), ...].
+Potongan (tuple) = satuan timing: subtitle dibagi di dalam rentang waktu potongan VO-nya."""
+NASKAH = [
+ ("01", .30, [("Paket maneh nyasar ka imah mantan!", "Paket kamu nyasar ke rumah mantan!")]),
+ ("02", .30, [("Gara-garanyah, mesin di gudang", "Gara-garanya, mesin di gudang"), ("teu bisa baca tulisan maneh,", "nggak bisa baca tulisan kamu,"), ("yang kek ceker ayam.", "yang kayak ceker ayam.")]),
+ ("03", .15, [("Jadi alamatnyah maneh ganti jadi garis.", "Jadi alamatnya kamu ganti jadi garis."), ("Hitam, putih, tebal, tipis.", "Hitam, putih, tebal, tipis.")]),
+ ("04", .35, [("Mesin mah cuma perlu bedain gelap sama terang.", "Mesin cuma perlu bedain gelap sama terang."), ("Maneh udah punya barcode.", "Kamu udah punya barcode.")]),
+ ("05", .20, [("Tapi garis cuma bisa dibaca ke samping.", "Tapi garis cuma bisa dibaca ke samping."), ("Muatnyah cuma dua puluh hurufan.", "Muatnya cuma dua puluhan huruf.")]),
+ ("06", .35, [("Padahal alamat maneh:", "Padahal alamat kamu:"), ("sebelah warung seblak,", "sebelah warung seblak,"), ("pager ijo,", "pagar hijau,"), ("aya ucing galak.", "ada kucing galak."), ("Barcode-nyah jadi sepanjang spanduk caleg.", "Barcode-nya jadi sepanjang spanduk caleg.")]),
+ ("07", .35, [("Jadi garisnyah maneh potong jadi kotak-kotak,", "Jadi garisnya kamu potong jadi kotak-kotak,"), ("disusun ke samping, sama ke bawah.", "disusun ke samping, sama ke bawah."), ("Kek rak sendal di masjid.", "Kayak rak sandal di masjid."), ("Sekarang alamatnyah muat.", "Sekarang alamatnya muat.")]),
+ ("08", .25, [("Tapi paketnyah lewat kebalik.", "Tapi paketnya lewat kebalik."), ("Mesinnyah pusieur, malah ngomong:", "Mesinnya pusing, malah ngomong:")]),
+ ("09", .45, [("اَلْخَرُوفُ يَنْتَظِرُ الْحَافِلَةَ", "اَلْخَرُوفُ يَنْتَظِرُ الْحَافِلَةَ")]),
+ ("10", .35, [("Jadi di tiga pojoknyah, maneh cap kotak gede.", "Jadi di tiga pojoknya, kamu cap kotak gede."), ("Kenaha teu opat?", "Kenapa nggak empat?"), ("Soalnyah pojok yang kosong itu", "Soalnya pojok yang kosong itu"), ("yang ngasih tau arahnyah.", "yang ngasih tahu arahnya.")]),
+ ("11", .20, [("Tapi di dusnyah banyak gambar kotak juge.", "Tapi di kardusnya banyak gambar kotak juga."), ("Mesinnyah malah melototin bungkus mi.", "Mesinnya malah melototin bungkus mi.")]),
+ ("12", .35, [("Jadi kotak pojoknyah maneh kasih irama:", "Jadi kotak pojoknya kamu kasih irama:"), ("satu, satu, tiga, satu, satu.", "satu, satu, tiga, satu, satu."), ("Irama yang paling jarang aya di barang cetakan.", "Irama yang paling jarang ada di barang cetakan."), ("Mesin langsung nyaho.", "Mesin langsung tahu.")]),
+ ("13", .35, [("Paketnyah dianter si Asep.", "Paketnya dianter si Asep."), ("Tapi Asep nganternyah bari nyeblak.", "Tapi Asep nganternya sambil makan seblak."), ("Kuahnyah muncrat ke kodenyah.", "Kuahnya muncrat ke kodenya.")]),
+ ("14", .25, [("INNAMAA SYUDUDUU!!", "INNAMAA SYUDUDUU!!")]),
+ ("15", .45, [("Ternyata masih kebaca.", "Ternyata masih kebaca.")]),
+ ("16", .20, [("Kenaha bisa?", "Kenapa bisa?"), ("Soalnyah dari awal maneh udah nyelipin data cadangan.", "Soalnya dari awal kamu udah nyelipin data cadangan."), ("Tiap kelas pasti aya satu orang", "Tiap kelas pasti ada satu orang"), ("yang contekannyah dititipin ke sabangku.", "yang contekannya dititipin ke teman sebangku.")]),
+ ("17", .35, [("Sebagian ilang,", "Sebagian hilang,"), ("sisanyah masih bisa nebak jawabannyah.", "sisanya masih bisa nebak jawabannya.")]),
+ ("18", .20, [("Tapi kadang, kotak putihnyah ngumpul semua.", "Tapi kadang, kotak putihnya ngumpul semua."), ("Mesinnyah nyasar,", "Mesinnya nyasar,"), ("kek maneh nyari sinyal di gunung.", "kayak kamu nyari sinyal di gunung.")]),
+ ("19", .50, [("Jadi warnanyah maneh balik selang-seling,", "Jadi warnanya kamu balik selang-seling,"), ("kek papan catur.", "kayak papan catur."), ("Terus polanyah dicatet di pinggir,", "Terus polanya dicatat di pinggir,"), ("ambeh mesin bisa ngebalikin deui.", "supaya mesin bisa ngebalikin lagi.")]),
+ ("20", .45, [("Selamat,", "Selamat,"), ("maneh udah bikin QR code.", "kamu udah bikin QR code.")]),
+ ("21", .40, [("Dulu dibikin di Jepang, buat ngelacak onderdil mobil.", "Dulu dibikin di Jepang, buat ngelacak onderdil mobil."), ("Sekarang, buat bayar seblak.", "Sekarang, buat bayar seblak.")]),
+ ("22", .40, [("Paket maneh akhirnyah balik ti imah mantan.", "Paket kamu akhirnya balik dari rumah mantan."), ("Di dalemnyah aya titipan:", "Di dalamnya ada titipan:"), ("undangan kawin.", "undangan nikah."), ("Lengkap sama QR amplopnyah.", "Lengkap sama QR amplopnya.")]),
+ ("23", .90, [("Besok aing bahas naon lagih?", "Besok aku bahas apa lagi?")]),
+]

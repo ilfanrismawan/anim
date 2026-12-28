@@ -1,0 +1,1187 @@
+{
+  "duration": 82.83425,
+  "fps": 60,
+  "total_frames": 4970,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.52,
+      "start_frame": 0,
+      "end_frame": 331,
+      "text": "Maneh lagi sindirian di kamar mandi atau jalan di gangsepi, tiba-tiba bulu kuduk berdiri.",
+      "words": [
+        {
+          "word": "Maneh",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "lagi",
+          "start": 0.36,
+          "end": 0.54
+        },
+        {
+          "word": "sindirian",
+          "start": 0.54,
+          "end": 1.0
+        },
+        {
+          "word": "di",
+          "start": 1.0,
+          "end": 1.12
+        },
+        {
+          "word": "kamar",
+          "start": 1.12,
+          "end": 1.32
+        },
+        {
+          "word": "mandi",
+          "start": 1.32,
+          "end": 1.84
+        },
+        {
+          "word": "atau",
+          "start": 1.84,
+          "end": 2.2
+        },
+        {
+          "word": "jalan",
+          "start": 2.2,
+          "end": 2.56
+        },
+        {
+          "word": "di",
+          "start": 2.56,
+          "end": 2.74
+        },
+        {
+          "word": "gangsepi,",
+          "start": 2.74,
+          "end": 3.32
+        },
+        {
+          "word": "tiba",
+          "start": 3.58,
+          "end": 3.82
+        },
+        {
+          "word": "-tiba",
+          "start": 3.82,
+          "end": 4.22
+        },
+        {
+          "word": "bulu",
+          "start": 4.22,
+          "end": 4.72
+        },
+        {
+          "word": "kuduk",
+          "start": 4.72,
+          "end": 4.94
+        },
+        {
+          "word": "berdiri.",
+          "start": 4.94,
+          "end": 5.52
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.84,
+      "end": 7.34,
+      "start_frame": 350,
+      "end_frame": 440,
+      "text": "Padahal cuaca panas pisan.",
+      "words": [
+        {
+          "word": "Padahal",
+          "start": 5.84,
+          "end": 6.2
+        },
+        {
+          "word": "cuaca",
+          "start": 6.2,
+          "end": 6.44
+        },
+        {
+          "word": "panas",
+          "start": 6.44,
+          "end": 6.76
+        },
+        {
+          "word": "pisan.",
+          "start": 6.76,
+          "end": 7.34
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7.84,
+      "end": 11.22,
+      "start_frame": 470,
+      "end_frame": 673,
+      "text": "Langsung mikir, anjir, ada yang lewat nih di belakang aing.",
+      "words": [
+        {
+          "word": "Langsung",
+          "start": 7.84,
+          "end": 8.08
+        },
+        {
+          "word": "mikir,",
+          "start": 8.08,
+          "end": 8.48
+        },
+        {
+          "word": "anjir,",
+          "start": 8.92,
+          "end": 9.48
+        },
+        {
+          "word": "ada",
+          "start": 9.8,
+          "end": 9.94
+        },
+        {
+          "word": "yang",
+          "start": 9.94,
+          "end": 10.08
+        },
+        {
+          "word": "lewat",
+          "start": 10.08,
+          "end": 10.48
+        },
+        {
+          "word": "nih",
+          "start": 10.48,
+          "end": 10.6
+        },
+        {
+          "word": "di",
+          "start": 10.6,
+          "end": 10.72
+        },
+        {
+          "word": "belakang",
+          "start": 10.72,
+          "end": 10.92
+        },
+        {
+          "word": "aing.",
+          "start": 10.92,
+          "end": 11.22
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 11.74,
+      "end": 18.46,
+      "start_frame": 704,
+      "end_frame": 1108,
+      "text": "Padahal itu bukan gara-gara mahluk halus jok, di dunia medis fenomena ini namana pillow erection.",
+      "words": [
+        {
+          "word": "Padahal",
+          "start": 11.74,
+          "end": 12.46
+        },
+        {
+          "word": "itu",
+          "start": 12.46,
+          "end": 12.88
+        },
+        {
+          "word": "bukan",
+          "start": 12.88,
+          "end": 13.16
+        },
+        {
+          "word": "gara",
+          "start": 13.16,
+          "end": 13.38
+        },
+        {
+          "word": "-gara",
+          "start": 13.38,
+          "end": 13.58
+        },
+        {
+          "word": "mahluk",
+          "start": 13.58,
+          "end": 13.92
+        },
+        {
+          "word": "halus",
+          "start": 13.92,
+          "end": 14.4
+        },
+        {
+          "word": "jok,",
+          "start": 14.4,
+          "end": 14.74
+        },
+        {
+          "word": "di",
+          "start": 15.2,
+          "end": 15.4
+        },
+        {
+          "word": "dunia",
+          "start": 15.4,
+          "end": 15.68
+        },
+        {
+          "word": "medis",
+          "start": 15.68,
+          "end": 16.08
+        },
+        {
+          "word": "fenomena",
+          "start": 16.08,
+          "end": 16.64
+        },
+        {
+          "word": "ini",
+          "start": 16.64,
+          "end": 16.94
+        },
+        {
+          "word": "namana",
+          "start": 16.94,
+          "end": 17.38
+        },
+        {
+          "word": "pillow",
+          "start": 17.38,
+          "end": 17.86
+        },
+        {
+          "word": "erection.",
+          "start": 17.86,
+          "end": 18.46
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 18.94,
+      "end": 24.84,
+      "start_frame": 1136,
+      "end_frame": 1490,
+      "text": "Di bawah setiap lay rambut kulit maneh ada otot super kecil yang namanya otot arrector pilih.",
+      "words": [
+        {
+          "word": "Di",
+          "start": 18.94,
+          "end": 19.1
+        },
+        {
+          "word": "bawah",
+          "start": 19.1,
+          "end": 19.38
+        },
+        {
+          "word": "setiap",
+          "start": 19.38,
+          "end": 19.74
+        },
+        {
+          "word": "lay",
+          "start": 19.74,
+          "end": 19.98
+        },
+        {
+          "word": "rambut",
+          "start": 19.98,
+          "end": 20.32
+        },
+        {
+          "word": "kulit",
+          "start": 20.32,
+          "end": 20.58
+        },
+        {
+          "word": "maneh",
+          "start": 20.58,
+          "end": 21.02
+        },
+        {
+          "word": "ada",
+          "start": 21.02,
+          "end": 21.5
+        },
+        {
+          "word": "otot",
+          "start": 21.5,
+          "end": 21.84
+        },
+        {
+          "word": "super",
+          "start": 21.84,
+          "end": 22.24
+        },
+        {
+          "word": "kecil",
+          "start": 22.24,
+          "end": 22.68
+        },
+        {
+          "word": "yang",
+          "start": 22.68,
+          "end": 22.84
+        },
+        {
+          "word": "namanya",
+          "start": 22.84,
+          "end": 23.24
+        },
+        {
+          "word": "otot",
+          "start": 23.24,
+          "end": 23.72
+        },
+        {
+          "word": "arrector",
+          "start": 23.72,
+          "end": 24.22
+        },
+        {
+          "word": "pilih.",
+          "start": 24.22,
+          "end": 24.84
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 24.84,
+      "end": 31.14,
+      "start_frame": 1490,
+      "end_frame": 1868,
+      "text": "Begitu otak nangkepsi nyal ancaman, otot kecil ini teh langsung narik akar rambut sampai berdiri tegak.",
+      "words": [
+        {
+          "word": "Begitu",
+          "start": 24.84,
+          "end": 25.5
+        },
+        {
+          "word": "otak",
+          "start": 25.5,
+          "end": 25.82
+        },
+        {
+          "word": "nangkepsi",
+          "start": 25.82,
+          "end": 26.34
+        },
+        {
+          "word": "nyal",
+          "start": 26.34,
+          "end": 26.46
+        },
+        {
+          "word": "ancaman,",
+          "start": 26.46,
+          "end": 26.94
+        },
+        {
+          "word": "otot",
+          "start": 27.26,
+          "end": 27.52
+        },
+        {
+          "word": "kecil",
+          "start": 27.52,
+          "end": 27.86
+        },
+        {
+          "word": "ini",
+          "start": 27.86,
+          "end": 28.02
+        },
+        {
+          "word": "teh",
+          "start": 28.02,
+          "end": 28.2
+        },
+        {
+          "word": "langsung",
+          "start": 28.2,
+          "end": 28.78
+        },
+        {
+          "word": "narik",
+          "start": 28.78,
+          "end": 29.08
+        },
+        {
+          "word": "akar",
+          "start": 29.08,
+          "end": 29.34
+        },
+        {
+          "word": "rambut",
+          "start": 29.34,
+          "end": 29.64
+        },
+        {
+          "word": "sampai",
+          "start": 29.64,
+          "end": 30.08
+        },
+        {
+          "word": "berdiri",
+          "start": 30.08,
+          "end": 30.52
+        },
+        {
+          "word": "tegak.",
+          "start": 30.52,
+          "end": 31.14
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 34.18,
+      "end": 38.06,
+      "start_frame": 2051,
+      "end_frame": 2284,
+      "text": "Masalahnya, kenapa adrenalin keluar padahal tak ada siapa-siapa?",
+      "words": [
+        {
+          "word": "Masalahnya,",
+          "start": 34.18,
+          "end": 34.86
+        },
+        {
+          "word": "kenapa",
+          "start": 35.2,
+          "end": 35.62
+        },
+        {
+          "word": "adrenalin",
+          "start": 35.62,
+          "end": 36.16
+        },
+        {
+          "word": "keluar",
+          "start": 36.16,
+          "end": 36.54
+        },
+        {
+          "word": "padahal",
+          "start": 36.54,
+          "end": 37.22
+        },
+        {
+          "word": "tak",
+          "start": 37.22,
+          "end": 37.34
+        },
+        {
+          "word": "ada",
+          "start": 37.34,
+          "end": 37.5
+        },
+        {
+          "word": "siapa",
+          "start": 37.5,
+          "end": 37.7
+        },
+        {
+          "word": "-siapa?",
+          "start": 37.7,
+          "end": 38.06
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 38.56,
+      "end": 43.12,
+      "start_frame": 2314,
+      "end_frame": 2587,
+      "text": "Pertama, telinga manusia gak bisa denger suara infrasonic di bawah 20 Hz.",
+      "words": [
+        {
+          "word": "Pertama,",
+          "start": 38.56,
+          "end": 39.06
+        },
+        {
+          "word": "telinga",
+          "start": 39.48,
+          "end": 39.72
+        },
+        {
+          "word": "manusia",
+          "start": 39.72,
+          "end": 40.16
+        },
+        {
+          "word": "gak",
+          "start": 40.16,
+          "end": 40.34
+        },
+        {
+          "word": "bisa",
+          "start": 40.34,
+          "end": 40.62
+        },
+        {
+          "word": "denger",
+          "start": 40.62,
+          "end": 40.96
+        },
+        {
+          "word": "suara",
+          "start": 40.96,
+          "end": 41.26
+        },
+        {
+          "word": "infrasonic",
+          "start": 41.26,
+          "end": 41.88
+        },
+        {
+          "word": "di",
+          "start": 41.88,
+          "end": 42.14
+        },
+        {
+          "word": "bawah",
+          "start": 42.14,
+          "end": 42.4
+        },
+        {
+          "word": "20",
+          "start": 42.4,
+          "end": 42.78
+        },
+        {
+          "word": "Hz.",
+          "start": 42.78,
+          "end": 43.12
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 43.46,
+      "end": 46.7,
+      "start_frame": 2608,
+      "end_frame": 2802,
+      "text": "Misalnya, getaran angin dicelah pintu atau mesin jauh.",
+      "words": [
+        {
+          "word": "Misalnya,",
+          "start": 43.46,
+          "end": 43.82
+        },
+        {
+          "word": "getaran",
+          "start": 44.2,
+          "end": 44.36
+        },
+        {
+          "word": "angin",
+          "start": 44.36,
+          "end": 44.74
+        },
+        {
+          "word": "dicelah",
+          "start": 44.74,
+          "end": 45.08
+        },
+        {
+          "word": "pintu",
+          "start": 45.08,
+          "end": 45.6
+        },
+        {
+          "word": "atau",
+          "start": 45.6,
+          "end": 45.92
+        },
+        {
+          "word": "mesin",
+          "start": 45.92,
+          "end": 46.24
+        },
+        {
+          "word": "jauh.",
+          "start": 46.24,
+          "end": 46.7
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 46.96,
+      "end": 51.24,
+      "start_frame": 2818,
+      "end_frame": 3074,
+      "text": "Tapi, bagian otak purba maneh yang namana amik gala langsung panik.",
+      "words": [
+        {
+          "word": "Tapi,",
+          "start": 46.96,
+          "end": 47.38
+        },
+        {
+          "word": "bagian",
+          "start": 47.64,
+          "end": 47.96
+        },
+        {
+          "word": "otak",
+          "start": 47.96,
+          "end": 48.24
+        },
+        {
+          "word": "purba",
+          "start": 48.24,
+          "end": 48.58
+        },
+        {
+          "word": "maneh",
+          "start": 48.58,
+          "end": 48.92
+        },
+        {
+          "word": "yang",
+          "start": 48.92,
+          "end": 49.14
+        },
+        {
+          "word": "namana",
+          "start": 49.14,
+          "end": 49.44
+        },
+        {
+          "word": "amik",
+          "start": 49.44,
+          "end": 49.78
+        },
+        {
+          "word": "gala",
+          "start": 49.78,
+          "end": 50.1
+        },
+        {
+          "word": "langsung",
+          "start": 50.1,
+          "end": 50.76
+        },
+        {
+          "word": "panik.",
+          "start": 50.76,
+          "end": 51.24
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 51.24,
+      "end": 55.06,
+      "start_frame": 3074,
+      "end_frame": 3304,
+      "text": "Otomatis, tubuh maneh ngira ayap redator nintai dari belakang.",
+      "words": [
+        {
+          "word": "Otomatis,",
+          "start": 51.24,
+          "end": 52.16
+        },
+        {
+          "word": "tubuh",
+          "start": 52.26,
+          "end": 52.5
+        },
+        {
+          "word": "maneh",
+          "start": 52.5,
+          "end": 52.76
+        },
+        {
+          "word": "ngira",
+          "start": 52.76,
+          "end": 53.1
+        },
+        {
+          "word": "ayap",
+          "start": 53.1,
+          "end": 53.42
+        },
+        {
+          "word": "redator",
+          "start": 53.42,
+          "end": 53.84
+        },
+        {
+          "word": "nintai",
+          "start": 53.84,
+          "end": 54.42
+        },
+        {
+          "word": "dari",
+          "start": 54.42,
+          "end": 54.62
+        },
+        {
+          "word": "belakang.",
+          "start": 54.62,
+          "end": 55.06
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 55.24,
+      "end": 57.0,
+      "start_frame": 3314,
+      "end_frame": 3420,
+      "text": "Langsung, inna masyidudu!",
+      "words": [
+        {
+          "word": "Langsung,",
+          "start": 55.24,
+          "end": 55.64
+        },
+        {
+          "word": "inna",
+          "start": 55.92,
+          "end": 56.32
+        },
+        {
+          "word": "masyidudu!",
+          "start": 56.32,
+          "end": 57.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 57.42,
+      "end": 60.08,
+      "start_frame": 3445,
+      "end_frame": 3605,
+      "text": "Bulu kuduk dinaikin biar tubuh kelihatan lebih gede.",
+      "words": [
+        {
+          "word": "Bulu",
+          "start": 57.42,
+          "end": 57.72
+        },
+        {
+          "word": "kuduk",
+          "start": 57.72,
+          "end": 57.96
+        },
+        {
+          "word": "dinaikin",
+          "start": 57.96,
+          "end": 58.58
+        },
+        {
+          "word": "biar",
+          "start": 58.58,
+          "end": 58.92
+        },
+        {
+          "word": "tubuh",
+          "start": 58.92,
+          "end": 59.24
+        },
+        {
+          "word": "kelihatan",
+          "start": 59.24,
+          "end": 59.62
+        },
+        {
+          "word": "lebih",
+          "start": 59.62,
+          "end": 59.8
+        },
+        {
+          "word": "gede.",
+          "start": 59.8,
+          "end": 60.08
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 60.44,
+      "end": 63.52,
+      "start_frame": 3626,
+      "end_frame": 3811,
+      "text": "Persis kayak ucing yang lagi ngembangin bulunya pas ketemu musuh.",
+      "words": [
+        {
+          "word": "Persis",
+          "start": 60.44,
+          "end": 60.92
+        },
+        {
+          "word": "kayak",
+          "start": 60.92,
+          "end": 61.1
+        },
+        {
+          "word": "ucing",
+          "start": 61.1,
+          "end": 61.42
+        },
+        {
+          "word": "yang",
+          "start": 61.42,
+          "end": 61.6
+        },
+        {
+          "word": "lagi",
+          "start": 61.6,
+          "end": 61.8
+        },
+        {
+          "word": "ngembangin",
+          "start": 61.8,
+          "end": 62.18
+        },
+        {
+          "word": "bulunya",
+          "start": 62.18,
+          "end": 62.56
+        },
+        {
+          "word": "pas",
+          "start": 62.56,
+          "end": 62.88
+        },
+        {
+          "word": "ketemu",
+          "start": 62.88,
+          "end": 63.16
+        },
+        {
+          "word": "musuh.",
+          "start": 63.16,
+          "end": 63.52
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 64.02,
+      "end": 67.96,
+      "start_frame": 3841,
+      "end_frame": 4078,
+      "text": "Kedua, perubahan suhu udara sepersikian derajat pas keluar kamar mandi",
+      "words": [
+        {
+          "word": "Kedua,",
+          "start": 64.02,
+          "end": 64.32
+        },
+        {
+          "word": "perubahan",
+          "start": 64.68,
+          "end": 65.04
+        },
+        {
+          "word": "suhu",
+          "start": 65.04,
+          "end": 65.32
+        },
+        {
+          "word": "udara",
+          "start": 65.32,
+          "end": 65.7
+        },
+        {
+          "word": "sepersikian",
+          "start": 65.7,
+          "end": 66.3
+        },
+        {
+          "word": "derajat",
+          "start": 66.3,
+          "end": 66.74
+        },
+        {
+          "word": "pas",
+          "start": 66.74,
+          "end": 66.94
+        },
+        {
+          "word": "keluar",
+          "start": 66.94,
+          "end": 67.16
+        },
+        {
+          "word": "kamar",
+          "start": 67.16,
+          "end": 67.5
+        },
+        {
+          "word": "mandi",
+          "start": 67.5,
+          "end": 67.96
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 67.96,
+      "end": 71.08,
+      "start_frame": 4078,
+      "end_frame": 4265,
+      "text": "atau glombang emosi kuat di otak yang disebut frison",
+      "words": [
+        {
+          "word": "atau",
+          "start": 67.96,
+          "end": 68.46
+        },
+        {
+          "word": "glombang",
+          "start": 68.46,
+          "end": 68.98
+        },
+        {
+          "word": "emosi",
+          "start": 68.98,
+          "end": 69.28
+        },
+        {
+          "word": "kuat",
+          "start": 69.28,
+          "end": 69.68
+        },
+        {
+          "word": "di",
+          "start": 69.68,
+          "end": 69.82
+        },
+        {
+          "word": "otak",
+          "start": 69.82,
+          "end": 70.12
+        },
+        {
+          "word": "yang",
+          "start": 70.12,
+          "end": 70.28
+        },
+        {
+          "word": "disebut",
+          "start": 70.28,
+          "end": 70.6
+        },
+        {
+          "word": "frison",
+          "start": 70.6,
+          "end": 71.08
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 71.08,
+      "end": 74.34,
+      "start_frame": 4265,
+      "end_frame": 4460,
+      "text": "juga memicu refleks sarap simpatic yang sama persis.",
+      "words": [
+        {
+          "word": "juga",
+          "start": 71.08,
+          "end": 71.62
+        },
+        {
+          "word": "memicu",
+          "start": 71.62,
+          "end": 72.12
+        },
+        {
+          "word": "refleks",
+          "start": 72.12,
+          "end": 72.48
+        },
+        {
+          "word": "sarap",
+          "start": 72.48,
+          "end": 72.74
+        },
+        {
+          "word": "simpatic",
+          "start": 72.74,
+          "end": 73.2
+        },
+        {
+          "word": "yang",
+          "start": 73.2,
+          "end": 73.42
+        },
+        {
+          "word": "sama",
+          "start": 73.42,
+          "end": 73.82
+        },
+        {
+          "word": "persis.",
+          "start": 73.82,
+          "end": 74.34
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 74.74,
+      "end": 78.32,
+      "start_frame": 4484,
+      "end_frame": 4699,
+      "text": "Jadi, kalau habis ini bulu kuduk maneh berdiri sendiri, tenang aja.",
+      "words": [
+        {
+          "word": "Jadi,",
+          "start": 74.74,
+          "end": 75.1
+        },
+        {
+          "word": "kalau",
+          "start": 75.26,
+          "end": 75.4
+        },
+        {
+          "word": "habis",
+          "start": 75.4,
+          "end": 75.68
+        },
+        {
+          "word": "ini",
+          "start": 75.68,
+          "end": 75.9
+        },
+        {
+          "word": "bulu",
+          "start": 75.9,
+          "end": 76.14
+        },
+        {
+          "word": "kuduk",
+          "start": 76.14,
+          "end": 76.34
+        },
+        {
+          "word": "maneh",
+          "start": 76.34,
+          "end": 76.64
+        },
+        {
+          "word": "berdiri",
+          "start": 76.64,
+          "end": 76.96
+        },
+        {
+          "word": "sendiri,",
+          "start": 76.96,
+          "end": 77.32
+        },
+        {
+          "word": "tenang",
+          "start": 77.72,
+          "end": 77.98
+        },
+        {
+          "word": "aja.",
+          "start": 77.98,
+          "end": 78.32
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 78.32,
+      "end": 81.4,
+      "start_frame": 4699,
+      "end_frame": 4884,
+      "text": "Itu ala rem purba di otak maneh lagi kerja.",
+      "words": [
+        {
+          "word": "Itu",
+          "start": 78.32,
+          "end": 79.1
+        },
+        {
+          "word": "ala",
+          "start": 79.1,
+          "end": 79.4
+        },
+        {
+          "word": "rem",
+          "start": 79.4,
+          "end": 79.52
+        },
+        {
+          "word": "purba",
+          "start": 79.52,
+          "end": 79.92
+        },
+        {
+          "word": "di",
+          "start": 79.92,
+          "end": 80.06
+        },
+        {
+          "word": "otak",
+          "start": 80.06,
+          "end": 80.32
+        },
+        {
+          "word": "maneh",
+          "start": 80.32,
+          "end": 80.66
+        },
+        {
+          "word": "lagi",
+          "start": 80.66,
+          "end": 80.82
+        },
+        {
+          "word": "kerja.",
+          "start": 80.82,
+          "end": 81.4
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 81.62,
+      "end": 82.52,
+      "start_frame": 4897,
+      "end_frame": 4951,
+      "text": "KEPROK ATU!",
+      "words": [
+        {
+          "word": "KEPROK",
+          "start": 81.62,
+          "end": 82.22
+        },
+        {
+          "word": "ATU!",
+          "start": 82.22,
+          "end": 82.52
+        }
+      ]
+    }
+  ]
+}

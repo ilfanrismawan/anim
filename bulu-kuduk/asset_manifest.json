@@ -1,0 +1,289 @@
+{
+  "project": "bulu-kuduk",
+  "blender": "5.2.3",
+  "render_engine": "Eevee ONLY",
+  "units": "meter",
+  "updated": "2026-11-28",
+  "phase": "Fase 7 sinematografi selesai (blocking + contact sheet + motion test); berikutnya render final per shot",
+  "assets": [
+    {
+      "id": "ASSET_skin_section",
+      "builder": "scripts/build_skin_section.py --variant skin",
+      "status": "complete_phase2",
+      "shots": [
+        "S05",
+        "S06",
+        "S07",
+        "S10"
+      ],
+      "controls": {
+        "SKIN_Root.goose": "0 rebah -> 1 merinding (otot mengerut, folikel+bulu tegak, bintil naik)",
+        "SKIN_Root.stagger": "0 serempak -> 1 bertahap",
+        "SKIN_Root.nerve_glow": "saraf simpatik menyala"
+      },
+      "notes": "Blok ±3x1.4 m (perbesaran stilistik). Permukaan z=0, bidang potong y=0 menghadap -Y. 12 bulu (3 depan dengan folikel+otot+saraf terlihat). Skin tone = CHR_kid.",
+      "scientific_label": "Ilustrasi disederhanakan: 1 otot per folikel; tanpa kelenjar minyak & pembuluh darah (c02, c03)",
+      "sha256_16": "e1958be0f7b9db12",
+      "source": "baru (bulu-kuduk)",
+      "path": "assets/ASSET_skin_section.blend",
+      "phase": "02-master-assets",
+      "anchors": {
+        "root": "SKIN_Root",
+        "front_hairs": "SKIN_HairPivot_00..02",
+        "nerves": "SKIN_Nerve_00..02"
+      }
+    },
+    {
+      "id": "ASSET_fur_section",
+      "builder": "scripts/build_skin_section.py --variant fur",
+      "status": "complete_phase2",
+      "shots": [
+        "S13"
+      ],
+      "controls": {
+        "FUR_Root.goose": "bulu kucing rebah -> tegak",
+        "FUR_Root.stagger": "sebaran",
+        "FUR_Root.nerve_glow": "saraf",
+        "FUR_Root.air": "lapisan udara hangat terlihat (tebal mengikuti goose)"
+      },
+      "notes": "72 bulu oranye; FUR_AirLayer = mesh alpha oranye (tanpa volumetrik). Lapisan udara lebih oranye/menyala (revisi Fase 7).",
+      "scientific_label": "Oranye = lambang udara hangat; 'jaket' perumpamaan (c06)",
+      "sha256_16": "03fa4e8a9ca5f565",
+      "source": "baru (bulu-kuduk)",
+      "path": "assets/ASSET_fur_section.blend",
+      "phase": "02-master-assets",
+      "anchors": {
+        "root": "FUR_Root",
+        "air": "FUR_AirLayer"
+      }
+    },
+    {
+      "id": "FX_hair_strands",
+      "builder": "scripts/build_hair_strands.py",
+      "status": "complete_phase2",
+      "shots": [
+        "S01",
+        "S04",
+        "S16",
+        "S17"
+      ],
+      "controls": {
+        "HAIR_Nape_Root.stand / HAIR_Arm_Root.stand": "bulu rebah -> berdiri",
+        "*.stagger": "0 serempak -> 1 empat gelombang",
+        "*.bumps": "bintil kulit naik"
+      },
+      "notes": "Skala nyata: HAIR_Nape 6x4 cm (327 bulu halus), HAIR_Arm 10x5 cm (154 bulu). Kulit tambalan = skin tone CHR_kid, pinggir bulu menipis. Di-parent ke leher/lengan CHR_kid di scene shot.",
+      "sha256_16": "6c597067789f43d8",
+      "source": "baru (bulu-kuduk)",
+      "path": "assets/FX_hair_strands.blend",
+      "phase": "02-master-assets",
+      "anchors": {
+        "nape_root": "HAIR_Nape_Root",
+        "arm_root": "HAIR_Arm_Root"
+      }
+    },
+    {
+      "id": "CHR_cat",
+      "builder": "scripts/build_cat.py",
+      "status": "complete_phase2",
+      "shots": [
+        "S02 (bayangan)",
+        "S11",
+        "S12",
+        "S14",
+        "S17"
+      ],
+      "controls": {
+        "CAT_Root.puff": "takut: bulu mengembang, punggung melengkung, ekor tegak, telinga ke belakang, pupil melebar",
+        "CAT_Root.loaf": "duduk melingkar (pangkuan)",
+        "CAT_Root.look_x": "menoleh",
+        "CAT_Root.blink": "mata menutup"
+      },
+      "notes": "Kucing oranye-dada putih, ±0,45 m, kepala menghadap +X. Siluet puff=1 dipakai untuk bayangan pintu S02 -> twist S11 harus konsisten.",
+      "sha256_16": "057b34ce44966e5f",
+      "source": "baru (bulu-kuduk)",
+      "path": "assets/CHR_cat.blend",
+      "phase": "02-master-assets",
+      "anchors": {
+        "root": "CAT_Root",
+        "head": "CAT_HeadGroup",
+        "arch_origin": "CAT_ArchOrigin"
+      }
+    },
+    {
+      "id": "PROP_earphone",
+      "builder": "scripts/build_earphone.py",
+      "status": "complete_phase2",
+      "shots": [
+        "S16"
+      ],
+      "controls": {
+        "EAR_Root.led": "lampu splitter menyala"
+      },
+      "notes": "EAR_Attach_L/R untuk di-parent ke telinga CHR_kid; kabel ber-hook. Tanpa logo/teks.",
+      "sha256_16": "33384826d7a24b26",
+      "source": "baru (bulu-kuduk)",
+      "path": "assets/PROP_earphone.blend",
+      "phase": "02-master-assets",
+      "anchors": {
+        "root": "EAR_Root",
+        "attach_L": "EAR_Attach_L",
+        "attach_R": "EAR_Attach_R"
+      }
+    },
+    {
+      "id": "SET_bedroom",
+      "source": "pakai ulang ketindihan (TIDAK diubah; di-link/append di scene shot)",
+      "status": "complete (reuse)",
+      "shots": [
+        "S01-S04",
+        "S11",
+        "S12",
+        "S14-S17"
+      ],
+      "controls": {
+        "lihat": "SET_Root.moon / lamp_on / blanket_covered / front_wall_visible"
+      },
+      "sha256_16": "29d2224019a94a98",
+      "path": "../ketindihan/assets/SET_bedroom.blend",
+      "phase": "00-reuse",
+      "anchors": {}
+    },
+    {
+      "id": "CHR_kid",
+      "source": "pakai ulang ketindihan (TIDAK diubah; di-link/append di scene shot)",
+      "status": "complete (reuse)",
+      "shots": [
+        "S01-S04",
+        "S14-S17"
+      ],
+      "controls": {
+        "lihat": "KID_Root.eyes_open / brow_worry / mouth_open / eye_look_x/y; rig tulang untuk pose duduk & tempel FX_hair_strands"
+      },
+      "sha256_16": "36f4b1b2cc0d4475",
+      "path": "../ketindihan/assets/CHR_kid.blend",
+      "phase": "00-reuse",
+      "anchors": {}
+    },
+    {
+      "id": "CHR_kid_xray",
+      "source": "pakai ulang ketindihan (TIDAK diubah; di-link/append di scene shot)",
+      "status": "complete (reuse)",
+      "shots": [
+        "S08",
+        "S10"
+      ],
+      "controls": {
+        "lihat": "XRAY_Root; kulit luar disembunyikan per shot"
+      },
+      "sha256_16": "95df5b8144360dc2",
+      "path": "../ketindihan/assets/ASSET_xray.blend",
+      "phase": "00-reuse",
+      "anchors": {}
+    },
+    {
+      "id": "NEURO_brain",
+      "source": "pakai ulang ketindihan (TIDAK diubah; di-link/append di scene shot)",
+      "status": "complete (reuse)",
+      "shots": [
+        "S08",
+        "S09"
+      ],
+      "controls": {
+        "lihat": "BRAIN_Root.awake_glow dsb. Alarm merah = override material di scene shot (aset sumber tidak diubah)"
+      },
+      "sha256_16": "2d629e0934a5281d",
+      "path": "../ketindihan/assets/ASSET_neuro.blend",
+      "phase": "00-reuse",
+      "anchors": {}
+    },
+    {
+      "id": "NEURO_path",
+      "source": "pakai ulang ketindihan (TIDAK diubah; di-link/append di scene shot)",
+      "status": "complete (reuse)",
+      "shots": [
+        "S08",
+        "S10"
+      ],
+      "controls": {
+        "lihat": "NPATH_Root.signal_pos / signal_on. Catatan: di ketindihan jalurnya otak->batang otak->motor neuron; untuk saraf simpatik ke kulit dipakai sebagai jalur stilistik, path ujung disambung ke kulit di scene shot"
+      },
+      "sha256_16": "2d629e0934a5281d",
+      "path": "../ketindihan/assets/ASSET_neuro.blend",
+      "phase": "00-reuse",
+      "anchors": {}
+    },
+    {
+      "id": "FX_shadow_figure",
+      "status": "tidak dipakai",
+      "shots": [],
+      "source": "ketindihan",
+      "notes": "Diganti bayangan CHR_cat (S02) supaya twist kucing jujur.",
+      "path": "../ketindihan/assets/FX_dream.blend",
+      "phase": "unused",
+      "anchors": {}
+    },
+    {
+      "id": "FX_nerve_signal",
+      "path": "assets/FX_nerve_signal.blend",
+      "phase": "04-behavior-fx",
+      "status": "complete_phase4",
+      "source": "baru (bulu-kuduk)",
+      "builder": "scripts/build_fx_signal.py",
+      "shots": [
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "anchors": {
+        "root": "SIG_Root",
+        "amygdala": "SIG_Amygdala",
+        "skin_end": "SIG_SkinEnd",
+        "path": "SIG_Path"
+      },
+      "controls": {
+        "SIG_Root.alarm": "titik alarm merah",
+        "SIG_Root.alarm_wave": "0->1 satu denyut gelombang (cangkang fresnel)",
+        "SIG_Root.from_skin": "jalur tampak dari kulit ke otak (S08)",
+        "SIG_Root.from_brain": "jalur tampak dari otak ke kulit",
+        "SIG_Root.path_glow": "terang jalur",
+        "SIG_Root.pulse_pos / pulse_on": "pulsa berekor 0=otak 1=kulit (S10)",
+        "SIG_Root.arrive": "kilatan tiba di kulit"
+      },
+      "notes": "Ruang rest CHR_kid; rute di sisi kanan (-X) & titik alarm di garis tengah supaya terlihat dengan BRAIN_Root.cutaway=1 (kamera dari sisi -X). Sembunyikan BRAIN_Gate* (milik ketindihan). Attach: bk_fx.attach_signal_to_kid(). Rute: amigdala->batang otak->sumsum T1->rantai simpatik->ganglion leher->kulit tengkuk.",
+      "scientific_label": "Pulsa cahaya = lambang sinyal saraf; jalur disederhanakan (c03, c04)",
+      "sha256_16": "1617c75d2a967c9f"
+    },
+    {
+      "id": "FX_ancestor_shadow",
+      "path": "assets/FX_ancestor_shadow.blend",
+      "phase": "04-behavior-fx",
+      "status": "complete_phase4",
+      "source": "baru (bulu-kuduk)",
+      "builder": "scripts/build_fx_ancestor_shadow.py",
+      "shots": [
+        "S15"
+      ],
+      "anchors": {
+        "root": "ANC_Root"
+      },
+      "controls": {
+        "ANC_Root.furry": "0 bayangan normal -> 1 tebal berbulu",
+        "ANC_Root.spike": "keruncingan tepi bayangan"
+      },
+      "notes": "13 cangkang per tulang KID_Rig, visible_camera=False, hanya menjatuhkan bayangan. WAJIB: bk_fx.attach_ancestor_shadow() sebelum pose, dan bk_fx.split_light_for_ancestor_shadow() supaya anak tidak ikut gelap (light+shadow linking, teruji Eevee 5.2).",
+      "scientific_label": "Metafora nenek moyang mamalia berbulu, bukan spesies tertentu (c08)",
+      "sha256_16": "acbaf60a9ffa89be"
+    }
+  ],
+  "pending_next_phases": [
+    {
+      "id": "FINAL_RENDER",
+      "status": "todo_phase9",
+      "notes": "Render final per shot (Eevee 100%, 60 fps) -> QA -> encode MP4 satu shot -> handoff CapCut -> STOP sampai dikonfirmasi diimpor/diedit di CapCut. Polish dari scenes/phase7_notes.json dulu."
+    }
+  ],
+  "schema_version": 1,
+  "blender_executable": "C:/Users/user/AppData/Local/Programs/Blender/blender-5.2.3-windows-x64/blender.exe",
+  "notes": "Aset ketindihan dipakai ulang tanpa diubah (hash dicatat). Preview: previews/assets/PHASE2_contact.png"
+}

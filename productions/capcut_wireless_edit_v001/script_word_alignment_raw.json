@@ -1,0 +1,1886 @@
+{
+  "method": "Local Whisper small int8 forced alignment of the exact approved script; no transcript regeneration and no equal-duration guessing. Automatic timing requires editorial review.",
+  "words": [
+    {
+      "text": "ipon",
+      "start": 0.0,
+      "end": 0.44,
+      "probability": 0.5178
+    },
+    {
+      "text": "ieu",
+      "start": 0.44,
+      "end": 0.82,
+      "probability": 0.0046
+    },
+    {
+      "text": "teu",
+      "start": 0.82,
+      "end": 1.06,
+      "probability": 0.001
+    },
+    {
+      "text": "dicolok",
+      "start": 1.06,
+      "end": 1.44,
+      "probability": 0.8024
+    },
+    {
+      "text": "kabel.",
+      "start": 1.44,
+      "end": 2.22,
+      "probability": 0.2168
+    },
+    {
+      "text": "Innamma",
+      "start": 2.22,
+      "end": 2.86,
+      "probability": 0.1422
+    },
+    {
+      "text": "Syududu!!",
+      "start": 2.86,
+      "end": 3.82,
+      "probability": 0.4509
+    },
+    {
+      "text": "Tapi",
+      "start": 3.82,
+      "end": 4.24,
+      "probability": 0.8043
+    },
+    {
+      "text": "batrena",
+      "start": 4.24,
+      "end": 4.74,
+      "probability": 0.6216
+    },
+    {
+      "text": "terisi.",
+      "start": 4.74,
+      "end": 5.76,
+      "probability": 0.2983
+    },
+    {
+      "text": "Listrikna",
+      "start": 5.76,
+      "end": 6.26,
+      "probability": 0.5476
+    },
+    {
+      "text": "masuk",
+      "start": 6.26,
+      "end": 6.46,
+      "probability": 0.9895
+    },
+    {
+      "text": "lewat",
+      "start": 6.46,
+      "end": 6.74,
+      "probability": 0.9759
+    },
+    {
+      "text": "mana?",
+      "start": 6.74,
+      "end": 7.52,
+      "probability": 0.8295
+    },
+    {
+      "text": "Innamaqolli",
+      "start": 7.52,
+      "end": 8.44,
+      "probability": 0.3017
+    },
+    {
+      "text": "Innama",
+      "start": 8.44,
+      "end": 9.04,
+      "probability": 0.4539
+    },
+    {
+      "text": "Qolla.",
+      "start": 9.04,
+      "end": 9.8,
+      "probability": 0.032
+    },
+    {
+      "text": "Charger-nya",
+      "start": 9.8,
+      "end": 10.38,
+      "probability": 0.5068
+    },
+    {
+      "text": "tetap",
+      "start": 10.38,
+      "end": 10.78,
+      "probability": 0.3901
+    },
+    {
+      "text": "terhubung",
+      "start": 10.78,
+      "end": 11.28,
+      "probability": 0.7002
+    },
+    {
+      "text": "ka",
+      "start": 11.28,
+      "end": 11.4,
+      "probability": 0.0418
+    },
+    {
+      "text": "listrik.",
+      "start": 11.4,
+      "end": 12.3,
+      "probability": 0.9177
+    },
+    {
+      "text": "Sambungan",
+      "start": 12.3,
+      "end": 12.78,
+      "probability": 0.9517
+    },
+    {
+      "text": "tanpa",
+      "start": 12.78,
+      "end": 13.08,
+      "probability": 0.6031
+    },
+    {
+      "text": "kabel",
+      "start": 13.08,
+      "end": 13.5,
+      "probability": 0.9686
+    },
+    {
+      "text": "cuma",
+      "start": 13.5,
+      "end": 13.8,
+      "probability": 0.5643
+    },
+    {
+      "text": "ada",
+      "start": 13.8,
+      "end": 14.14,
+      "probability": 0.9884
+    },
+    {
+      "text": "antara",
+      "start": 14.14,
+      "end": 14.5,
+      "probability": 0.9846
+    },
+    {
+      "text": "charger",
+      "start": 14.5,
+      "end": 14.86,
+      "probability": 0.9749
+    },
+    {
+      "text": "dan",
+      "start": 14.86,
+      "end": 15.24,
+      "probability": 0.9545
+    },
+    {
+      "text": "iPhone.",
+      "start": 15.24,
+      "end": 16.22,
+      "probability": 0.3188
+    },
+    {
+      "text": "Di",
+      "start": 16.22,
+      "end": 16.34,
+      "probability": 0.5886
+    },
+    {
+      "text": "dalam",
+      "start": 16.34,
+      "end": 16.52,
+      "probability": 0.9702
+    },
+    {
+      "text": "charger",
+      "start": 16.52,
+      "end": 16.96,
+      "probability": 0.9888
+    },
+    {
+      "text": "ada",
+      "start": 16.96,
+      "end": 17.28,
+      "probability": 0.9624
+    },
+    {
+      "text": "kumparan.",
+      "start": 17.28,
+      "end": 18.24,
+      "probability": 0.8997
+    },
+    {
+      "text": "Rangkaian",
+      "start": 18.24,
+      "end": 18.66,
+      "probability": 0.7368
+    },
+    {
+      "text": "elektronik",
+      "start": 18.66,
+      "end": 19.28,
+      "probability": 0.9293
+    },
+    {
+      "text": "mengalirkan",
+      "start": 19.28,
+      "end": 19.8,
+      "probability": 0.9738
+    },
+    {
+      "text": "arus",
+      "start": 19.8,
+      "end": 20.16,
+      "probability": 0.9496
+    },
+    {
+      "text": "bolak-balik,",
+      "start": 20.16,
+      "end": 21.08,
+      "probability": 0.4131
+    },
+    {
+      "text": "menghasilkan",
+      "start": 21.08,
+      "end": 21.6,
+      "probability": 0.9858
+    },
+    {
+      "text": "medan",
+      "start": 21.6,
+      "end": 21.86,
+      "probability": 0.8289
+    },
+    {
+      "text": "magnet",
+      "start": 21.86,
+      "end": 22.2,
+      "probability": 0.9715
+    },
+    {
+      "text": "yang",
+      "start": 22.2,
+      "end": 22.44,
+      "probability": 0.9895
+    },
+    {
+      "text": "terus",
+      "start": 22.44,
+      "end": 22.9,
+      "probability": 0.3836
+    },
+    {
+      "text": "berubah.",
+      "start": 22.9,
+      "end": 23.52,
+      "probability": 0.9853
+    },
+    {
+      "text": "Medan",
+      "start": 23.6,
+      "end": 24.04,
+      "probability": 0.9153
+    },
+    {
+      "text": "ieu",
+      "start": 24.04,
+      "end": 24.34,
+      "probability": 0.0027
+    },
+    {
+      "text": "menjangkau",
+      "start": 24.34,
+      "end": 25.04,
+      "probability": 0.8982
+    },
+    {
+      "text": "kumparan",
+      "start": 25.04,
+      "end": 25.42,
+      "probability": 0.986
+    },
+    {
+      "text": "penerima",
+      "start": 25.42,
+      "end": 25.94,
+      "probability": 0.9673
+    },
+    {
+      "text": "di",
+      "start": 25.94,
+      "end": 26.14,
+      "probability": 0.7883
+    },
+    {
+      "text": "balik",
+      "start": 26.14,
+      "end": 26.56,
+      "probability": 0.9228
+    },
+    {
+      "text": "bodi",
+      "start": 26.56,
+      "end": 26.84,
+      "probability": 0.8688
+    },
+    {
+      "text": "ipon,",
+      "start": 26.84,
+      "end": 27.24,
+      "probability": 0.2587
+    },
+    {
+      "text": "lalu",
+      "start": 27.24,
+      "end": 27.72,
+      "probability": 0.9906
+    },
+    {
+      "text": "menimbulkan",
+      "start": 27.72,
+      "end": 28.24,
+      "probability": 0.9288
+    },
+    {
+      "text": "tegangan.",
+      "start": 28.24,
+      "end": 29.04,
+      "probability": 0.3067
+    },
+    {
+      "text": "Kedua",
+      "start": 29.04,
+      "end": 29.32,
+      "probability": 0.9116
+    },
+    {
+      "text": "kumparannya",
+      "start": 29.32,
+      "end": 29.92,
+      "probability": 0.9612
+    },
+    {
+      "text": "bahkan",
+      "start": 29.92,
+      "end": 30.44,
+      "probability": 0.9853
+    },
+    {
+      "text": "nggak",
+      "start": 30.44,
+      "end": 30.56,
+      "probability": 0.1865
+    },
+    {
+      "text": "saling",
+      "start": 30.56,
+      "end": 30.84,
+      "probability": 0.9769
+    },
+    {
+      "text": "bersentuhan.",
+      "start": 30.84,
+      "end": 31.82,
+      "probability": 0.8393
+    },
+    {
+      "text": "Penye-arah",
+      "start": 31.82,
+      "end": 32.34,
+      "probability": 0.2699
+    },
+    {
+      "text": "mengubah",
+      "start": 32.34,
+      "end": 32.82,
+      "probability": 0.9976
+    },
+    {
+      "text": "listrik",
+      "start": 32.82,
+      "end": 33.14,
+      "probability": 0.9219
+    },
+    {
+      "text": "bolak-balik",
+      "start": 33.14,
+      "end": 33.68,
+      "probability": 0.8788
+    },
+    {
+      "text": "tadi",
+      "start": 33.68,
+      "end": 34.04,
+      "probability": 0.3292
+    },
+    {
+      "text": "menjadi",
+      "start": 34.04,
+      "end": 34.42,
+      "probability": 0.8916
+    },
+    {
+      "text": "arus",
+      "start": 34.42,
+      "end": 34.98,
+      "probability": 0.8132
+    },
+    {
+      "text": "searah.",
+      "start": 34.98,
+      "end": 35.66,
+      "probability": 0.7442
+    },
+    {
+      "text": "Lalu,",
+      "start": 35.66,
+      "end": 36.26,
+      "probability": 0.2906
+    },
+    {
+      "text": "rangkaian",
+      "start": 36.26,
+      "end": 36.7,
+      "probability": 0.7951
+    },
+    {
+      "text": "pengisian",
+      "start": 36.7,
+      "end": 37.24,
+      "probability": 0.9631
+    },
+    {
+      "text": "mengatur",
+      "start": 37.24,
+      "end": 37.68,
+      "probability": 0.9403
+    },
+    {
+      "text": "daya",
+      "start": 37.68,
+      "end": 38.12,
+      "probability": 0.8893
+    },
+    {
+      "text": "yang",
+      "start": 38.12,
+      "end": 38.28,
+      "probability": 0.9899
+    },
+    {
+      "text": "masuk",
+      "start": 38.28,
+      "end": 38.62,
+      "probability": 0.997
+    },
+    {
+      "text": "ke",
+      "start": 38.62,
+      "end": 38.78,
+      "probability": 0.999
+    },
+    {
+      "text": "baterai.",
+      "start": 38.78,
+      "end": 39.38,
+      "probability": 0.7234
+    },
+    {
+      "text": "Listrikna",
+      "start": 39.38,
+      "end": 40.0,
+      "probability": 0.6368
+    },
+    {
+      "text": "kemudian",
+      "start": 40.0,
+      "end": 40.48,
+      "probability": 0.9886
+    },
+    {
+      "text": "disimpan",
+      "start": 40.48,
+      "end": 41.04,
+      "probability": 0.9775
+    },
+    {
+      "text": "secara",
+      "start": 41.04,
+      "end": 41.42,
+      "probability": 0.9985
+    },
+    {
+      "text": "kimia.",
+      "start": 41.42,
+      "end": 42.22,
+      "probability": 0.8979
+    },
+    {
+      "text": "Jadi,",
+      "start": 42.22,
+      "end": 42.86,
+      "probability": 0.8331
+    },
+    {
+      "text": "bukan",
+      "start": 42.86,
+      "end": 43.06,
+      "probability": 0.8886
+    },
+    {
+      "text": "elektron",
+      "start": 43.06,
+      "end": 43.7,
+      "probability": 0.9909
+    },
+    {
+      "text": "yang",
+      "start": 43.7,
+      "end": 43.82,
+      "probability": 0.9836
+    },
+    {
+      "text": "melompat",
+      "start": 43.82,
+      "end": 44.26,
+      "probability": 0.9744
+    },
+    {
+      "text": "dari",
+      "start": 44.26,
+      "end": 44.42,
+      "probability": 0.9984
+    },
+    {
+      "text": "charger,",
+      "start": 44.42,
+      "end": 45.22,
+      "probability": 0.755
+    },
+    {
+      "text": "menyeberang",
+      "start": 45.22,
+      "end": 45.64,
+      "probability": 0.747
+    },
+    {
+      "text": "celah,",
+      "start": 45.64,
+      "end": 46.28,
+      "probability": 0.6284
+    },
+    {
+      "text": "langsung",
+      "start": 46.28,
+      "end": 46.66,
+      "probability": 0.9948
+    },
+    {
+      "text": "masuk",
+      "start": 46.66,
+      "end": 46.86,
+      "probability": 0.998
+    },
+    {
+      "text": "ke",
+      "start": 46.86,
+      "end": 47.02,
+      "probability": 0.9969
+    },
+    {
+      "text": "baterai.",
+      "start": 47.02,
+      "end": 47.58,
+      "probability": 0.9746
+    },
+    {
+      "text": "Magnet",
+      "start": 47.66,
+      "end": 48.04,
+      "probability": 0.8207
+    },
+    {
+      "text": "MagSafe",
+      "start": 48.04,
+      "end": 48.52,
+      "probability": 0.6332
+    },
+    {
+      "text": "membantu",
+      "start": 48.52,
+      "end": 49.12,
+      "probability": 0.9441
+    },
+    {
+      "text": "kedua",
+      "start": 49.12,
+      "end": 49.42,
+      "probability": 0.9671
+    },
+    {
+      "text": "kumparan",
+      "start": 49.42,
+      "end": 49.88,
+      "probability": 0.9879
+    },
+    {
+      "text": "tetap",
+      "start": 49.88,
+      "end": 50.36,
+      "probability": 0.4799
+    },
+    {
+      "text": "sejajar.",
+      "start": 50.36,
+      "end": 51.1,
+      "probability": 0.7466
+    },
+    {
+      "text": "Tugasnya",
+      "start": 51.1,
+      "end": 51.66,
+      "probability": 0.9669
+    },
+    {
+      "text": "menjaga",
+      "start": 51.66,
+      "end": 52.1,
+      "probability": 0.9854
+    },
+    {
+      "text": "posisi.",
+      "start": 52.1,
+      "end": 52.94,
+      "probability": 0.8891
+    },
+    {
+      "text": "Listrik",
+      "start": 52.94,
+      "end": 53.3,
+      "probability": 0.8834
+    },
+    {
+      "text": "pengisiannya",
+      "start": 53.3,
+      "end": 54.02,
+      "probability": 0.9379
+    },
+    {
+      "text": "tetap",
+      "start": 54.02,
+      "end": 54.56,
+      "probability": 0.5304
+    },
+    {
+      "text": "berasal",
+      "start": 54.56,
+      "end": 55.0,
+      "probability": 0.9906
+    },
+    {
+      "text": "dari",
+      "start": 55.0,
+      "end": 55.16,
+      "probability": 0.9898
+    },
+    {
+      "text": "listrik",
+      "start": 55.16,
+      "end": 55.56,
+      "probability": 0.9675
+    },
+    {
+      "text": "charger.",
+      "start": 55.56,
+      "end": 56.24,
+      "probability": 0.9316
+    },
+    {
+      "text": "Sebagian",
+      "start": 56.24,
+      "end": 56.7,
+      "probability": 0.9612
+    },
+    {
+      "text": "energi",
+      "start": 56.7,
+      "end": 57.22,
+      "probability": 0.9466
+    },
+    {
+      "text": "berubah",
+      "start": 57.22,
+      "end": 57.8,
+      "probability": 0.9866
+    },
+    {
+      "text": "menjadi",
+      "start": 57.8,
+      "end": 58.0,
+      "probability": 0.9969
+    },
+    {
+      "text": "panas.",
+      "start": 58.0,
+      "end": 58.78,
+      "probability": 0.9368
+    },
+    {
+      "text": "Posisi",
+      "start": 58.78,
+      "end": 59.16,
+      "probability": 0.9886
+    },
+    {
+      "text": "yang",
+      "start": 59.16,
+      "end": 59.3,
+      "probability": 0.9935
+    },
+    {
+      "text": "kurang",
+      "start": 59.3,
+      "end": 59.6,
+      "probability": 0.9993
+    },
+    {
+      "text": "pas",
+      "start": 59.6,
+      "end": 59.8,
+      "probability": 0.9896
+    },
+    {
+      "text": "juga",
+      "start": 59.8,
+      "end": 60.08,
+      "probability": 0.9742
+    },
+    {
+      "text": "bisa",
+      "start": 60.08,
+      "end": 60.46,
+      "probability": 0.9926
+    },
+    {
+      "text": "mengganggu",
+      "start": 60.46,
+      "end": 60.92,
+      "probability": 0.9773
+    },
+    {
+      "text": "transfer.",
+      "start": 60.92,
+      "end": 61.56,
+      "probability": 0.4494
+    },
+    {
+      "text": "Kabel",
+      "start": 61.56,
+      "end": 62.0,
+      "probability": 0.7864
+    },
+    {
+      "text": "berhenti",
+      "start": 62.0,
+      "end": 62.56,
+      "probability": 0.9881
+    },
+    {
+      "text": "di",
+      "start": 62.56,
+      "end": 62.72,
+      "probability": 0.8641
+    },
+    {
+      "text": "charger.",
+      "start": 62.72,
+      "end": 63.36,
+      "probability": 0.9652
+    },
+    {
+      "text": "Medan",
+      "start": 63.36,
+      "end": 63.66,
+      "probability": 0.9116
+    },
+    {
+      "text": "magnet",
+      "start": 63.66,
+      "end": 64.06,
+      "probability": 0.5874
+    },
+    {
+      "text": "meneruskan",
+      "start": 64.06,
+      "end": 64.78,
+      "probability": 0.8634
+    },
+    {
+      "text": "transfer",
+      "start": 64.78,
+      "end": 65.2,
+      "probability": 0.6712
+    },
+    {
+      "text": "energinya.",
+      "start": 65.2,
+      "end": 66.04,
+      "probability": 0.924
+    },
+    {
+      "text": "KEPROK",
+      "start": 66.04,
+      "end": 66.66,
+      "probability": 0.4495
+    },
+    {
+      "text": "ATUHH!!",
+      "start": 66.66,
+      "end": 67.22,
+      "probability": 0.3797
+    }
+  ],
+  "token_words": [
+    {
+      "start": 0.0,
+      "end": 0.44,
+      "word": " ipon",
+      "probability": 0.5178107023239136
+    },
+    {
+      "start": 0.44,
+      "end": 0.82,
+      "word": " ieu",
+      "probability": 0.004578283580485731
+    },
+    {
+      "start": 0.82,
+      "end": 1.06,
+      "word": " teu",
+      "probability": 0.0010490495139189686
+    },
+    {
+      "start": 1.06,
+      "end": 1.44,
+      "word": " dicolok",
+      "probability": 0.8023879130681356
+    },
+    {
+      "start": 1.44,
+      "end": 1.9,
+      "word": " kabel",
+      "probability": 0.44657350657507777
+    },
+    {
+      "start": 1.9,
+      "end": 2.22,
+      "word": ".",
+      "probability": 0.21678662300109863
+    },
+    {
+      "start": 2.22,
+      "end": 2.86,
+      "word": " Innamma",
+      "probability": 0.14216838156183562
+    },
+    {
+      "start": 2.86,
+      "end": 3.82,
+      "word": " Syududu!!",
+      "probability": 0.45086347284377554
+    },
+    {
+      "start": 3.82,
+      "end": 4.24,
+      "word": " Tapi",
+      "probability": 0.8043287396430969
+    },
+    {
+      "start": 4.24,
+      "end": 4.74,
+      "word": " batrena",
+      "probability": 0.621616909901301
+    },
+    {
+      "start": 4.74,
+      "end": 5.22,
+      "word": " terisi",
+      "probability": 0.29833483587329584
+    },
+    {
+      "start": 5.22,
+      "end": 5.76,
+      "word": ".",
+      "probability": 0.5817824602127075
+    },
+    {
+      "start": 5.76,
+      "end": 6.26,
+      "word": " Listrikna",
+      "probability": 0.5476475854714712
+    },
+    {
+      "start": 6.26,
+      "end": 6.46,
+      "word": " masuk",
+      "probability": 0.9894881248474121
+    },
+    {
+      "start": 6.46,
+      "end": 6.74,
+      "word": " lewat",
+      "probability": 0.9759348034858704
+    },
+    {
+      "start": 6.74,
+      "end": 7.0,
+      "word": " mana",
+      "probability": 0.9783158898353577
+    },
+    {
+      "start": 7.0,
+      "end": 7.52,
+      "word": "?",
+      "probability": 0.8294951319694519
+    },
+    {
+      "start": 7.52,
+      "end": 8.44,
+      "word": " Innamaqolli",
+      "probability": 0.30167020405642686
+    },
+    {
+      "start": 8.44,
+      "end": 9.04,
+      "word": " Innama",
+      "probability": 0.4539071647450328
+    },
+    {
+      "start": 9.04,
+      "end": 9.46,
+      "word": " Qolla",
+      "probability": 0.032010905211791396
+    },
+    {
+      "start": 9.46,
+      "end": 9.8,
+      "word": ".",
+      "probability": 0.6411707997322083
+    },
+    {
+      "start": 9.8,
+      "end": 10.22,
+      "word": " Charger",
+      "probability": 0.7460145056247711
+    },
+    {
+      "start": 10.22,
+      "end": 10.38,
+      "word": "-nya",
+      "probability": 0.5068381736055017
+    },
+    {
+      "start": 10.38,
+      "end": 10.78,
+      "word": " tetap",
+      "probability": 0.3900539126465219
+    },
+    {
+      "start": 10.78,
+      "end": 11.28,
+      "word": " terhubung",
+      "probability": 0.7002010063602938
+    },
+    {
+      "start": 11.28,
+      "end": 11.4,
+      "word": " ka",
+      "probability": 0.04177262634038925
+    },
+    {
+      "start": 11.4,
+      "end": 11.9,
+      "word": " listrik",
+      "probability": 0.9176909029483795
+    },
+    {
+      "start": 11.9,
+      "end": 12.3,
+      "word": ".",
+      "probability": 0.9307135939598083
+    },
+    {
+      "start": 12.3,
+      "end": 12.78,
+      "word": " Sambungan",
+      "probability": 0.9516834169626236
+    },
+    {
+      "start": 12.78,
+      "end": 13.08,
+      "word": " tanpa",
+      "probability": 0.6030984163905183
+    },
+    {
+      "start": 13.08,
+      "end": 13.5,
+      "word": " kabel",
+      "probability": 0.968605101108551
+    },
+    {
+      "start": 13.5,
+      "end": 13.8,
+      "word": " cuma",
+      "probability": 0.5643076300621033
+    },
+    {
+      "start": 13.8,
+      "end": 14.14,
+      "word": " ada",
+      "probability": 0.988385796546936
+    },
+    {
+      "start": 14.14,
+      "end": 14.5,
+      "word": " antara",
+      "probability": 0.9845581352710724
+    },
+    {
+      "start": 14.5,
+      "end": 14.86,
+      "word": " charger",
+      "probability": 0.9748636484146118
+    },
+    {
+      "start": 14.86,
+      "end": 15.24,
+      "word": " dan",
+      "probability": 0.9544975161552429
+    },
+    {
+      "start": 15.24,
+      "end": 15.68,
+      "word": " iPhone",
+      "probability": 0.3188081681728363
+    },
+    {
+      "start": 15.68,
+      "end": 16.22,
+      "word": ".",
+      "probability": 0.976434588432312
+    },
+    {
+      "start": 16.22,
+      "end": 16.34,
+      "word": " Di",
+      "probability": 0.5885918140411377
+    },
+    {
+      "start": 16.34,
+      "end": 16.52,
+      "word": " dalam",
+      "probability": 0.9701827168464661
+    },
+    {
+      "start": 16.52,
+      "end": 16.96,
+      "word": " charger",
+      "probability": 0.9888405203819275
+    },
+    {
+      "start": 16.96,
+      "end": 17.28,
+      "word": " ada",
+      "probability": 0.9623904228210449
+    },
+    {
+      "start": 17.28,
+      "end": 17.8,
+      "word": " kumparan",
+      "probability": 0.9753410816192627
+    },
+    {
+      "start": 17.8,
+      "end": 18.24,
+      "word": ".",
+      "probability": 0.8996993899345398
+    },
+    {
+      "start": 18.24,
+      "end": 18.66,
+      "word": " Rangkaian",
+      "probability": 0.7367775291204453
+    },
+    {
+      "start": 18.66,
+      "end": 19.28,
+      "word": " elektronik",
+      "probability": 0.9292914271354675
+    },
+    {
+      "start": 19.28,
+      "end": 19.8,
+      "word": " mengalirkan",
+      "probability": 0.9738193601369858
+    },
+    {
+      "start": 19.8,
+      "end": 20.16,
+      "word": " arus",
+      "probability": 0.9496016204357147
+    },
+    {
+      "start": 20.16,
+      "end": 20.56,
+      "word": " bolak",
+      "probability": 0.8303210437297821
+    },
+    {
+      "start": 20.56,
+      "end": 20.94,
+      "word": "-balik",
+      "probability": 0.6610673305888971
+    },
+    {
+      "start": 20.94,
+      "end": 21.08,
+      "word": ",",
+      "probability": 0.41310828924179077
+    },
+    {
+      "start": 21.08,
+      "end": 21.6,
+      "word": " menghasilkan",
+      "probability": 0.9857639819383621
+    },
+    {
+      "start": 21.6,
+      "end": 21.86,
+      "word": " medan",
+      "probability": 0.8289197683334351
+    },
+    {
+      "start": 21.86,
+      "end": 22.2,
+      "word": " magnet",
+      "probability": 0.9714898467063904
+    },
+    {
+      "start": 22.2,
+      "end": 22.44,
+      "word": " yang",
+      "probability": 0.989468514919281
+    },
+    {
+      "start": 22.44,
+      "end": 22.9,
+      "word": " terus",
+      "probability": 0.38361899733232957
+    },
+    {
+      "start": 22.9,
+      "end": 23.36,
+      "word": " berubah",
+      "probability": 0.9975209832191467
+    },
+    {
+      "start": 23.36,
+      "end": 23.52,
+      "word": ".",
+      "probability": 0.9852641820907593
+    },
+    {
+      "start": 23.6,
+      "end": 24.040000000000003,
+      "word": " Medan",
+      "probability": 0.9152994751930237
+    },
+    {
+      "start": 24.040000000000003,
+      "end": 24.34,
+      "word": " ieu",
+      "probability": 0.002672270988114178
+    },
+    {
+      "start": 24.34,
+      "end": 25.040000000000003,
+      "word": " menjangkau",
+      "probability": 0.8982103615999222
+    },
+    {
+      "start": 25.040000000000003,
+      "end": 25.42,
+      "word": " kumparan",
+      "probability": 0.9860210418701172
+    },
+    {
+      "start": 25.42,
+      "end": 25.94,
+      "word": " penerima",
+      "probability": 0.967339038848877
+    },
+    {
+      "start": 25.94,
+      "end": 26.14,
+      "word": " di",
+      "probability": 0.7882866859436035
+    },
+    {
+      "start": 26.14,
+      "end": 26.560000000000002,
+      "word": " balik",
+      "probability": 0.922770768404007
+    },
+    {
+      "start": 26.560000000000002,
+      "end": 26.840000000000003,
+      "word": " bodi",
+      "probability": 0.8687517046928406
+    },
+    {
+      "start": 26.840000000000003,
+      "end": 27.18,
+      "word": " ipon",
+      "probability": 0.8278183341026306
+    },
+    {
+      "start": 27.18,
+      "end": 27.240000000000002,
+      "word": ",",
+      "probability": 0.25867679715156555
+    },
+    {
+      "start": 27.240000000000002,
+      "end": 27.720000000000002,
+      "word": " lalu",
+      "probability": 0.9905634224414825
+    },
+    {
+      "start": 27.720000000000002,
+      "end": 28.240000000000002,
+      "word": " menimbulkan",
+      "probability": 0.9287573099136353
+    },
+    {
+      "start": 28.240000000000002,
+      "end": 28.740000000000002,
+      "word": " tegangan",
+      "probability": 0.3067335197351895
+    },
+    {
+      "start": 28.740000000000002,
+      "end": 29.040000000000003,
+      "word": ".",
+      "probability": 0.8647286295890808
+    },
+    {
+      "start": 29.040000000000003,
+      "end": 29.32,
+      "word": " Kedua",
+      "probability": 0.9115562438964844
+    },
+    {
+      "start": 29.32,
+      "end": 29.92,
+      "word": " kumparannya",
+      "probability": 0.9611795842647552
+    },
+    {
+      "start": 29.92,
+      "end": 30.44,
+      "word": " bahkan",
+      "probability": 0.9852756261825562
+    },
+    {
+      "start": 30.44,
+      "end": 30.560000000000002,
+      "word": " nggak",
+      "probability": 0.18654261529445648
+    },
+    {
+      "start": 30.560000000000002,
+      "end": 30.840000000000003,
+      "word": " saling",
+      "probability": 0.9768755733966827
+    },
+    {
+      "start": 30.840000000000003,
+      "end": 31.48,
+      "word": " bersentuhan",
+      "probability": 0.9014294346173605
+    },
+    {
+      "start": 31.48,
+      "end": 31.82,
+      "word": ".",
+      "probability": 0.8392659425735474
+    },
+    {
+      "start": 31.82,
+      "end": 32.1,
+      "word": " Penye",
+      "probability": 0.5393086969852448
+    },
+    {
+      "start": 32.1,
+      "end": 32.34,
+      "word": "-arah",
+      "probability": 0.26986253875656985
+    },
+    {
+      "start": 32.34,
+      "end": 32.82,
+      "word": " mengubah",
+      "probability": 0.9975509842236837
+    },
+    {
+      "start": 32.82,
+      "end": 33.14,
+      "word": " listrik",
+      "probability": 0.9218846559524536
+    },
+    {
+      "start": 33.14,
+      "end": 33.400000000000006,
+      "word": " bolak",
+      "probability": 0.9354353249073029
+    },
+    {
+      "start": 33.400000000000006,
+      "end": 33.68,
+      "word": "-balik",
+      "probability": 0.8788304328918457
+    },
+    {
+      "start": 33.68,
+      "end": 34.04,
+      "word": " tadi",
+      "probability": 0.3291910254677835
+    },
+    {
+      "start": 34.04,
+      "end": 34.42,
+      "word": " menjadi",
+      "probability": 0.8916310667991638
+    },
+    {
+      "start": 34.42,
+      "end": 34.980000000000004,
+      "word": " arus",
+      "probability": 0.8132409751415253
+    },
+    {
+      "start": 34.980000000000004,
+      "end": 35.32,
+      "word": " searah",
+      "probability": 0.8728665709495544
+    },
+    {
+      "start": 35.32,
+      "end": 35.660000000000004,
+      "word": ".",
+      "probability": 0.7441903948783875
+    },
+    {
+      "start": 35.660000000000004,
+      "end": 36.04,
+      "word": " Lalu",
+      "probability": 0.9611635506153107
+    },
+    {
+      "start": 36.04,
+      "end": 36.260000000000005,
+      "word": ",",
+      "probability": 0.2905935049057007
+    },
+    {
+      "start": 36.260000000000005,
+      "end": 36.7,
+      "word": " rangkaian",
+      "probability": 0.7950615485509237
+    },
+    {
+      "start": 36.7,
+      "end": 37.24,
+      "word": " pengisian",
+      "probability": 0.9631174008051554
+    },
+    {
+      "start": 37.24,
+      "end": 37.68,
+      "word": " mengatur",
+      "probability": 0.9403303861618042
+    },
+    {
+      "start": 37.68,
+      "end": 38.120000000000005,
+      "word": " daya",
+      "probability": 0.8892981708049774
+    },
+    {
+      "start": 38.120000000000005,
+      "end": 38.28,
+      "word": " yang",
+      "probability": 0.9898703694343567
+    },
+    {
+      "start": 38.28,
+      "end": 38.620000000000005,
+      "word": " masuk",
+      "probability": 0.9970055222511292
+    },
+    {
+      "start": 38.620000000000005,
+      "end": 38.78,
+      "word": " ke",
+      "probability": 0.999006450176239
+    },
+    {
+      "start": 38.78,
+      "end": 39.2,
+      "word": " baterai",
+      "probability": 0.723376676440239
+    },
+    {
+      "start": 39.2,
+      "end": 39.38,
+      "word": ".",
+      "probability": 0.9348573684692383
+    },
+    {
+      "start": 39.38,
+      "end": 40.0,
+      "word": " Listrikna",
+      "probability": 0.6368283753593763
+    },
+    {
+      "start": 40.0,
+      "end": 40.480000000000004,
+      "word": " kemudian",
+      "probability": 0.9886177579561869
+    },
+    {
+      "start": 40.480000000000004,
+      "end": 41.040000000000006,
+      "word": " disimpan",
+      "probability": 0.9774583379427592
+    },
+    {
+      "start": 41.040000000000006,
+      "end": 41.42,
+      "word": " secara",
+      "probability": 0.998483270406723
+    },
+    {
+      "start": 41.42,
+      "end": 41.92,
+      "word": " kimia",
+      "probability": 0.9203871488571167
+    },
+    {
+      "start": 41.92,
+      "end": 42.22,
+      "word": ".",
+      "probability": 0.8979015946388245
+    },
+    {
+      "start": 42.22,
+      "end": 42.58,
+      "word": " Jadi",
+      "probability": 0.9614943861961365
+    },
+    {
+      "start": 42.58,
+      "end": 42.86,
+      "word": ",",
+      "probability": 0.8330533504486084
+    },
+    {
+      "start": 42.86,
+      "end": 43.06,
+      "word": " bukan",
+      "probability": 0.8886255025863647
+    },
+    {
+      "start": 43.06,
+      "end": 43.7,
+      "word": " elektron",
+      "probability": 0.9908822178840637
+    },
+    {
+      "start": 43.7,
+      "end": 43.82,
+      "word": " yang",
+      "probability": 0.9835726618766785
+    },
+    {
+      "start": 43.82,
+      "end": 44.260000000000005,
+      "word": " melompat",
+      "probability": 0.9743595321973165
+    },
+    {
+      "start": 44.260000000000005,
+      "end": 44.42,
+      "word": " dari",
+      "probability": 0.9984343647956848
+    },
+    {
+      "start": 44.42,
+      "end": 44.84,
+      "word": " charger",
+      "probability": 0.977921187877655
+    },
+    {
+      "start": 44.84,
+      "end": 45.22,
+      "word": ",",
+      "probability": 0.7549988031387329
+    },
+    {
+      "start": 45.22,
+      "end": 45.64,
+      "word": " menyeberang",
+      "probability": 0.7470097430050373
+    },
+    {
+      "start": 45.64,
+      "end": 46.06,
+      "word": " celah",
+      "probability": 0.947280079126358
+    },
+    {
+      "start": 46.06,
+      "end": 46.28,
+      "word": ",",
+      "probability": 0.6283544301986694
+    },
+    {
+      "start": 46.28,
+      "end": 46.66,
+      "word": " langsung",
+      "probability": 0.994773805141449
+    },
+    {
+      "start": 46.66,
+      "end": 46.86,
+      "word": " masuk",
+      "probability": 0.9979844093322754
+    },
+    {
+      "start": 46.86,
+      "end": 47.02,
+      "word": " ke",
+      "probability": 0.9969125986099243
+    },
+    {
+      "start": 47.02,
+      "end": 47.44,
+      "word": " baterai",
+      "probability": 0.9952234625816345
+    },
+    {
+      "start": 47.44,
+      "end": 47.58,
+      "word": ".",
+      "probability": 0.9746084809303284
+    },
+    {
+      "start": 47.66,
+      "end": 48.04,
+      "word": " Magnet",
+      "probability": 0.820708304643631
+    },
+    {
+      "start": 48.04,
+      "end": 48.519999999999996,
+      "word": " MagSafe",
+      "probability": 0.6331517199675242
+    },
+    {
+      "start": 48.519999999999996,
+      "end": 49.12,
+      "word": " membantu",
+      "probability": 0.9441179037094116
+    },
+    {
+      "start": 49.12,
+      "end": 49.419999999999995,
+      "word": " kedua",
+      "probability": 0.967120885848999
+    },
+    {
+      "start": 49.419999999999995,
+      "end": 49.879999999999995,
+      "word": " kumparan",
+      "probability": 0.9878937800725301
+    },
+    {
+      "start": 49.879999999999995,
+      "end": 50.36,
+      "word": " tetap",
+      "probability": 0.47993244918326816
+    },
+    {
+      "start": 50.36,
+      "end": 50.94,
+      "word": " sejajar",
+      "probability": 0.974084198474884
+    },
+    {
+      "start": 50.94,
+      "end": 51.099999999999994,
+      "word": ".",
+      "probability": 0.7466484904289246
+    },
+    {
+      "start": 51.099999999999994,
+      "end": 51.66,
+      "word": " Tugasnya",
+      "probability": 0.9668953269720078
+    },
+    {
+      "start": 51.66,
+      "end": 52.099999999999994,
+      "word": " menjaga",
+      "probability": 0.9853701194127401
+    },
+    {
+      "start": 52.099999999999994,
+      "end": 52.64,
+      "word": " posisi",
+      "probability": 0.9897343516349792
+    },
+    {
+      "start": 52.64,
+      "end": 52.94,
+      "word": ".",
+      "probability": 0.8890652656555176
+    },
+    {
+      "start": 52.94,
+      "end": 53.3,
+      "word": " Listrik",
+      "probability": 0.8834118843078613
+    },
+    {
+      "start": 53.3,
+      "end": 54.019999999999996,
+      "word": " pengisiannya",
+      "probability": 0.9378916472196579
+    },
+    {
+      "start": 54.019999999999996,
+      "end": 54.559999999999995,
+      "word": " tetap",
+      "probability": 0.5304297375841998
+    },
+    {
+      "start": 54.559999999999995,
+      "end": 55.0,
+      "word": " berasal",
+      "probability": 0.9906113743782043
+    },
+    {
+      "start": 55.0,
+      "end": 55.16,
+      "word": " dari",
+      "probability": 0.9898069500923157
+    },
+    {
+      "start": 55.16,
+      "end": 55.559999999999995,
+      "word": " listrik",
+      "probability": 0.9675377309322357
+    },
+    {
+      "start": 55.559999999999995,
+      "end": 55.86,
+      "word": " charger",
+      "probability": 0.9748640656471252
+    },
+    {
+      "start": 55.86,
+      "end": 56.239999999999995,
+      "word": ".",
+      "probability": 0.931557297706604
+    },
+    {
+      "start": 56.239999999999995,
+      "end": 56.699999999999996,
+      "word": " Sebagian",
+      "probability": 0.9611720442771912
+    },
+    {
+      "start": 56.699999999999996,
+      "end": 57.22,
+      "word": " energi",
+      "probability": 0.9466160237789154
+    },
+    {
+      "start": 57.22,
+      "end": 57.8,
+      "word": " berubah",
+      "probability": 0.9866178035736084
+    },
+    {
+      "start": 57.8,
+      "end": 58.0,
+      "word": " menjadi",
+      "probability": 0.9968611001968384
+    },
+    {
+      "start": 58.0,
+      "end": 58.599999999999994,
+      "word": " panas",
+      "probability": 0.9925129413604736
+    },
+    {
+      "start": 58.599999999999994,
+      "end": 58.779999999999994,
+      "word": ".",
+      "probability": 0.9367608428001404
+    },
+    {
+      "start": 58.779999999999994,
+      "end": 59.16,
+      "word": " Posisi",
+      "probability": 0.9885894358158112
+    },
+    {
+      "start": 59.16,
+      "end": 59.3,
+      "word": " yang",
+      "probability": 0.9935025572776794
+    },
+    {
+      "start": 59.3,
+      "end": 59.599999999999994,
+      "word": " kurang",
+      "probability": 0.9992769062519073
+    },
+    {
+      "start": 59.599999999999994,
+      "end": 59.8,
+      "word": " pas",
+      "probability": 0.9895897507667542
+    },
+    {
+      "start": 59.8,
+      "end": 60.08,
+      "word": " juga",
+      "probability": 0.9742180705070496
+    },
+    {
+      "start": 60.08,
+      "end": 60.459999999999994,
+      "word": " bisa",
+      "probability": 0.9926289319992065
+    },
+    {
+      "start": 60.459999999999994,
+      "end": 60.919999999999995,
+      "word": " mengganggu",
+      "probability": 0.9772725105285645
+    },
+    {
+      "start": 60.919999999999995,
+      "end": 61.379999999999995,
+      "word": " transfer",
+      "probability": 0.44944247205648935
+    },
+    {
+      "start": 61.379999999999995,
+      "end": 61.559999999999995,
+      "word": ".",
+      "probability": 0.9051331281661987
+    },
+    {
+      "start": 61.559999999999995,
+      "end": 62.0,
+      "word": " Kabel",
+      "probability": 0.7864060401916504
+    },
+    {
+      "start": 62.0,
+      "end": 62.559999999999995,
+      "word": " berhenti",
+      "probability": 0.9881338079770406
+    },
+    {
+      "start": 62.559999999999995,
+      "end": 62.72,
+      "word": " di",
+      "probability": 0.8640995025634766
+    },
+    {
+      "start": 62.72,
+      "end": 63.0,
+      "word": " charger",
+      "probability": 0.9659118056297302
+    },
+    {
+      "start": 63.0,
+      "end": 63.36,
+      "word": ".",
+      "probability": 0.9651585817337036
+    },
+    {
+      "start": 63.36,
+      "end": 63.66,
+      "word": " Medan",
+      "probability": 0.9115867912769318
+    },
+    {
+      "start": 63.66,
+      "end": 64.06,
+      "word": " magnet",
+      "probability": 0.5873934626579285
+    },
+    {
+      "start": 64.06,
+      "end": 64.78,
+      "word": " meneruskan",
+      "probability": 0.8633897503217062
+    },
+    {
+      "start": 64.78,
+      "end": 65.19999999999999,
+      "word": " transfer",
+      "probability": 0.6712085033456484
+    },
+    {
+      "start": 65.19999999999999,
+      "end": 65.82,
+      "word": " energinya",
+      "probability": 0.934127926826477
+    },
+    {
+      "start": 65.82,
+      "end": 66.03999999999999,
+      "word": ".",
+      "probability": 0.9240009188652039
+    },
+    {
+      "start": 66.03999999999999,
+      "end": 66.66,
+      "word": " KEPROK",
+      "probability": 0.44948060996830463
+    },
+    {
+      "start": 66.66,
+      "end": 67.22,
+      "word": " ATUHH!!",
+      "probability": 0.37967407843098044
+    }
+  ],
+  "zero_duration_words": []
+}

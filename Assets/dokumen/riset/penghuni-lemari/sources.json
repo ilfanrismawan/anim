@@ -1,0 +1,46 @@
+{
+  "sources": [
+    {
+      "id": "s01",
+      "url": "https://www.nbcnews.com/news/amp/wbna24889337",
+      "publisher": "NBC News / AP, 30 Mei 2008",
+      "read": "dibaca lewat agen pembaca halaman",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "s02",
+      "url": "https://www.irishexaminer.com/world/arid-20063963.html",
+      "publisher": "Irish Examiner, 31 Mei 2008",
+      "read": "dibaca lewat agen; isinya hampir sama dengan s01, jadi bukan sumber terpisah",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "s03",
+      "url": "https://www.abc.net.au/news/2008-05-31/japanese-man-finds-woman-living-in-his-closet/2454702",
+      "publisher": "ABC Australia / AFP, 31 Mei 2008",
+      "read": "isi berita dibaca langsung",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "s04",
+      "url": "https://ameblo.jp/naka-toa/entry-10101091373.html",
+      "publisher": "Blog Jepang yang menyalin berita koran Kyushu, Mei 2008",
+      "read": "dibaca langsung; salinan di blog, koran aslinya tidak dibuka",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "s05",
+      "url": "https://en.wikinews.org/wiki/Woman_arrested_after_caught_living_in_man's_closet",
+      "publisher": "Wikinews, 31 Mei 2008 (merujuk The Guardian dan AP)",
+      "read": "dibaca langsung; ditulis relawan, sumber sekunder",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "s06",
+      "url": "https://news.livedoor.com/topics/detail/3660289/",
+      "publisher": "Livedoor News, 29 Mei 2008",
+      "read": "ringkasan di halaman dibaca langsung",
+      "accessed": "2026-12-28"
+    }
+  ]
+}

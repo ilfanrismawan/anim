@@ -1,0 +1,42 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_04\\iter_01\\asset.py",
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [
+   "am3d.attach(): unknown argument 'loc' was ignored"
+  ],
+  "objects": 12,
+  "meshes": 6,
+  "faces": 1640,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.25,
+   -0.25,
+   -0.01
+  ],
+  "bbox_max": [
+   0.25,
+   0.25,
+   0.75
+  ],
+  "dims_m": [
+   0.5,
+   0.5,
+   0.76
+  ],
+  "no_material": [],
+  "floating_parts": [],
+  "issues": []
+ },
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_04\\iter_01\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_04\\iter_01\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_04\\iter_01\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_04\\iter_01\\view_top34.png"
+ ],
+ "blender": "5.2.3 LTS",
+ "exec_seconds": 0.14,
+ "blend": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_04\\iter_01\\asset.blend",
+ "total_seconds": 3.16
+}

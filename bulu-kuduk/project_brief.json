@@ -1,0 +1,31 @@
+{
+  "topic": "Bulu kuduk berdiri: merinding = aya jurig?",
+  "niche": "horror-biology (topik 'pernah ngalamin')",
+  "audience": "Remaja & dewasa muda Indonesia, banyak dari Jawa Barat (paham Sunda); bahasa tetap sederhana",
+  "language": "id-ID campur Sunda (gaya 'bahasa dihijiin', disengaja)",
+  "narrative_question": "Kalau bukan jurig, terus saha yang ngangkat bulu kuduk maneh?",
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "kamar malam cahaya bulan biru (set ketindihan) -> masuk ke potongan kulit (folikel & otot) -> saraf ke otak -> kucing mengembang -> kembali ke kamar; seram lewat suasana, tanpa jumpscare",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": "voice over.mp3 (54.13 dtk, direkam pemilik channel 28 Nov 2026)",
+  "existing_assets_to_inspect": [
+    "ketindihan/assets/SET_bedroom.blend",
+    "ketindihan/assets/CHR_kid.blend",
+    "ketindihan/assets/ASSET_xray.blend",
+    "ketindihan/assets/ASSET_neuro.blend",
+    "FX_shadow_figure (ada di manifest ketindihan; cek file)"
+  ],
+  "new_assets_needed": [],
+  "scientific_claims_to_verify": [
+    "research/claims.json"
+  ],
+  "production_status": "fase7_sinematografi_selesai_menunggu_gate",
+  "learnings_applied": "docs/learnings/2026-11-ketindihan-tiktok-performance.md",
+  "duration_seconds": 54.13
+}

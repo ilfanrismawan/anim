@@ -1,0 +1,48 @@
+{
+ "topic": "Bagaimana iPhone mengirim pesan darurat ke satelit tanpa sinyal",
+ "niche": "consumer-tech",
+ "audience": "general curiosity",
+ "language": "id-ID",
+ "narrative_question": "Kalau tidak ada sinyal sama sekali, bagaimana iPhone masih bisa minta tolong?",
+ "duration_seconds": 60,
+ "fps": 30,
+ "resolution": [
+  1080,
+  1920
+ ],
+ "visual_style": "stylized realistic educational 3D",
+ "render_engine": "Eevee ONLY",
+ "editorial_assembly": "CapCut Pro ONLY",
+ "shot_delivery": "one verified shot at a time; CapCut edit gate",
+ "voiceover_source": null,
+ "existing_assets_to_inspect": [],
+ "scientific_claims_to_verify": [],
+ "production_status": "planning",
+ "title": "Bagaimana iPhone kirim pesan ke satelit tanpa sinyal?",
+ "status": "phase-1 storyboard done; awaiting VO + asset build",
+ "key_caveats": [
+  "Belum tersedia di Indonesia (cek ulang sebelum upload)",
+  "Detail antena/satelit tidak dipublikasikan Apple; visual generik"
+ ],
+ "reusable_assets": [
+  "D:/Anim/Assets: iPhone 14 Max.blend",
+  "02_human_hand.blend",
+  "02_hand_phone_alignment.blend"
+ ],
+ "new_assets_needed": [
+  "mountain_set",
+  "hiker",
+  "sky_dome",
+  "earth_set",
+  "satellite_generic",
+  "blocker_set",
+  "signal_tracer",
+  "message_block",
+  "icon_set",
+  "relay_room",
+  "ui_no_signal",
+  "ui_pointing",
+  "ui_questions",
+  "ui_sent"
+ ]
+}

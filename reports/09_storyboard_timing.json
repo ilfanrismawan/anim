@@ -1,0 +1,217 @@
+{
+  "fps": 30,
+  "frames": 1800,
+  "duration_seconds": 60,
+  "timing_mode": "NATURAL",
+  "original_requested_ranges": [
+    [
+      1,
+      210
+    ],
+    [
+      211,
+      450
+    ],
+    [
+      451,
+      720
+    ],
+    [
+      721,
+      1080
+    ],
+    [
+      1081,
+      1410
+    ],
+    [
+      1411,
+      1650
+    ],
+    [
+      1651,
+      1800
+    ]
+  ],
+  "range_policy": "Actual narration sections preserved at natural speed; unmodified recording padded only with a closing hold.",
+  "shots": [
+    {
+      "index": 1,
+      "name": "SHOT_01_Hook",
+      "start": 1,
+      "end": 223,
+      "duration_seconds": 7.433333333333334,
+      "narration_provisional_text": "Setiap po\u00e9, kita t\u00e9h menyentuh layar ipon tanpa pernah berpikir, gimana layar eta sebenarnya bisa merasakan jari kita?",
+      "audio": {
+        "shot": 1,
+        "source_start_seconds": 0.0,
+        "source_end_seconds": 7.42,
+        "output_start_seconds": 0,
+        "output_end_seconds": 7.42,
+        "tempo_factor": 1.0,
+        "added_hold_seconds": 0
+      },
+      "camera_motion": "hero dolly to macro match cut",
+      "scientific_scope": "Conceptual educational visualization, not Apple manufacturing/firmware."
+    },
+    {
+      "index": 2,
+      "name": "SHOT_02_ScreenCutaway",
+      "start": 224,
+      "end": 514,
+      "duration_seconds": 9.7,
+      "narration_provisional_text": "Ternyata, Al-'aqlu as-sal\u012bm f\u012b al-jismi as-sal\u012bm. Di balik eta permukaan kaca, aya sistem sensor sentuh yang keur bekerja menggunakan prinsip listrik.",
+      "audio": {
+        "shot": 2,
+        "source_start_seconds": 7.42,
+        "source_end_seconds": 17.12,
+        "output_start_seconds": 7.42,
+        "output_end_seconds": 17.12,
+        "tempo_factor": 1.0,
+        "added_hold_seconds": 0
+      },
+      "camera_motion": "exploded reframe",
+      "scientific_scope": "Conceptual educational visualization, not Apple manufacturing/firmware."
+    },
+    {
+      "index": 3,
+      "name": "SHOT_03_ElectrodeGrid",
+      "start": 515,
+      "end": 753,
+      "duration_seconds": 7.966666666666667,
+      "narration_provisional_text": "INNAMMA SYUDUDUU!! Sensor ieu terdiri dari jaringan elektroda yang membentuk banyak titik pengukuran di seluruh area layar.",
+      "audio": {
+        "shot": 3,
+        "source_start_seconds": 17.12,
+        "source_end_seconds": 25.1,
+        "output_start_seconds": 17.12,
+        "output_end_seconds": 25.1,
+        "tempo_factor": 1.0,
+        "added_hold_seconds": 0
+      },
+      "camera_motion": "technical grid hold/pan",
+      "scientific_scope": "Conceptual educational visualization, not Apple manufacturing/firmware."
+    },
+    {
+      "index": 4,
+      "name": "SHOT_04_ElectricField",
+      "start": 754,
+      "end": 1005,
+      "duration_seconds": 8.4,
+      "narration_provisional_text": "Pas jari mendekat, sifat konduktif tubuh ngubah kopling kapasitif di sekitar elektroda. Perubahan kecil inilah yang dideteksi oleh sensor.",
+      "audio": {
+        "shot": 4,
+        "source_start_seconds": 25.1,
+        "source_end_seconds": 33.51,
+        "output_start_seconds": 25.1,
+        "output_end_seconds": 33.51,
+        "tempo_factor": 1.0,
+        "added_hold_seconds": 0
+      },
+      "camera_motion": "field macro push",
+      "scientific_scope": "Conceptual educational visualization, not Apple manufacturing/firmware."
+    },
+    {
+      "index": 5,
+      "name": "SHOT_05_SignalProcessing",
+      "start": 1006,
+      "end": 1202,
+      "duration_seconds": 6.566666666666666,
+      "narration_provisional_text": "Pengontrol layar mengukur perubahan tersebut, ngabandingkeun dengan kondisi normal, lalu memperkirakan posisi jari.",
+      "audio": {
+        "shot": 5,
+        "source_start_seconds": 33.51,
+        "source_end_seconds": 40.08,
+        "output_start_seconds": 33.51,
+        "output_end_seconds": 40.08,
+        "tempo_factor": 1.0,
+        "added_hold_seconds": 0
+      },
+      "camera_motion": "signal flow / matrix / coordinate match cuts",
+      "scientific_scope": "Conceptual educational visualization, not Apple manufacturing/firmware."
+    },
+    {
+      "index": 6,
+      "name": "SHOT_06_UIResponse",
+      "start": 1203,
+      "end": 1378,
+      "duration_seconds": 5.866666666666666,
+      "narration_provisional_text": "Posisi itu kemudian ditranslate jadi sebuah interaksi, seperti ngabuka aplikasi yang saria sentuh.",
+      "audio": {
+        "shot": 6,
+        "source_start_seconds": 40.08,
+        "source_end_seconds": 45.94,
+        "output_start_seconds": 40.08,
+        "output_end_seconds": 45.94,
+        "tempo_factor": 1.0,
+        "added_hold_seconds": 0
+      },
+      "camera_motion": "front UI hold",
+      "scientific_scope": "Conceptual educational visualization, not Apple manufacturing/firmware."
+    },
+    {
+      "index": 7,
+      "name": "SHOT_07_Closing",
+      "start": 1379,
+      "end": 1800,
+      "duration_seconds": 14.066666666666666,
+      "narration_provisional_text": "Semua proses itu berlangsung begitu cepat, sampai satu sentuhan terasa seperti hal yang sangat sederhana. KEPROK ATUHH!!",
+      "audio": {
+        "shot": 7,
+        "source_start_seconds": 45.94,
+        "source_end_seconds": 53.707755,
+        "output_start_seconds": 45.94,
+        "output_end_seconds": 60.0,
+        "tempo_factor": 1.0,
+        "added_hold_seconds": 6.292245000000001
+      },
+      "camera_motion": "everyday slow dolly out",
+      "scientific_scope": "Conceptual educational visualization, not Apple manufacturing/firmware."
+    }
+  ],
+  "critical_events": {
+    "touch_begin": 1229,
+    "touch_end": 1254,
+    "ui_opening_start": 1260,
+    "ui_app_open": 1290,
+    "voice_end_seconds": 53.707770833333335,
+    "closing_hold_seconds": 6.292229166666665
+  },
+  "animation_timing": {
+    "screen_explode": [
+      224,
+      421
+    ],
+    "TX_reveal": [
+      544,
+      615
+    ],
+    "RX_reveal": [
+      617,
+      689
+    ],
+    "field_approach": [
+      789,
+      947
+    ],
+    "signal_camera_subshots": {
+      "flow": [
+        1006,
+        1045
+      ],
+      "chip": [
+        1045,
+        1069
+      ],
+      "matrix": [
+        1069,
+        1178
+      ],
+      "coordinate": [
+        1178,
+        1202
+      ]
+    },
+    "ending_camera_hold_start": 1653
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "shot_id": "SHOT_03",
+  "status": "RENDERED_QA_PASSED",
+  "engine": "BLENDER_EEVEE",
+  "blender_version": "5.2.3 LTS",
+  "resolution": "1080x1920",
+  "fps": 60,
+  "frames": 222,
+  "source_frame_range": "397-618",
+  "duration_seconds": 3.7,
+  "samples": 32,
+  "codec": "H.264 / yuv420p",
+  "video_file": "S03_holder_motor_full_1080x1920_60fps.mp4",
+  "scene_file": "shot_03_full_60fps_1080_v009.blend",
+  "hand_collision_scan": {
+    "frames_scanned": 222,
+    "collisions_found": 0,
+    "targets": ["phone", "mount", "handlebar"]
+  },
+  "visual_qa": "Peta tampak pada layar. Tangan menjauh dan keluar dari frame pada pose akhir; tidak terlihat menembus ponsel, mount, atau setang.",
+  "audio": "none; narration and sound remain in CapCut",
+  "capcut_import_confirmed": false
+}

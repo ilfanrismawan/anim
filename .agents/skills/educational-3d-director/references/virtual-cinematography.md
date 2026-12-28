@@ -9,7 +9,7 @@ Exploit freedom unavailable to conventional physical cameras to *teach something
 3. Design an *angle ladder*: wide familiar context → observed contact → profile proof → macro evidence → impossible scale dive → cross-section → mechanism close-up → process outcome → return to familiar view. Adapt each episode instead of reusing a fixed sequence.
 4. Give every shot a real focal target, shot scale, camera angle family, motivated movement, start/end compositions, new visual information and transition plan. Include both moving and locked-off compositions.
 5. For each nonphysical technique, specify `reveal_technique`, `geometry_visibility_strategy`, `scale_transition_strategy`, and `scientific_disclaimer` when appropriate; choose transitions that are visually coherent. Do not automatically apply these to every shot.
-6. Make 9:16 safe-area and readability tests before final render. The audience must be able to tell *where* the camera is and *what changed*.
+6. Compose every start/end frame with `composition-framing.md` (thirds, safe zones, depth layers) and place cameras with `scripts/compose_camera.py` instead of center-locking `look_at`. Make 9:16 safe-area and readability tests before final render. The audience must be able to tell *where* the camera is and *what changed*.
 
 ## Reusable virtual camera techniques (choose selectively)
 
@@ -24,7 +24,7 @@ Exploit freedom unavailable to conventional physical cameras to *teach something
 | `multiscale_pullback` | Show same process from micro to human scale | Matched shot-space sets with scale-aware camera, no fake huge lens zoom; align landmarks | Unmotivated teleport jump |
 | `time_frozen_flight` | Examine parts of a transient event while frozen | Freeze evaluated action at event time, animate camera independently; separate motion resumes | Frozen object state is not deterministic |
 | `reverse_causality` | Trace current effect back to its causes | Reverse pre-baked causal animation with clear narration that it is a reverse explanation | Suggests real physics runs backwards |
-| `portal_matchcut` | Connect two distant objects/sets by a common shape | Pose/shape/lighting match, cut or masking in CapCut; Blender renders each shot independently | Invisible edit faked as continuous single shot |
+| `portal_matchcut` | Connect two distant objects/sets by a common shape | Pose/shape/lighting match, cut or masking in Editor Video; Blender renders each shot independently | Invisible edit faked as continuous single shot |
 | `infinite_crane` | Show a large-scale structure | Camera rail/Bezier path + level-of-detail sets | Lost spatial reference or missing background |
 | `non_euclidean_reveal` | Rearrange complex spatial relations for clarity | Explicitly conceptual warp of object transforms (not real material behavior) | Misleads viewers about actual geometry |
 | `perspective_morph` | Move from product look to schematic understanding | Transition from perspective to orthographic via matched cut or calibrated interpolation; maintain projected focal size | Perspective jumps distort scale |
@@ -34,7 +34,7 @@ Exploit freedom unavailable to conventional physical cameras to *teach something
 - In every five consecutive shots, usually use >=3 angle families, >=2 movement families and >=2 shot sizes. Do not treat these as hard artistic quotas: justify any purposeful exception.
 - Avoid more than two back-to-back orbit shots. Do not use `micro_flythrough`, `xray_orbit`, or other signature effects solely to meet a quota; explain their revelation purpose. For a 60-second mechanism explainer, include one or more scale/visibility reveals *where the subject warrants it*, but a safety-critical or historically uncertain reconstruction can prefer clear, stationary explanatory compositions.
 - If a shot uses extreme movement, follow it with an anchor shot or clear visual orientation before another disorienting move.
-- Keep 3D camera movement separate from CapCut transitions. Blender renders each shot individually in Eevee, **without editorial overlays**, and the final video is assembled only in CapCut.
+- Keep 3D camera movement separate from Editor Video transitions. Blender renders each shot individually in Eevee, **without editorial overlays**, and the final video is assembled only in Editor Video.
 
 ## Camera rig and animation rules
 - Reuse existing camera rigs; create shot-specific cameras only when needed. Build named target empties, paths, and constraints with no destructive changes to source assets. Maintain world/local transforms consistently.

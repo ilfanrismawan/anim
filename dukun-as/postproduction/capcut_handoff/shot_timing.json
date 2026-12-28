@@ -1,0 +1,380 @@
+[
+ {
+  "shot": "S01",
+  "start": 0.0,
+  "end": 2.42,
+  "frame_start": 1,
+  "frame_end": 145,
+  "vo": "Orang yang you anterin ini, hilang.",
+  "subtitle": "Orang yang kamu antar ini, hilang."
+ },
+ {
+  "shot": "S02",
+  "start": 2.42,
+  "end": 5.26,
+  "frame_start": 146,
+  "frame_end": 316,
+  "vo": "Dan sebelum hilang, dia cuman ngomong:",
+  "subtitle": "Dan sebelum hilang, dia cuma bilang:"
+ },
+ {
+  "shot": "S03",
+  "start": 5.26,
+  "end": 7.4,
+  "frame_start": 317,
+  "frame_end": 444,
+  "vo": "\"jangan bebeja ka siapa-siapa.\"",
+  "subtitle": "\"jangan bilang siapa-siapa.\""
+ },
+ {
+  "shot": "S04",
+  "start": 7.4,
+  "end": 9.68,
+  "frame_start": 445,
+  "frame_end": 581,
+  "vo": "INNAMMAA SYUDUDUU!!!",
+  "subtitle": "INNAMMAA SYUDUDUU!!!"
+ },
+ {
+  "shot": "S05",
+  "start": 9.68,
+  "end": 11.9,
+  "frame_start": 582,
+  "frame_end": 714,
+  "vo": "Dan dia lain nu pertama.",
+  "subtitle": "Dan dia bukan yang pertama."
+ },
+ {
+  "shot": "S06",
+  "start": 11.9,
+  "end": 14.64,
+  "frame_start": 715,
+  "frame_end": 878,
+  "vo": "Sebelas tahun orang hilang hiji per satu,",
+  "subtitle": "Sebelas tahun orang hilang satu per satu,"
+ },
+ {
+  "shot": "S07",
+  "start": 14.64,
+  "end": 17.2,
+  "frame_start": 879,
+  "frame_end": 1032,
+  "vo": "nggak aya yang nyaho siapaha pelakunyah.",
+  "subtitle": "nggak ada yang tahu siapa pelakunya."
+ },
+ {
+  "shot": "S08",
+  "start": 17.2,
+  "end": 19.3,
+  "frame_start": 1033,
+  "frame_end": 1158,
+  "vo": "Ini kasus nyata, di Deli Serdang,",
+  "subtitle": "Ini kasus nyata, di Deli Serdang,"
+ },
+ {
+  "shot": "S09",
+  "start": 19.3,
+  "end": 22.34,
+  "frame_start": 1159,
+  "frame_end": 1340,
+  "vo": "tahun 1997.",
+  "subtitle": "tahun 1997."
+ },
+ {
+  "shot": "S10",
+  "start": 22.34,
+  "end": 24.92,
+  "frame_start": 1341,
+  "frame_end": 1495,
+  "vo": "Waktu éta, you keur lagi narik becak.",
+  "subtitle": "Waktu itu, kamu lagi narik becak."
+ },
+ {
+  "shot": "S11",
+  "start": 24.92,
+  "end": 27.26,
+  "frame_start": 1496,
+  "frame_end": 1636,
+  "vo": "Penumpang you minta dianterin ke rumah dukun.",
+  "subtitle": "Penumpang kamu minta diantar ke rumah dukun."
+ },
+ {
+  "shot": "S12",
+  "start": 27.26,
+  "end": 29.3,
+  "frame_start": 1637,
+  "frame_end": 1758,
+  "vo": "Dukun ieu dihormati.",
+  "subtitle": "Dukun ini dihormati."
+ },
+ {
+  "shot": "S13",
+  "start": 29.3,
+  "end": 31.36,
+  "frame_start": 1759,
+  "frame_end": 1882,
+  "vo": "Loba yang dateng minta tolong.",
+  "subtitle": "Banyak yang datang minta tolong."
+ },
+ {
+  "shot": "S14",
+  "start": 31.36,
+  "end": 34.86,
+  "frame_start": 1883,
+  "frame_end": 2092,
+  "vo": "Tiga poé kemudian, penumpang you ditemuin di ladang tebu.",
+  "subtitle": "Tiga hari kemudian, penumpang kamu ditemukan di ladang tebu."
+ },
+ {
+  "shot": "S15",
+  "start": 34.86,
+  "end": 36.2,
+  "frame_start": 2093,
+  "frame_end": 2172,
+  "vo": "Udah modar.",
+  "subtitle": "Sudah meninggal."
+ },
+ {
+  "shot": "S16",
+  "start": 36.2,
+  "end": 40.24,
+  "frame_start": 2173,
+  "frame_end": 2414,
+  "vo": "تباً، أنا متوتر جداً، اللعنة.",
+  "subtitle": "تباً، أنا متوتر جداً، اللعنة."
+ },
+ {
+  "shot": "S17",
+  "start": 40.24,
+  "end": 43.18,
+  "frame_start": 2415,
+  "frame_end": 2591,
+  "vo": "Awalna, pulici curiga ke orang terdekatnyah.",
+  "subtitle": "Awalnya, polisi curiga ke orang terdekatnya."
+ },
+ {
+  "shot": "S18",
+  "start": 43.18,
+  "end": 44.74,
+  "frame_start": 2592,
+  "frame_end": 2684,
+  "vo": "Tapi buktinyah kureng.",
+  "subtitle": "Tapi buktinya kurang."
+ },
+ {
+  "shot": "S19",
+  "start": 44.74,
+  "end": 46.54,
+  "frame_start": 2685,
+  "frame_end": 2792,
+  "vo": "Jadi you nyarita ke pulici,",
+  "subtitle": "Jadi kamu cerita ke polisi,"
+ },
+ {
+  "shot": "S20",
+  "start": 46.54,
+  "end": 48.4,
+  "frame_start": 2793,
+  "frame_end": 2904,
+  "vo": "si dia teh terakhir turun di mana.",
+  "subtitle": "dia terakhir turun di mana."
+ },
+ {
+  "shot": "S21",
+  "start": 48.4,
+  "end": 50.28,
+  "frame_start": 2905,
+  "frame_end": 3017,
+  "vo": "pulici dateng ke imah si dukun.",
+  "subtitle": "Polisi datang ke rumah si dukun."
+ },
+ {
+  "shot": "S22",
+  "start": 50.28,
+  "end": 53.38,
+  "frame_start": 3018,
+  "frame_end": 3203,
+  "vo": "Tapi si dukun bilang: \"iya, si dia teh tadi ke sini.",
+  "subtitle": "Tapi si dukun bilang, \"Iya, dia tadi ke sini."
+ },
+ {
+  "shot": "S23",
+  "start": 53.38,
+  "end": 56.18,
+  "frame_start": 3204,
+  "frame_end": 3371,
+  "vo": "Pas udah magrib, si dia langsung uwih\".",
+  "subtitle": "Begitu lewat magrib, dia langsung pulang.\""
+ },
+ {
+  "shot": "S24",
+  "start": 56.18,
+  "end": 59.5,
+  "frame_start": 3372,
+  "frame_end": 3570,
+  "vo": "Enggak aya bukti. Penyelidikannyah pun diheupkeun.",
+  "subtitle": "Nggak ada bukti. Penyelidikannya pun dihentikan."
+ },
+ {
+  "shot": "S25",
+  "start": 59.5,
+  "end": 63.8,
+  "frame_start": 3571,
+  "frame_end": 3828,
+  "vo": "Jadi pulici buka lagi laporan orang hilang, dari tahun-tahun sebelumnya.",
+  "subtitle": "Jadi polisi buka lagi laporan orang hilang, dari tahun-tahun sebelumnya."
+ },
+ {
+  "shot": "S26",
+  "start": 63.8,
+  "end": 65.58,
+  "frame_start": 3829,
+  "frame_end": 3935,
+  "vo": "Dicocokin satu-satu.",
+  "subtitle": "Dicocokkan satu-satu."
+ },
+ {
+  "shot": "S27",
+  "start": 65.58,
+  "end": 69.52,
+  "frame_start": 3936,
+  "frame_end": 4171,
+  "vo": "Ternyatah, kelolobaan na mah pernah dateng ke dukun yang sarua.",
+  "subtitle": "Ternyata, kebanyakan pernah datang ke dukun yang sama."
+ },
+ {
+  "shot": "S28",
+  "start": 69.52,
+  "end": 71.16,
+  "frame_start": 4172,
+  "frame_end": 4270,
+  "vo": "Terus rumahnyah digeledah.",
+  "subtitle": "Terus rumahnya digeledah."
+ },
+ {
+  "shot": "S29",
+  "start": 71.16,
+  "end": 74.26,
+  "frame_start": 4271,
+  "frame_end": 4456,
+  "vo": "Di dalamnyah, aya baju dan perhiasan perempuan.",
+  "subtitle": "Di dalamnya, ada baju dan perhiasan perempuan."
+ },
+ {
+  "shot": "S30",
+  "start": 74.26,
+  "end": 77.02,
+  "frame_start": 4457,
+  "frame_end": 4621,
+  "vo": "Salah satunyah, yang punya penumpang maneh.",
+  "subtitle": "Salah satunya, punya penumpang kamu."
+ },
+ {
+  "shot": "S31",
+  "start": 77.02,
+  "end": 78.42,
+  "frame_start": 4622,
+  "frame_end": 4705,
+  "vo": "Si dukun ditangkep.",
+  "subtitle": "Si dukun ditangkap."
+ },
+ {
+  "shot": "S32",
+  "start": 78.42,
+  "end": 80.26,
+  "frame_start": 4706,
+  "frame_end": 4816,
+  "vo": "Terus ladang tebunya digali.",
+  "subtitle": "Terus ladang tebunya digali."
+ },
+ {
+  "shot": "S33",
+  "start": 80.26,
+  "end": 82.5,
+  "frame_start": 4817,
+  "frame_end": 4950,
+  "vo": "Korbannyah, empat puluh dua perempuan.",
+  "subtitle": "Korbannya, empat puluh dua perempuan."
+ },
+ {
+  "shot": "S34",
+  "start": 82.5,
+  "end": 85.42,
+  "frame_start": 4951,
+  "frame_end": 5125,
+  "vo": "Kenaha bisa selama itu ngga kenyahoan?",
+  "subtitle": "Kenapa bisa selama itu nggak ketahuan?"
+ },
+ {
+  "shot": "S35",
+  "start": 85.42,
+  "end": 89.0,
+  "frame_start": 5126,
+  "frame_end": 5340,
+  "vo": "Jawabannyah, kalimat yang sering you denger dari teman:",
+  "subtitle": "Jawabannya, kalimat yang sering kamu dengar dari teman:"
+ },
+ {
+  "shot": "S36",
+  "start": 89.0,
+  "end": 91.14,
+  "frame_start": 5341,
+  "frame_end": 5468,
+  "vo": "don't bebeja ke siapa-siapa.",
+  "subtitle": "jangan bilang siapa-siapa."
+ },
+ {
+  "shot": "S37",
+  "start": 91.14,
+  "end": 94.02,
+  "frame_start": 5469,
+  "frame_end": 5641,
+  "vo": "Si dukun nyuruh pasiennyah merahasiakan ritualnya.",
+  "subtitle": "Si dukun menyuruh pasiennya merahasiakan ritualnya."
+ },
+ {
+  "shot": "S38",
+  "start": 94.02,
+  "end": 97.12,
+  "frame_start": 5642,
+  "frame_end": 5827,
+  "vo": "Dicurigai, banyak juga yang malu buat cerita.",
+  "subtitle": "Diduga, banyak juga yang malu buat cerita."
+ },
+ {
+  "shot": "S39",
+  "start": 97.12,
+  "end": 100.54,
+  "frame_start": 5828,
+  "frame_end": 6032,
+  "vo": "Jadi waktu mereka hilang, engga aya yang curiga ke dia.",
+  "subtitle": "Jadi waktu mereka hilang, nggak ada yang curiga ke dia."
+ },
+ {
+  "shot": "S40",
+  "start": 100.54,
+  "end": 103.44,
+  "frame_start": 6033,
+  "frame_end": 6206,
+  "vo": "Di pengadilan, dukun itu dihukum mati.",
+  "subtitle": "Di pengadilan, dukun itu dihukum mati."
+ },
+ {
+  "shot": "S41",
+  "start": 103.44,
+  "end": 106.64,
+  "frame_start": 6207,
+  "frame_end": 6398,
+  "vo": "Sebelas tahun, rahasia itu melindungi dia.",
+  "subtitle": "Sebelas tahun, rahasia itu melindungi dia."
+ },
+ {
+  "shot": "S42",
+  "start": 106.64,
+  "end": 108.93,
+  "frame_start": 6399,
+  "frame_end": 6536,
+  "vo": "Sampai akhirnya, you ngecepuin.",
+  "subtitle": "Sampai akhirnya, kamu yang cerita."
+ }
+]

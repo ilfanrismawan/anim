@@ -1,0 +1,798 @@
+{
+  "language": "id",
+  "duration": 53.70775,
+  "method": "local faster-whisper small int8, machine transcript requiring review",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.1,
+      "text": " Setiap poek kita tuh menyentuh layar ipon tanpa pernah berpikir, gimana layar Eta sebenernya bisa merasakan jari kita?",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.64,
+          "word": " Setiap",
+          "probability": 0.917026937007904
+        },
+        {
+          "start": 0.64,
+          "end": 1.0,
+          "word": " poek",
+          "probability": 0.6598835587501526
+        },
+        {
+          "start": 1.0,
+          "end": 1.52,
+          "word": " kita",
+          "probability": 0.6888819932937622
+        },
+        {
+          "start": 1.52,
+          "end": 1.66,
+          "word": " tuh",
+          "probability": 0.2134924829006195
+        },
+        {
+          "start": 1.66,
+          "end": 2.08,
+          "word": " menyentuh",
+          "probability": 0.9601394931475321
+        },
+        {
+          "start": 2.08,
+          "end": 2.38,
+          "word": " layar",
+          "probability": 0.9925146400928497
+        },
+        {
+          "start": 2.38,
+          "end": 2.68,
+          "word": " ipon",
+          "probability": 0.8584557473659515
+        },
+        {
+          "start": 2.68,
+          "end": 3.06,
+          "word": " tanpa",
+          "probability": 0.9870394468307495
+        },
+        {
+          "start": 3.06,
+          "end": 3.3,
+          "word": " pernah",
+          "probability": 0.988903820514679
+        },
+        {
+          "start": 3.3,
+          "end": 3.98,
+          "word": " berpikir,",
+          "probability": 0.825468122959137
+        },
+        {
+          "start": 4.26,
+          "end": 4.8,
+          "word": " gimana",
+          "probability": 0.916280210018158
+        },
+        {
+          "start": 4.8,
+          "end": 5.1,
+          "word": " layar",
+          "probability": 0.9823482036590576
+        },
+        {
+          "start": 5.1,
+          "end": 5.26,
+          "word": " Eta",
+          "probability": 0.6356381475925446
+        },
+        {
+          "start": 5.26,
+          "end": 5.74,
+          "word": " sebenernya",
+          "probability": 0.8917439977327982
+        },
+        {
+          "start": 5.74,
+          "end": 5.9,
+          "word": " bisa",
+          "probability": 0.9943945407867432
+        },
+        {
+          "start": 5.9,
+          "end": 6.38,
+          "word": " merasakan",
+          "probability": 0.9753645857175192
+        },
+        {
+          "start": 6.38,
+          "end": 6.68,
+          "word": " jari",
+          "probability": 0.9525625109672546
+        },
+        {
+          "start": 6.68,
+          "end": 7.1,
+          "word": " kita?",
+          "probability": 0.9921571016311646
+        }
+      ]
+    },
+    {
+      "start": 7.6,
+      "end": 11.14,
+      "text": " Ternyata ala aklus salim fil jismis salim.",
+      "words": [
+        {
+          "start": 7.6,
+          "end": 8.16,
+          "word": " Ternyata",
+          "probability": 0.9751044809818268
+        },
+        {
+          "start": 8.16,
+          "end": 8.92,
+          "word": " ala",
+          "probability": 0.5274142771959305
+        },
+        {
+          "start": 8.92,
+          "end": 9.24,
+          "word": " aklus",
+          "probability": 0.5933429598808289
+        },
+        {
+          "start": 9.24,
+          "end": 9.82,
+          "word": " salim",
+          "probability": 0.7745654881000519
+        },
+        {
+          "start": 9.82,
+          "end": 10.16,
+          "word": " fil",
+          "probability": 0.3043035566806793
+        },
+        {
+          "start": 10.16,
+          "end": 10.68,
+          "word": " jismis",
+          "probability": 0.822806179523468
+        },
+        {
+          "start": 10.68,
+          "end": 11.14,
+          "word": " salim.",
+          "probability": 0.9902863204479218
+        }
+      ]
+    },
+    {
+      "start": 11.52,
+      "end": 16.96,
+      "text": " Di balik Eta permukaan kaca, ayah sistem sensor sentuh yang kurbe kerja menggunakan princip listrik.",
+      "words": [
+        {
+          "start": 11.52,
+          "end": 11.66,
+          "word": " Di",
+          "probability": 0.815949559211731
+        },
+        {
+          "start": 11.66,
+          "end": 11.96,
+          "word": " balik",
+          "probability": 0.9556669592857361
+        },
+        {
+          "start": 11.96,
+          "end": 12.18,
+          "word": " Eta",
+          "probability": 0.9833209812641144
+        },
+        {
+          "start": 12.18,
+          "end": 12.7,
+          "word": " permukaan",
+          "probability": 0.9306890964508057
+        },
+        {
+          "start": 12.7,
+          "end": 13.08,
+          "word": " kaca,",
+          "probability": 0.9202790260314941
+        },
+        {
+          "start": 13.44,
+          "end": 13.6,
+          "word": " ayah",
+          "probability": 0.7893835008144379
+        },
+        {
+          "start": 13.6,
+          "end": 13.94,
+          "word": " sistem",
+          "probability": 0.924456000328064
+        },
+        {
+          "start": 13.94,
+          "end": 14.42,
+          "word": " sensor",
+          "probability": 0.9540077447891235
+        },
+        {
+          "start": 14.42,
+          "end": 14.82,
+          "word": " sentuh",
+          "probability": 0.946088433265686
+        },
+        {
+          "start": 14.82,
+          "end": 15.02,
+          "word": " yang",
+          "probability": 0.9749879240989685
+        },
+        {
+          "start": 15.02,
+          "end": 15.26,
+          "word": " kurbe",
+          "probability": 0.779912143945694
+        },
+        {
+          "start": 15.26,
+          "end": 15.64,
+          "word": " kerja",
+          "probability": 0.7953420877456665
+        },
+        {
+          "start": 15.64,
+          "end": 16.02,
+          "word": " menggunakan",
+          "probability": 0.9930421511332194
+        },
+        {
+          "start": 16.02,
+          "end": 16.38,
+          "word": " princip",
+          "probability": 0.3342674970626831
+        },
+        {
+          "start": 16.38,
+          "end": 16.96,
+          "word": " listrik.",
+          "probability": 0.6419039666652679
+        }
+      ]
+    },
+    {
+      "start": 17.3,
+      "end": 18.78,
+      "text": " Inama sududu!",
+      "words": [
+        {
+          "start": 17.3,
+          "end": 17.94,
+          "word": " Inama",
+          "probability": 0.2521119639277458
+        },
+        {
+          "start": 17.94,
+          "end": 18.78,
+          "word": " sududu!",
+          "probability": 0.6906056006749471
+        }
+      ]
+    },
+    {
+      "start": 19.22,
+      "end": 25.1,
+      "text": " Sensor Ea terdiri dari jaringan elektroda yang membentuk banyak titik pengukuran di seluruh area layar.",
+      "words": [
+        {
+          "start": 19.22,
+          "end": 19.64,
+          "word": " Sensor",
+          "probability": 0.8537598550319672
+        },
+        {
+          "start": 19.64,
+          "end": 20.08,
+          "word": " Ea",
+          "probability": 0.45864781737327576
+        },
+        {
+          "start": 20.08,
+          "end": 20.46,
+          "word": " terdiri",
+          "probability": 0.8563058773676554
+        },
+        {
+          "start": 20.46,
+          "end": 20.68,
+          "word": " dari",
+          "probability": 0.9969381093978882
+        },
+        {
+          "start": 20.68,
+          "end": 21.12,
+          "word": " jaringan",
+          "probability": 0.9899317224820455
+        },
+        {
+          "start": 21.12,
+          "end": 21.74,
+          "word": " elektroda",
+          "probability": 0.9248011112213135
+        },
+        {
+          "start": 21.74,
+          "end": 21.96,
+          "word": " yang",
+          "probability": 0.9307945370674133
+        },
+        {
+          "start": 21.96,
+          "end": 22.5,
+          "word": " membentuk",
+          "probability": 0.9044911861419678
+        },
+        {
+          "start": 22.5,
+          "end": 22.88,
+          "word": " banyak",
+          "probability": 0.9953042268753052
+        },
+        {
+          "start": 22.88,
+          "end": 23.28,
+          "word": " titik",
+          "probability": 0.9942640662193298
+        },
+        {
+          "start": 23.28,
+          "end": 23.74,
+          "word": " pengukuran",
+          "probability": 0.9633799990018209
+        },
+        {
+          "start": 23.74,
+          "end": 23.94,
+          "word": " di",
+          "probability": 0.9940094947814941
+        },
+        {
+          "start": 23.94,
+          "end": 24.46,
+          "word": " seluruh",
+          "probability": 0.9918948809305826
+        },
+        {
+          "start": 24.46,
+          "end": 24.64,
+          "word": " area",
+          "probability": 0.9385038018226624
+        },
+        {
+          "start": 24.64,
+          "end": 25.1,
+          "word": " layar.",
+          "probability": 0.9993627965450287
+        }
+      ]
+    },
+    {
+      "start": 25.1,
+      "end": 30.44,
+      "text": " Pas jari mendekat, sifat conductif tubuh ngubah kopling kapasitif di sekitar elektroga.",
+      "words": [
+        {
+          "start": 25.1,
+          "end": 25.64,
+          "word": " Pas",
+          "probability": 0.813164234161377
+        },
+        {
+          "start": 25.64,
+          "end": 26.0,
+          "word": " jari",
+          "probability": 0.9528119266033173
+        },
+        {
+          "start": 26.0,
+          "end": 26.52,
+          "word": " mendekat,",
+          "probability": 0.9893802205721537
+        },
+        {
+          "start": 26.92,
+          "end": 27.2,
+          "word": " sifat",
+          "probability": 0.9831668138504028
+        },
+        {
+          "start": 27.2,
+          "end": 27.66,
+          "word": " conductif",
+          "probability": 0.5463009476661682
+        },
+        {
+          "start": 27.66,
+          "end": 28.02,
+          "word": " tubuh",
+          "probability": 0.9912715554237366
+        },
+        {
+          "start": 28.02,
+          "end": 28.48,
+          "word": " ngubah",
+          "probability": 0.8576011657714844
+        },
+        {
+          "start": 28.48,
+          "end": 28.82,
+          "word": " kopling",
+          "probability": 0.4488726705312729
+        },
+        {
+          "start": 28.82,
+          "end": 29.38,
+          "word": " kapasitif",
+          "probability": 0.930118054151535
+        },
+        {
+          "start": 29.38,
+          "end": 29.5,
+          "word": " di",
+          "probability": 0.8718730807304382
+        },
+        {
+          "start": 29.5,
+          "end": 29.86,
+          "word": " sekitar",
+          "probability": 0.9870612323284149
+        },
+        {
+          "start": 29.86,
+          "end": 30.44,
+          "word": " elektroga.",
+          "probability": 0.7579361895720164
+        }
+      ]
+    },
+    {
+      "start": 30.82,
+      "end": 33.12,
+      "text": " Perubahan kecil inilah yang dideteksi oleh sensor.",
+      "words": [
+        {
+          "start": 30.82,
+          "end": 31.22,
+          "word": " Perubahan",
+          "probability": 0.9959071278572083
+        },
+        {
+          "start": 31.22,
+          "end": 31.54,
+          "word": " kecil",
+          "probability": 0.9982224106788635
+        },
+        {
+          "start": 31.54,
+          "end": 31.84,
+          "word": " inilah",
+          "probability": 0.9873576462268829
+        },
+        {
+          "start": 31.84,
+          "end": 32.14,
+          "word": " yang",
+          "probability": 0.9875826239585876
+        },
+        {
+          "start": 32.14,
+          "end": 32.66,
+          "word": " dideteksi",
+          "probability": 0.857419565320015
+        },
+        {
+          "start": 32.66,
+          "end": 32.8,
+          "word": " oleh",
+          "probability": 0.9968110918998718
+        },
+        {
+          "start": 32.8,
+          "end": 33.12,
+          "word": " sensor.",
+          "probability": 0.9506394863128662
+        }
+      ]
+    },
+    {
+      "start": 33.68,
+      "end": 39.82,
+      "text": " Pengontrol layar mengukur perubahan tersebut, ngabandingkan dengan kondisi normal, lalu memperkirakan posisi jari.",
+      "words": [
+        {
+          "start": 33.68,
+          "end": 34.1,
+          "word": " Pengontrol",
+          "probability": 0.8444317579269409
+        },
+        {
+          "start": 34.1,
+          "end": 34.5,
+          "word": " layar",
+          "probability": 0.9933308064937592
+        },
+        {
+          "start": 34.5,
+          "end": 35.04,
+          "word": " mengukur",
+          "probability": 0.9928596019744873
+        },
+        {
+          "start": 35.04,
+          "end": 35.42,
+          "word": " perubahan",
+          "probability": 0.9962141116460165
+        },
+        {
+          "start": 35.42,
+          "end": 35.88,
+          "word": " tersebut,",
+          "probability": 0.9913355708122253
+        },
+        {
+          "start": 36.22,
+          "end": 36.84,
+          "word": " ngabandingkan",
+          "probability": 0.8388551324605942
+        },
+        {
+          "start": 36.84,
+          "end": 37.04,
+          "word": " dengan",
+          "probability": 0.993228018283844
+        },
+        {
+          "start": 37.04,
+          "end": 37.38,
+          "word": " kondisi",
+          "probability": 0.9934846957524618
+        },
+        {
+          "start": 37.38,
+          "end": 37.72,
+          "word": " normal,",
+          "probability": 0.9989946484565735
+        },
+        {
+          "start": 38.2,
+          "end": 38.4,
+          "word": " lalu",
+          "probability": 0.990658700466156
+        },
+        {
+          "start": 38.4,
+          "end": 39.08,
+          "word": " memperkirakan",
+          "probability": 0.9804481148719788
+        },
+        {
+          "start": 39.08,
+          "end": 39.46,
+          "word": " posisi",
+          "probability": 0.9946984946727753
+        },
+        {
+          "start": 39.46,
+          "end": 39.82,
+          "word": " jari.",
+          "probability": 0.994647890329361
+        }
+      ]
+    },
+    {
+      "start": 40.16,
+      "end": 45.74,
+      "text": " Posisi itu kemudian ditranslate jadi sebuah interaksi seperti ngebuka aplikasi yang sari asentuh.",
+      "words": [
+        {
+          "start": 40.16,
+          "end": 40.58,
+          "word": " Posisi",
+          "probability": 0.9918269217014313
+        },
+        {
+          "start": 40.58,
+          "end": 40.88,
+          "word": " itu",
+          "probability": 0.9879550933837891
+        },
+        {
+          "start": 40.88,
+          "end": 41.36,
+          "word": " kemudian",
+          "probability": 0.9061622420946757
+        },
+        {
+          "start": 41.36,
+          "end": 42.06,
+          "word": " ditranslate",
+          "probability": 0.8709791898727417
+        },
+        {
+          "start": 42.06,
+          "end": 42.28,
+          "word": " jadi",
+          "probability": 0.9051796197891235
+        },
+        {
+          "start": 42.28,
+          "end": 42.7,
+          "word": " sebuah",
+          "probability": 0.9987260301907858
+        },
+        {
+          "start": 42.7,
+          "end": 43.2,
+          "word": " interaksi",
+          "probability": 0.9706817865371704
+        },
+        {
+          "start": 43.2,
+          "end": 43.76,
+          "word": " seperti",
+          "probability": 0.6322072744369507
+        },
+        {
+          "start": 43.76,
+          "end": 44.28,
+          "word": " ngebuka",
+          "probability": 0.8995871941248575
+        },
+        {
+          "start": 44.28,
+          "end": 44.84,
+          "word": " aplikasi",
+          "probability": 0.9971027771631876
+        },
+        {
+          "start": 44.84,
+          "end": 45.0,
+          "word": " yang",
+          "probability": 0.9929189085960388
+        },
+        {
+          "start": 45.0,
+          "end": 45.24,
+          "word": " sari",
+          "probability": 0.6853620409965515
+        },
+        {
+          "start": 45.24,
+          "end": 45.74,
+          "word": " asentuh.",
+          "probability": 0.7456517318884531
+        }
+      ]
+    },
+    {
+      "start": 46.14,
+      "end": 51.9,
+      "text": " Semua proses itu berlangsung begitu cepat sampai satu sentuhan terasa seperti hal yang sangat sederhana.",
+      "words": [
+        {
+          "start": 46.14,
+          "end": 46.56,
+          "word": " Semua",
+          "probability": 0.9907008409500122
+        },
+        {
+          "start": 46.56,
+          "end": 46.88,
+          "word": " proses",
+          "probability": 0.9849707782268524
+        },
+        {
+          "start": 46.88,
+          "end": 47.12,
+          "word": " itu",
+          "probability": 0.9874827861785889
+        },
+        {
+          "start": 47.12,
+          "end": 47.56,
+          "word": " berlangsung",
+          "probability": 0.9924638271331787
+        },
+        {
+          "start": 47.56,
+          "end": 47.9,
+          "word": " begitu",
+          "probability": 0.9802400469779968
+        },
+        {
+          "start": 47.9,
+          "end": 48.42,
+          "word": " cepat",
+          "probability": 0.9953518807888031
+        },
+        {
+          "start": 48.42,
+          "end": 48.96,
+          "word": " sampai",
+          "probability": 0.6452391147613525
+        },
+        {
+          "start": 48.96,
+          "end": 49.28,
+          "word": " satu",
+          "probability": 0.9709421396255493
+        },
+        {
+          "start": 49.28,
+          "end": 49.66,
+          "word": " sentuhan",
+          "probability": 0.9832796156406403
+        },
+        {
+          "start": 49.66,
+          "end": 50.04,
+          "word": " terasa",
+          "probability": 0.9830646514892578
+        },
+        {
+          "start": 50.04,
+          "end": 50.32,
+          "word": " seperti",
+          "probability": 0.9945573806762695
+        },
+        {
+          "start": 50.32,
+          "end": 50.72,
+          "word": " hal",
+          "probability": 0.9776008129119873
+        },
+        {
+          "start": 50.72,
+          "end": 50.88,
+          "word": " yang",
+          "probability": 0.986240565776825
+        },
+        {
+          "start": 50.88,
+          "end": 51.4,
+          "word": " sangat",
+          "probability": 0.9948742985725403
+        },
+        {
+          "start": 51.4,
+          "end": 51.9,
+          "word": " sederhana.",
+          "probability": 0.990506132443746
+        }
+      ]
+    },
+    {
+      "start": 52.24,
+      "end": 53.18,
+      "text": " KEMPROK ATU!",
+      "words": [
+        {
+          "start": 52.24,
+          "end": 52.88,
+          "word": " KEMPROK",
+          "probability": 0.6981320738792419
+        },
+        {
+          "start": 52.88,
+          "end": 53.18,
+          "word": " ATU!",
+          "probability": 0.7775859534740448
+        }
+      ]
+    }
+  ]
+}

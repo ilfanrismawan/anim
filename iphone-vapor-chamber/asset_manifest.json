@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "project": "iphone-vapor-chamber",
+  "topic": "Ada air di dalam iPhone 17 Pro, dan itu sengaja (ruang uap)",
+  "research": "../iphone-facts/research/topic_candidates_round2.json (id: ruang-uap)",
+  "assets": [
+    {
+      "id": "vapor_chamber_concept",
+      "path": "assets/vapor_chamber_concept.blend",
+      "phase": "mechanism-assets",
+      "status": "complete",
+      "collection": "ASSET_VaporChamber",
+      "dependencies": [],
+      "units": "macro set, about 3.6 x 1.6 units; scale exaggerated; hot end at -X, cool end at +X",
+      "anchors": {
+        "root": "VAPOR_Root",
+        "hot": "ANCHOR_HotSpot",
+        "cool": "ANCHOR_CoolEnd",
+        "camera_target": "CAM_Target_Vapor"
+      },
+      "controls": {
+        "cycle": {
+          "type": "float",
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "on": "VAPOR_Root",
+          "affects": "droplets creep 0.4 toward the hot end, vapour drifts 0.4 toward the cool end; loops seamlessly"
+        },
+        "heat": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0,
+          "on": "VAPOR_Root",
+          "affects": "glow of the chip under the chamber"
+        },
+        "cool_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0,
+          "on": "VAPOR_Root",
+          "affects": "glow of the body plate at the cool end"
+        },
+        "flow_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0.8,
+          "on": "VAPOR_Root",
+          "affects": "glow of droplets and vapour"
+        }
+      },
+      "generator": "scripts/build_vapor_chamber.py",
+      "previews": "previews/",
+      "notes": "Conceptual illustration of a generic vapor chamber. Apple states only that deionized water is sealed in a chamber laser-welded to the aluminium body."
+    },
+    {
+      "id": "heat_flow_schematic",
+      "path": "assets/heat_flow_schematic.blend",
+      "collection": "ASSET_FX_HeatFlow",
+      "dependencies": [
+        "vapor_chamber_concept"
+      ],
+      "units": "macro set matching vapor_chamber_concept; nine arrows from x=-1.6 to x=1.6",
+      "anchors": {
+        "root": "FXHEAT_Root"
+      },
+      "controls": {
+        "flow": {
+          "type": "float",
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "on": "FXHEAT_Root",
+          "affects": "arrows advance 0.4 (one spacing)"
+        },
+        "strength": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 2,
+          "on": "FXHEAT_Root",
+          "affects": "emission"
+        }
+      },
+      "notes": "Illustrative drawing aid: heat is not visible.",
+      "phase": "mechanism-assets",
+      "status": "complete",
+      "generator": "../iphone-facts/scripts/build_round2_assets.py",
+      "previews": "previews/",
+      "source_sha256": "32b859e791475d079f1f2723486af937b012a1b805d00ca9dafe40d0c4c412f9"
+    },
+    {
+      "id": "phone_17pro_body_adapter",
+      "path": "assets/phone_17pro_body_adapter.blend",
+      "collection": "ASSET_PhoneVapor",
+      "dependencies": [
+        "iphone-crash-detection: phone_exterior + phone_interior_concept (appended copies)",
+        "vapor_chamber_concept"
+      ],
+      "units": "metres, real scale; same axes as phone_exterior; chamber plate sits toward the back (+Y), view it from the back",
+      "anchors": {
+        "root": "PVC_Root",
+        "phone": "PHONE_Root",
+        "interior": "PHONEINT_Root",
+        "chamber": "ANCHOR_VaporChamber",
+        "chip": "ANCHOR_ChipUnderChamber",
+        "camera_target": "CAM_Target_PhoneVapor"
+      },
+      "controls": {
+        "chamber_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0,
+          "on": "PVC_Root",
+          "affects": "chamber plate emission"
+        },
+        "hot_end": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0,
+          "on": "PVC_Root",
+          "affects": "red zone over the chip"
+        },
+        "cool_end": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0,
+          "on": "PVC_Root",
+          "affects": "blue zone at the far end"
+        },
+        "shell_opacity": {
+          "type": "float",
+          "min": 0,
+          "max": 1,
+          "default": 1,
+          "on": "PHONE_Root",
+          "affects": "inherited"
+        },
+        "glow_processor": {
+          "type": "float",
+          "min": 0,
+          "max": 30,
+          "default": 0,
+          "on": "PHONEINT_Root",
+          "affects": "inherited from phone_interior_concept"
+        }
+      },
+      "notes": "Generic phone and interior, not the real iPhone 17 Pro. Apple states the chamber is laser-welded into the aluminium unibody and moves heat from the A19 Pro; its outline and position here are illustrative.",
+      "phase": "context-assets",
+      "status": "complete",
+      "generator": "../iphone-facts/scripts/build_context_assets.py",
+      "previews": "previews/",
+      "source_sha256": "13f2b078920e9f9b2a18d85b8887a08a2297e05447aa9f0e5b07457956b843aa"
+    }
+  ],
+  "reuse_do_not_recreate": [
+    "Asset/Assets/Assets/iphone-14-max-blend (user's own iPhone model)",
+    "Asset/Assets/Assets/iphone14-battery (user's own battery model)",
+    "iphone-crash-detection/assets/phone_exterior.blend",
+    "iphone-crash-detection/assets/phone_interior_concept.blend",
+    "iphone-crash-detection/scripts/asset_lib.py (imported, not copied)"
+  ],
+  "pending_assets": [],
+  "sourced_facts": "Apple (iPhone 17 Pro): deionized water is sealed inside an Apple-designed vapor chamber laser-welded into the aluminum unibody; heat from A19 Pro moves into the unibody and is spread; up to 40 percent better sustained performance."
+}

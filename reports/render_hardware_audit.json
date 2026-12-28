@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-11-10T16:25:35.3334890+07:00",
+  "cpu": [
+    {
+      "Name": "AMD Ryzen 3 3200G with Radeon Vega Graphics    ",
+      "NumberOfCores": 4,
+      "NumberOfLogicalProcessors": 4
+    }
+  ],
+  "gpu": [
+    {
+      "Name": "AMD Radeon(TM) Vega 8 Graphics",
+      "AdapterRAM": 2147483648,
+      "DriverVersion": "31.0.21923.11000"
+    }
+  ],
+  "memory": {
+    "TotalVisibleMemorySize": 14607208,
+    "FreePhysicalMemory": 3490812,
+    "TotalVirtualMemorySize": 88335208,
+    "FreeVirtualMemory": 66082896
+  },
+  "pagefiles": [
+    {
+      "Name": "C:\\pagefile.sys",
+      "AllocatedBaseSize": 40000,
+      "CurrentUsage": 612,
+      "PeakUsage": 1228
+    },
+    {
+      "Name": "D:\\pagefile.sys",
+      "AllocatedBaseSize": 12000,
+      "CurrentUsage": 493,
+      "PeakUsage": 1109
+    },
+    {
+      "Name": "E:\\pagefile.sys",
+      "AllocatedBaseSize": 20000,
+      "CurrentUsage": 1115,
+      "PeakUsage": 4892
+    }
+  ],
+  "concurrent_blender": [
+    {
+      "ProcessId": 9324,
+      "CommandLine": "\"C:\\Users\\user\\AppData\\Local\\Programs\\Blender\\blender-5.2.3-windows-x64\\blender.exe\" -b --python D:\\Anim\\scripts\\09_render_optimization_benchmark.py -- A_original"
+    }
+  ],
+  "policy": "User requested keeping wireless-charging full render running; benchmark uses shared system load."
+}

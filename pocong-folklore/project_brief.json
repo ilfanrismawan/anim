@@ -1,0 +1,27 @@
+{
+  "topic": "Kenapa Pocong Digambarkan Melompat? Asal-Usul Wedon & Mitos Tali Kafan",
+  "niche": "horror-folklore",
+  "audience": "Penonton umum Indonesia (TikTok/Reels), bahasa sederhana setara anak sekitar 7 tahun, seram tapi ramah, sopan, dan edukatif tanpa gore",
+  "language": "id-ID",
+  "narrative_question": "Kenapa pocong di cerita seram sering digambarkan melompat karena tali kafannya lupa dilepas — benarkah begitu dalam ajaran agama dan cerita Jawa kuno, atau justru karena kostum film horor?",
+  "duration_seconds": 80.7,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "atmospheric stylized-realistic educational 3D (night Indonesian village -> clean schematic cloth/mannequin cutaway -> warm sepia Javanese wedon folklore -> studio film set & xray leg-binding reveal -> peaceful moonlit conclusion)",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": "voice over.mp3",
+  "existing_assets_to_inspect": [
+    "Assets/indonesia_street/05_indonesia_street.blend",
+    "ketindihan/assets/CHR_kid.blend",
+    "ketindihan/assets/SET_house_exterior.blend"
+  ],
+  "scientific_claims_to_verify": [
+    "research/claims.json"
+  ],
+  "production_status": "phase_07_08_shot_blocking_and_contact_sheet_ready"
+}

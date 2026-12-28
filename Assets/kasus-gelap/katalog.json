@@ -1,0 +1,1481 @@
+{
+ "charles-cullen/CHR_charles_cullen.blend": {
+  "koleksi": {
+   "CHR_Cullen_Detektif1": "",
+   "CHR_Cullen_Detektif2": "",
+   "CHR_Cullen_Perawat": "",
+   "CHR_Cullen_Perawatsiluet": "",
+   "CHR_Cullen_Teman": ""
+  },
+  "anchor": [
+   "ANCHOR_CULLEN_PERAWAT_TanganR",
+   "ANCHOR_CULLEN_TEMAN_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "charles-cullen/PROP_charles_cullen.blend": {
+  "koleksi": {
+   "PROP_alat_rekam": "Perekam kecil yang dipakai teman untuk membantu polisi.",
+   "PROP_infus": "Tiang infus, kantong polos tanpa label.",
+   "PROP_jadwal_jaga": "Papan jadwal: satu baris selalu ada.",
+   "PROP_kartu_id": "Kartu perawat, siluet.",
+   "PROP_lemari_obat": "Lemari obat berkomputer; catatannya membongkar pelaku. Laci{i}_Pivot geser -Y (isi: kotak polos tanpa nama).",
+   "PROP_monitor_pasien": "Monitor pasien di tiang (node MonitorPasien)."
+  },
+  "anchor": [],
+  "gerak": [
+   "Infus_Kantong_Pivot",
+   "KartuID_Pivot",
+   "Laci0_Pivot",
+   "Laci1_Pivot",
+   "Laci2_Pivot",
+   "Laci3_Pivot",
+   "Laci4_Pivot",
+   "Laci5_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_Jadwal_Lembar",
+   "IMG_KartuID_Gambar",
+   "IMG_LemariObat_Layar",
+   "IMG_MonitorPasien"
+  ]
+ },
+ "charles-cullen/SET_bangsal_malam.blend": {
+  "koleksi": {
+   "SET_BangsalMalam": ""
+  },
+  "anchor": [
+   "ANCHOR_Perawat",
+   "ANCHOR_PerawatLemari",
+   "ANCHOR_Teman"
+  ],
+  "gerak": [
+   "Infus_Kantong_Pivot",
+   "Laci0_Pivot",
+   "Laci1_Pivot",
+   "Laci2_Pivot",
+   "Laci3_Pivot",
+   "Laci4_Pivot",
+   "Laci5_Pivot",
+   "PintuKanan_Pivot",
+   "PintuKiri_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_bangsal",
+   "CAM_QA_2_lemari"
+  ],
+  "preset": [
+   "kedip",
+   "utama"
+  ],
+  "gambar": [
+   "IMG_Jadwal_Lembar",
+   "IMG_LemariObat_Layar",
+   "IMG_MonitorPasien"
+  ]
+ },
+ "charles-cullen/SET_restoran.blend": {
+  "koleksi": {
+   "SET_Restoran": ""
+  },
+  "anchor": [
+   "ANCHOR_Detektif",
+   "ANCHOR_Perawat",
+   "ANCHOR_Teman"
+  ],
+  "gerak": [
+   "Gantung_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_meja"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": []
+ },
+ "erin-patterson/CHR_erin_patterson.blend": {
+  "koleksi": {
+   "CHR_Patterson_Tamu1": "",
+   "CHR_Patterson_Tamu2": "",
+   "CHR_Patterson_Tamu3": "",
+   "CHR_Patterson_Tamu4": "",
+   "CHR_Patterson_Tuanrumah": ""
+  },
+  "anchor": [
+   "ANCHOR_PATTERSON_TUANRUMAH_TanganL",
+   "ANCHOR_PATTERSON_TUANRUMAH_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "erin-patterson/PROP_erin_patterson.blend": {
+  "koleksi": {
+   "PROP_buku_resep": "Buku resep terbuka.",
+   "PROP_jamur": "Jamur generik di atas kain; bukan panduan jenis apa pun.",
+   "PROP_lima_piring": "Petunjuk kunci: empat piring abu-abu, satu jingga. Tiap Piring{i}_Pivot bisa dipindah.",
+   "PROP_palu_sidang": "",
+   "PROP_pengering_makanan": "Alat pengering makanan tanpa merek. Rak: Rak{i}_Pivot geser -Y; pintu: Pengering_Pintu_Pivot.",
+   "PROP_wellington": "Satu hidangan terbelah: kulit pastri, lapisan jamur cincang, daging. Belahan: Belah_Pivot."
+  },
+  "anchor": [],
+  "gerak": [
+   "Belah_Pivot",
+   "Jamur0_Pivot",
+   "Jamur1_Pivot",
+   "Jamur2_Pivot",
+   "Jamur3_Pivot",
+   "Jamur4_Pivot",
+   "Jamur5_Pivot",
+   "Jamur6_Pivot",
+   "Palu_Pivot",
+   "Pengering_Pintu_Pivot",
+   "Piring0_Pivot",
+   "Piring1_Pivot",
+   "Piring2_Pivot",
+   "Piring3_Pivot",
+   "Piring4_Pivot",
+   "Rak0_Pivot",
+   "Rak1_Pivot",
+   "Rak2_Pivot",
+   "Rak3_Pivot",
+   "Rak4_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_BukuResep"
+  ]
+ },
+ "erin-patterson/SET_ruang_makan.blend": {
+  "koleksi": {
+   "SET_RuangMakan": ""
+  },
+  "anchor": [
+   "ANCHOR_Tamu1",
+   "ANCHOR_Tamu2",
+   "ANCHOR_Tamu3",
+   "ANCHOR_Tamu4",
+   "ANCHOR_TuanRumah"
+  ],
+  "gerak": [
+   "Gantung_Pivot",
+   "Pengering_Pintu_Pivot",
+   "PintuDapur_Pivot",
+   "Rak0_Pivot",
+   "Rak1_Pivot",
+   "Rak2_Pivot",
+   "Rak3_Pivot",
+   "Rak4_Pivot",
+   "Saji0_Pivot",
+   "Saji1_Pivot",
+   "Saji2_Pivot",
+   "Saji3_Pivot",
+   "Saji4_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_meja",
+   "CAM_QA_2_atas",
+   "CAM_QA_3_piring_beda"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": []
+ },
+ "erin-patterson/SET_tempat_buang.blend": {
+  "koleksi": {
+   "SET_TempatBuang": ""
+  },
+  "anchor": [
+   "ANCHOR_CCTV",
+   "ANCHOR_Mobil",
+   "ANCHOR_Pelaku"
+  ],
+  "gerak": [
+   "CCTV_Pivot",
+   "Pengering_Pintu_Pivot",
+   "Rak0_Pivot",
+   "Rak1_Pivot",
+   "Rak2_Pivot",
+   "Rak3_Pivot",
+   "Rak4_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_kontainer",
+   "CAM_QA_2_cctv"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": []
+ },
+ "futoshi-matsunaga/CHR_futoshi_matsunaga.blend": {
+  "koleksi": {
+   "CHR_Matsunaga_Keluarga1": "",
+   "CHR_Matsunaga_Keluarga2": "",
+   "CHR_Matsunaga_Penipu": "",
+   "CHR_Matsunaga_Polisi": "",
+   "CHR_Matsunaga_Rekan": "",
+   "CHR_Matsunaga_Remaja": ""
+  },
+  "anchor": [
+   "ANCHOR_MATSUNAGA_PENIPU_TanganR",
+   "ANCHOR_MATSUNAGA_POLISI_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "futoshi-matsunaga/PROP_futoshi_matsunaga.blend": {
+  "koleksi": {
+   "PROP_catatan_utang": "Buku utang palsu untuk menekan korban.",
+   "PROP_futon": "Futon gulung (bisnis awalnya).",
+   "PROP_pintu_gembok": "Pintu dikunci dari dalam: 7 gembok + 3 rantai. Buka: PintuGembok_Pivot; gembok: Gembok{i}_Pivot.",
+   "PROP_ponsel_lipat": "Ponsel lipat awal 2000-an. Tutup: Lipat_Pivot."
+  },
+  "anchor": [],
+  "gerak": [
+   "CatatanUtang_Pena_Pivot",
+   "Gembok0_Pivot",
+   "Gembok1_Pivot",
+   "Gembok2_Pivot",
+   "Gembok3_Pivot",
+   "Gembok4_Pivot",
+   "Gembok5_Pivot",
+   "Gembok6_Pivot",
+   "Lipat_Pivot",
+   "PintuGembok_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_CatatanUtang"
+  ]
+ },
+ "futoshi-matsunaga/SET_apartemen_terkunci.blend": {
+  "koleksi": {
+   "SET_ApartemenTerkunci": ""
+  },
+  "anchor": [
+   "ANCHOR_Keluarga1",
+   "ANCHOR_Keluarga2",
+   "ANCHOR_Penipu",
+   "ANCHOR_Remaja"
+  ],
+  "gerak": [
+   "CatatanUtang_Pena_Pivot",
+   "Gantung_Pivot",
+   "Gembok0_Pivot",
+   "Gembok1_Pivot",
+   "Gembok2_Pivot",
+   "Gembok3_Pivot",
+   "Gembok4_Pivot",
+   "Gembok5_Pivot",
+   "Gembok6_Pivot",
+   "Lipat_Pivot",
+   "PintuGembok_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_ruang",
+   "CAM_QA_2_pintu"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_CatatanUtang"
+  ]
+ },
+ "futoshi-matsunaga/SET_koridor_luar.blend": {
+  "koleksi": {
+   "SET_KoridorLuar": ""
+  },
+  "anchor": [
+   "ANCHOR_Pintu_Terbuka",
+   "ANCHOR_Remaja_Lari"
+  ],
+  "gerak": [
+   "Pintu0_Pivot",
+   "Pintu1_Pivot",
+   "Pintu2_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_koridor"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": []
+ },
+ "harold-shipman/CHR_harold_shipman.blend": {
+  "koleksi": {
+   "CHR_Shipman_Anakpengacara": "",
+   "CHR_Shipman_Dokter": "",
+   "CHR_Shipman_Doktersiluet": "",
+   "CHR_Shipman_Pasienlansia": ""
+  },
+  "anchor": [
+   "ANCHOR_SHIPMAN_ANAKPENGACARA_TanganR",
+   "ANCHOR_SHIPMAN_DOKTER_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "harold-shipman/PROP_harold_shipman.blend": {
+  "koleksi": {
+   "PROP_cangkir_teh": "Teh rumah pasien, polos.",
+   "PROP_komputer_rekam": "PC 90-an; layar rekam medis dengan jam yang membongkar (node Layar_Monitor).",
+   "PROP_mesin_tik": "",
+   "PROP_stetoskop": "Stetoskop.",
+   "PROP_surat_kematian": "Surat kematian yang ia tanda tangani sendiri.",
+   "PROP_surat_wasiat": "Surat wasiat palsu (pola ketikan).",
+   "PROP_tas_dokter": "Tas dokter kulit, tertutup.",
+   "PROP_telepon_putar": "Telepon putar. Telepon_Gagang_Pivot (angkat/getar), Telepon_Putar_Pivot (rotasi Z)."
+  },
+  "anchor": [
+   "ANCHOR_SlotDisket"
+  ],
+  "gerak": [
+   "Kematian_Pena_Pivot",
+   "Teh_Uap_Pivot",
+   "Telepon_Gagang_Pivot",
+   "Telepon_Putar_Pivot",
+   "Tik_Gandar_Pivot",
+   "Wasiat_Pena_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_Kematian_Lembar",
+   "IMG_Keterangan",
+   "IMG_Layar_Monitor",
+   "IMG_Wasiat_Lembar"
+  ]
+ },
+ "harold-shipman/SET_ruang_praktik.blend": {
+  "koleksi": {
+   "SET_RuangPraktik": ""
+  },
+  "anchor": [
+   "ANCHOR_Dokter",
+   "ANCHOR_Pasien",
+   "ANCHOR_Siluet_Pintu",
+   "ANCHOR_SlotDisket"
+  ],
+  "gerak": [
+   "Kematian_Pena_Pivot",
+   "Pintu_Pivot",
+   "Tik_Gandar_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_ruang",
+   "CAM_QA_2_meja"
+  ],
+  "preset": [
+   "malam",
+   "utama"
+  ],
+  "gambar": [
+   "IMG_Kematian_Lembar",
+   "IMG_Keterangan",
+   "IMG_Layar_Monitor"
+  ]
+ },
+ "harold-shipman/SET_ruang_tamu.blend": {
+  "koleksi": {
+   "SET_RuangTamu": ""
+  },
+  "anchor": [
+   "ANCHOR_Dokter",
+   "ANCHOR_DokterBerdiri",
+   "ANCHOR_Lansia"
+  ],
+  "gerak": [
+   "Jam_Jarum0_Pivot",
+   "Jam_Jarum1_Pivot",
+   "Teh_Uap_Pivot",
+   "Telepon_Gagang_Pivot",
+   "Telepon_Putar_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_ruang",
+   "CAM_QA_2_kursi"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_FotoRak0_Gambar",
+   "IMG_FotoRak1_Gambar",
+   "IMG_Wallpaper"
+  ]
+ },
+ "israel-keyes/CHR_israel_keyes.blend": {
+  "koleksi": {
+   "CHR_Keyes_Barista": "",
+   "CHR_Keyes_Polisi": "",
+   "CHR_Keyes_Tukang": ""
+  },
+  "anchor": [
+   "ANCHOR_KEYES_BARISTA_TanganR",
+   "ANCHOR_KEYES_TUKANG_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "israel-keyes/PROP_israel_keyes.blend": {
+  "koleksi": {
+   "PROP_atm": "Mesin ATM tanpa merek. Kartu: Atm_Kartu_Pivot; uang: Atm_Uang_Pivot.",
+   "PROP_ember_terkubur": "Ember tertutup terkubur di potongan tanah. Selalu tertutup; isi tidak diperlihatkan. Tutup tanah: Terkubur_Gundukan.",
+   "PROP_peta_titik": "Peta wilayah samaran + 4 pin. Pin{i}_Pivot turun satu per satu.",
+   "PROP_ransel": "",
+   "PROP_sekop": "",
+   "PROP_senter": "",
+   "PROP_struk": "Struk tarik tunai."
+  },
+  "anchor": [],
+  "gerak": [
+   "Atm_Kartu_Pivot",
+   "Atm_Uang_Pivot",
+   "Pin0_Pivot",
+   "Pin1_Pivot",
+   "Pin2_Pivot",
+   "Pin3_Pivot",
+   "Terkubur_Ember_Pivot"
+  ],
+  "kamera": [],
+  "preset": [
+   "senter"
+  ],
+  "gambar": [
+   "IMG_AtmUang",
+   "IMG_Atm_Layar",
+   "IMG_PetaTitik",
+   "IMG_Struk_Lembar"
+  ]
+ },
+ "israel-keyes/SET_dermaga.blend": {
+  "koleksi": {
+   "SET_Dermaga": ""
+  },
+  "anchor": [
+   "ANCHOR_Penumpang"
+  ],
+  "gerak": [
+   "Kapal_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_kapal"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": []
+ },
+ "israel-keyes/SET_hutan_gali.blend": {
+  "koleksi": {
+   "SET_HutanGali": ""
+  },
+  "anchor": [
+   "ANCHOR_Kembali",
+   "ANCHOR_Penggali"
+  ],
+  "gerak": [
+   "EMBER_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_lubang",
+   "CAM_QA_2_atas"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": []
+ },
+ "israel-keyes/SET_kedai_salju.blend": {
+  "koleksi": {
+   "SET_KedaiSalju": ""
+  },
+  "anchor": [
+   "ANCHOR_Barista",
+   "ANCHOR_Mobil",
+   "ANCHOR_Pelanggan"
+  ],
+  "gerak": [
+   "Kedai_Kaca_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_kedai",
+   "CAM_QA_2_dekat"
+  ],
+  "preset": [
+   "buka",
+   "utama"
+  ],
+  "gambar": []
+ },
+ "israel-keyes/VEH_israel_keyes.blend": {
+  "koleksi": {
+   "VEH_mobil_sewa": "Sedan putih sewaan."
+  },
+  "anchor": [
+   "ANCHOR_MobilSewa_Penumpang",
+   "ANCHOR_MobilSewa_Sopir"
+  ],
+  "gerak": [
+   "MobilSewa_Roda_LB_Pivot",
+   "MobilSewa_Roda_LD_Pivot",
+   "MobilSewa_Roda_RB_Pivot",
+   "MobilSewa_Roda_RD_Pivot"
+  ],
+  "kamera": [],
+  "preset": [
+   "malam"
+  ],
+  "gambar": []
+ },
+ "jolly-joseph/CHR_jolly_joseph.blend": {
+  "koleksi": {
+   "CHR_Jolly_Ayahmertua": "",
+   "CHR_Jolly_Ibumertua": "",
+   "CHR_Jolly_Ipar": "",
+   "CHR_Jolly_Polisi": "",
+   "CHR_Jolly_Terdakwa": ""
+  },
+  "anchor": [
+   "ANCHOR_JOLLY_POLISI_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "jolly-joseph/PROP_jolly_joseph.blend": {
+  "koleksi": {
+   "PROP_enam_cangkir": "Enam cangkir kosong terbalik = enam orang. Cangkir{i}_Pivot.",
+   "PROP_foto_keluarga": "Foto keluarga: enam siluet. Padamkan satu per satu lewat gambar pengganti.",
+   "PROP_kartu_dosen": "Kartu dosen yang diduga palsu.",
+   "PROP_lampu_minyak": "Lampu kuningan bersusun; api: LampuMinyak_Api_Pivot.",
+   "PROP_surat_harta": "Surat harta (dugaan palsu)."
+  },
+  "anchor": [],
+  "gerak": [
+   "Cangkir0_Pivot",
+   "Cangkir1_Pivot",
+   "Cangkir2_Pivot",
+   "Cangkir3_Pivot",
+   "Cangkir4_Pivot",
+   "Cangkir5_Pivot",
+   "KartuDosen_Pivot",
+   "LampuMinyak_Api_Pivot",
+   "SuratTanah_Pena_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_FotoKeluarga_Gambar",
+   "IMG_KartuDosen_Gambar",
+   "IMG_SuratTanah_Lembar"
+  ]
+ },
+ "jolly-joseph/SET_ruang_keluarga.blend": {
+  "koleksi": {
+   "SET_RuangKeluarga": ""
+  },
+  "anchor": [
+   "ANCHOR_Duduk0",
+   "ANCHOR_Duduk1",
+   "ANCHOR_Duduk2",
+   "ANCHOR_Duduk3",
+   "ANCHOR_Duduk4",
+   "ANCHOR_Duduk5"
+  ],
+  "gerak": [
+   "Gantung_Pivot",
+   "LampuMinyak_Api_Pivot",
+   "SuratTanah_Pena_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_meja",
+   "CAM_QA_2_foto"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_FotoKeluarga_Gambar",
+   "IMG_SuratTanah_Lembar"
+  ]
+ },
+ "jolly-joseph/SET_rumah_kerala.blend": {
+  "koleksi": {
+   "SET_RumahKerala": ""
+  },
+  "anchor": [
+   "ANCHOR_Ipar",
+   "ANCHOR_Siluet_Pintu"
+  ],
+  "gerak": [
+   "PintuRumah2_Pivot",
+   "PintuRumah_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_malam",
+   "CAM_QA_2_siang"
+  ],
+  "preset": [
+   "malam",
+   "siang"
+  ],
+  "gambar": []
+ },
+ "jung-yoo-jung/CHR_jung_yoo_jung.blend": {
+  "koleksi": {
+   "CHR_Jung_Gurules": "",
+   "CHR_Jung_Muridpalsu": "",
+   "CHR_Jung_Sopir": ""
+  },
+  "anchor": [
+   "ANCHOR_JUNG_GURULES_TanganR",
+   "ANCHOR_JUNG_MURIDPALSU_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "jung-yoo-jung/PROP_jung_yoo_jung.blend": {
+  "koleksi": {
+   "PROP_buku_les": "Buku soal + pensil.",
+   "PROP_hp_les": "Aplikasi cari guru les (tanpa merek). Node HPLes.",
+   "PROP_interkom": "Panel bel pintu; layar menampilkan siluet (node Interkom).",
+   "PROP_koper_troli": "Koper selalu tertutup. Miring untuk ditarik: Koper_Pivot rotasi X; gagang: Koper_Gagang_Pivot geser Z; roda *_Pivot.",
+   "PROP_monitor_lift": "Rekaman kamera lift: siluet + koper.",
+   "PROP_seragam": "Seragam digantung (penyamaran). Seragam_Pivot untuk ayunan."
+  },
+  "anchor": [],
+  "gerak": [
+   "BukuLes_Pena_Pivot",
+   "Koper_Gagang_Pivot",
+   "Koper_Pivot",
+   "Koper_Roda-0.17-0.16_Pivot",
+   "Koper_Roda-0.170.0_Pivot",
+   "Koper_Roda0.17-0.16_Pivot",
+   "Koper_Roda0.170.0_Pivot",
+   "Seragam_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_BukuLes",
+   "IMG_HPLes_Layar",
+   "IMG_Interkom_Layar",
+   "IMG_Layar_MonitorLift"
+  ]
+ },
+ "jung-yoo-jung/SET_kamar_les.blend": {
+  "koleksi": {
+   "SET_KamarLes": ""
+  },
+  "anchor": [
+   "ANCHOR_Guru",
+   "ANCHOR_Murid",
+   "ANCHOR_Pintu"
+  ],
+  "gerak": [
+   "BukuLes_Pena_Pivot",
+   "Lampu_Kepala_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_kamar",
+   "CAM_QA_2_meja"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_BukuLes",
+   "IMG_HPLes_Layar"
+  ]
+ },
+ "jung-yoo-jung/SET_koridor_apartemen.blend": {
+  "koleksi": {
+   "SET_KoridorApartemen": ""
+  },
+  "anchor": [
+   "ANCHOR_KameraLift",
+   "ANCHOR_Koper",
+   "ANCHOR_Murid"
+  ],
+  "gerak": [
+   "Lift_Pintu-1_Pivot",
+   "Lift_Pintu1_Pivot",
+   "PintuKanan0_Pivot",
+   "PintuKanan1_Pivot",
+   "PintuKiri0_Pivot",
+   "PintuKiri1_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_koridor",
+   "CAM_QA_2_pintu"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_Interkom_Layar"
+  ]
+ },
+ "jung-yoo-jung/SET_tepi_sungai.blend": {
+  "koleksi": {
+   "SET_TepiSungai": ""
+  },
+  "anchor": [
+   "ANCHOR_Koper",
+   "ANCHOR_Murid",
+   "ANCHOR_Sopir",
+   "ANCHOR_Taksi"
+  ],
+  "gerak": [],
+  "kamera": [
+   "CAM_QA_1_tepi",
+   "CAM_QA_2_tinggi"
+  ],
+  "preset": [
+   "taksi",
+   "utama"
+  ],
+  "gambar": []
+ },
+ "jung-yoo-jung/VEH_jung_yoo_jung.blend": {
+  "koleksi": {
+   "VEH_taksi": "Taksi polos."
+  },
+  "anchor": [
+   "ANCHOR_Taksi_Penumpang",
+   "ANCHOR_Taksi_Sopir"
+  ],
+  "gerak": [
+   "Taksi_Roda_LB_Pivot",
+   "Taksi_Roda_LD_Pivot",
+   "Taksi_Roda_RB_Pivot",
+   "Taksi_Roda_RD_Pivot"
+  ],
+  "kamera": [],
+  "preset": [
+   "malam"
+  ],
+  "gambar": []
+ },
+ "kasus-kobe-1997/CHR_kasus_kobe_1997.blend": {
+  "koleksi": {
+   "CHR_Kobe_Bayangan": "",
+   "CHR_Kobe_Detektif": "",
+   "CHR_Kobe_Warga": "",
+   "CHR_Kobe_Wartawan": ""
+  },
+  "anchor": [
+   "ANCHOR_KOBE_WARTAWAN_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "kasus-kobe-1997/PROP_kasus_kobe_1997.blend": {
+  "koleksi": {
+   "PROP_buku_polos": "Buku tanpa judul (terbit 2015).",
+   "PROP_koran": "Koran: semua orang mengira pelakunya orang dewasa.",
+   "PROP_mesin_tik": "",
+   "PROP_surat_coretan": "Surat bertinta merah yang sengaja tak terbaca + amplop."
+  },
+  "anchor": [],
+  "gerak": [
+   "SuratCoretan_Amplop_Pivot",
+   "Tik_Gandar_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_Keterangan",
+   "IMG_KoranKobe_Lembar",
+   "IMG_SuratCoretan_Lembar"
+  ]
+ },
+ "kasus-kobe-1997/SET_gerbang_sekolah.blend": {
+  "koleksi": {
+   "SET_GerbangSekolah": ""
+  },
+  "anchor": [
+   "ANCHOR_Detektif",
+   "ANCHOR_Warga"
+  ],
+  "gerak": [
+   "Gerbang-1_Pivot",
+   "Gerbang1_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_gerbang"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": []
+ },
+ "kasus-kobe-1997/SET_ruang_redaksi.blend": {
+  "koleksi": {
+   "SET_RuangRedaksi": ""
+  },
+  "anchor": [
+   "ANCHOR_Detektif",
+   "ANCHOR_Wartawan"
+  ],
+  "gerak": [
+   "SuratCoretan_Amplop_Pivot",
+   "Telepon_Gagang_Pivot",
+   "Tik_Gandar_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_ruang",
+   "CAM_QA_2_surat"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_Keterangan",
+   "IMG_KoranKobe_Lembar",
+   "IMG_SuratCoretan_Lembar"
+  ]
+ },
+ "lee-choon-jae/CHR_lee_choon_jae.blend": {
+  "koleksi": {
+   "CHR_Lee_Bayangan": "",
+   "CHR_Lee_Detektif": "",
+   "CHR_Lee_Yoon": "",
+   "CHR_Lee_Yoontua": ""
+  },
+  "anchor": [
+   "ANCHOR_LEE_DETEKTIF_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "lee-choon-jae/PROP_lee_choon_jae.blend": {
+  "koleksi": {
+   "PROP_arsip": "",
+   "PROP_borgol": "",
+   "PROP_dna": "",
+   "PROP_kalender_7326": "7.326 hari dipenjara. Lembar: Kal7326_Lembar_Pivot.",
+   "PROP_radio": "Radio/TV era 80-an untuk berita.",
+   "PROP_sampel_dna": "Tabung sampel tertutup + kantong bukti berlabel.",
+   "PROP_sketsa": "Sketsa tanpa wajah di papan jepit."
+  },
+  "anchor": [],
+  "gerak": [
+   "Arsip0_Pivot",
+   "Arsip10_Pivot",
+   "Arsip11_Pivot",
+   "Arsip12_Pivot",
+   "Arsip13_Pivot",
+   "Arsip14_Pivot",
+   "Arsip15_Pivot",
+   "Arsip16_Pivot",
+   "Arsip1_Pivot",
+   "Arsip2_Pivot",
+   "Arsip3_Pivot",
+   "Arsip4_Pivot",
+   "Arsip5_Pivot",
+   "Arsip6_Pivot",
+   "Arsip7_Pivot",
+   "Arsip8_Pivot",
+   "Arsip9_Pivot",
+   "Arsip_MapBaru_Pivot",
+   "DNA_A_Pivot",
+   "DNA_B_Pivot",
+   "Kal7326_Lembar_Pivot",
+   "Kantong_Pivot",
+   "Map99_Sampul_Pivot",
+   "Radio_Jarum_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_Kal7326_Lembar",
+   "IMG_Kantong_Label",
+   "IMG_Sketsa_Lembar"
+  ]
+ },
+ "lee-choon-jae/SET_jalan_sawah.blend": {
+  "koleksi": {
+   "SET_JalanSawah": ""
+  },
+  "anchor": [
+   "ANCHOR_Bayangan",
+   "ANCHOR_Pejalan"
+  ],
+  "gerak": [],
+  "kamera": [
+   "CAM_QA_1_jalan",
+   "CAM_QA_2_tinggi"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": []
+ },
+ "lee-choon-jae/SET_ruang_periksa.blend": {
+  "koleksi": {
+   "SET_RuangPeriksa": ""
+  },
+  "anchor": [
+   "ANCHOR_Polisi",
+   "ANCHOR_Saksi"
+  ],
+  "gerak": [
+   "Gantung_Pivot",
+   "Map0_Sampul_Pivot",
+   "Pintu_Pivot",
+   "Tik_Gandar_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_ruang"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_Keterangan",
+   "IMG_Sketsa_Lembar"
+  ]
+ },
+ "lee-choon-jae/SET_sel.blend": {
+  "koleksi": {
+   "SET_Sel": ""
+  },
+  "anchor": [
+   "ANCHOR_Pengunjung",
+   "ANCHOR_Yoon_Duduk"
+  ],
+  "gerak": [
+   "Kal7326_Lembar_Pivot",
+   "Pintu_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_jeruji",
+   "CAM_QA_2_goresan"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_Kal7326_Lembar"
+  ]
+ },
+ "luka-magnotta/CHR_luka_magnotta.blend": {
+  "koleksi": {
+   "CHR_Magnotta_Pelaku": "",
+   "CHR_Magnotta_Penjagawarnet": "",
+   "CHR_Magnotta_Polisi": "",
+   "CHR_Magnotta_Warganet1": "",
+   "CHR_Magnotta_Warganet2": ""
+  },
+  "anchor": [
+   "ANCHOR_MAGNOTTA_POLISI_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "luka-magnotta/PROP_luka_magnotta.blend": {
+  "koleksi": {
+   "PROP_kucing_boneka": "Boneka kucing rajut: pengganti aman, tidak ada adegan penyiksaan. Ekor/kepala *_Pivot.",
+   "PROP_laptop_forum": "Laptop, layar forum warganet (node Laptop_Layar bisa diganti video_blokir).",
+   "PROP_papan_petunjuk": "Papan penyelidikan warganet: foto petunjuk + benang. Benang{i}_Pivot skala Z 0->1.",
+   "PROP_penyedot_debu": "Penyedot debu kuning: petunjuk yang dipakai warganet menebak lokasi."
+  },
+  "anchor": [],
+  "gerak": [
+   "Benang0_Pivot",
+   "Benang1_Pivot",
+   "Benang2_Pivot",
+   "Benang3_Pivot",
+   "Benang4_Pivot",
+   "Benang5_Pivot",
+   "Kucing_Ekor_Pivot",
+   "Kucing_Kepala_Pivot",
+   "Laptop_Tutup_Pivot",
+   "Petunjuk_Foto0_Pivot",
+   "Petunjuk_Foto1_Pivot",
+   "Petunjuk_Foto2_Pivot",
+   "Petunjuk_Foto3_Pivot",
+   "Petunjuk_Foto4_Pivot",
+   "Petunjuk_Foto5_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_Laptop_Layar",
+   "IMG_Petunjuk_Foto0",
+   "IMG_Petunjuk_Foto1",
+   "IMG_Petunjuk_Foto2",
+   "IMG_Petunjuk_Foto3",
+   "IMG_Petunjuk_Foto4",
+   "IMG_Petunjuk_Foto5",
+   "IMG_Petunjuk_Pusat"
+  ]
+ },
+ "luka-magnotta/SET_kamar_warganet.blend": {
+  "koleksi": {
+   "SET_KamarWarganet": ""
+  },
+  "anchor": [
+   "ANCHOR_Warganet"
+  ],
+  "gerak": [
+   "Benang0_Pivot",
+   "Benang1_Pivot",
+   "Benang2_Pivot",
+   "Benang3_Pivot",
+   "Benang4_Pivot",
+   "Benang5_Pivot",
+   "Kucing_Ekor_Pivot",
+   "Kucing_Kepala_Pivot",
+   "Laptop_Tutup_Pivot",
+   "Petunjuk_Foto0_Pivot",
+   "Petunjuk_Foto1_Pivot",
+   "Petunjuk_Foto2_Pivot",
+   "Petunjuk_Foto3_Pivot",
+   "Petunjuk_Foto4_Pivot",
+   "Petunjuk_Foto5_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_kamar",
+   "CAM_QA_2_papan"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_Laptop_Layar",
+   "IMG_Petunjuk_Foto0",
+   "IMG_Petunjuk_Foto1",
+   "IMG_Petunjuk_Foto2",
+   "IMG_Petunjuk_Foto3",
+   "IMG_Petunjuk_Foto4",
+   "IMG_Petunjuk_Foto5",
+   "IMG_Petunjuk_Pusat"
+  ]
+ },
+ "luka-magnotta/SET_warnet.blend": {
+  "koleksi": {
+   "SET_Warnet": ""
+  },
+  "anchor": [
+   "ANCHOR_Duduk0",
+   "ANCHOR_Duduk1",
+   "ANCHOR_Duduk2",
+   "ANCHOR_Duduk3",
+   "ANCHOR_Duduk4",
+   "ANCHOR_Duduk5",
+   "ANCHOR_Penjaga",
+   "ANCHOR_Polisi"
+  ],
+  "gerak": [
+   "Pintu_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_warnet",
+   "CAM_QA_2_layar"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_PC0_Layar",
+   "IMG_PC1_Layar",
+   "IMG_PC2_Layar",
+   "IMG_PC3_Layar",
+   "IMG_PC4_Layar",
+   "IMG_PC5_Layar"
+  ]
+ },
+ "rodney-alcala/CHR_rodney_alcala.blend": {
+  "koleksi": {
+   "CHR_Alcala_Pembawaacara": "",
+   "CHR_Alcala_Penanya": "",
+   "CHR_Alcala_Peserta1": "",
+   "CHR_Alcala_Peserta2": "",
+   "CHR_Alcala_Peserta3": ""
+  },
+  "anchor": [
+   "ANCHOR_ALCALA_PEMBAWAACARA_TanganR",
+   "ANCHOR_ALCALA_PENANYA_TanganR",
+   "ANCHOR_ALCALA_PESERTA1_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "rodney-alcala/PROP_rodney_alcala.blend": {
+  "koleksi": {
+   "PROP_kamera_foto": "Kamera film 70-an tanpa merek. Rana: KameraFoto_Rana_Pivot; blitz: KameraFoto_Blitz (nyalakan emisi).",
+   "PROP_kantong_bukti": "Kantong bukti kecil (anting) tersegel.",
+   "PROP_kotak_foto": "Kotak berisi foto; semua orang siluet tanpa wajah. Foto lepas: Foto{i}_Pivot.",
+   "PROP_kuitansi": "Kuitansi gudang: petunjuk yang membuka semuanya.",
+   "PROP_mikrofon": "Mikrofon genggam 70-an.",
+   "PROP_poster_dicari": "Poster buronan, siluet.",
+   "PROP_tv_tabung": "TV 70-an menayangkan acara cari jodoh (node Layar_TV70)."
+  },
+  "anchor": [],
+  "gerak": [
+   "Foto0_Pivot",
+   "Foto10_Pivot",
+   "Foto11_Pivot",
+   "Foto12_Pivot",
+   "Foto13_Pivot",
+   "Foto14_Pivot",
+   "Foto15_Pivot",
+   "Foto16_Pivot",
+   "Foto17_Pivot",
+   "Foto18_Pivot",
+   "Foto19_Pivot",
+   "Foto1_Pivot",
+   "Foto20_Pivot",
+   "Foto21_Pivot",
+   "Foto22_Pivot",
+   "Foto23_Pivot",
+   "Foto24_Pivot",
+   "Foto25_Pivot",
+   "Foto2_Pivot",
+   "Foto3_Pivot",
+   "Foto4_Pivot",
+   "Foto5_Pivot",
+   "Foto6_Pivot",
+   "Foto7_Pivot",
+   "Foto8_Pivot",
+   "Foto9_Pivot",
+   "KameraFoto_Rana_Pivot",
+   "Kunci_Pivot",
+   "Mikrofon_Pivot",
+   "Paket_LidahBelakang_Pivot",
+   "Paket_LidahDepan_Pivot",
+   "Paket_LidahKanan_Pivot",
+   "Paket_LidahKiri_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_Foto0",
+   "IMG_Foto1",
+   "IMG_Foto2",
+   "IMG_Foto3",
+   "IMG_Foto4",
+   "IMG_Foto5",
+   "IMG_KantongBukti_Label",
+   "IMG_Kuitansi_Lembar",
+   "IMG_Layar_TV70",
+   "IMG_Poster_Lembar"
+  ]
+ },
+ "rodney-alcala/SET_gudang_sewa.blend": {
+  "koleksi": {
+   "SET_GudangSewa": ""
+  },
+  "anchor": [
+   "ANCHOR_Detektif",
+   "ANCHOR_Kotak"
+  ],
+  "gerak": [
+   "Foto0_Pivot",
+   "Foto10_Pivot",
+   "Foto11_Pivot",
+   "Foto12_Pivot",
+   "Foto13_Pivot",
+   "Foto14_Pivot",
+   "Foto15_Pivot",
+   "Foto16_Pivot",
+   "Foto17_Pivot",
+   "Foto18_Pivot",
+   "Foto19_Pivot",
+   "Foto1_Pivot",
+   "Foto20_Pivot",
+   "Foto21_Pivot",
+   "Foto22_Pivot",
+   "Foto23_Pivot",
+   "Foto24_Pivot",
+   "Foto25_Pivot",
+   "Foto2_Pivot",
+   "Foto3_Pivot",
+   "Foto4_Pivot",
+   "Foto5_Pivot",
+   "Foto6_Pivot",
+   "Foto7_Pivot",
+   "Foto8_Pivot",
+   "Foto9_Pivot",
+   "KameraFoto_Rana_Pivot",
+   "Paket_LidahBelakang_Pivot",
+   "Paket_LidahDepan_Pivot",
+   "Paket_LidahKanan_Pivot",
+   "Paket_LidahKiri_Pivot",
+   "RollPintu_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_gudang",
+   "CAM_QA_2_foto"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_Foto0",
+   "IMG_Foto1",
+   "IMG_Foto2",
+   "IMG_Foto3",
+   "IMG_Foto4",
+   "IMG_Foto5"
+  ]
+ },
+ "rodney-alcala/SET_panggung_jodoh.blend": {
+  "koleksi": {
+   "SET_PanggungJodoh": ""
+  },
+  "anchor": [
+   "ANCHOR_PembawaAcara",
+   "ANCHOR_Penanya",
+   "ANCHOR_Peserta1",
+   "ANCHOR_Peserta2",
+   "ANCHOR_Peserta3"
+  ],
+  "gerak": [
+   "Bunga0_Pivot",
+   "Bunga1_Pivot",
+   "Bunga2_Pivot",
+   "Bunga3_Pivot",
+   "Bunga4_Pivot",
+   "Bunga5_Pivot",
+   "Bunga6_Pivot",
+   "Bunga7_Pivot",
+   "Bunga8_Pivot",
+   "KameraTV_Pivot",
+   "Sekat_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_panggung",
+   "CAM_QA_2_peserta"
+  ],
+  "preset": [
+   "curiga",
+   "utama"
+  ],
+  "gambar": []
+ },
+ "takahiro-shiraishi/CHR_takahiro_shiraishi.blend": {
+  "koleksi": {
+   "CHR_Shiraishi_Bayangan": "",
+   "CHR_Shiraishi_Kakak": "",
+   "CHR_Shiraishi_Polisi": ""
+  },
+  "anchor": [
+   "ANCHOR_SHIRAISHI_KAKAK_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "takahiro-shiraishi/PROP_takahiro_shiraishi.blend": {
+  "koleksi": {
+   "PROP_hp_kakak": "Pesan kakak yang tidak dibalas (node HPKakak).",
+   "PROP_hp_pesan": "Percakapan umpan, tanpa merek aplikasi (node HPPesan).",
+   "PROP_sembilan_lilin": "Sembilan lilin = sembilan orang. Api: Lilin{i}_Api_Pivot."
+  },
+  "anchor": [],
+  "gerak": [
+   "Lilin0_Api_Pivot",
+   "Lilin1_Api_Pivot",
+   "Lilin2_Api_Pivot",
+   "Lilin3_Api_Pivot",
+   "Lilin4_Api_Pivot",
+   "Lilin5_Api_Pivot",
+   "Lilin6_Api_Pivot",
+   "Lilin7_Api_Pivot",
+   "Lilin8_Api_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_HPKakak_Layar",
+   "IMG_HPPesan_Layar"
+  ]
+ },
+ "takahiro-shiraishi/SET_kamar_kecil.blend": {
+  "koleksi": {
+   "SET_KamarKecil": ""
+  },
+  "anchor": [
+   "ANCHOR_Kakak",
+   "ANCHOR_Polisi"
+  ],
+  "gerak": [
+   "Pintu_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_kamar"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_HPPesan_Layar"
+  ]
+ },
+ "takahiro-shiraishi/SET_peron.blend": {
+  "koleksi": {
+   "SET_Peron": ""
+  },
+  "anchor": [
+   "ANCHOR_Bangku0",
+   "ANCHOR_Bangku1",
+   "ANCHOR_Bayangan",
+   "ANCHOR_Menunggu"
+  ],
+  "gerak": [],
+  "kamera": [
+   "CAM_QA_1_peron"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_Papan_Gambar"
+  ]
+ },
+ "wowon-aki-banyu/CHR_wowon_aki_banyu.blend": {
+  "koleksi": {
+   "CHR_Wowon_Dukun": "",
+   "CHR_Wowon_Rekan1": "",
+   "CHR_Wowon_Rekan2": "",
+   "CHR_Wowon_Tetangga": "",
+   "CHR_Wowon_Tkw": ""
+  },
+  "anchor": [
+   "ANCHOR_WOWON_DUKUN_TanganR",
+   "ANCHOR_WOWON_TKW_TanganR"
+  ],
+  "gerak": [],
+  "kamera": [],
+  "preset": [],
+  "gambar": []
+ },
+ "wowon-aki-banyu/PROP_wowon_aki_banyu.blend": {
+  "koleksi": {
+   "PROP_amplop_uang": "Trik gandakan uang. Lidah: AmplopUang_Lidah_Pivot; uang keluar: AmplopUang_Isi_Pivot (geser Y).",
+   "PROP_cangkul": "",
+   "PROP_garis_polisi": "",
+   "PROP_hp_jadul": "HP tombol; layar 'AKI BANYU' (node HPJadul). Getarkan HPJadul_Pivot.",
+   "PROP_kopi_tubruk": "Gelas kopi di tatakan; simbol saja, tanpa bahan apa pun yang ditunjukkan.",
+   "PROP_sekop": "",
+   "PROP_sesajen": "Nampan: kopi hitam, bunga, telur, dupa. Asap: Sesajen_Uap_Pivot.",
+   "PROP_tas_paspor": "Pekerja migran: tas pakaian + paspor polos.",
+   "PROP_wayang_golek": "Wayang golek polos (bukan tokoh tertentu). Kepala: Golek_Kepala_Pivot; tangan: Golek_Tangan-1/1_Pivot."
+  },
+  "anchor": [],
+  "gerak": [
+   "AmplopUang_Isi_Pivot",
+   "AmplopUang_Lidah_Pivot",
+   "Golek_Kepala_Pivot",
+   "Golek_Tangan-1_Pivot",
+   "Golek_Tangan1_Pivot",
+   "HPJadul_Pivot",
+   "Paspor_Pivot",
+   "Sesajen_Uap_Pivot",
+   "Tubruk_Gelas_Pivot",
+   "Tubruk_Uap_Pivot"
+  ],
+  "kamera": [],
+  "preset": [],
+  "gambar": [
+   "IMG_AmplopUang_Lembar0",
+   "IMG_AmplopUang_Lembar1",
+   "IMG_AmplopUang_Lembar2",
+   "IMG_AmplopUang_Lembar3",
+   "IMG_AmplopUang_Lembar4",
+   "IMG_AmplopUang_Lembar5",
+   "IMG_GarisPolisi",
+   "IMG_HPJadul_Layar",
+   "IMG_Paspor_Sampul"
+  ]
+ },
+ "wowon-aki-banyu/SET_kontrakan.blend": {
+  "koleksi": {
+   "SET_Kontrakan": ""
+  },
+  "anchor": [
+   "ANCHOR_BibirLubang",
+   "ANCHOR_DasarLubang",
+   "ANCHOR_Penggali",
+   "ANCHOR_Tetangga_Pintu"
+  ],
+  "gerak": [
+   "Bohlam_Pivot",
+   "Ember_Gagang_Pivot",
+   "Ember_Pivot",
+   "HPJadul_Pivot",
+   "PintuBelakang_Pivot",
+   "Tubruk_Gelas_Pivot",
+   "Tubruk_Uap_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_lubang",
+   "CAM_QA_2_atas"
+  ],
+  "preset": [
+   "utama"
+  ],
+  "gambar": [
+   "IMG_HPJadul_Layar"
+  ]
+ },
+ "wowon-aki-banyu/SET_rumah_cianjur.blend": {
+  "koleksi": {
+   "SET_RumahCianjur": ""
+  },
+  "anchor": [
+   "ANCHOR_Penggali",
+   "ANCHOR_Teras",
+   "ANCHOR_Warga"
+  ],
+  "gerak": [
+   "Rumah_Pintu_Pivot"
+  ],
+  "kamera": [
+   "CAM_QA_1_malam",
+   "CAM_QA_2_siang"
+  ],
+  "preset": [
+   "malam",
+   "siang"
+  ],
+  "gambar": [
+   "IMG_GarisPolisi"
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+﻿1
+00:00:00,000 --> 00:00:01,820
+ipon ieu teu dicolok kabel.
+
+2
+00:00:02,180 --> 00:00:03,500
+Innamma Syududu!!
+
+3
+00:00:03,800 --> 00:00:05,220
+Tapi batrena terisi.
+
+4
+00:00:05,680 --> 00:00:07,000
+Listrikna masuk lewat mana?
+
+5
+00:00:07,500 --> 00:00:09,420
+Innamaqolli Innama Qolla.
+
+6
+00:00:09,820 --> 00:00:11,860
+Charger-nya tetap terhubung ka listrik.
+
+7
+00:00:12,300 --> 00:00:15,700
+Sambungan tanpa kabel cuma ada antara
+charger dan iPhone.
+
+8
+00:00:16,200 --> 00:00:17,780
+Di dalam charger ada kumparan.
+
+9
+00:00:18,260 --> 00:00:20,900
+Rangkaian elektronik mengalirkan arus
+bolak-balik,
+
+10
+00:00:21,080 --> 00:00:23,340
+menghasilkan medan magnet yang terus
+berubah.
+
+11
+00:00:23,600 --> 00:00:27,160
+Medan ieu menjangkau kumparan penerima di
+balik bodi ipon,
+
+12
+00:00:27,300 --> 00:00:28,680
+lalu menimbulkan tegangan.
+
+13
+00:00:28,680 --> 00:00:31,460
+Kedua kumparannya bahkan nggak saling
+bersentuhan.
+
+14
+00:00:31,820 --> 00:00:35,320
+Penyearah mengubah listrik bolak-balik
+tadi menjadi arus searah.
+
+15
+00:00:35,500 --> 00:00:39,180
+Lalu, rangkaian pengisian mengatur daya
+yang masuk ke baterai.
+
+16
+00:00:39,400 --> 00:00:41,900
+Listrikna kemudian disimpan secara kimia.
+
+17
+00:00:42,180 --> 00:00:44,800
+Jadi, bukan elektron yang melompat dari
+charger,
+
+18
+00:00:45,260 --> 00:00:47,440
+menyeberang celah, langsung masuk ke
+baterai.
+
+19
+00:00:47,660 --> 00:00:50,900
+Magnet MagSafe membantu kedua kumparan
+tetap sejajar.
+
+20
+00:00:51,160 --> 00:00:52,600
+Tugasnya menjaga posisi.
+
+21
+00:00:52,960 --> 00:00:55,880
+Listrik pengisiannya tetap berasal dari
+listrik charger.
+
+22
+00:00:55,880 --> 00:00:58,620
+Sebagian energi berubah menjadi panas.
+
+23
+00:00:58,740 --> 00:01:01,260
+Posisi yang kurang pas juga bisa
+mengganggu transfer.
+
+24
+00:01:01,560 --> 00:01:02,980
+Kabel berhenti di charger.
+
+25
+00:01:03,360 --> 00:01:05,820
+Medan magnet meneruskan transfer
+energinya.
+
+26
+00:01:06,040 --> 00:01:06,940
+KEPROK ATUHH!!

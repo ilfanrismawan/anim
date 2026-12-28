@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "project": "kesurupan-massal-sekolah",
+  "blender_executable": "C:/Users/user/AppData/Local/Programs/Blender/blender-5.2.3-windows-x64/blender.exe",
+  "blender_version": "5.2.3 LTS",
+  "render_engine": "BLENDER_EEVEE",
+  "assets": [
+    {
+      "id": "SET_classroom_smp",
+      "path": "assets/SET_classroom_smp.blend",
+      "sha256_16": "f9c5381471a543fd",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "anchors": {
+        "root": "SET_Classroom_Root",
+        "control": "CTRL_Class[daylight|dim|neon_flicker|curtain_wind|fan_speed]",
+        "seats": "SEAT_r{1-5}_c{1-4}_{L|R} (40)",
+        "index_seat": "SEAT_r3_c2_R",
+        "roof_cutaway": "collection SET_Roof"
+      },
+      "shots": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S18",
+        "S19"
+      ],
+      "notes": "Kelas SMP 7.5x9 m, 20 bangku ganda (instance PROP_desk_double/PROP_chair), jendela nako + gorden ber-angin, kipas, neon berkedip, papan tulis dengan coretan abstrak (tanpa teks), bendera kecil. Pencahayaan per-shot difinalkan di fase sinematografi.",
+      "collection": "SET_classroom_smp",
+      "builder": "scripts/build_classroom.py",
+      "preview": "previews/assets/"
+    },
+    {
+      "id": "PROP_classroom_props",
+      "path": "assets/PROP_classroom_props.blend",
+      "sha256_16": "0dcb3bfe217a9e04",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "anchors": {
+        "collections": "PROP_desk_double, PROP_chair, PROP_pencil, PROP_book_closed, PROP_book_open, PROP_bag, PROP_paper, PROP_glass_water",
+        "desk_top": "ANCHOR_DeskTop.{L|R}",
+        "seat": "ANCHOR_Seat"
+      },
+      "shots": [
+        "S01",
+        "S04",
+        "S17",
+        "S19"
+      ],
+      "notes": "Satu collection per prop; origin = dasar prop, +Y depan.",
+      "collection": "PROP_classroom_props",
+      "builder": "scripts/build_props.py",
+      "preview": "previews/assets/"
+    },
+    {
+      "id": "PROP_phone_generic",
+      "path": "assets/PROP_phone_generic.blend",
+      "sha256_16": "d31e974ee22144cd",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "anchors": {
+        "root": "PHONE_Root",
+        "control": "PHONE_Root['rec_on']",
+        "grip": "ANCHOR_Grip"
+      },
+      "shots": [
+        "S18"
+      ],
+      "notes": "Ponsel tanpa merek; layar emisi dengan titik REC merah berkedip (diegetik, bukan overlay).",
+      "collection": "PROP_phone_generic",
+      "builder": "scripts/build_props.py",
+      "preview": "previews/assets/"
+    },
+    {
+      "id": "CHR_students",
+      "path": "assets/CHR_students.blend",
+      "sha256_16": "bbca4090b1e5dd08",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "anchors": {
+        "collections": "CHR_STU00 (pencetus) .. CHR_STU08",
+        "root": "<PRE>_Root (brow_worry, mouth_open, eyes_open, eye_look_x/y, breath, seated untuk siswi)",
+        "rig": "<PRE>_Rig",
+        "anchors": "ANCHOR_<PRE>_Chest/EyeL/HeadCenter/Mouth/HandL/HandR/..."
+      },
+      "shots": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "notes": "9 siswa SMP dari ketindihan/assets/CHR_kid.blend (sumber tidak diubah), skala 1.25 (~1.45 m), seragam putih + biru tua; 3 siswi berkerudung; STU00 = siswi pencetus (jepit kuning). ~29k verts/siswa: untuk kerumunan jauh gunakan instance.",
+      "collection": "CHR_students",
+      "builder": "scripts/build_characters.py",
+      "preview": "previews/assets/"
+    },
+    {
+      "id": "CHR_teacher",
+      "path": "assets/CHR_teacher.blend",
+      "sha256_16": "4e18153ac237fc10",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "anchors": {
+        "root": "TCH_Root",
+        "rig": "TCH_Rig",
+        "hands": "ANCHOR_TchHandL/R",
+        "head": "ANCHOR_TchHead"
+      },
+      "shots": [
+        "S02",
+        "S16",
+        "S17",
+        "S19"
+      ],
+      "notes": "Guru dari ketindihan/assets/CHR_parent.blend, seragam khaki, kerudung biru tua. Tepi lubang wajah kerudung masih bergerigi: cek di close-up S17.",
+      "collection": "CHR_teacher",
+      "builder": "scripts/build_characters.py",
+      "preview": "previews/assets/"
+    },
+    {
+      "id": "SET_school_campus_mini",
+      "path": "assets/SET_school_campus_mini.blend",
+      "sha256_16": "856a814b0f79084a",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "anchors": {
+        "root": "CAM_Root",
+        "main_classroom": "CAM_MainClassroom (instance SET_classroom_smp di origin)",
+        "roof": "ANCHOR_CAM_MainClassroom_Roof"
+      },
+      "shots": [
+        "S05"
+      ],
+      "notes": "Kampus skala 1:1 (bukan maket), jadi crane-up S05 kontinu tanpa ganti skala. Deret kelas, koridor, lapangan upacara, tiang bendera, vegetasi instance dari kelong-wewe-folklore/assets.",
+      "collection": "SET_school_campus_mini",
+      "builder": "scripts/build_campus_uks.py",
+      "preview": "previews/assets/"
+    },
+    {
+      "id": "SET_uks_room",
+      "path": "assets/SET_uks_room.blend",
+      "sha256_16": "9f4afe189e968ef5",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "anchors": {
+        "root": "UKS_Root",
+        "bed_sit": "ANCHOR_UKS_BedSit",
+        "teacher": "ANCHOR_UKS_TeacherStand"
+      },
+      "shots": [
+        "S17"
+      ],
+      "notes": "Ruang UKS terang: ranjang, tirai, meja, galon, lemari obat dengan palang merah sederhana (tanpa teks).",
+      "collection": "SET_uks_room",
+      "builder": "scripts/build_campus_uks.py",
+      "preview": "previews/assets/"
+    },
+    {
+      "id": "ASSET_xray_head",
+      "path": "assets/ASSET_xray_head.blend",
+      "sha256_16": "9edf560c56b6a998",
+      "phase": "03-mechanism",
+      "status": "complete",
+      "anchors": {
+        "root": "BRAIN_Root (fear_glow, calm, pulse_speed; dream/awake_glow bawaan tidak dipakai)",
+        "pulse": "XHEAD_PulseShell",
+        "skin": "MAT_KidXray (fake user)",
+        "attach": "ks_xray.attach_brain(pre) + apply_xray_skin(prefix)"
+      },
+      "shots": [
+        "S11"
+      ],
+      "notes": "Otak NEURO_brain dari ketindihan (sumber dibaca saja) + glow jingga->biru dan denyut. Gerbang tidur ketindihan disembunyikan. Metafora, tidak menunjuk area otak tertentu (k05 conceptual).",
+      "collection": "ASSET_xray_head",
+      "builder": "scripts/build_xray_head.py",
+      "helper": "scripts/ks_xray.py",
+      "preview": "previews/mechanism/"
+    },
+    {
+      "id": "FX_fear_threads",
+      "path": "assets/FX_fear_threads.blend",
+      "sha256_16": "f2f989bb50386144",
+      "phase": "04-behavior",
+      "status": "complete",
+      "anchors": {
+        "core": "collection FEAR_core (instance; prop instancer fear_level/calm/pulse)",
+        "thread": "collection FEAR_thread_rig (THR_A, THR_B, THR_Curve: progress, fear_level, calm, flow_speed, snap, thickness via ks_fx)",
+        "helpers": "ks_fx.add_core / add_thread"
+      },
+      "shots": [
+        "S08",
+        "S09",
+        "S10",
+        "S12",
+        "S13",
+        "S14",
+        "S16",
+        "S17"
+      ],
+      "notes": "Cahaya takut di dada + benang mata-ke-mata dengan denyut berjalan, bisa tumbuh (progress), berubah biru (calm), dan putus (snap, S16).",
+      "collection": "FX_fear_threads",
+      "builder": "scripts/build_fx.py",
+      "helper": "scripts/ks_fx.py",
+      "preview": "previews/mechanism/"
+    },
+    {
+      "id": "FX_sound_ripples",
+      "path": "assets/FX_sound_ripples.blend",
+      "sha256_16": "0b04e0dc2e0fd69d",
+      "phase": "04-behavior",
+      "status": "complete",
+      "anchors": {
+        "rig": "collection RIPPLE_rig (RIP_Src, RIP_Dst, RIP_Ctrl: active, speed, calm)",
+        "helper": "ks_fx.add_ripples"
+      },
+      "shots": [
+        "S10",
+        "S13"
+      ],
+      "notes": "5 cincin bening berjalan mulut->telinga, membesar dan memudar.",
+      "collection": "FX_sound_ripples",
+      "builder": "scripts/build_fx.py",
+      "helper": "scripts/ks_fx.py",
+      "preview": "previews/mechanism/"
+    }
+  ],
+  "reused_sources": [
+    {
+      "id": "CHR_kid (sumber)",
+      "path": "../ketindihan/assets/CHR_kid.blend",
+      "sha256_16": "36f4b1b2cc0d4475",
+      "status": "read-only source"
+    },
+    {
+      "id": "CHR_parent (sumber)",
+      "path": "../ketindihan/assets/CHR_parent.blend",
+      "sha256_16": "362b527f97d01e46",
+      "status": "read-only source"
+    },
+    {
+      "id": "PROP_bush / PROP_banana_tree (sumber)",
+      "path": "../kelong-wewe-folklore/assets/",
+      "status": "read-only source, instanced"
+    },
+    {
+      "id": "ASSET_neuro / ASSET_xray (sumber)",
+      "path": "../ketindihan/assets/",
+      "status": "read-only source"
+    }
+  ],
+  "pending_next_phases": [
+    {
+      "id": "shot scenes",
+      "phase": "07-cinematography",
+      "plan": "scripts/build_shot_scenes.py per shot (19), contact sheet, motion test; lalu render Eevee satu shot per gate CapCut (60 fps)"
+    }
+  ],
+  "notes": "Fase 2 selesai 28 Nov 2026; Fase 3-4 selesai 28 Nov 2026. Hash = sha256 16 karakter pertama saat dibuat. Sumber ketindihan/kelong hanya dibaca. Pose duduk: ks_pose.Poser.sit_chair()."
+}

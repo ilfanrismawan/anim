@@ -1,0 +1,29 @@
+{
+  "topic": "Tuyul: Kenapa Cerita Hantu Pencuri Uang Ini Populer Saat Krisis 1929?",
+  "niche": "horror-folklore-history",
+  "audience": "Penonton umum Indonesia (TikTok/Reels), bahasa sederhana setara anak sekitar 7 tahun, seram tapi ramah dan edukatif tanpa gore",
+  "language": "id-ID",
+  "narrative_question": "Kenapa cerita hantu kecil pencuri uang bernama tuyul menjadi populer saat krisis ekonomi 1929 di Jawa?",
+  "duration_seconds": 83,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "atmospheric stylized-realistic educational 3D (night Indonesian room -> 1929 Java sugar & village diorama -> schematic money flow & xray cashbox -> peaceful modern return)",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": "voice over.mp3",
+  "existing_assets_to_inspect": [
+    "Assets/indonesian_money_100k_rupiah_stacked/scene.gltf",
+    "Assets/indonesia_street/05_indonesia_street.blend",
+    "Assets/low_poly_living_room/scene.gltf",
+    "ketindihan/assets/CHR_kid.blend",
+    "ketindihan/assets/SET_house_exterior.blend"
+  ],
+  "scientific_claims_to_verify": [
+    "research/claims.json"
+  ],
+  "production_status": "all_shots_rendered_ready_for_capcut"
+}

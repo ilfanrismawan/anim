@@ -1,0 +1,11 @@
+{
+  "topic_count": 30,
+  "claims_count": 30,
+  "sources_count": 34,
+  "score_dimensions": 8,
+  "hooks_top_five": 15,
+  "all_asset_paths_exist": true,
+  "score_bounds_pass": true,
+  "source_references_pass": true,
+  "scope": "Structural validation only. Source inspection described separately; no modeling or rendering."
+}

@@ -1,0 +1,25 @@
+﻿id,start_frame,end_frame,start_seconds,end_seconds,title,narration,visual_action,environment
+S01,1,55,0.0,1.8333333333333333,Port iPhone kosong,ipon ieu teu dicolok kabel.,Macro port Lightning kosong; ponsel sudah berada di pad.,desk
+S02,56,114,1.8333333333333333,3.8,Reveal pasangan ponsel dan pad,Innamma Syududu!!,Cut ke setup pada meja; kabel hanya menuju pad.,desk
+S03,115,170,3.8,5.666666666666667,Respons pengisian di layar,Tapi batrena terisi.,"Ikon baterai dari aset UI tampil pada permukaan layar ponsel, bukan kartu overlay.",desk
+S04,171,295,5.666666666666667,9.833333333333334,Pertanyaan: jalur energi,Listrikna masuk lewat mana? Innamaqolli Innama Qolla.,Kamera mengitari tepi ponsel lalu turun menuju batas pad; aksi berubah sepanjang beat ad-lib.,desk
+S05,296,369,9.833333333333334,12.3,Charger terhubung sumber listrik,Charger-nya tetap terhubung ka listrik.,Close-up konektor pad terpasang pada adaptor generik di stopkontak; bukan ujung USB bebas.,desk
+S06,370,486,12.3,16.2,Batas sambungan tanpa kabel,Sambungan tanpa kabel cuma ada antara charger dan iPhone.,"Side view interface pad–ponsel: port ponsel kosong, kabel berhenti di pad.",desk
+S07,487,548,16.2,18.266666666666666,"Housing terbuka, TX terlihat",Di dalam charger ada kumparan.,Lid diangkat secara exploded illustration untuk mengungkap kumparan TX.,technical
+S08,549,632,18.266666666666666,21.066666666666666,Arus berbalik di kumparan TX,"Rangkaian elektronik mengalirkan arus bolak-balik,","Macro top-down kawat dengan panah yang berganti arah, tanpa medan dulu.",technical
+S09,633,708,21.066666666666666,23.6,Medan berubah terbentuk,menghasilkan medan magnet yang terus berubah.,Loop tertutup muncul dan pulsa arah berubah mengikuti fase AC.,technical
+S10,709,778,23.6,25.933333333333334,Medan menjangkau RX,Medan ieu menjangkau kumparan penerima,"Side reveal RX di bawah bodi; medan menghubungkan ruang, bukan partikel elektron.",technical
+S11,779,860,25.933333333333334,28.666666666666668,Tegangan pada kumparan penerima,"di balik bodi ipon, lalu menimbulkan tegangan.",Close-up sisi tembaga RX dari bawah; panah AC penerima baru aktif setelah medan terlihat.,technical
+S12,861,955,28.666666666666668,31.833333333333332,Dua kumparan tidak menyentuh,Kedua kumparannya bahkan nggak saling bersentuhan.,Camera side profile menahan celah TX–RX; dua komponen sama-sama tajam.,technical
+S13,956,1065,31.833333333333332,35.5,Penyearah: AC menjadi DC,Penye-arah mengubah listrik bolak-balik tadi menjadi arus searah.,"Macro blok penyearah; jalur/waveform AC di kiri, DC aktif sesudah perubahan.",technical
+S14,1066,1130,35.5,37.666666666666664,Rangkaian pengisian mengatur daya,"Lalu, rangkaian pengisian mengatur daya","Fokus berpindah ke blok pengatur; alur keluaran terkendali, tanpa angka daya palsu.",technical
+S15,1131,1182,37.666666666666664,39.4,DC masuk melalui konektor baterai,yang masuk ke baterai.,"Kamera mengikuti kabel DC sampai kontak emas baterai, bukan menembus sisi pouch.",technical
+S16,1183,1265,39.4,42.166666666666664,Energi menjadi simpanan kimia,Listrikna kemudian disimpan secara kimia.,Exterior baterai beralih ke diagram dua elektroda; ikon Li+ berpindah ke elektroda negatif selama charging.,technical
+S17,1266,1358,42.166666666666664,45.266666666666666,Tidak ada elektron melompat di celah,"Jadi, bukan elektron yang melompat dari charger,","Kembali ke celah pad–ponsel, hanya loop medan di ruang udara; tidak ada electron beam.",technical
+S18,1359,1430,45.266666666666666,47.666666666666664,Jalur penerima menuju baterai tetap berkabel,"menyeberang celah, langsung masuk ke baterai.",Tunjukkan RX–rangkaian–kontak baterai sebagai jalur konduktor yang terpisah dari celah.,technical
+S19,1431,1535,47.666666666666664,51.166666666666664,MagSafe memperbaiki alignment,Magnet MagSafe membantu kedua kumparan tetap sejajar.,Top-down sebelum/sesudah: offset menyusut sampai sumbu kumparan cocok.,technical
+S20,1536,1676,51.166666666666664,55.86666666666667,Posisi dijaga; sumber tetap charger,Tugasnya menjaga posisi. Listrik pengisiannya tetap berasal dari listrik charger.,"Tahan ring sejajar lalu kamera mengikuti ke TX/kabel pada 52,96 s; magnet tidak memancarkan energi.",technical
+S21,1677,1762,55.86666666666667,58.733333333333334,Sebagian energi menjadi panas,Sebagian energi berubah menjadi panas.,Macro zona amber kecil di sekitar coil; bukan api atau pembacaan suhu.,technical
+S22,1763,1847,58.733333333333334,61.56666666666667,Offset mengganggu transfer,Posisi yang kurang pas juga bisa mengganggu transfer.,Perbandingan bergerak sumbu sejajar→bergeser; indikator transfer ilustratif meredup.,technical
+S23,1848,1901,61.56666666666667,63.36666666666667,Kabel berhenti di pad,Kabel berhenti di charger.,Follow kabel dari konektor yang terpasang sampai masuk pad; ponsel tetap tanpa colokan.,desk
+S24,1902,2020,63.36666666666667,67.33333333333333,Kesimpulan kembali ke penggunaan nyata,Medan magnet meneruskan transfer energinya. KEPROK ATUHH!!,"Medan dan dua coil terlihat singkat, housing kembali tertutup lalu hero di meja untuk ad-lib akhir.",desk

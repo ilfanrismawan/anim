@@ -1,0 +1,16 @@
+{
+  "reopen_passed": true,
+  "geometry_matches_approved": true,
+  "curve_geometry_included": true,
+  "camera_projection_matches": true,
+  "motion_visibility_matches_at_nine_shots": true,
+  "lighting_matches_approved": true,
+  "geometry_sha256": "b593ee7fd2fb00653993095ea3723a9a1aa42cf4652a4dcd77b2f986dfcfd5c0",
+  "source_assets_unchanged": true,
+  "render_resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "metadata_only_update": "User approval and removed-overlay flags; source file untouched."
+}

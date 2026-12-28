@@ -1,0 +1,53 @@
+{
+  "id": "jule-ngecas-pusar",
+  "title": "Jangan Pernah Maneh Ngecas HP di Pusar",
+  "series": "Jangan Pernah Maneh (template naskah Jule 2D)",
+  "format": "absurd deadpan, one-shot feel, 3D clay/stylized",
+  "aspect": "9:16",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "engine": "Blender 5.2 Eevee",
+  "est_duration_s": 89,
+  "status": "naskah v2 + storyboard v2, belum rekam VO",
+  "created": "2026-12-19",
+  "goal_anchor": "baterai HP Jule harus 100% sebelum ujian online jam 07.00",
+  "beats": {
+    "innamaa_pct": 54,
+    "arab_random_s": 61.3,
+    "share_trigger_lines": [
+      5,
+      20
+    ],
+    "goal_payoff_line": 22,
+    "loop_to_frame_1": true
+  },
+  "gen_z_fit": 8,
+  "rules_checked": [
+    "konflik detik 0",
+    "tanpa teks hook",
+    "tanpa CTA",
+    "subtitle Indonesia penuh",
+    "INNAMAA 1x",
+    "Arab random 1x",
+    "tanpa Part 2",
+    "60 fps"
+  ],
+  "deviations": [
+    "tangga dengan Jule sebagai pelaku, bukan penonton (ikut template)",
+    "tidak ada jawaban sains; pengganti = status baterai di ±89%"
+  ],
+  "reuse_assets": [
+    "begadang-subuh/assets/characters_begadang.blend (Jule blonde)",
+    "begadang-subuh/assets/SET_kamar_gamer.blend",
+    "begadang-subuh/assets/props_begadang.blend",
+    "ketindihan-sosok/assets/PROP_cat_clay.blend",
+    "pocong-ketuk-panto/assets/CHR_ibu.blend",
+    "pocong-ketuk-panto/assets/CHR_bapak.blend",
+    "rice-cooker-matang/assets/rice_cooker_body.blend",
+    "kalo-maneh-hamil-ban-stum/assets/env_sekolah/ENV_Sekolah.blend"
+  ],
+  "jokes_per_second_target": "±1 lelucon per 3 dtk (VO + gag visual)"
+}

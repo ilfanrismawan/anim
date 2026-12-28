@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asisten Aset 3D</title>
+<style>
+  :root {
+    --header: #008069; --header-text: #fff; --bg: #efeae2; --doodle: rgba(0,0,0,.035);
+    --in: #ffffff; --out: #d9fdd3; --text: #111b21; --muted: #667781; --meta: #667781;
+    --tick: #53bdeb; --composer: #f0f2f5; --input: #ffffff; --accent: #00a884; --chip: #ffffff;
+    --system: #ffeecd; --system-text: #54656f; --danger: #d93025; --code-bg: #f6f8fa; --shadow: 0 1px .5px rgba(11,20,26,.13);
+    --quote: rgba(0,0,0,.05); --quote-bar: #06cf9c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --header: #202c33; --header-text: #e9edef; --bg: #0b141a; --doodle: rgba(255,255,255,.025);
+      --in: #202c33; --out: #005c4b; --text: #e9edef; --muted: #8696a0; --meta: #8696a0;
+      --composer: #202c33; --input: #2a3942; --chip: #202c33; --system: #182229; --system-text: #8696a0;
+      --code-bg: #111b21; --quote: rgba(255,255,255,.06);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { font: 14.2px/1.38 "Segoe UI", Helvetica, Arial, sans-serif; color: var(--text); background: var(--bg); }
+  .app { display: flex; flex-direction: column; height: 100%; max-width: 980px; margin: 0 auto; box-shadow: 0 0 24px rgba(0,0,0,.12); }
+
+  header { display: flex; align-items: center; gap: 12px; padding: 10px 16px; background: var(--header); color: var(--header-text); }
+  .avatar { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; flex: none;
+            background: linear-gradient(135deg, #25d366, #128c7e); color: #fff; font-weight: 700; font-size: 15px; }
+  .who { flex: 1; min-width: 0; }
+  .who b { display: block; font-size: 16px; font-weight: 500; }
+  .who span { display: block; font-size: 13px; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .icon-btn { background: none; border: 0; color: inherit; cursor: pointer; padding: 8px; border-radius: 50%; display: grid; place-items: center; }
+  .icon-btn:hover { background: rgba(255,255,255,.12); }
+
+  .menu { position: absolute; right: 16px; top: 58px; background: var(--chip); color: var(--text); border-radius: 8px;
+          box-shadow: 0 2px 12px rgba(0,0,0,.25); padding: 14px 16px; z-index: 10; width: 260px; display: none; }
+  .menu.open { display: block; }
+  .menu h4 { margin: 0 0 10px; font-size: 14px; }
+  .menu label { display: flex; justify-content: space-between; align-items: center; margin: 10px 0; gap: 8px; font-size: 13.5px; }
+  .menu small { color: var(--muted); display: block; margin-top: 8px; line-height: 1.4; }
+  .menu select, .menu input[type=checkbox] { accent-color: var(--accent); }
+
+  main { flex: 1; overflow-y: auto; padding: 14px 6% 8px; position: relative;
+         background-color: var(--bg);
+         background-image: radial-gradient(var(--doodle) 1.2px, transparent 1.3px), radial-gradient(var(--doodle) 1.2px, transparent 1.3px);
+         background-size: 26px 26px; background-position: 0 0, 13px 13px; }
+  .day { text-align: center; margin: 8px 0 12px; }
+  .day span, .sys span { display: inline-block; background: var(--system); color: var(--system-text); font-size: 12.5px;
+                         padding: 5px 12px; border-radius: 7px; box-shadow: var(--shadow); max-width: 90%; }
+  .sys { text-align: center; margin: 10px 0; }
+
+  .row { display: flex; margin: 2px 0 6px; }
+  .row.out { justify-content: flex-end; }
+  .bubble { position: relative; max-width: min(78%, 520px); padding: 6px 8px 8px 9px; border-radius: 7.5px; box-shadow: var(--shadow);
+            background: var(--in); word-wrap: break-word; }
+  .out .bubble { background: var(--out); }
+  .bubble.tail::before { content: ""; position: absolute; top: 0; width: 10px; height: 13px; }
+  .in .bubble.tail { border-top-left-radius: 0; }
+  .out .bubble.tail { border-top-right-radius: 0; }
+  .in .bubble.tail::before { left: -8px; background: linear-gradient(225deg, var(--in) 50%, transparent 50%); }
+  .out .bubble.tail::before { right: -8px; background: linear-gradient(135deg, var(--out) 50%, transparent 50%); }
+  .meta { float: right; margin: 6px 0 -4px 12px; font-size: 11px; color: var(--meta); display: inline-flex; align-items: center; gap: 3px; white-space: nowrap; }
+  .tick { color: var(--meta); } .tick.read { color: var(--tick); }
+  .txt { white-space: pre-wrap; }
+
+  .quote { background: var(--quote); border-left: 4px solid var(--quote-bar); border-radius: 5px; padding: 5px 8px; margin-bottom: 5px; font-size: 13px; color: var(--muted); }
+  .quote b { color: var(--quote-bar); display: block; font-size: 12.5px; }
+
+  .shot { display: block; width: 100%; max-width: 330px; border-radius: 6px; cursor: zoom-in; margin: -2px -4px 6px; background: #ccc; aspect-ratio: 1; object-fit: cover; }
+  .title { font-weight: 600; margin-bottom: 2px; }
+  .badge { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 1px 7px; border-radius: 10px; margin-left: 6px; vertical-align: 1px; }
+  .badge.ok { background: #d1f4cc; color: #0a6b32; } .badge.no { background: #fde2e1; color: #a5221a; } .badge.mid { background: #fff1c2; color: #7a5800; }
+  @media (prefers-color-scheme: dark) { .badge.ok { background: #0a3d26; color: #7ee2a8; } .badge.no { background: #4a1715; color: #ffb4ab; } .badge.mid { background: #423300; color: #ffd966; } }
+  ul.issues { margin: 4px 0 2px; padding-left: 18px; font-size: 13px; }
+  ul.issues li { margin: 2px 0; }
+  .small { font-size: 12.5px; color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; clear: both; }
+  .actions button, .actions a { font: inherit; font-size: 12.5px; color: var(--accent); background: transparent; border: 1px solid var(--accent);
+                                border-radius: 14px; padding: 3px 10px; cursor: pointer; text-decoration: none; }
+  .actions button:hover, .actions a:hover { background: var(--accent); color: #fff; }
+  pre.code { max-height: 280px; overflow: auto; background: var(--code-bg); border-radius: 6px; padding: 8px; font-size: 11.5px; margin: 8px 0 0; white-space: pre; }
+  .err { color: var(--danger); font-size: 12.5px; white-space: pre-wrap; }
+  .swatches { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 4px; }
+  .sw { display: flex; align-items: center; gap: 6px; font-size: 12px; background: var(--quote); border-radius: 14px; padding: 2px 9px 2px 3px; }
+  .sw i { width: 18px; height: 18px; border-radius: 50%; border: 1px solid rgba(0,0,0,.15); display: inline-block; }
+  .kv { font-size: 13px; margin: 3px 0; } .kv b { font-weight: 600; }
+  .stars { display: flex; align-items: center; gap: 2px; margin-top: 8px; font-size: 12.5px; color: var(--muted); clear: both; }
+  .stars button { background: none; border: 0; cursor: pointer; font-size: 20px; line-height: 1; color: #c4c9cc; padding: 0 1px; }
+  .stars button.on { color: #f5b301; }
+  .stars button:disabled { cursor: default; }
+
+  .typing { display: inline-flex; gap: 4px; align-items: center; padding: 4px 2px; }
+  .typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); opacity: .5; animation: blink 1.3s infinite; }
+  .typing i:nth-child(2) { animation-delay: .2s; } .typing i:nth-child(3) { animation-delay: .4s; }
+  @keyframes blink { 0%, 80%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: .9; transform: translateY(-3px); } }
+
+  footer { background: var(--composer); padding: 8px 12px; }
+  .replybar { display: none; align-items: center; gap: 8px; background: var(--input); border-radius: 8px 8px 0 0; padding: 6px 8px; margin: 0 52px -2px 4px; }
+  .replybar.show { display: flex; }
+  .replybar .quote { flex: 1; margin: 0; }
+  .composer { display: flex; align-items: flex-end; gap: 8px; }
+  textarea { flex: 1; resize: none; border: 0; outline: 0; border-radius: 8px; background: var(--input); color: var(--text);
+             font: inherit; font-size: 15px; padding: 10px 12px; max-height: 140px; min-height: 42px; }
+  .send { width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--accent); color: #fff; cursor: pointer; display: grid; place-items: center; flex: none; }
+  .send:disabled { opacity: .5; cursor: default; }
+  .chips { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; margin: 0 0 8px; padding: 2px 1px 4px; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chips button { flex: none; font: inherit; font-size: 12.5px; border: 0; border-radius: 14px; padding: 5px 11px; cursor: pointer; background: var(--chip); color: var(--text); box-shadow: var(--shadow); }
+
+  .lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.85); display: none; place-items: center; z-index: 50; cursor: zoom-out; }
+  .lightbox.open { display: grid; }
+  .lightbox img { max-width: 94vw; max-height: 92vh; border-radius: 6px; }
+
+  @media (max-width: 600px) { main { padding: 10px 10px 6px; } .bubble { max-width: 88%; } .replybar { margin-right: 4px; } }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="avatar">3D</div>
+    <div class="who"><b>Asisten Aset 3D</b><span id="status">memeriksa koneksi…</span></div>
+    <button class="icon-btn" id="menuBtn" title="Pengaturan" aria-label="Pengaturan">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+    </button>
+    <div class="menu" id="menu">
+      <h4>Pengaturan agen</h4>
+      <label>Maks. iterasi <select id="iters"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
+      <label>Art director (rancangan desain + skill) <input type="checkbox" id="art"></label>
+      <label>Critic VLM (lebih lambat) <input type="checkbox" id="critic"></label>
+      <small id="models">Model: –</small>
+      <small>Model berjalan di CPU: ±8–10 menit per iterasi, +±5 menit kalau critic aktif. Ketik <b>/demo</b> untuk contoh cepat tanpa model.</small>
+    </div>
+  </header>
+
+  <main id="chat">
+    <div class="day"><span>Hari ini</span></div>
+    <div class="sys"><span>🔒 Berjalan lokal di komputermu: Ollama + Blender. Tidak ada yang dikirim ke internet.</span></div>
+  </main>
+
+  <footer>
+    <div class="chips" id="chips">
+      <button data-t="a ceramic coffee mug with a handle">☕ Mug</button>
+      <button data-t="a small round coffee table with three tapered legs">🍽 Meja kopi</button>
+      <button data-t="a desk lamp with a weighted base, an arm and a conical metal shade">💡 Lampu meja</button>
+      <button data-t="/demo">▶ Demo cepat</button>
+    </div>
+    <div class="replybar" id="replybar">
+      <div class="quote"><b>Membalas aset</b><span id="replytext"></span></div>
+      <button class="icon-btn" id="cancelReply" title="Batal" aria-label="Batal membalas" style="color:var(--muted)">✕</button>
+    </div>
+    <div class="composer">
+      <textarea id="input" rows="1" placeholder="Ketik aset, mis. &quot;a wooden chair&quot;"></textarea>
+      <button class="send" id="send" title="Kirim" aria-label="Kirim">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+      </button>
+    </div>
+  </footer>
+</div>
+<div class="lightbox" id="lightbox"><img alt="render besar"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const chat = $("#chat"), input = $("#input"), sendBtn = $("#send"), statusEl = $("#status");
+let replyTo = null, pollTimer = null, typingRow = null, lastUserTick = null;
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+                set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+$("#iters").value = store.get("iters", "3"); $("#critic").checked = store.get("critic", false);
+$("#iters").onchange = e => store.set("iters", e.target.value);
+$("#critic").onchange = e => store.set("critic", e.target.checked);
+$("#art").checked = store.get("art", true);
+$("#art").onchange = e => store.set("art", e.target.checked);
+$("#menuBtn").onclick = e => { e.stopPropagation(); $("#menu").classList.toggle("open"); };
+document.addEventListener("click", e => { if (!$("#menu").contains(e.target)) $("#menu").classList.remove("open"); });
+
+function scrollDown() { chat.scrollTop = chat.scrollHeight; }
+function row(side, html, tail = true) {
+  const r = document.createElement("div"); r.className = "row " + side;
+  r.innerHTML = `<div class="bubble ${tail ? "tail" : ""}">${html}</div>`;
+  chat.appendChild(r); scrollDown(); return r;
+}
+function sys(text) { const d = document.createElement("div"); d.className = "sys"; d.innerHTML = `<span>${esc(text)}</span>`; chat.appendChild(d); scrollDown(); }
+const meta = (t, tick) => `<span class="meta">${esc(t)}${tick ? ` <span class="tick ${tick === "read" ? "read" : ""}">✓✓</span>` : ""}</span>`;
+
+function userBubble(ev) {
+  const q = ev.reply_to ? `<div class="quote"><b>Revisi aset</b>${esc(ev.reply_to.prompt)}</div>` : "";
+  const r = row("out", `${q}<span class="txt">${esc(ev.text)}</span>${meta(ev.time, "sent")}`);
+  return r.querySelector(".tick");
+}
+function badge(ev) {
+  if (ev.passed) return `<span class="badge ok">lolos</span>`;
+  if (!ev.ok) return `<span class="badge no">gagal</span>`;
+  return `<span class="badge mid">perlu perbaikan</span>`;
+}
+function iterBubble(ev, first) {
+  const img = ev.image ? `<img class="shot" src="${ev.image}" alt="render iterasi ${ev.iter}" loading="lazy">` : "";
+  const dims = ev.dims ? `<div class="small">${ev.dims.map(d => (d * 100).toFixed(0)).join(" × ")} cm · ${ev.faces} face · ${Math.round(ev.seconds || 0)} detik</div>` : "";
+  const list = (title, items) => items.length ? `<div class="small" style="margin-top:4px">${title}</div><ul class="issues">${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : "";
+  const err = ev.error ? `<div class="err">${esc(ev.error.trim().split("\n").slice(-3).join("\n"))}</div>` : "";
+  const guard = ev.guard.length ? list("Ditolak sebelum dijalankan:", ev.guard) : "";
+  const html = `${img}<div class="title">Iterasi ${ev.iter}${badge(ev)}${ev.ok ? ` <span class="small">skor ${ev.score}</span>` : ""}</div>${dims}
+    ${guard}${err}${list("Cek otomatis:", ev.issues)}${list("Catatan critic:", ev.critic)}
+    <div class="actions"><button data-code="${ev.code}">Lihat kode</button></div>${meta(ev.time)}`;
+  row("in", html, first);
+}
+function doneBubble(ev, prompt) {
+  const img = ev.image ? `<img class="shot" src="${ev.image}" alt="hasil terbaik" loading="lazy">` : "";
+  const head = !ev.passed ? "⚠️ Selesai, tapi belum lolos semua cek. Ini hasil terbaiknya:"
+    : ev.visual_checked === false ? "✅ Lolos cek otomatis. Critic visual tidak aktif, jadi lihat render-nya dulu sebelum dipakai."
+    : "✅ Selesai! Lolos cek otomatis dan penilaian critic.";
+  const html = `${img}<div class="title">${head}</div>
+    <div class="small">Iterasi terbaik: ${ev.best_iter} · skor ${ev.score}</div>
+    <div class="small" style="margin-top:4px">File: <code>${esc(ev.blend_path || "")}</code></div>
+    <div class="actions">
+      <button data-reply='${esc(JSON.stringify({run: ev.run, prompt}))}'>↩ Balas untuk revisi</button>
+      <button data-code="${ev.code}">Lihat kode</button>
+      ${ev.blend ? `<a href="${ev.blend}" download>Unduh .blend</a>` : ""}
+    </div>${starsHtml(ev.run)}${meta(ev.time)}`;
+  row("in", html, false);
+}
+const HEX = /^#[0-9a-fA-F]{6}$/;
+function briefBubble(ev, first) {
+  const b = ev.brief;
+  if (!b) { row("in", `<div class="title">🎨 Rancangan desain</div><div class="small">Rancangan tidak bisa dibaca; lanjut tanpa rancangan.</div>${meta(ev.time)}`, first); return; }
+  const dims = b.dimensions_cm ? Object.entries(b.dimensions_cm).map(([k, v]) => `${esc(v)}`).join(" × ") + " cm" : "";
+  const sw = (b.palette || []).filter(c => HEX.test(c.hex || "")).map(c =>
+    `<span class="sw" title="${esc(c.use || "")}"><i style="background:${c.hex}"></i>${esc(c.hex)} · ${esc(c.role || "")}</span>`).join("");
+  const parts = (b.parts || []).slice(0, 8).map(p => `<li>${esc(p.name)}: ${esc(p.material || "")} ${esc(p.size_cm || "")}</li>`).join("");
+  const list = v => Array.isArray(v) ? v.map(esc).join("; ") : esc(v || "");
+  const src = (ev.sections || []).length ? `<div class="small" style="margin-top:6px">📘 Dari skill: ${ev.sections.map(esc).join(" · ")}</div>` : "";
+  row("in", `<div class="title">🎨 Rancangan desain</div>
+    <div class="kv">${esc(b.concept || "")}</div>
+    ${b.style ? `<div class="kv"><b>Gaya:</b> ${esc(b.style)}</div>` : ""}
+    ${dims ? `<div class="kv"><b>Ukuran:</b> ${dims}</div>` : ""}
+    ${sw ? `<div class="swatches">${sw}</div>` : ""}
+    ${b.silhouette ? `<div class="kv"><b>Siluet:</b> ${esc(b.silhouette)}</div>` : ""}
+    ${b.focal_detail ? `<div class="kv"><b>Detail fokus:</b> ${esc(b.focal_detail)}</div>` : ""}
+    ${parts ? `<div class="small" style="margin-top:4px">Bagian:</div><ul class="issues">${parts}</ul>` : ""}
+    ${b.educational_notes ? `<div class="kv"><b>Catatan edukasi:</b> ${list(b.educational_notes)}</div>` : ""}
+    ${src}${meta(ev.time)}`, first);
+}
+function starsHtml(run) {
+  const done = store.get("rated_" + run, 0);
+  const btns = [1, 2, 3, 4, 5].map(n => `<button data-rate="${n}" data-run="${esc(run)}" class="${n <= done ? "on" : ""}" ${done ? "disabled" : ""} aria-label="${n} bintang">★</button>`).join("");
+  return `<div class="stars"><span style="margin-right:4px">${done ? "Nilaimu:" : "Nilai hasil ini:"}</span>${btns}<span class="rated small" style="margin-left:6px">${done ? "tersimpan ✓" : ""}</span></div>`;
+}
+function errorBubble(ev) {
+  row("in", `<div class="title">😕 ${esc(ev.text)}</div>${ev.detail ? `<pre class="code">${esc(ev.detail)}</pre>` : ""}${meta(ev.time)}`);
+}
+
+function renderEvents(events, ctx) {
+  for (const ev of events) {
+    if (ev.type === "user") { ctx.prompt = ev.prompt; ctx.first = true; ctx.tick = userBubble(ev); }
+    else if (ev.type === "iter") { iterBubble(ev, ctx.first); ctx.first = false; if (ctx.tick) ctx.tick.classList.add("read"); }
+    else if (ev.type === "done") { doneBubble(ev, ctx.prompt); if (ctx.tick) ctx.tick.classList.add("read"); }
+    else if (ev.type === "error") { errorBubble(ev); }
+    else if (ev.type === "brief") { briefBubble(ev, ctx.first); ctx.first = false; if (ctx.tick) ctx.tick.classList.add("read"); }
+  }
+}
+function setTyping(text) {
+  if (!text) { if (typingRow) typingRow.remove(); typingRow = null; return; }
+  if (!typingRow) { typingRow = row("in", `<div class="typing"><i></i><i></i><i></i></div> <span class="small" id="typingText"></span>`); }
+  chat.appendChild(typingRow); typingRow.querySelector("#typingText").textContent = text; scrollDown();
+}
+
+async function follow(id, ctx, since = 0) {
+  clearTimeout(pollTimer);
+  try {
+    const r = await fetch(`/api/job?id=${encodeURIComponent(id)}&since=${since}`).then(r => r.json());
+    if (r.error) { setTyping(null); return busy(false); }
+    setTyping(null); renderEvents(r.events, ctx);
+    if (r.running) { statusEl.textContent = "mengetik…"; setTyping(r.status); busy(true); pollTimer = setTimeout(() => follow(id, ctx, r.count), 1500); }
+    else { statusEl.textContent = "online"; busy(false); }
+  } catch { pollTimer = setTimeout(() => follow(id, ctx, since), 3000); }
+}
+function busy(b) { sendBtn.disabled = b; }
+
+async function send(text) {
+  text = (text ?? input.value).trim(); if (!text) return;
+  const body = { text, iters: +$("#iters").value, critic: $("#critic").checked, art: $("#art").checked, reply_to: replyTo };
+  const r = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const data = await r.json();
+  if (!r.ok) { sys(data.error || "Gagal mengirim."); return; }
+  input.value = ""; autosize(); clearReply();
+  const ctx = {}; follow(data.id, ctx, 0);
+}
+
+function setReply(info) { replyTo = info; $("#replytext").textContent = info.prompt; $("#replybar").classList.add("show"); input.placeholder = "Apa yang ingin diubah? mis. \"make the legs thicker\""; input.focus(); }
+function clearReply() { replyTo = null; $("#replybar").classList.remove("show"); input.placeholder = "Ketik aset, mis. \"a wooden chair\""; }
+$("#cancelReply").onclick = clearReply;
+
+chat.addEventListener("click", async e => {
+  const img = e.target.closest("img.shot");
+  if (img) { $("#lightbox img").src = img.src; $("#lightbox").classList.add("open"); return; }
+  const codeBtn = e.target.closest("button[data-code]");
+  if (codeBtn) {
+    const bubble = codeBtn.closest(".bubble"); const old = bubble.querySelector("pre.code");
+    if (old) { old.remove(); codeBtn.textContent = "Lihat kode"; return; }
+    const code = await fetch(codeBtn.dataset.code).then(r => r.ok ? r.text() : "(kode tidak ditemukan)");
+    const pre = document.createElement("pre"); pre.className = "code"; pre.textContent = code;
+    codeBtn.closest(".actions").after(pre); codeBtn.textContent = "Sembunyikan kode"; return;
+  }
+  const star = e.target.closest("button[data-rate]");
+  if (star && !star.disabled) {
+    const n = +star.dataset.rate, run = star.dataset.run, box = star.closest(".stars");
+    const note = n <= 3 ? (prompt("Apa yang kurang? (opsional, bantu agen belajar)") || "") : "";
+    const r = await fetch("/api/rate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ run, stars: n, note }) });
+    if (r.ok) {
+      store.set("rated_" + run, n);
+      box.querySelectorAll("button").forEach(b => { b.classList.toggle("on", +b.dataset.rate <= n); b.disabled = true; });
+      box.querySelector(".rated").textContent = "tersimpan ✓ terima kasih!"; box.firstElementChild.textContent = "Nilaimu:";
+    } else sys("Penilaian gagal disimpan.");
+    return;
+  }
+  const rep = e.target.closest("button[data-reply]");
+  if (rep) setReply(JSON.parse(rep.dataset.reply));
+});
+$("#lightbox").onclick = () => $("#lightbox").classList.remove("open");
+$("#chips").onclick = e => { const b = e.target.closest("button[data-t]"); if (b) send(b.dataset.t); };
+sendBtn.onclick = () => send();
+input.addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); if (!sendBtn.disabled) send(); } });
+function autosize() { input.style.height = "auto"; input.style.height = Math.min(input.scrollHeight, 140) + "px"; }
+input.addEventListener("input", autosize);
+
+(async function init() {
+  try {
+    const h = await fetch("/api/health").then(r => r.json());
+    statusEl.textContent = h.ollama ? "online" : "Ollama belum jalan — hanya /demo yang bisa";
+    $("#models").textContent = `Model: ${h.coder ? "✓" : "✗"} ${h.coder_name || "coder"} · ${h.critic ? "✓" : "✗"} ${h.critic_name || "critic"}`;
+  } catch { statusEl.textContent = "server tidak terhubung"; }
+  const hist = await fetch("/api/history").then(r => r.json()).catch(() => ({ jobs: [] }));
+  for (const j of hist.jobs) renderEvents(j.events, {});
+  if (hist.current) follow(hist.current, {}, 0);
+  else if (!hist.jobs.length) row("in", `<span class="txt">Halo! 👋 Kirim nama benda yang ingin kubuat sebagai aset 3D Blender. Aku akan menulis kodenya, membangunnya di Blender, memeriksa hasilnya, lalu mengirim render-nya ke sini.\n\nTips: tulis dalam bahasa Inggris dan sebut bagian pentingnya, mis. "a wooden chair with four legs and a backrest".</span>${meta(new Date().toTimeString().slice(0, 5))}`);
+  scrollDown(); input.focus();
+})();
+</script>
+</body>
+</html>

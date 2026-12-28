@@ -1,0 +1,32 @@
+{
+  "project": "pocong-ketuk-panto",
+  "fps": 60,
+  "fps_base": 1.0,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "aspect": "9:16",
+  "engine": "BLENDER_EEVEE",
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "samples_contact": 8,
+  "contact_scale_pct": 35,
+  "samples_final": 24,
+  "use_volume_haze": false,
+  "exposure_hint": {
+    "night_exteriors_interiors": 0.6,
+    "ruangbina_office": -0.5
+  },
+  "final_render": "ditunda; batch di vast.ai bersama proyek lain (lihat memori anim-final-render-vast)",
+  "output": {
+    "png_sequence": "renders/final/<SHOT>/f####.png",
+    "mp4_per_shot": "renders/final/<SHOT>.mp4",
+    "ffmpeg": "ffmpeg -framerate 60 -i f%04d.png -c:v libx264 -pix_fmt yuv420p -crf 18 -movflags +faststart -r 60 <SHOT>.mp4",
+    "never_concatenate": true
+  },
+  "capcut": {
+    "project_fps": 60,
+    "export": "1080x1920 H.264 60 fps + AAC, dari CapCut saja"
+  }
+}

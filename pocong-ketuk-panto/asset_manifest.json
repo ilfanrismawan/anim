@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "project": "pocong-ketuk-panto",
+  "updated": "2026-12-04",
+  "style": "clay/stylized, Eevee, 60 fps, 9:16",
+  "ethics": [
+    "no real names/faces of the teens",
+    "no police logo/insignia/officer names",
+    "generic chat app (no WhatsApp branding)",
+    "hoax video is re-made as clay, never reproduced"
+  ],
+  "assets": [
+    {
+      "id": "CHR_kid",
+      "path": "assets/CHR_kid.blend",
+      "collections": [
+        "CHR_kid"
+      ],
+      "status": "copied",
+      "source": "ngaca-peuting/assets (source untouched); teens = recolour at shot time",
+      "qa": "qa/people_lineup.png",
+      "sha256": "66e62feaed464cdf22ef6a8e7c7faa38c9c00aa8b629436968020e677ee14982"
+    },
+    {
+      "id": "CHR_ibu",
+      "path": "assets/CHR_ibu.blend",
+      "collections": [
+        "CHR_ibu"
+      ],
+      "status": "built",
+      "source": "scripts/build_people.py -- ibu (clay adult from kid builder, maroon hijab hood+cape)",
+      "qa": "qa/people_lineup.png",
+      "sha256": "65db76438579c19da4f6be6e56c766dbcd44fb9d2e6474460169d2b8972ae3f5"
+    },
+    {
+      "id": "CHR_bapak",
+      "path": "assets/CHR_bapak.blend",
+      "collections": [
+        "CHR_bapak"
+      ],
+      "status": "built",
+      "source": "scripts/build_people.py -- bapak (peci, moustache, sarung)",
+      "qa": "qa/people_lineup.png",
+      "sha256": "a819a549b44d5159f70e3edc9b7ec7ca28a0c74cfc9da03df3f687d9a63795b0"
+    },
+    {
+      "id": "CHR_petugas",
+      "path": "assets/CHR_petugas.blend",
+      "collections": [
+        "CHR_petugas"
+      ],
+      "status": "built",
+      "source": "scripts/build_people.py -- petugas (generic uniform, NO insignia/logo)",
+      "qa": "qa/people_faces.png",
+      "sha256": "0f864868b62f0e74f8915a6107de39da3b5c92ee2b9eb61edf1fdd42c02a5c7b"
+    },
+    {
+      "id": "CHR_pocong",
+      "path": "assets/CHR_pocong.blend",
+      "collections": [
+        "CHR_pocong",
+        "FX_pocong_glitch"
+      ],
+      "status": "built",
+      "source": "scripts/build_pocong.py; props POC_Root[sway], eye_glow; POCGL_Voxels[glitch] 0..1",
+      "qa": "previews/assets/pocong_lineup.png",
+      "sha256": "98751aa4477a0f4bee57c92c77aeea496c9852ef4700966906917308f7a357c4"
+    },
+    {
+      "id": "SET_bedroom",
+      "path": "assets/SET_bedroom.blend",
+      "collections": [
+        "SET_bedroom"
+      ],
+      "status": "copied",
+      "source": "ngaca-peuting/assets (source untouched)",
+      "qa": null,
+      "sha256": "29d2224019a94a987628195dd6ae5c14118ad9166749d284e9ddb31cf8752963"
+    },
+    {
+      "id": "SET_gang",
+      "path": "assets/SET_gang.blend",
+      "collections": [
+        "SET_gang"
+      ],
+      "status": "built",
+      "source": "scripts/build_sets.py -- gang; hero door DOOR_A_Pivot, ANCHOR_DoorA_Outside/AlleyView/PosRonda",
+      "qa": "qa/sets_gang.png",
+      "sha256": "9d8a4a25d3a57515beb02b36c2ecf98c57302dc4cb2b9b4337e063d7cd6cebbd"
+    },
+    {
+      "id": "SET_ruangtamu",
+      "path": "assets/SET_ruangtamu.blend",
+      "collections": [
+        "SET_ruangtamu",
+        "RT_Outside"
+      ],
+      "status": "built",
+      "source": "scripts/build_sets.py -- ruangtamu; frosted window/door silhouette via LIGHT_RT_Out_Street",
+      "qa": "qa/sets_interiors.png",
+      "sha256": "1a9c6f624b98ca83b88247412348a080ad9532259dca5c50efec5ab05acf7501"
+    },
+    {
+      "id": "SET_ruangbina",
+      "path": "assets/SET_ruangbina.blend",
+      "collections": [
+        "SET_ruangbina"
+      ],
+      "status": "built",
+      "source": "scripts/build_sets.py -- ruangbina; generic office, NO police logo/flag; ANCHOR_RowChair0..5",
+      "qa": "qa/sets_interiors.png",
+      "sha256": "9c9ca6945f10d4797c1e63a7434dbd4f120939b3c777689ab5ffe1c554764e38"
+    },
+    {
+      "id": "PROP_pk",
+      "path": "assets/PROP_pk.blend",
+      "collections": [
+        "PROP_phone",
+        "PROP_posronda",
+        "FX_map"
+      ],
+      "status": "built",
+      "source": "scripts/build_props.py; PHONE_Root (UI_Msg1..4_* reveal per shot, UI_Badge hidden by default), POSR_Root (POSR_SandalLone gag), MAP_Root[spread] 0..1",
+      "qa": "qa/props.png",
+      "sha256": "cfdb4077aa188dd7ade2e8bfbee6dfe85a62e26ea5a0a6097bbefd19200dceb0"
+    },
+    {
+      "id": "TEX_hoax_thumb",
+      "path": "assets/tex/hoax_thumb.png",
+      "collections": [],
+      "status": "rendered",
+      "source": "scripts/render_thumb.py: clay re-make still (NOT the real viral video), 720x900, packed into PROP_pk.blend",
+      "qa": "assets/tex/hoax_thumb.png",
+      "sha256": "881904821069f1f7bb1340c7d9ceeb86df604fecc0ab62509f4a71dd20ec3824"
+    }
+  ],
+  "notes": "Hashes recorded after build; shot scripts append collections, never edit these files."
+}

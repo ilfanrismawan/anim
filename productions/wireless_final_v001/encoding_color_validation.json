@@ -1,0 +1,47 @@
+[
+  {
+    "scene": "SC01",
+    "mean_RGB_8bit_encoding_difference": 1.4727171746399177,
+    "passed": true
+  },
+  {
+    "scene": "SC02",
+    "mean_RGB_8bit_encoding_difference": 1.3825946823559672,
+    "passed": true
+  },
+  {
+    "scene": "SC03",
+    "mean_RGB_8bit_encoding_difference": 1.6229706790123457,
+    "passed": true
+  },
+  {
+    "scene": "SC04",
+    "mean_RGB_8bit_encoding_difference": 1.4903091242283952,
+    "passed": true
+  },
+  {
+    "scene": "SC05",
+    "mean_RGB_8bit_encoding_difference": 1.3719650205761316,
+    "passed": true
+  },
+  {
+    "scene": "SC06",
+    "mean_RGB_8bit_encoding_difference": 1.3508326903292183,
+    "passed": true
+  },
+  {
+    "scene": "SC07",
+    "mean_RGB_8bit_encoding_difference": 1.448515625,
+    "passed": true
+  },
+  {
+    "scene": "SC08",
+    "mean_RGB_8bit_encoding_difference": 1.6765446566358024,
+    "passed": true
+  },
+  {
+    "scene": "SC09",
+    "mean_RGB_8bit_encoding_difference": 1.4561474408436215,
+    "passed": true
+  }
+]

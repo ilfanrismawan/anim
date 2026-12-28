@@ -1,0 +1,60 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.000,malam,serangga_malam,sfx_01_serangga_malam.mp3,-24,0.08661
+2,1.200,ngecas,colokan,sfx_02_colokan.mp3,-7,0.53571
+3,4.250,tubuh,xray_wus,sfx_03_xray_wus.mp3,-15,0.16910
+4,6.700,power bank,dengung_listrik,sfx_04_dengung_listrik.mp3,-13,0.19461
+5,7.060,berkapasitas,petinju_muncul,sfx_05_petinju_muncul.mp3,-14,0.24634
+6,7.480,berkapasitas,jab,sfx_06_jab.mp3,-13,0.53571
+7,7.720,Kkajhe,tinju,sfx_07_tinju.mp3,-6,0.53571
+8,14.840,1 persen,hp_lowbat,sfx_08_hp_lowbat.mp3,-13,0.14423
+9,16.260,jam 7,jam_berdetak,sfx_09_jam_berdetak.mp3,-13,0.48717
+10,18.780,ilang,laci_kosong,sfx_10_laci_kosong.mp3,-12,0.28337
+11,19.200,malam,serangga_malam,sfx_11_serangga_malam.mp3,-24,0.08661
+12,22.240,2004,foto_lama,sfx_12_foto_lama.mp3,-15,0.21406
+13,24.900,mengcolokin,colokan,sfx_13_colokan.mp3,-7,0.53571
+14,25.500,kabel,dengung_listrik,sfx_14_dengung_listrik.mp3,-15,0.15459
+15,30.120,menyala,puser_nyala,sfx_15_puser_nyala.mp3,-13,0.19594
+16,30.200,menyala,kilau,sfx_16_kilau.mp3,-14,0.14473
+17,34.580,jam 3 subuh,jam_berdetak,sfx_17_jam_berdetak.mp3,-14,0.50938
+18,36.400,kecerahan full,silau,sfx_18_silau.mp3,-16,0.14248
+19,37.660,spakbor mulus,kilau,sfx_19_kilau.mp3,-10,0.22938
+20,38.400,malam,serangga_malam,sfx_20_serangga_malam.mp3,-24,0.09325
+21,40.240,guling,guling_ngambek,sfx_21_guling_ngambek.mp3,-10,0.42234
+22,43.380,hurung,colokan,sfx_22_colokan.mp3,-10,0.53571
+23,46.260,menyolokin,colokan,sfx_23_colokan.mp3,-9,0.53571
+24,47.200,pake,palu_turun,sfx_24_palu_turun.mp3,-12,0.24136
+25,47.980,Thor,petir,sfx_25_petir.mp3,-5,0.52558
+26,49.820,tiga,colokan,sfx_26_colokan.mp3,-9,0.53571
+27,50.000,tiga,colokan,sfx_27_colokan.mp3,-9,0.53571
+28,50.180,tiga,colokan,sfx_28_colokan.mp3,-9,0.53571
+29,51.100,sunatan,toa_hajatan,sfx_29_toa_hajatan.mp3,-14,0.08306
+30,56.700,ban jero,perut_bergemuruh,sfx_30_perut_bergemuruh.mp3,-14,0.48842
+31,59.200,Asep... Jule...,bisikan,sfx_31_bisikan.mp3,-16,0.14047
+32,63.480,Kunti Baddie,angin_jendela,sfx_32_angin_jendela.mp3,-16,0.25714
+33,67.580,voice note,notif_vn,sfx_33_notif_vn.mp3,-11,0.20002
+34,68.080,helikopter,baling_heli,sfx_34_baling_heli.mp3,-10,0.42783
+35,72.820,parno,detak_jantung,sfx_35_detak_jantung.mp3,-10,0.53571
+36,73.540,menyerap energi,serap_energi,sfx_36_serap_energi.mp3,-14,0.15234
+37,74.420,Pak Wowo,dengung_listrik,sfx_37_dengung_listrik.mp3,-14,0.17120
+38,76.580,lampu sein,sein_klik,sfx_38_sein_klik.mp3,-12,0.53571
+39,76.980,lampu sein,sein_klik,sfx_39_sein_klik.mp3,-12,0.53571
+40,77.380,lampu sein,sein_klik,sfx_40_sein_klik.mp3,-12,0.53571
+41,79.950,kucing,kucing,sfx_41_kucing.mp3,-11,0.20987
+42,80.780,keesokan harinya,ayam_jago,sfx_42_ayam_jago.mp3,-11,0.24295
+43,84.800,konter pulsa listrik,petir_kecil,sfx_43_petir_kecil.mp3,-13,0.19509
+44,88.220,menolak,nolak,sfx_44_nolak.mp3,-12,0.33810
+45,92.500,promo,toa_promo,sfx_45_toa_promo.mp3,-13,0.09495
+46,95.520,jam 7,jam_berdetak,sfx_46_jam_berdetak.mp3,-13,0.48717
+47,99.060,full,hp_full,sfx_47_hp_full.mp3,-10,0.23102
+48,99.740,hitungan,tombol_kalkulator,sfx_48_tombol_kalkulator.mp3,-15,0.53571
+49,100.840,hitungan,tombol_kalkulator,sfx_49_tombol_kalkulator.mp3,-15,0.53571
+50,101.740,hitungan,tombol_kalkulator,sfx_50_tombol_kalkulator.mp3,-15,0.53571
+51,102.540,hitungan,tombol_kalkulator,sfx_51_tombol_kalkulator.mp3,-15,0.53571
+52,103.420,hitungan,tombol_kalkulator,sfx_52_tombol_kalkulator.mp3,-15,0.53571
+53,103.980,rupiah,koin,sfx_53_koin.mp3,-10,0.53571
+54,106.380,seadanya,boing,sfx_54_boing.mp3,-13,0.21269
+55,107.000,malam,serangga_malam,sfx_55_serangga_malam.mp3,-24,0.08504
+56,113.660,jol weh,putar_transformasi,sfx_56_putar_transformasi.mp3,-14,0.17676
+57,114.380,jadi,poof,sfx_57_poof.mp3,-11,0.32285
+58,114.380,jadi mie ayam,kuah_dituang,sfx_58_kuah_dituang.mp3,-10,0.53571
+59,114.560,mie ayam,pop_mie,sfx_59_pop_mie.mp3,-12,0.30847

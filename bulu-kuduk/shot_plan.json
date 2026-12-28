@@ -1,0 +1,836 @@
+{
+  "fps": 30,
+  "total_frames": 1624,
+  "duration_s": 54.13,
+  "status": "Fase 1 terkunci ke VO asli (28 Nov 2026); listen-check DIKONFIRMASI pemilik channel; Fase 2 aset",
+  "shots": [
+    {
+      "id": "S01",
+      "segment": "1 Hook",
+      "start_frame": 1,
+      "end_frame": 95,
+      "duration_s": 3.167,
+      "beat": "S01",
+      "narration": "Maneh pernah tiba-tiba merinding pas lagi sorangan?",
+      "subject": "bulu halus di tengkuk anak",
+      "focal_target": "bulu halus di tengkuk anak",
+      "new_information": "Frame 1 sudah kejadian: bulu-bulu halus di tengkuk berdiri satu per satu dalam cahaya bulan biru",
+      "shot_size": "extreme macro",
+      "angle_family": "profile macro",
+      "camera_move": "locked",
+      "camera_angle_reason": "Profil tengkuk memperlihatkan siluet bulu melawan cahaya bulan (rim light)",
+      "camera_movement_reason": "Kamera diam supaya gerak bulu jadi satu-satunya aksi",
+      "movement_start": "bulu rebah",
+      "movement_end": "bulu tegak semua",
+      "reveal_technique": "none",
+      "transition_intent": "cut keras ke ruangan gelap",
+      "assets": [
+        "CHR_kid",
+        "SET_bedroom",
+        "FX_hair_strands"
+      ],
+      "claims": [],
+      "orientation_anchor": "tengkuk anak",
+      "camera": "CAM_S01",
+      "lens_mm_or_ortho": null,
+      "fact_status": "tanpa klaim faktual",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        0.0,
+        2.8
+      ],
+      "vo_text_spoken_here": "Maneh pernah tiba-tiba merinding pas lagi sorangan?",
+      "vo_speech_s": [
+        0.0,
+        2.94
+      ],
+      "vo_cut_s": [
+        0.0,
+        3.17
+      ]
+    },
+    {
+      "id": "S02",
+      "segment": "1 Hook",
+      "start_frame": 96,
+      "end_frame": 195,
+      "duration_s": 3.333,
+      "beat": "S02",
+      "narration": "Ceuk kolot, itu tanda ada jurig!",
+      "subject": "bayangan samar di ambang pintu",
+      "focal_target": "bayangan samar di ambang pintu",
+      "new_information": "Arah ancaman: bayangan samar bertelinga runcing di ambang pintu (bayangan CHR_cat yang mengembang, kucingnya sendiri di luar frame)",
+      "shot_size": "medium",
+      "angle_family": "over-the-shoulder",
+      "camera_move": "dolly-in",
+      "camera_angle_reason": "Dari balik bahu anak, penonton melihat apa yang ditakuti anak",
+      "camera_movement_reason": "Dorongan pelan membangun tegang tanpa jumpscare",
+      "movement_start": "bahu anak kiri bawah, pintu kecil",
+      "movement_end": "pintu & bayangan mengisi 1/3 atas",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke reaksi",
+      "assets": [
+        "CHR_kid",
+        "SET_bedroom",
+        "CHR_cat"
+      ],
+      "claims": [
+        "c01"
+      ],
+      "orientation_anchor": "pintu kamar",
+      "camera": "CAM_S02",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        2.8,
+        5.6
+      ],
+      "vo_text_spoken_here": "Ceuk kolot, itu tanda ada jurig!",
+      "vo_speech_s": [
+        3.4,
+        6.0
+      ],
+      "vo_cut_s": [
+        3.17,
+        6.51
+      ]
+    },
+    {
+      "id": "S03",
+      "segment": "1 Hook",
+      "start_frame": 196,
+      "end_frame": 234,
+      "duration_s": 1.3,
+      "beat": "S03",
+      "narration": "INNAMMAA SYUDUDUU!!",
+      "subject": "wajah anak",
+      "focal_target": "wajah anak",
+      "new_information": "Beat reaksi (satu-satunya): anak menarik selimut sampai hidung",
+      "shot_size": "medium close-up",
+      "angle_family": "front-on symmetry",
+      "camera_move": "push-in fast",
+      "camera_angle_reason": "Simetris frontal = reaksi lucu & jelas",
+      "camera_movement_reason": "Push cepat menekankan teriakan",
+      "movement_start": "anak di tengah, selimut di dada",
+      "movement_end": "mata anak di atas selimut",
+      "reveal_technique": "none",
+      "transition_intent": "freeze-frame dimulai di shot berikut",
+      "assets": [
+        "CHR_kid",
+        "SET_bedroom"
+      ],
+      "claims": [],
+      "orientation_anchor": "wajah anak",
+      "camera": "CAM_S03",
+      "lens_mm_or_ortho": null,
+      "fact_status": "tanpa klaim faktual",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        5.6,
+        7.2
+      ],
+      "vo_text_spoken_here": "INNAMMAA SYUDUDUU!!",
+      "vo_speech_s": [
+        7.02,
+        7.62
+      ],
+      "vo_cut_s": [
+        6.51,
+        7.8
+      ]
+    },
+    {
+      "id": "S04",
+      "segment": "2 Pertanyaan",
+      "start_frame": 235,
+      "end_frame": 392,
+      "duration_s": 5.267,
+      "beat": "S04",
+      "narration": "Tapi saha sih yang angkat bulu kuduk kamu? Onkomusyar! Agin-agin-agin!",
+      "subject": "tengkuk anak yang membeku",
+      "focal_target": "tengkuk anak yang membeku",
+      "new_information": "Waktu dibekukan: kamera berputar ke belakang anak dan memperlihatkan bulu kuduk yang tegak sebagai barang bukti",
+      "shot_size": "medium close-up",
+      "angle_family": "rear 3/4",
+      "camera_move": "arc",
+      "camera_angle_reason": "Dari belakang 3/4 tengkuk & bulu terlihat jelas, pintu tetap di latar",
+      "camera_movement_reason": "Busur setengah lingkaran mengelilingi momen beku untuk memeriksa tersangka",
+      "movement_start": "dari depan wajah",
+      "movement_end": "tengkuk memenuhi tengah frame",
+      "reveal_technique": "bullet_time_orbit",
+      "transition_intent": "match-cut: kamera turun mendekati kulit",
+      "assets": [
+        "CHR_kid",
+        "SET_bedroom",
+        "FX_hair_strands"
+      ],
+      "claims": [],
+      "orientation_anchor": "tengkuk anak",
+      "camera": "CAM_S04",
+      "lens_mm_or_ortho": null,
+      "fact_status": "tanpa klaim faktual",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        7.2,
+        10.8
+      ],
+      "reveal_reason": "Membekukan reaksi supaya penonton sempat bertanya siapa yang mengangkat bulu ini",
+      "scientific_disclaimer": "Efek waktu beku adalah gaya visual",
+      "vo_text_spoken_here": "Tapi saha sih yang angkat bulu kuduk kamu? Onkomusyar! Agin-agin-agin!",
+      "vo_speech_s": [
+        7.98,
+        12.9
+      ],
+      "vo_cut_s": [
+        7.8,
+        13.07
+      ]
+    },
+    {
+      "id": "S05",
+      "segment": "3 Mekanisme",
+      "start_frame": 393,
+      "end_frame": 472,
+      "duration_s": 2.667,
+      "beat": "S05",
+      "narration": "Di pangkal tiap bulu, ada otot kecil.",
+      "subject": "otot arrector pili",
+      "focal_target": "otot arrector pili",
+      "new_information": "Masuk ke dalam kulit: di bawah permukaan ada folikel dan otot kecil miring di samping akar bulu",
+      "shot_size": "extreme macro",
+      "angle_family": "under-surface/inside",
+      "camera_move": "dolly-in through cutaway",
+      "camera_angle_reason": "Turun tegak lurus permukaan kulit agar orientasi atas-bawah jelas",
+      "camera_movement_reason": "Kamera menembus permukaan lewat potongan kulit buatan",
+      "movement_start": "permukaan kulit + 3 bulu",
+      "movement_end": "potongan kulit: akar bulu & otot",
+      "reveal_technique": "micro_flythrough",
+      "transition_intent": "lanjut di set potongan kulit",
+      "assets": [
+        "CHR_kid",
+        "ASSET_skin_section"
+      ],
+      "claims": [
+        "c02"
+      ],
+      "orientation_anchor": "3 bulu yang sama",
+      "camera": "CAM_S05",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        10.8,
+        14.0
+      ],
+      "reveal_reason": "Otot tidak terlihat dari luar; satu-satunya cara memperlihatkan penyebab adalah masuk ke kulit",
+      "geometry_visibility_strategy": "Dua set ber-skala: CHR_kid untuk awal, ASSET_skin_section (potongan kulit skala besar) untuk akhir; match-cut di permukaan kulit; permukaan set mikro dipotong boolean shot-scoped",
+      "scale_transition_strategy": "Pose kamera dicocokkan di permukaan kulit (3 bulu yang sama), lalu pindah ke set mikro skala x200",
+      "scientific_disclaimer": "Ilustrasi disederhanakan: satu otot per bulu (aslinya satu otot bisa ke beberapa folikel)",
+      "vo_text_spoken_here": "Di pangkal tiap bulu, ada otot kecil.",
+      "vo_speech_s": [
+        13.24,
+        15.56
+      ],
+      "vo_cut_s": [
+        13.07,
+        15.73
+      ]
+    },
+    {
+      "id": "S06",
+      "segment": "3 Mekanisme",
+      "start_frame": 473,
+      "end_frame": 551,
+      "duration_s": 2.633,
+      "beat": "S06",
+      "narration": "Ototnya ngerut, bulunya berdiri.",
+      "subject": "otot mengerut & bulu tegak",
+      "focal_target": "otot mengerut & bulu tegak",
+      "new_information": "Sebab-akibat utama: otot memendek, akar bulu tertarik, bulu berdiri tegak",
+      "shot_size": "close-up",
+      "angle_family": "side-on cross-section",
+      "camera_move": "locked",
+      "camera_angle_reason": "Potongan samping ortografis paling jelas memperlihatkan sudut bulu berubah",
+      "camera_movement_reason": "Kamera diam = diagram hidup; gerak hanya di otot dan bulu",
+      "movement_start": "bulu miring rebah",
+      "movement_end": "bulu tegak",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke permukaan kulit",
+      "assets": [
+        "ASSET_skin_section"
+      ],
+      "claims": [
+        "c02"
+      ],
+      "orientation_anchor": "akar bulu",
+      "camera": "CAM_S06",
+      "lens_mm_or_ortho": "ortho",
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        14.0,
+        16.0
+      ],
+      "vo_text_spoken_here": "Ototnya ngerut, bulunya berdiri.",
+      "vo_speech_s": [
+        15.9,
+        18.26
+      ],
+      "vo_cut_s": [
+        15.73,
+        18.37
+      ]
+    },
+    {
+      "id": "S07",
+      "segment": "3 Mekanisme",
+      "start_frame": 552,
+      "end_frame": 603,
+      "duration_s": 1.733,
+      "beat": "S07",
+      "narration": "Kulitnya jadi bintil-bintil.",
+      "subject": "bintil-bintil di permukaan kulit",
+      "focal_target": "bintil-bintil di permukaan kulit",
+      "new_information": "Akibat yang terlihat: permukaan kulit naik jadi bukit-bukit kecil di sekitar tiap bulu",
+      "shot_size": "close-up",
+      "angle_family": "low-angle across surface",
+      "camera_move": "truck lateral",
+      "camera_angle_reason": "Sudut rendah menyapu kulit membuat bintil terlihat seperti bukit",
+      "camera_movement_reason": "Truck menyamping memberi paralaks pada bintil yang naik",
+      "movement_start": "kulit datar",
+      "movement_end": "bintil-bintil penuh",
+      "reveal_technique": "none",
+      "transition_intent": "cut: kamera menelusuri balik ke saraf",
+      "assets": [
+        "ASSET_skin_section"
+      ],
+      "claims": [
+        "c02"
+      ],
+      "orientation_anchor": "barisan bintil",
+      "camera": "CAM_S07",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        16.0,
+        17.6
+      ],
+      "vo_text_spoken_here": "Kulitnya jadi bintil-bintil.",
+      "vo_speech_s": [
+        18.48,
+        19.98
+      ],
+      "vo_cut_s": [
+        18.37,
+        20.1
+      ]
+    },
+    {
+      "id": "S08",
+      "segment": "4 Pemberi perintah",
+      "start_frame": 604,
+      "end_frame": 700,
+      "duration_s": 3.233,
+      "beat": "S08",
+      "narration": "Yang nyuruh? Bukan hantu, tapi otak maneh.",
+      "subject": "jalur saraf dari otot ke otak",
+      "focal_target": "jalur saraf dari otot ke otak",
+      "new_information": "Re-hook: kamera menelusuri benang saraf mundur dari otot, naik melewati tubuh tembus pandang, sampai ke otak",
+      "shot_size": "wide",
+      "angle_family": "vertical crane",
+      "camera_move": "crane up along path",
+      "camera_angle_reason": "Naik vertikal mengikuti saraf menjelaskan bahwa perintah datang dari otak",
+      "camera_movement_reason": "Gerak mundur menelusuri sebab dari akibat",
+      "movement_start": "ujung saraf di otot",
+      "movement_end": "otak bercahaya di atas",
+      "reveal_technique": "reverse_causality",
+      "transition_intent": "cut ke otak (anchor)",
+      "assets": [
+        "CHR_kid_xray",
+        "FX_nerve_signal",
+        "NEURO_brain",
+        "NEURO_path"
+      ],
+      "claims": [
+        "c03",
+        "c04"
+      ],
+      "orientation_anchor": "tubuh anak tembus pandang",
+      "camera": "CAM_S08",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        17.6,
+        20.8
+      ],
+      "reveal_reason": "Menjawab siapa yang menyuruh dengan menelusuri sebab dari akibat",
+      "geometry_visibility_strategy": "CHR_kid_xray (tubuh tembus pandang yang sudah ada) dengan NEURO_path; kulit luar disembunyikan per shot",
+      "scientific_disclaimer": "Gerak mundur adalah cara menjelaskan, bukan sinyal yang berjalan mundur; jalur saraf disederhanakan",
+      "vo_text_spoken_here": "Yang nyuruh? Bukan hantu, tapi otak maneh.",
+      "vo_speech_s": [
+        20.22,
+        23.26
+      ],
+      "vo_cut_s": [
+        20.1,
+        23.33
+      ]
+    },
+    {
+      "id": "S09",
+      "segment": "4 Pemberi perintah",
+      "start_frame": 701,
+      "end_frame": 768,
+      "duration_s": 2.267,
+      "beat": "S09",
+      "narration": "Pas takut, otak nyalain alarm.",
+      "subject": "titik alarm di otak",
+      "focal_target": "titik alarm di otak",
+      "new_information": "Otak menyalakan alarm: satu titik di dalam otak berdenyut merah dan menyebar",
+      "shot_size": "close-up",
+      "angle_family": "front-on",
+      "camera_move": "locked",
+      "camera_angle_reason": "Frontal diam sebagai jangkar orientasi setelah gerak mundur",
+      "camera_movement_reason": "Diam supaya denyut alarm terbaca",
+      "movement_start": "otak redup",
+      "movement_end": "denyut alarm merah",
+      "reveal_technique": "none",
+      "transition_intent": "cut: sinyal mulai turun",
+      "assets": [
+        "FX_nerve_signal",
+        "NEURO_brain"
+      ],
+      "claims": [
+        "c04",
+        "c11"
+      ],
+      "orientation_anchor": "otak",
+      "camera": "CAM_S09",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        20.8,
+        23.2
+      ],
+      "vo_text_spoken_here": "Pas takut, otak nyalain alarm.",
+      "vo_speech_s": [
+        23.4,
+        25.42
+      ],
+      "vo_cut_s": [
+        23.33,
+        25.6
+      ]
+    },
+    {
+      "id": "S10",
+      "segment": "4 Pemberi perintah",
+      "start_frame": 769,
+      "end_frame": 854,
+      "duration_s": 2.867,
+      "beat": "S10",
+      "narration": "Sinyalnya lari ke otot bulu. Otomatis.",
+      "subject": "pulsa sinyal di saraf",
+      "focal_target": "pulsa sinyal di saraf",
+      "new_information": "Arah perintah: pulsa cahaya meluncur turun dari otak lewat saraf ke otot, dan bulu langsung berdiri",
+      "shot_size": "medium",
+      "angle_family": "high-angle follow",
+      "camera_move": "follow target",
+      "camera_angle_reason": "Dari atas-samping mengikuti pulsa, arah turun terlihat jelas",
+      "camera_movement_reason": "Kamera mengejar pulsa = rasa otomatis & cepat",
+      "movement_start": "pulsa keluar dari otak",
+      "movement_end": "otot mengerut, bulu tegak",
+      "reveal_technique": "signal_follow",
+      "transition_intent": "match-cut bulu tegak -> bulu kucing",
+      "assets": [
+        "ASSET_skin_section",
+        "CHR_kid_xray",
+        "FX_nerve_signal",
+        "NEURO_path",
+        "NEURO_synapse"
+      ],
+      "claims": [
+        "c03"
+      ],
+      "orientation_anchor": "jalur saraf",
+      "camera": "CAM_S10",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        23.2,
+        26.0
+      ],
+      "reveal_reason": "Memperlihatkan perintah yang tak terlihat bergerak dari otak ke kulit",
+      "scientific_disclaimer": "Pulsa cahaya adalah lambang sinyal saraf, bukan benda yang bisa dilihat",
+      "vo_text_spoken_here": "Sinyalnya lari ke otot bulu. Otomatis.",
+      "vo_speech_s": [
+        25.78,
+        28.34
+      ],
+      "vo_cut_s": [
+        25.6,
+        28.47
+      ]
+    },
+    {
+      "id": "S11",
+      "segment": "5 Hewan",
+      "start_frame": 855,
+      "end_frame": 938,
+      "duration_s": 2.8,
+      "beat": "S11",
+      "narration": "Kenapa ada alarm kayak gitu? Liat kucing.",
+      "subject": "punggung kucing",
+      "focal_target": "punggung kucing",
+      "new_information": "Re-hook: bayangan di pintu ternyata kucing yang kaget oleh teriakan anak",
+      "shot_size": "medium",
+      "angle_family": "eye-level three-quarter",
+      "camera_move": "locked",
+      "camera_angle_reason": "Setinggi mata kucing supaya penonton bertemu sumber bayangan",
+      "camera_movement_reason": "Kamera diam; kucing yang bergerak (melompat kaget)",
+      "movement_start": "garis bulu tegak anak (dari S10)",
+      "movement_end": "kucing di ambang pintu",
+      "reveal_technique": "portal_matchcut",
+      "transition_intent": "cut ke kucing mengembang",
+      "assets": [
+        "CHR_cat",
+        "SET_bedroom"
+      ],
+      "claims": [
+        "c07"
+      ],
+      "orientation_anchor": "pintu kamar (sama dengan S02)",
+      "camera": "CAM_S11",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        26.0,
+        29.2
+      ],
+      "reveal_reason": "Menyambungkan bulu manusia dan bulu kucing lewat bentuk yang sama, sekaligus membayar misteri bayangan S02",
+      "geometry_visibility_strategy": "Match-cut di CapCut: garis bulu tegak di akhir S10 disamakan dengan garis punggung kucing di awal S11; dua shot dirender terpisah",
+      "vo_text_spoken_here": "Kenapa ada alarm kayak gitu? Liat kucing.",
+      "vo_speech_s": [
+        28.6,
+        31.22
+      ],
+      "vo_cut_s": [
+        28.47,
+        31.28
+      ]
+    },
+    {
+      "id": "S12",
+      "segment": "5 Hewan",
+      "start_frame": 939,
+      "end_frame": 1027,
+      "duration_s": 2.967,
+      "beat": "S12",
+      "narration": "Bulunya berdiri, badannya keliatan lebih gede.",
+      "subject": "kucing mengembang & bayangannya",
+      "focal_target": "kucing mengembang & bayangannya",
+      "new_information": "Bulu kucing mengembang, punggung melengkung, bayangannya di dinding jadi jauh lebih besar",
+      "shot_size": "full shot",
+      "angle_family": "low-angle hero",
+      "camera_move": "pedestal up",
+      "camera_angle_reason": "Sudut rendah membuat kucing terasa besar seperti yang dirasakan musuhnya",
+      "camera_movement_reason": "Naik pelan memperlihatkan bayangan besar di dinding",
+      "movement_start": "kucing biasa",
+      "movement_end": "kucing mengembang + bayangan besar",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke potongan bulu",
+      "assets": [
+        "CHR_cat",
+        "SET_bedroom"
+      ],
+      "claims": [
+        "c07"
+      ],
+      "orientation_anchor": "kucing",
+      "camera": "CAM_S12",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        29.2,
+        32.0
+      ],
+      "vo_text_spoken_here": "Bulunya berdiri, badannya keliatan lebih gede.",
+      "vo_speech_s": [
+        31.34,
+        34.08
+      ],
+      "vo_cut_s": [
+        31.28,
+        34.23
+      ]
+    },
+    {
+      "id": "S13",
+      "segment": "5 Hewan",
+      "start_frame": 1028,
+      "end_frame": 1104,
+      "duration_s": 2.567,
+      "beat": "S13",
+      "narration": "Bulunya juga nyimpen udara anget, kayak jaket.",
+      "subject": "lapisan udara di antara bulu",
+      "focal_target": "lapisan udara di antara bulu",
+      "new_information": "Fungsi kedua: di antara bulu yang tegak terperangkap lapisan udara hangat dekat kulit",
+      "shot_size": "extreme macro",
+      "angle_family": "side-on cross-section",
+      "camera_move": "truck lateral slow",
+      "camera_angle_reason": "Potongan samping memperlihatkan tebal lapisan udara",
+      "camera_movement_reason": "Truck pelan sepanjang kulit kucing memperlihatkan lapisan yang rata",
+      "movement_start": "bulu rebah, lapisan tipis",
+      "movement_end": "bulu tegak, lapisan hangat tebal",
+      "reveal_technique": "xray_orbit",
+      "transition_intent": "cut ke perbandingan",
+      "assets": [
+        "CHR_cat",
+        "ASSET_fur_section"
+      ],
+      "claims": [
+        "c06"
+      ],
+      "orientation_anchor": "kulit kucing",
+      "camera": "CAM_S13",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        32.0,
+        35.2
+      ],
+      "reveal_reason": "Udara tidak terlihat; potongan dengan warna hangat lembut menunjukkan di mana udara tertahan",
+      "geometry_visibility_strategy": "Material override per shot: kulit kucing dipotong bidang clip, udara = mesh alpha oranye lembut (tanpa volumetrik)",
+      "scientific_disclaimer": "Warna oranye adalah lambang udara hangat; jaket adalah perumpamaan",
+      "vo_text_spoken_here": "Bulunya juga nyimpen udara anget, kayak jaket.",
+      "vo_speech_s": [
+        34.38,
+        36.72
+      ],
+      "vo_cut_s": [
+        34.23,
+        36.81
+      ]
+    },
+    {
+      "id": "S14",
+      "segment": "6 Manusia",
+      "start_frame": 1105,
+      "end_frame": 1166,
+      "duration_s": 2.067,
+      "beat": "S14",
+      "narration": "Tapi bulu urang mah tipis.",
+      "subject": "lengan anak vs punggung kucing",
+      "focal_target": "lengan anak vs punggung kucing",
+      "new_information": "Perbandingan: bulu kucing tebal di samping lengan anak yang bulunya tipis jarang",
+      "shot_size": "medium",
+      "angle_family": "top-down",
+      "camera_move": "locked",
+      "camera_angle_reason": "Tampak atas ortografis = perbandingan adil berdampingan",
+      "camera_movement_reason": "Diam supaya perbandingan dibaca sekilas",
+      "movement_start": "kucing di pangkuan + lengan",
+      "movement_end": "sama",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke bayangan dinding",
+      "assets": [
+        "CHR_kid",
+        "CHR_cat",
+        "SET_bedroom"
+      ],
+      "claims": [
+        "c08"
+      ],
+      "orientation_anchor": "lengan & kucing",
+      "camera": "CAM_S14",
+      "lens_mm_or_ortho": "ortho",
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        35.2,
+        37.6
+      ],
+      "vo_text_spoken_here": "Tapi bulu urang mah tipis.",
+      "vo_speech_s": [
+        36.9,
+        38.74
+      ],
+      "vo_cut_s": [
+        36.81,
+        38.86
+      ]
+    },
+    {
+      "id": "S15",
+      "segment": "6 Manusia",
+      "start_frame": 1167,
+      "end_frame": 1310,
+      "duration_s": 4.8,
+      "beat": "S15",
+      "narration": "Ceuk loba ilmuwan, merinding itu sisa warisan nenek moyang yang lebih berbulu.",
+      "subject": "bayangan anak di dinding",
+      "focal_target": "bayangan anak di dinding",
+      "new_information": "Konsep warisan: bayangan anak di dinding perlahan menebal berbulu, lalu kembali tipis",
+      "shot_size": "medium",
+      "angle_family": "side-on wall",
+      "camera_move": "truck lateral",
+      "camera_angle_reason": "Bayangan di dinding = metafora masa lalu tanpa menggambar urutan evolusi yang keliru",
+      "camera_movement_reason": "Truck menyamping mengikuti bayangan berubah",
+      "movement_start": "bayangan anak normal",
+      "movement_end": "bayangan kembali normal",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke jendela",
+      "assets": [
+        "CHR_kid",
+        "SET_bedroom",
+        "FX_ancestor_shadow"
+      ],
+      "claims": [
+        "c08"
+      ],
+      "orientation_anchor": "dinding kamar",
+      "camera": "CAM_S15",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        37.6,
+        42.9
+      ],
+      "scientific_disclaimer": "Bayangan berbulu adalah metafora umum (nenek moyang mamalia berbulu), bukan rekonstruksi spesies tertentu",
+      "vo_text_spoken_here": "Ceuk loba ilmuwan, merinding itu sisa warisan nenek moyang yang lebih berbulu.",
+      "vo_speech_s": [
+        38.98,
+        43.54
+      ],
+      "vo_cut_s": [
+        38.86,
+        43.65
+      ]
+    },
+    {
+      "id": "S16",
+      "segment": "6 Manusia",
+      "start_frame": 1311,
+      "end_frame": 1440,
+      "duration_s": 4.333,
+      "beat": "S16",
+      "narration": "Alarm ini juga nyala pas kedinginan, atau pas denger lagu yang bikin terharu.",
+      "subject": "anak di jendela + lengan merinding",
+      "focal_target": "anak di jendela + lengan merinding",
+      "new_information": "Pemicu lain yang dialami semua orang: angin dingin dari jendela, lalu anak mendengar lagu yang mengharukan di earphone dan lengannya bintil",
+      "shot_size": "medium",
+      "angle_family": "high-angle over-shoulder",
+      "camera_move": "crane down",
+      "camera_angle_reason": "Dari atas jendela turun ke anak = pindah dari dunia luar yang dingin ke reaksi tubuh",
+      "camera_movement_reason": "Crane turun berakhir di lengan yang mulai bintil",
+      "movement_start": "tirai berkibar",
+      "movement_end": "lengan anak merinding",
+      "reveal_technique": "none",
+      "transition_intent": "cut kembali ke komposisi S01",
+      "assets": [
+        "CHR_kid",
+        "SET_bedroom",
+        "PROP_earphone"
+      ],
+      "claims": [
+        "c05"
+      ],
+      "orientation_anchor": "jendela",
+      "camera": "CAM_S16",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        42.9,
+        48.6
+      ],
+      "vo_text_spoken_here": "Alarm ini juga nyala pas kedinginan, atau pas denger lagu yang bikin terharu.",
+      "vo_speech_s": [
+        43.76,
+        47.86
+      ],
+      "vo_cut_s": [
+        43.65,
+        47.99
+      ]
+    },
+    {
+      "id": "S17",
+      "segment": "7 Penutup",
+      "start_frame": 1441,
+      "end_frame": 1624,
+      "duration_s": 6.133,
+      "beat": "S17",
+      "narration": "Jadi kalau bulu kuduk berdiri lagi, itu bukan jurig. Itu badan maneh yang lagi siaga.",
+      "subject": "tengkuk anak -> anak tersenyum dengan kucing",
+      "focal_target": "tengkuk anak -> anak tersenyum dengan kucing",
+      "new_information": "Loop ke frame pertama: bulu kuduk rebah lagi, kamera mundur, anak santai memeluk kucing",
+      "shot_size": "extreme macro to medium",
+      "angle_family": "profile macro to eye-level",
+      "camera_move": "dolly-out reveal",
+      "camera_angle_reason": "Mulai dari komposisi S01 yang sama supaya terasa loop",
+      "camera_movement_reason": "Dolly-out membuka konteks yang menenangkan",
+      "movement_start": "komposisi S01 (bulu tegak)",
+      "movement_end": "anak & kucing santai",
+      "reveal_technique": "none",
+      "transition_intent": "akhir video; frame terakhir menyambung ke S01 saat TikTok mengulang (loop)",
+      "assets": [
+        "CHR_kid",
+        "CHR_cat",
+        "SET_bedroom",
+        "FX_hair_strands"
+      ],
+      "claims": [
+        "c12",
+        "c11"
+      ],
+      "orientation_anchor": "tengkuk anak (sama S01)",
+      "camera": "CAM_S17",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 1080x1920 9:16 safe area; tanpa overlay/teks/label; 1 shot = 1 MP4; seram lewat suasana, tanpa jumpscare",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check dikonfirmasi 28 Nov 2026)",
+      "prov_time_s": [
+        48.6,
+        55.1
+      ],
+      "vo_text_spoken_here": "Jadi kalau bulu kuduk berdiri lagi, itu bukan jurig. Itu badan maneh yang lagi siaga.",
+      "vo_speech_s": [
+        48.12,
+        53.82
+      ],
+      "vo_cut_s": [
+        47.99,
+        54.126
+      ]
+    }
+  ],
+  "voiceover": {
+    "file": "voice over.mp3",
+    "duration_s": 54.126
+  }
+}

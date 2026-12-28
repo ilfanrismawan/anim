@@ -1,0 +1,440 @@
+[
+  {
+    "frame": 1227,
+    "event": "NO_TOUCH",
+    "x": null,
+    "y": null,
+    "valid": false,
+    "detected": false,
+    "ui": null,
+    "target": null,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1228,
+    "event": "NO_TOUCH",
+    "x": null,
+    "y": null,
+    "valid": false,
+    "detected": false,
+    "ui": null,
+    "target": null,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1229,
+    "event": "TOUCH_BEGIN",
+    "x": 0.1999094603077668,
+    "y": 0.6600920554814015,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.6403141617774963
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1230,
+    "event": "TOUCH_MOVE",
+    "x": 0.1999094590372994,
+    "y": 0.6600919955322624,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.6403139233589172
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1231,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939603929686,
+    "y": 0.6600920551869807,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403141617774963
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1232,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1233,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1234,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1235,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1236,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1237,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1238,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1239,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1240,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1241,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1242,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1243,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1244,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1245,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1246,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1247,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1248,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1249,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1250,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1251,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1252,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1253,
+    "event": "TOUCH_MOVE",
+    "x": 0.19990939730978807,
+    "y": 0.6600921151360921,
+    "valid": true,
+    "detected": true,
+    "ui": [
+      -0.5565129518508911,
+      0.6403144001960754
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1254,
+    "event": "TOUCH_END",
+    "x": 0.19990945649640884,
+    "y": 0.6600918756339114,
+    "valid": true,
+    "detected": false,
+    "ui": [
+      -0.5565128326416016,
+      0.640313446521759
+    ],
+    "target": 0,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1255,
+    "event": "NO_TOUCH",
+    "x": null,
+    "y": null,
+    "valid": false,
+    "detected": false,
+    "ui": null,
+    "target": null,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  },
+  {
+    "frame": 1256,
+    "event": "NO_TOUCH",
+    "x": null,
+    "y": null,
+    "valid": false,
+    "detected": false,
+    "ui": null,
+    "target": null,
+    "source": "Task06 TOUCH_OutputEvent + get_processing_state",
+    "estimate_valid": true
+  }
+]

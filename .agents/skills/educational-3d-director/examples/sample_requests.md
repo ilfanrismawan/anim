@@ -10,5 +10,5 @@
 ## Fact discovery / mystery series
 $educational-3d-director Cari 20 fakta unik tentang benda sehari-hari yang sering dilihat orang tetapi cara kerjanya belum diketahui. Verifikasi sumber terlebih dahulu, nilai curiosity gap dan potensi 3D, lalu buat storyboard 60 detik tanpa CTA. Jangan membuat asset sebelum research gate lolos.
 
-## Postproduction CapCut Pro
-$educational-3d-director Dari shot_plan.json dan render Blender yang sudah ada, siapkan edit_decisions.csv, SRT bila timing subtitle tersedia, instruksi FFmpeg dan handoff untuk CapCut Pro. Jangan mengklaim bisa membuat project CapCut native.
+## Postproduction Editor Video
+$educational-3d-director Dari shot_plan.json dan render Blender yang sudah ada, masukkan shot, VO, subtitle, dan SFX ke Editor Video dengan tools/post/masuk_editor.py lalu laporkan hasilnya.

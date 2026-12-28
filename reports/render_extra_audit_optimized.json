@@ -1,0 +1,239 @@
+{
+  "file_textures": [
+    {
+      "name": "14 pro max screen.png",
+      "available": true,
+      "packed": true
+    },
+    {
+      "name": "UI_ActualDisplayFootprintMask",
+      "available": true,
+      "packed": true
+    }
+  ],
+  "world_volume_links": {
+    "FIELD_StudioWorld": false,
+    "WORLD08_Everyday": false,
+    "WORLD08_Product": false,
+    "WORLD08_Technical": false
+  },
+  "shader_material_count": 126,
+  "local_adapters": [
+    {
+      "source": "MAT_CoverGlass",
+      "local_copy": "OPT_MAT_CoverGlass",
+      "ui_depth_fix": false,
+      "thin_glass": true
+    },
+    {
+      "source": "MAT_CoverGlass_Edge",
+      "local_copy": "OPT_MAT_CoverGlass_Edge",
+      "ui_depth_fix": false,
+      "thin_glass": true
+    },
+    {
+      "source": "MAT_Electrode_Insulator",
+      "local_copy": "OPT_MAT_Electrode_Insulator",
+      "ui_depth_fix": false,
+      "thin_glass": true
+    },
+    {
+      "source": "MAT_OpticalBonding",
+      "local_copy": "OPT_MAT_OpticalBonding",
+      "ui_depth_fix": false,
+      "thin_glass": true
+    },
+    {
+      "source": "MAT_TouchSensor",
+      "local_copy": "OPT_MAT_TouchSensor",
+      "ui_depth_fix": false,
+      "thin_glass": true
+    },
+    {
+      "source": "MAT_UI_Card",
+      "local_copy": "OPT_MAT_UI_Card",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GallerySky0",
+      "local_copy": "OPT_MAT_UI_GallerySky0",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GallerySky1",
+      "local_copy": "OPT_MAT_UI_GallerySky1",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GallerySky2",
+      "local_copy": "OPT_MAT_UI_GallerySky2",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GallerySky3",
+      "local_copy": "OPT_MAT_UI_GallerySky3",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GallerySky4",
+      "local_copy": "OPT_MAT_UI_GallerySky4",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GallerySky5",
+      "local_copy": "OPT_MAT_UI_GallerySky5",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GalleryTerrain0",
+      "local_copy": "OPT_MAT_UI_GalleryTerrain0",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GalleryTerrain1",
+      "local_copy": "OPT_MAT_UI_GalleryTerrain1",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GalleryTerrain2",
+      "local_copy": "OPT_MAT_UI_GalleryTerrain2",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GalleryTerrain3",
+      "local_copy": "OPT_MAT_UI_GalleryTerrain3",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GalleryTerrain4",
+      "local_copy": "OPT_MAT_UI_GalleryTerrain4",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_GalleryTerrain5",
+      "local_copy": "OPT_MAT_UI_GalleryTerrain5",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconBrowser",
+      "local_copy": "OPT_MAT_UI_IconBrowser",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconCalculator",
+      "local_copy": "OPT_MAT_UI_IconCalculator",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconCamera",
+      "local_copy": "OPT_MAT_UI_IconCamera",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconClock",
+      "local_copy": "OPT_MAT_UI_IconClock",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconFiles",
+      "local_copy": "OPT_MAT_UI_IconFiles",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconGallery",
+      "local_copy": "OPT_MAT_UI_IconGallery",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconMaps",
+      "local_copy": "OPT_MAT_UI_IconMaps",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconMessages",
+      "local_copy": "OPT_MAT_UI_IconMessages",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconMusic",
+      "local_copy": "OPT_MAT_UI_IconMusic",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconNotes",
+      "local_copy": "OPT_MAT_UI_IconNotes",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconSettings",
+      "local_copy": "OPT_MAT_UI_IconSettings",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_IconWeather",
+      "local_copy": "OPT_MAT_UI_IconWeather",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_Ink",
+      "local_copy": "OPT_MAT_UI_Ink",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_Muted",
+      "local_copy": "OPT_MAT_UI_Muted",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_Paper",
+      "local_copy": "OPT_MAT_UI_Paper",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_TechnicalCaption",
+      "local_copy": "OPT_MAT_UI_TechnicalCaption",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_Wallpaper",
+      "local_copy": "OPT_MAT_UI_Wallpaper",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    },
+    {
+      "source": "MAT_UI_WarmWhite",
+      "local_copy": "OPT_MAT_UI_WarmWhite",
+      "ui_depth_fix": true,
+      "thin_glass": false
+    }
+  ]
+}

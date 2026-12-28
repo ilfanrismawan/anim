@@ -1,0 +1,18 @@
+{
+  "shot_id": "SHOT_04",
+  "status": "RENDERED_QA_PASSED_WAITING_FOR_CAPCUT",
+  "engine": "BLENDER_EEVEE",
+  "blender_version": "5.2.3 LTS",
+  "resolution": "1080x1920",
+  "fps": 60,
+  "frames": 114,
+  "source_frame_range": "619-732",
+  "duration_seconds": 1.9,
+  "samples": 32,
+  "codec": "H.264 / yuv420p",
+  "video_file": "S04_holder_motor_full_1080x1920_60fps.mp4",
+  "scene_file": "shot_04_full_60fps_1080.blend",
+  "visual_qa": "Macro close-up shows both side pads contacting the phone. No hand or explanatory overlays appear.",
+  "audio": "none; narration and sound remain in CapCut",
+  "capcut_import_confirmed": false
+}

@@ -1,0 +1,42 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_03\\asset.py",
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 12,
+  "meshes": 9,
+  "faces": 450,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.318,
+   -0.2,
+   -0.0959
+  ],
+  "bbox_max": [
+   0.318,
+   0.2,
+   0.425
+  ],
+  "dims_m": [
+   0.636,
+   0.4,
+   0.5209
+  ],
+  "no_material": [],
+  "floating_parts": [],
+  "issues": [
+   "Asset does not rest on the ground: lowest point z=-0.096 m (should be 0). Shift the parts that reach z=-0.096 by +0.096 m in Z (move the parts, not the root)."
+  ]
+ },
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_03\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_03\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_03\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_03\\view_top34.png"
+ ],
+ "blender": "5.2.3 LTS",
+ "exec_seconds": 0.15,
+ "blend": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_03\\asset.blend",
+ "total_seconds": 3.46
+}

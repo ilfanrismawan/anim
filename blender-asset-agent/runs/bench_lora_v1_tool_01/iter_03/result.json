@@ -1,0 +1,8 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_tool_01\\iter_03\\asset.py",
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_tool_01\\iter_03\\asset.py\", line 21, in <module>\n    am3d.rod(\"HandleShaft\", (0, -head_height / 2, handle_length + head_thickness / 2), (0, -head_height / 2, handle_length + head_thickness / 2 + 0.01), radius=head_diameter / 2, mat=head_mat)\n                                                                                                                                                                ^^^^^^^^^^^^^\nNameError: name 'head_diameter' is not defined. Did you mean: 'handle_diameter'?\n",
+ "checks": {},
+ "renders": [],
+ "blender": "5.2.3 LTS"
+}

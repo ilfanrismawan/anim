@@ -1,0 +1,17 @@
+iPhone ini nggak dicolok kabel. Tapi baterainya terisi. Energinya masuk lewat mana?
+
+Charger-nya tetap terhubung listrik. Sambungan tanpa kabel cuma ada antara charger dan iPhone.
+
+Di dalam charger ada kumparan. Rangkaian elektronik mengalirkan arus bolak-balik, menghasilkan medan magnet yang terus berubah.
+
+Medan ini menjangkau kumparan penerima di balik bodi iPhone, lalu menimbulkan tegangan. Kedua kumparannya bahkan nggak saling bersentuhan.
+
+Penyearah mengubah listrik bolak-balik tadi menjadi arus searah. Lalu, rangkaian pengisian mengatur daya yang masuk ke baterai.
+
+Energinya kemudian disimpan secara kimia. Jadi, bukan elektron yang melompat dari charger, menyeberang celah, langsung masuk ke baterai.
+
+Magnet MagSafe membantu kedua kumparan tetap sejajar. Tugasnya menjaga posisi. Energi pengisiannya tetap berasal dari listrik charger.
+
+Sebagian energi berubah menjadi panas. Posisi yang kurang pas juga bisa mengganggu transfer.
+
+Kabel berhenti di charger. Medan magnet meneruskan transfer energinya.

@@ -1,0 +1,21 @@
+{
+  "validate_shot_diversity": {
+    "errors": [],
+    "warnings": []
+  },
+  "validate_virtual_cinematography": {
+    "errors": [],
+    "warnings": []
+  },
+  "exact_user_script_preserved": true,
+  "contiguous_frames": true,
+  "total_frames": 2445,
+  "total_shots": 22,
+  "audio_duration_seconds": 81.475875,
+  "picture_duration_seconds": 81.5,
+  "editorial_timing_review_required": true,
+  "blender_opened": false,
+  "models_created": false,
+  "renders_created": false,
+  "note": "Structural validation passed; does not certify actual motion, factual reconstruction, or word-perfect audio alignment."
+}

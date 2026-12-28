@@ -1,0 +1,20 @@
+{
+  "source_download": "C:\\Users\\user\\Downloads\\Wireless_Charging_iPhone_Final_v002.mp4",
+  "final_video": "D:\\Anim\\productions\\wireless_final_v002\\master\\wireless_v002_CapCut_Final.mp4",
+  "bytes": 32085336,
+  "sha256": "89ff8d4e971da99d6b00b6b625fdc160c4f08c727e4877ddcb4c5c9dc907f2af",
+  "decode_passed": true,
+  "frames": 2020,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "black_intervals": [],
+  "audio": {
+    "mean_volume": -21.6,
+    "max_volume": -5.5
+  },
+  "CapCut_export": true,
+  "export_quality": "High quality"
+}

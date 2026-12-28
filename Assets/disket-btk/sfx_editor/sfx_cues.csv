@@ -1,0 +1,81 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.020,di-chat,notif_chat,../../capcut_handoff/sfx/sfx_01_notif_chat.mp3,-8,0.46361
+2,2.900,JUJUR,chat_masuk,../../capcut_handoff/sfx/sfx_02_chat_masuk.mp3,-13,0.21008
+3,3.980,file,chat_masuk,../../capcut_handoff/sfx/sfx_03_chat_masuk.mp3,-14,0.18724
+4,9.220,kasus nyata,lampu_meja_nyala,../../capcut_handoff/sfx/sfx_04_lampu_meja_nyala.mp3,-9,0.80681
+5,9.420,kasus nyata,surat_mendarat,../../capcut_handoff/sfx/sfx_05_surat_mendarat.mp3,-11,0.80681
+6,10.400,Sepuluh orang,dengung_lampu,../../capcut_handoff/sfx/sfx_06_dengung_lampu.mp3,-25,0.06814
+7,12.990,Puluhan tahun,map_jatuh_di_arsip,../../capcut_handoff/sfx/sfx_07_map_jatuh_di_arsip.mp3,-4,0.76433
+8,16.480,siapa dia,surat_diangkat,../../capcut_handoff/sfx/sfx_08_surat_diangkat.mp3,-14,0.65773
+9,17.040,sebelum,paku_papan,../../capcut_handoff/sfx/sfx_09_paku_papan.mp3,-9,0.80681
+10,18.160,Ath-thaabi'atu,printer_bergetar,../../capcut_handoff/sfx/sfx_10_printer_bergetar.mp3,-17,0.24347
+11,18.900,al-qahwah,cangkir_bergetar,../../capcut_handoff/sfx/sfx_11_cangkir_bergetar.mp3,-24,0.36715
+12,19.600,al-qahwah,cangkir_bergetar,../../capcut_handoff/sfx/sfx_12_cangkir_bergetar.mp3,-24,0.36715
+13,20.200,al-qahwah,cangkir_bergetar,../../capcut_handoff/sfx/sfx_13_cangkir_bergetar.mp3,-24,0.36715
+14,20.800,malam,jangkrik_malam,../../capcut_handoff/sfx/sfx_14_jangkrik_malam.mp3,-27,0.07511
+15,21.150,Suratnya,surat_diselipkan,../../capcut_handoff/sfx/sfx_15_surat_diselipkan.mp3,-12,0.71261
+16,22.880,kotak sereal,kotak_sereal_diangkat,../../capcut_handoff/sfx/sfx_16_kotak_sereal_diangkat.mp3,-12,0.80681
+17,23.720,kotak sereal,kotak_ditaruh_di_bak,../../capcut_handoff/sfx/sfx_17_kotak_ditaruh_di_bak.mp3,-8,0.80681
+18,25.060,dibuang,kotak_diguncang,../../capcut_handoff/sfx/sfx_18_kotak_diguncang.mp3,-14,0.80681
+19,25.600,dibuang,kotak_dilempar,../../capcut_handoff/sfx/sfx_19_kotak_dilempar.mp3,-14,0.44107
+20,26.160,iseng,masuk_tong_sampah,../../capcut_handoff/sfx/sfx_20_masuk_tong_sampah.mp3,-9,0.47357
+21,26.900,bongkar,tutup_tong_dibuka,../../capcut_handoff/sfx/sfx_21_tutup_tong_dibuka.mp3,-9,0.80681
+22,27.720,tempat sampah,sampah_dibongkar,../../capcut_handoff/sfx/sfx_22_sampah_dibongkar.mp3,-13,0.80681
+23,28.010,tempat sampah,sampah_dibongkar,../../capcut_handoff/sfx/sfx_23_sampah_dibongkar.mp3,-13,0.66002
+24,28.300,tempat sampah,sampah_dibongkar,../../capcut_handoff/sfx/sfx_24_sampah_dibongkar.mp3,-13,0.64337
+25,28.590,tempat sampah,sampah_dibongkar,../../capcut_handoff/sfx/sfx_25_sampah_dibongkar.mp3,-13,0.63173
+26,29.020,ketemu,surat_terangkat,../../capcut_handoff/sfx/sfx_26_surat_terangkat.mp3,-9,0.80681
+27,30.300,CCTV,dengung_monitor,../../capcut_handoff/sfx/sfx_27_dengung_monitor.mp3,-25,0.07993
+28,30.900,CCTV,kenop_diputar,../../capcut_handoff/sfx/sfx_28_kenop_diputar.mp3,-12,0.66998
+29,31.400,CCTV,kenop_diputar,../../capcut_handoff/sfx/sfx_29_kenop_diputar.mp3,-12,0.64312
+30,31.900,CCTV,kenop_diputar,../../capcut_handoff/sfx/sfx_30_kenop_diputar.mp3,-12,0.74721
+31,32.620,jip hitam,jip_masuk,../../capcut_handoff/sfx/sfx_31_jip_masuk.mp3,-12,0.49435
+32,33.700,CCTV,dengung_monitor,../../capcut_handoff/sfx/sfx_32_dengung_monitor.mp3,-25,0.07525
+33,34.320,Orangnya,langkah_kaki,../../capcut_handoff/sfx/sfx_33_langkah_kaki.mp3,-18,0.45122
+34,34.560,Orangnya,langkah_kaki,../../capcut_handoff/sfx/sfx_34_langkah_kaki.mp3,-18,0.47278
+35,34.800,Orangnya,langkah_kaki,../../capcut_handoff/sfx/sfx_35_langkah_kaki.mp3,-18,0.45122
+36,35.080,nggak dikenali,rekaman_dijeda,../../capcut_handoff/sfx/sfx_36_rekaman_dijeda.mp3,-9,0.80681
+37,36.520,iklan koran,mesin_cetak_koran,../../capcut_handoff/sfx/sfx_37_mesin_cetak_koran.mp3,-15,0.63554
+38,39.620,kalimat,jari_di_koran,../../capcut_handoff/sfx/sfx_38_jari_di_koran.mp3,-17,0.45704
+39,39.950,kalimat,jari_di_koran,../../capcut_handoff/sfx/sfx_39_jari_di_koran.mp3,-18,0.39573
+40,41.620,"Rex, aman",iklan_dilingkari,../../capcut_handoff/sfx/sfx_40_iklan_dilingkari.mp3,-10,0.54651
+41,43.340,bohong,koran_ditaruh,../../capcut_handoff/sfx/sfx_41_koran_ditaruh.mp3,-9,0.80681
+42,45.100,menunggu,detik_jam,../../capcut_handoff/sfx/sfx_42_detik_jam.mp3,-15,0.48479
+43,45.900,menunggu,detik_jam,../../capcut_handoff/sfx/sfx_43_detik_jam.mp3,-15,0.66176
+44,46.660,Satu minggu,kalender_disobek,../../capcut_handoff/sfx/sfx_44_kalender_disobek.mp3,-8,0.80681
+45,46.700,menunggu,detik_jam,../../capcut_handoff/sfx/sfx_45_detik_jam.mp3,-15,0.48479
+46,47.500,menunggu,detik_jam,../../capcut_handoff/sfx/sfx_46_detik_jam.mp3,-15,0.66176
+47,47.680,Dua minggu,kalender_disobek,../../capcut_handoff/sfx/sfx_47_kalender_disobek.mp3,-8,0.80681
+48,48.300,menunggu,detik_jam,../../capcut_handoff/sfx/sfx_48_detik_jam.mp3,-15,0.48479
+49,49.100,menunggu,detik_jam,../../capcut_handoff/sfx/sfx_49_detik_jam.mp3,-15,0.66176
+50,49.820,paket datang,ban_berjalan,../../capcut_handoff/sfx/sfx_50_ban_berjalan.mp3,-16,0.33525
+51,51.880,stasiun TV,paket_berhenti,../../capcut_handoff/sfx/sfx_51_paket_berhenti.mp3,-9,0.80681
+52,52.880,Di dalamnya,kardus_dibuka,../../capcut_handoff/sfx/sfx_52_kardus_dibuka.mp3,-8,0.48551
+53,55.140,masukkan,disket_menyentuh_slot,../../capcut_handoff/sfx/sfx_53_disket_menyentuh_slot.mp3,-13,0.80681
+54,55.240,masukkan,disket_meluncur,../../capcut_handoff/sfx/sfx_54_disket_meluncur.mp3,-14,0.29703
+55,55.840,komputer,disket_terkunci,../../capcut_handoff/sfx/sfx_55_disket_terkunci.mp3,-5,0.67169
+56,55.980,komputer,disket_dibaca,../../capcut_handoff/sfx/sfx_56_disket_dibaca.mp3,-13,0.39025
+57,57.400,komputer,kipas_komputer,../../capcut_handoff/sfx/sfx_57_kipas_komputer.mp3,-25,0.10531
+58,58.200,terbaca,klik_mouse,../../capcut_handoff/sfx/sfx_58_klik_mouse.mp3,-6,0.80681
+59,59.660,Kamu buka,klik_mouse,../../capcut_handoff/sfx/sfx_59_klik_mouse.mp3,-9,0.80681
+60,61.790,ini tes,tombol_ditekan,../../capcut_handoff/sfx/sfx_60_tombol_ditekan.mp3,-11,0.80681
+61,63.300,Nggak ada alamat,disket_dibalik,../../capcut_handoff/sfx/sfx_61_disket_dibalik.mp3,-10,0.80681
+62,65.320,petunjuk,kartu_dicabut,../../capcut_handoff/sfx/sfx_62_kartu_dicabut.mp3,-10,0.80681
+63,66.240,hapus,laci_ditutup,../../capcut_handoff/sfx/sfx_63_laci_ditutup.mp3,-11,0.61980
+64,67.620,satu hal,lengan_menjulur,../../capcut_handoff/sfx/sfx_64_lengan_menjulur.mp3,-17,0.24011
+65,69.920,File,kertas_terangkat,../../capcut_handoff/sfx/sfx_65_kertas_terangkat.mp3,-13,0.70377
+66,71.050,catatan,kertas_dibalik,../../capcut_handoff/sfx/sfx_66_kertas_dibalik.mp3,-9,0.80681
+67,73.610,Dennis,nama_muncul,../../capcut_handoff/sfx/sfx_67_nama_muncul.mp3,-13,0.40776
+68,74.720,hapus,buku_ditarik,../../capcut_handoff/sfx/sfx_68_buku_ditarik.mp3,-11,0.34306
+69,75.680,masih bisa dibaca,buku_dibuka,../../capcut_handoff/sfx/sfx_69_buku_dibuka.mp3,-9,0.80681
+70,76.900,tempat dia bikin file,ruangan_kosong,../../capcut_handoff/sfx/sfx_70_ruangan_kosong.mp3,-21,0.17706
+71,79.800,rumahnya,mesin_mobil_diam,../../capcut_handoff/sfx/sfx_71_mesin_mobil_diam.mp3,-20,0.21211
+72,79.900,rumahnya,jangkrik_malam,../../capcut_handoff/sfx/sfx_72_jangkrik_malam.mp3,-29,0.05966
+73,84.840,cocok,dna_cocok,../../capcut_handoff/sfx/sfx_73_dna_cocok.mp3,-13,0.78781
+74,85.700,ditangkap,jangkrik_malam,../../capcut_handoff/sfx/sfx_74_jangkrik_malam.mp3,-28,0.06570
+75,86.780,ditangkap,borgol_terkunci,../../capcut_handoff/sfx/sfx_75_borgol_terkunci.mp3,-5,0.75514
+76,87.080,ditangkap,borgol_terkunci,../../capcut_handoff/sfx/sfx_76_borgol_terkunci.mp3,-7,0.60134
+77,88.100,TEPUK TANGAN,tepuk_tangan,../../capcut_handoff/sfx/sfx_77_tepuk_tangan.mp3,-6,0.80681
+78,88.520,TEPUK TANGAN,tepuk_tangan,../../capcut_handoff/sfx/sfx_78_tepuk_tangan.mp3,-6,0.80681
+79,88.760,chat baru,notif_chat,../../capcut_handoff/sfx/sfx_79_notif_chat.mp3,-7,0.52018
+80,88.940,TEPUK TANGAN,tepuk_tangan,../../capcut_handoff/sfx/sfx_80_tepuk_tangan.mp3,-6,0.80681

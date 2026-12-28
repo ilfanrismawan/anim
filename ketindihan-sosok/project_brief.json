@@ -1,0 +1,28 @@
+{
+  "topic": "Naha pas ketindihan sok aya sosok?",
+  "niche": "horror-science sleep (channel horor edukasi, bahasa dihijiin)",
+  "audience": "remaja & anak muda Jawa Barat (paham Sunda gaul); bukan anak 7 tahun",
+  "language": "campur Sunda-Indonesia (bahasa dihijiin) + 1 kalimat Arab random",
+  "narrative_question": "Naha pas ketindihan sok aya sosok?",
+  "duration_seconds": 85,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "Clay/Stylized 3D, kamar malam atmosferik (aset ketindihan dipakai ulang)",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": null,
+  "existing_assets_to_inspect": [
+    "../ketindihan/assets/SET_bedroom.blend",
+    "../ketindihan/assets/CHR_kid.blend",
+    "../ketindihan/assets/FX_dream.blend",
+    "../ketindihan/assets/ASSET_neuro.blend",
+    "../ketindihan/assets/ASSET_xray.blend"
+  ],
+  "scientific_claims_to_verify": "lihat research/claims.json (k01-k14, lolos validate --strict)",
+  "production_status": "Fase 0 selesai; Fase 1 draf (script_vo.md, storyboard.md) menunggu cek pemilik channel",
+  "posting_mode": "balasan komentar di video ketindihan, cerita mandiri, tanpa Part 2"
+}

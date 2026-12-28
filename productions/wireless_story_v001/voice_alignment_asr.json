@@ -1,0 +1,1053 @@
+{
+  "language": "id",
+  "duration": 67.3175625,
+  "method": "Local faster-whisper small int8; machine alignment, not authoritative transcript. User script remains authoritative.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.82,
+      "text": " Ipon Ie telik colokable.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.42,
+          "word": " Ipon",
+          "probability": 0.750169704357783
+        },
+        {
+          "start": 0.42,
+          "end": 0.82,
+          "word": " Ie",
+          "probability": 0.3141677677631378
+        },
+        {
+          "start": 0.82,
+          "end": 1.08,
+          "word": " telik",
+          "probability": 0.30705510824918747
+        },
+        {
+          "start": 1.08,
+          "end": 1.82,
+          "word": " colokable.",
+          "probability": 0.39734281102816266
+        }
+      ]
+    },
+    {
+      "start": 2.18,
+      "end": 3.5,
+      "text": " Innamah shududu!",
+      "words": [
+        {
+          "start": 2.18,
+          "end": 2.86,
+          "word": " Innamah",
+          "probability": 0.2822612151503563
+        },
+        {
+          "start": 2.86,
+          "end": 3.5,
+          "word": " shududu!",
+          "probability": 0.6443828642368317
+        }
+      ]
+    },
+    {
+      "start": 3.8,
+      "end": 5.22,
+      "text": " Tapi baterena terisi.",
+      "words": [
+        {
+          "start": 3.8,
+          "end": 4.26,
+          "word": " Tapi",
+          "probability": 0.8975071310997009
+        },
+        {
+          "start": 4.26,
+          "end": 4.7,
+          "word": " baterena",
+          "probability": 0.3163384720683098
+        },
+        {
+          "start": 4.7,
+          "end": 5.22,
+          "word": " terisi.",
+          "probability": 0.933754950761795
+        }
+      ]
+    },
+    {
+      "start": 5.68,
+      "end": 7.0,
+      "text": " Listrik namasuk lewat mana?",
+      "words": [
+        {
+          "start": 5.68,
+          "end": 6.12,
+          "word": " Listrik",
+          "probability": 0.8032633066177368
+        },
+        {
+          "start": 6.12,
+          "end": 6.5,
+          "word": " namasuk",
+          "probability": 0.6603620946407318
+        },
+        {
+          "start": 6.5,
+          "end": 6.72,
+          "word": " lewat",
+          "probability": 0.9443786442279816
+        },
+        {
+          "start": 6.72,
+          "end": 7.0,
+          "word": " mana?",
+          "probability": 0.9759097695350647
+        }
+      ]
+    },
+    {
+      "start": 7.5,
+      "end": 9.42,
+      "text": " Innamah Koli, innamah Kola.",
+      "words": [
+        {
+          "start": 7.5,
+          "end": 8.02,
+          "word": " Innamah",
+          "probability": 0.805209219455719
+        },
+        {
+          "start": 8.02,
+          "end": 8.32,
+          "word": " Koli,",
+          "probability": 0.5226814672350883
+        },
+        {
+          "start": 8.68,
+          "end": 9.12,
+          "word": " innamah",
+          "probability": 0.9212759534517924
+        },
+        {
+          "start": 9.12,
+          "end": 9.42,
+          "word": " Kola.",
+          "probability": 0.6333691477775574
+        }
+      ]
+    },
+    {
+      "start": 9.82,
+      "end": 11.86,
+      "text": " Chargernya tetap terhubung ke listrik.",
+      "words": [
+        {
+          "start": 9.82,
+          "end": 10.38,
+          "word": " Chargernya",
+          "probability": 0.7386077344417572
+        },
+        {
+          "start": 10.38,
+          "end": 10.78,
+          "word": " tetap",
+          "probability": 0.8104972839355469
+        },
+        {
+          "start": 10.78,
+          "end": 11.26,
+          "word": " terhubung",
+          "probability": 0.9947153478860855
+        },
+        {
+          "start": 11.26,
+          "end": 11.38,
+          "word": " ke",
+          "probability": 0.9162808656692505
+        },
+        {
+          "start": 11.38,
+          "end": 11.86,
+          "word": " listrik.",
+          "probability": 0.9434878528118134
+        }
+      ]
+    },
+    {
+      "start": 12.3,
+      "end": 15.7,
+      "text": " Sambungan tanpa kabel cuma ada antara charger dan iPhone.",
+      "words": [
+        {
+          "start": 12.3,
+          "end": 12.8,
+          "word": " Sambungan",
+          "probability": 0.9650247991085052
+        },
+        {
+          "start": 12.8,
+          "end": 13.06,
+          "word": " tanpa",
+          "probability": 0.9880885183811188
+        },
+        {
+          "start": 13.06,
+          "end": 13.46,
+          "word": " kabel",
+          "probability": 0.9471411108970642
+        },
+        {
+          "start": 13.46,
+          "end": 13.8,
+          "word": " cuma",
+          "probability": 0.7027711272239685
+        },
+        {
+          "start": 13.8,
+          "end": 14.14,
+          "word": " ada",
+          "probability": 0.9876151084899902
+        },
+        {
+          "start": 14.14,
+          "end": 14.48,
+          "word": " antara",
+          "probability": 0.9955697357654572
+        },
+        {
+          "start": 14.48,
+          "end": 14.86,
+          "word": " charger",
+          "probability": 0.9853019118309021
+        },
+        {
+          "start": 14.86,
+          "end": 15.26,
+          "word": " dan",
+          "probability": 0.98972088098526
+        },
+        {
+          "start": 15.26,
+          "end": 15.7,
+          "word": " iPhone.",
+          "probability": 0.6263793110847473
+        }
+      ]
+    },
+    {
+      "start": 16.2,
+      "end": 17.78,
+      "text": " Di dalam charger ada kumparan.",
+      "words": [
+        {
+          "start": 16.2,
+          "end": 16.34,
+          "word": " Di",
+          "probability": 0.6667283177375793
+        },
+        {
+          "start": 16.34,
+          "end": 16.54,
+          "word": " dalam",
+          "probability": 0.9930847883224487
+        },
+        {
+          "start": 16.54,
+          "end": 16.94,
+          "word": " charger",
+          "probability": 0.9904806017875671
+        },
+        {
+          "start": 16.94,
+          "end": 17.28,
+          "word": " ada",
+          "probability": 0.9294644594192505
+        },
+        {
+          "start": 17.28,
+          "end": 17.78,
+          "word": " kumparan.",
+          "probability": 0.988868792851766
+        }
+      ]
+    },
+    {
+      "start": 18.26,
+      "end": 20.9,
+      "text": " Rangkayan elektronik mengalirkan arus bolak-balik,",
+      "words": [
+        {
+          "start": 18.26,
+          "end": 18.66,
+          "word": " Rangkayan",
+          "probability": 0.7637588083744049
+        },
+        {
+          "start": 18.66,
+          "end": 19.26,
+          "word": " elektronik",
+          "probability": 0.9234834909439087
+        },
+        {
+          "start": 19.26,
+          "end": 19.8,
+          "word": " mengalirkan",
+          "probability": 0.9798126369714737
+        },
+        {
+          "start": 19.8,
+          "end": 20.14,
+          "word": " arus",
+          "probability": 0.9660102427005768
+        },
+        {
+          "start": 20.14,
+          "end": 20.54,
+          "word": " bolak",
+          "probability": 0.9378179013729095
+        },
+        {
+          "start": 20.54,
+          "end": 20.9,
+          "word": "-balik,",
+          "probability": 0.7614763279755911
+        }
+      ]
+    },
+    {
+      "start": 21.08,
+      "end": 23.34,
+      "text": " menghasilkan medan magnet yang terus berubah.",
+      "words": [
+        {
+          "start": 21.08,
+          "end": 21.6,
+          "word": " menghasilkan",
+          "probability": 0.9869376718997955
+        },
+        {
+          "start": 21.6,
+          "end": 21.84,
+          "word": " medan",
+          "probability": 0.9156429469585419
+        },
+        {
+          "start": 21.84,
+          "end": 22.22,
+          "word": " magnet",
+          "probability": 0.9789005517959595
+        },
+        {
+          "start": 22.22,
+          "end": 22.48,
+          "word": " yang",
+          "probability": 0.9919186234474182
+        },
+        {
+          "start": 22.48,
+          "end": 22.84,
+          "word": " terus",
+          "probability": 0.9910366535186768
+        },
+        {
+          "start": 22.84,
+          "end": 23.34,
+          "word": " berubah.",
+          "probability": 0.9985275864601135
+        }
+      ]
+    },
+    {
+      "start": 23.6,
+      "end": 27.16,
+      "text": " Medan Ie menjangkau kumparan penerima di balik bodi Ipon,",
+      "words": [
+        {
+          "start": 23.6,
+          "end": 24.0,
+          "word": " Medan",
+          "probability": 0.9919821321964264
+        },
+        {
+          "start": 24.0,
+          "end": 24.36,
+          "word": " Ie",
+          "probability": 0.9891973733901978
+        },
+        {
+          "start": 24.36,
+          "end": 25.02,
+          "word": " menjangkau",
+          "probability": 0.9314917922019958
+        },
+        {
+          "start": 25.02,
+          "end": 25.4,
+          "word": " kumparan",
+          "probability": 0.9962455630302429
+        },
+        {
+          "start": 25.4,
+          "end": 25.94,
+          "word": " penerima",
+          "probability": 0.9547917644182841
+        },
+        {
+          "start": 25.94,
+          "end": 26.16,
+          "word": " di",
+          "probability": 0.859478235244751
+        },
+        {
+          "start": 26.16,
+          "end": 26.54,
+          "word": " balik",
+          "probability": 0.9353114366531372
+        },
+        {
+          "start": 26.54,
+          "end": 26.82,
+          "word": " bodi",
+          "probability": 0.9070211350917816
+        },
+        {
+          "start": 26.82,
+          "end": 27.16,
+          "word": " Ipon,",
+          "probability": 0.9397899309794108
+        }
+      ]
+    },
+    {
+      "start": 27.3,
+      "end": 28.68,
+      "text": " lalu menimbulkan tegangan.",
+      "words": [
+        {
+          "start": 27.3,
+          "end": 27.72,
+          "word": " lalu",
+          "probability": 0.9932727515697479
+        },
+        {
+          "start": 27.72,
+          "end": 28.24,
+          "word": " menimbulkan",
+          "probability": 0.9295937269926071
+        },
+        {
+          "start": 28.24,
+          "end": 28.68,
+          "word": " tegangan.",
+          "probability": 0.8716583649317423
+        }
+      ]
+    },
+    {
+      "start": 28.68,
+      "end": 31.46,
+      "text": " Kedua kumparannya bahkan gak saling bersentuhan.",
+      "words": [
+        {
+          "start": 28.68,
+          "end": 29.28,
+          "word": " Kedua",
+          "probability": 0.7822622160116831
+        },
+        {
+          "start": 29.28,
+          "end": 29.9,
+          "word": " kumparannya",
+          "probability": 0.9636890888214111
+        },
+        {
+          "start": 29.9,
+          "end": 30.44,
+          "word": " bahkan",
+          "probability": 0.967217206954956
+        },
+        {
+          "start": 30.44,
+          "end": 30.56,
+          "word": " gak",
+          "probability": 0.4576103985309601
+        },
+        {
+          "start": 30.56,
+          "end": 30.84,
+          "word": " saling",
+          "probability": 0.9809268712997437
+        },
+        {
+          "start": 30.84,
+          "end": 31.46,
+          "word": " bersentuhan.",
+          "probability": 0.8984625736872355
+        }
+      ]
+    },
+    {
+      "start": 31.82,
+      "end": 35.32,
+      "text": " Penyiarah mengubah listrik bolak-balik tadi menjadi arus searah.",
+      "words": [
+        {
+          "start": 31.82,
+          "end": 32.4,
+          "word": " Penyiarah",
+          "probability": 0.6386153697967529
+        },
+        {
+          "start": 32.4,
+          "end": 32.8,
+          "word": " mengubah",
+          "probability": 0.9975395798683167
+        },
+        {
+          "start": 32.8,
+          "end": 33.12,
+          "word": " listrik",
+          "probability": 0.9139533936977386
+        },
+        {
+          "start": 33.12,
+          "end": 33.4,
+          "word": " bolak",
+          "probability": 0.9549882411956787
+        },
+        {
+          "start": 33.4,
+          "end": 33.66,
+          "word": "-balik",
+          "probability": 0.8737735549608866
+        },
+        {
+          "start": 33.66,
+          "end": 34.02,
+          "word": " tadi",
+          "probability": 0.9846702814102173
+        },
+        {
+          "start": 34.02,
+          "end": 34.42,
+          "word": " menjadi",
+          "probability": 0.9700021743774414
+        },
+        {
+          "start": 34.42,
+          "end": 34.98,
+          "word": " arus",
+          "probability": 0.9299728572368622
+        },
+        {
+          "start": 34.98,
+          "end": 35.32,
+          "word": " searah.",
+          "probability": 0.906520426273346
+        }
+      ]
+    },
+    {
+      "start": 35.5,
+      "end": 39.18,
+      "text": " Lalu, rangkayan pengisian mengatur daya yang masuk ke baterai.",
+      "words": [
+        {
+          "start": 35.5,
+          "end": 36.02,
+          "word": " Lalu,",
+          "probability": 0.9707399904727936
+        },
+        {
+          "start": 36.36,
+          "end": 36.7,
+          "word": " rangkayan",
+          "probability": 0.5933341781298319
+        },
+        {
+          "start": 36.7,
+          "end": 37.24,
+          "word": " pengisian",
+          "probability": 0.9395273327827454
+        },
+        {
+          "start": 37.24,
+          "end": 37.68,
+          "word": " mengatur",
+          "probability": 0.9470394849777222
+        },
+        {
+          "start": 37.68,
+          "end": 38.1,
+          "word": " daya",
+          "probability": 0.8370936512947083
+        },
+        {
+          "start": 38.1,
+          "end": 38.28,
+          "word": " yang",
+          "probability": 0.9876107573509216
+        },
+        {
+          "start": 38.28,
+          "end": 38.62,
+          "word": " masuk",
+          "probability": 0.9982088804244995
+        },
+        {
+          "start": 38.62,
+          "end": 38.78,
+          "word": " ke",
+          "probability": 0.9989138841629028
+        },
+        {
+          "start": 38.78,
+          "end": 39.18,
+          "word": " baterai.",
+          "probability": 0.7726145088672638
+        }
+      ]
+    },
+    {
+      "start": 39.4,
+      "end": 41.9,
+      "text": " Listrik na kemudian disimpan secara kimia.",
+      "words": [
+        {
+          "start": 39.4,
+          "end": 39.8,
+          "word": " Listrik",
+          "probability": 0.9645926356315613
+        },
+        {
+          "start": 39.8,
+          "end": 40.02,
+          "word": " na",
+          "probability": 0.42971840500831604
+        },
+        {
+          "start": 40.02,
+          "end": 40.46,
+          "word": " kemudian",
+          "probability": 0.9448548356691996
+        },
+        {
+          "start": 40.46,
+          "end": 41.02,
+          "word": " disimpan",
+          "probability": 0.9696415662765503
+        },
+        {
+          "start": 41.02,
+          "end": 41.42,
+          "word": " secara",
+          "probability": 0.9985499680042267
+        },
+        {
+          "start": 41.42,
+          "end": 41.9,
+          "word": " kimia.",
+          "probability": 0.8532758057117462
+        }
+      ]
+    },
+    {
+      "start": 42.18,
+      "end": 44.8,
+      "text": " Jadi, bukan elektron yang melompat dari charger,",
+      "words": [
+        {
+          "start": 42.18,
+          "end": 42.56,
+          "word": " Jadi,",
+          "probability": 0.981635332107544
+        },
+        {
+          "start": 42.92,
+          "end": 43.06,
+          "word": " bukan",
+          "probability": 0.8712831735610962
+        },
+        {
+          "start": 43.06,
+          "end": 43.68,
+          "word": " elektron",
+          "probability": 0.9902574717998505
+        },
+        {
+          "start": 43.68,
+          "end": 43.84,
+          "word": " yang",
+          "probability": 0.9855374693870544
+        },
+        {
+          "start": 43.84,
+          "end": 44.26,
+          "word": " melompat",
+          "probability": 0.9808887441953024
+        },
+        {
+          "start": 44.26,
+          "end": 44.44,
+          "word": " dari",
+          "probability": 0.996916651725769
+        },
+        {
+          "start": 44.44,
+          "end": 44.8,
+          "word": " charger,",
+          "probability": 0.9845677614212036
+        }
+      ]
+    },
+    {
+      "start": 45.26,
+      "end": 47.44,
+      "text": " menyebrang celah, langsung masuk ke baterai.",
+      "words": [
+        {
+          "start": 45.26,
+          "end": 45.62,
+          "word": " menyebrang",
+          "probability": 0.9052027761936188
+        },
+        {
+          "start": 45.62,
+          "end": 46.02,
+          "word": " celah,",
+          "probability": 0.8998832106590271
+        },
+        {
+          "start": 46.28,
+          "end": 46.66,
+          "word": " langsung",
+          "probability": 0.9829519093036652
+        },
+        {
+          "start": 46.66,
+          "end": 46.88,
+          "word": " masuk",
+          "probability": 0.9987496137619019
+        },
+        {
+          "start": 46.88,
+          "end": 47.0,
+          "word": " ke",
+          "probability": 0.9972583055496216
+        },
+        {
+          "start": 47.0,
+          "end": 47.44,
+          "word": " baterai.",
+          "probability": 0.9965129196643829
+        }
+      ]
+    },
+    {
+      "start": 47.66,
+      "end": 50.9,
+      "text": " Magnet MagSafe membantu kedua kumparan tetap sejajar.",
+      "words": [
+        {
+          "start": 47.66,
+          "end": 48.04,
+          "word": " Magnet",
+          "probability": 0.9407534301280975
+        },
+        {
+          "start": 48.04,
+          "end": 48.5,
+          "word": " MagSafe",
+          "probability": 0.623468299706777
+        },
+        {
+          "start": 48.5,
+          "end": 49.12,
+          "word": " membantu",
+          "probability": 0.9662751853466034
+        },
+        {
+          "start": 49.12,
+          "end": 49.4,
+          "word": " kedua",
+          "probability": 0.9672129154205322
+        },
+        {
+          "start": 49.4,
+          "end": 49.82,
+          "word": " kumparan",
+          "probability": 0.9825981458028158
+        },
+        {
+          "start": 49.82,
+          "end": 50.36,
+          "word": " tetap",
+          "probability": 0.992651492357254
+        },
+        {
+          "start": 50.36,
+          "end": 50.9,
+          "word": " sejajar.",
+          "probability": 0.9733343571424484
+        }
+      ]
+    },
+    {
+      "start": 51.16,
+      "end": 52.6,
+      "text": " Tugasnya menjaga posisi.",
+      "words": [
+        {
+          "start": 51.16,
+          "end": 51.68,
+          "word": " Tugasnya",
+          "probability": 0.9756646156311035
+        },
+        {
+          "start": 51.68,
+          "end": 52.08,
+          "word": " menjaga",
+          "probability": 0.9775695204734802
+        },
+        {
+          "start": 52.08,
+          "end": 52.6,
+          "word": " posisi.",
+          "probability": 0.9893324971199036
+        }
+      ]
+    },
+    {
+      "start": 52.96,
+      "end": 55.88,
+      "text": " Listrik pengisiannya tetap berasal dari listrik charger.",
+      "words": [
+        {
+          "start": 52.96,
+          "end": 53.3,
+          "word": " Listrik",
+          "probability": 0.9814037382602692
+        },
+        {
+          "start": 53.3,
+          "end": 54.02,
+          "word": " pengisiannya",
+          "probability": 0.9774663001298904
+        },
+        {
+          "start": 54.02,
+          "end": 54.56,
+          "word": " tetap",
+          "probability": 0.98477903008461
+        },
+        {
+          "start": 54.56,
+          "end": 55.0,
+          "word": " berasal",
+          "probability": 0.9906648000081381
+        },
+        {
+          "start": 55.0,
+          "end": 55.18,
+          "word": " dari",
+          "probability": 0.9973418116569519
+        },
+        {
+          "start": 55.18,
+          "end": 55.54,
+          "word": " listrik",
+          "probability": 0.9926718175411224
+        },
+        {
+          "start": 55.54,
+          "end": 55.88,
+          "word": " charger.",
+          "probability": 0.9871531128883362
+        }
+      ]
+    },
+    {
+      "start": 55.88,
+      "end": 58.62,
+      "text": " Sebagian energi berubah menjadi panas.",
+      "words": [
+        {
+          "start": 55.88,
+          "end": 56.7,
+          "word": " Sebagian",
+          "probability": 0.7804481486479441
+        },
+        {
+          "start": 56.7,
+          "end": 57.22,
+          "word": " energi",
+          "probability": 0.9515115320682526
+        },
+        {
+          "start": 57.22,
+          "end": 57.8,
+          "word": " berubah",
+          "probability": 0.9791929721832275
+        },
+        {
+          "start": 57.8,
+          "end": 58.02,
+          "word": " menjadi",
+          "probability": 0.9934751391410828
+        },
+        {
+          "start": 58.02,
+          "end": 58.62,
+          "word": " panas.",
+          "probability": 0.990367591381073
+        }
+      ]
+    },
+    {
+      "start": 58.74,
+      "end": 61.26,
+      "text": " Posisi yang kurang pas juga bisa mengganggu transfer.",
+      "words": [
+        {
+          "start": 58.74,
+          "end": 59.16,
+          "word": " Posisi",
+          "probability": 0.9752424955368042
+        },
+        {
+          "start": 59.16,
+          "end": 59.3,
+          "word": " yang",
+          "probability": 0.9858107566833496
+        },
+        {
+          "start": 59.3,
+          "end": 59.6,
+          "word": " kurang",
+          "probability": 0.9992305338382721
+        },
+        {
+          "start": 59.6,
+          "end": 59.8,
+          "word": " pas",
+          "probability": 0.9920509457588196
+        },
+        {
+          "start": 59.8,
+          "end": 60.08,
+          "word": " juga",
+          "probability": 0.9661750197410583
+        },
+        {
+          "start": 60.08,
+          "end": 60.46,
+          "word": " bisa",
+          "probability": 0.9934391379356384
+        },
+        {
+          "start": 60.46,
+          "end": 60.92,
+          "word": " mengganggu",
+          "probability": 0.9819543560345968
+        },
+        {
+          "start": 60.92,
+          "end": 61.26,
+          "word": " transfer.",
+          "probability": 0.9711058139801025
+        }
+      ]
+    },
+    {
+      "start": 61.56,
+      "end": 62.98,
+      "text": " Kabel berhenti di charger.",
+      "words": [
+        {
+          "start": 61.56,
+          "end": 62.0,
+          "word": " Kabel",
+          "probability": 0.7917008101940155
+        },
+        {
+          "start": 62.0,
+          "end": 62.56,
+          "word": " berhenti",
+          "probability": 0.9942524433135986
+        },
+        {
+          "start": 62.56,
+          "end": 62.72,
+          "word": " di",
+          "probability": 0.9015381932258606
+        },
+        {
+          "start": 62.72,
+          "end": 62.98,
+          "word": " charger.",
+          "probability": 0.9379404187202454
+        }
+      ]
+    },
+    {
+      "start": 63.36,
+      "end": 65.82,
+      "text": " Medan magnet meneruskan transfer energinya.",
+      "words": [
+        {
+          "start": 63.36,
+          "end": 63.68,
+          "word": " Medan",
+          "probability": 0.8952692747116089
+        },
+        {
+          "start": 63.68,
+          "end": 64.06,
+          "word": " magnet",
+          "probability": 0.9834998846054077
+        },
+        {
+          "start": 64.06,
+          "end": 64.78,
+          "word": " meneruskan",
+          "probability": 0.8975457350413004
+        },
+        {
+          "start": 64.78,
+          "end": 65.14,
+          "word": " transfer",
+          "probability": 0.994662880897522
+        },
+        {
+          "start": 65.14,
+          "end": 65.82,
+          "word": " energinya.",
+          "probability": 0.9546793301900228
+        }
+      ]
+    },
+    {
+      "start": 66.04,
+      "end": 66.94,
+      "text": " Keplok atuh!",
+      "words": [
+        {
+          "start": 66.04,
+          "end": 66.64,
+          "word": " Keplok",
+          "probability": 0.4720137019952138
+        },
+        {
+          "start": 66.64,
+          "end": 66.94,
+          "word": " atuh!",
+          "probability": 0.7367531359195709
+        }
+      ]
+    }
+  ]
+}

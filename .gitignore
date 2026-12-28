@@ -48,8 +48,6 @@
 **/__pycache__/**
 *.pyc
 *.blend1
-**/shots/
-**/shots/**
 *shot*.blend
 *SHOT*.blend
 **/previews/
@@ -65,3 +63,271 @@
 *.zip
 *.tar.gz
 *.gguf
+
+# Teks dan kode penting di mana pun: naskah, subtitle, rencana shot, skrip
+!*.md
+!*.txt
+!*.srt
+!*.ass
+!*.json
+!*.jsonl
+!*.csv
+!*.py
+!*.pyw
+!*.sh
+!*.ps1
+!*.bat
+!*.html
+!*.ts
+!*.tsx
+!*.cjs
+!*.glsl
+!*.spec
+!/Editor Video.exe
+!/tools/editor/ikon.png
+!/.claude/launch.json
+
+# Library: model, tekstur buatan sendiri, dan efek suara CC0 ikut; media lain lewat media_library.zip
+!/Assets/**/*.blend
+!/Assets/**/assets/**/*.png
+!/Assets/**/tex/**/*.png
+!/Assets/**/tex_scene/**/*.png
+!/Assets/**/ui_screens/*.png
+!/Assets/audio/sfx_cc0/*.mp3
+
+*.webp
+/Assets/referensi/**/*.png
+/Assets/dokumen/**/*.png
+
+# Tetap tidak ikut: log, hasil render, cadangan, dan file kerja sementara
+**/shots/**/*.blend
+**/shots_v2/**/*.blend
+**/scenes/**/*.blend
+!/Assets/scenes/*.blend
+*.m4a
+*.jfif
+*.lnk
+**/draft_content*.json
+/_build/
+/exports/
+/video-impor/
+**/node_modules/
+**/renders/**
+!**/renders/*.md
+!**/renders/*.sh
+**/qa/**/*.txt
+**/qa/**/*.html
+**/qa/tmp/
+**/preview_frames/
+**/cadangan/
+**/cache/
+**/.capcut_upload_tmp*/
+/ketindihan/build/
+/ketindihan/dist/
+/productions/**/backup_*/
+/reports/11_final/
+*.log
+*_log.txt
+*log_*.txt
+*.bak
+/Assets/_build/**/*.json
+/Assets/bgm/samples/
+
+# >>> sambungan library (ditulis tools/library/library.py)
+/References
+/al-kahfi-109/assets
+/anneliese-michel/assets
+/anneliese-michel/audio
+/astronaut-mikrogravitasi/assets
+/astronaut-mikrogravitasi/research
+/audio
+/azab-apantat/research
+/banaspati-folklore/assets
+/banaspati-folklore/research
+/begadang-subuh/assets
+/begadang-subuh/postproduction/capcut_handoff/sfx
+/begadang-subuh/research
+/begadang-subuh/scenes/tex
+/bulu-kuduk/assets
+/bulu-kuduk/research
+/chat-arwah-part2/ui_screens
+/chat-arwah/assets_chat_arwah
+/chat-arwah/ui_screens
+/desa-anu-batu-ginyal/assets
+/desa-anu-batu-ginyal/postproduction/capcut_handoff/sfx
+/desa-anu-batu-ginyal/story_mukbang/audio
+/disket-btk/assets
+/disket-btk/postproduction/capcut_handoff/sfx
+/disket-btk/postproduction/editor/sfx
+/disket-btk/research
+/docs
+/dukun-as/assets
+/dukun-as/postproduction/capcut_handoff/sfx
+/dukun-as/research
+/enfield-poltergeist/assets
+/foto-bertiga/assets
+/foto-bertiga/postproduction/capcut_handoff/sfx
+/foto-bertiga/research
+/foto-bertiga/scenes/tex
+/foto-continuity-set-horor/assets
+/gali-terus/assets
+/gali-terus/postproduction/capcut_handoff/sfx
+/horror-topics/research
+/hypnic-jerk/assets
+/iphone-camera-control/assets
+/iphone-crash-detection/assets
+/iphone-crash-detection/audio
+/iphone-crash-detection/research
+/iphone-duo-fold/assets
+/iphone-duo-fold/audio
+/iphone-duo-fold/research
+/iphone-facts/assets
+/iphone-facts/research
+/iphone-printed-port/assets
+/iphone-quad-pixel/assets
+/iphone-satellite-sos/assets
+/iphone-satellite-sos/research
+/iphone-vapor-chamber/assets
+/jule-ngecas-pusar/assets
+/jule-ngecas-pusar/postproduction/capcut_handoff/sfx
+/jule-nyemil-ban-stum/assets
+/jule-nyemil-batu-nisan/assets
+/jule-nyemil-batu-nisan/audio
+/jule-nyemil-batu-nisan/postproduction/capcut_handoff/sfx
+/kalo-maneh-hamil-ban-stum/assets
+/kalo-maneh-hamil-ban-stum/postproduction/capcut_handoff/sfx
+/kelong-wewe-folklore/assets
+/kelong-wewe-folklore/research
+/kesurupan-massal-sekolah/assets
+/kesurupan-massal-sekolah/research
+/ketika-maneh-jadi-mie-ayam/assets
+/ketika-maneh-jadi-mie-ayam/audio
+/ketika-maneh-jadi-mie-ayam/postproduction/capcut_handoff/sfx
+/ketindihan-sosok/assets
+/ketindihan-sosok/research
+/ketindihan/assets
+/ketindihan/postproduction/auto_audio/sfx
+/ketindihan/research
+/kipas-kosan/research
+/kuping-ngiung/assets
+/kuping-ngiung/postproduction/capcut_handoff/sfx
+/kuping-ngiung/research
+/langkahi-dulu/assets
+/langkahi-dulu/postproduction/capcut_handoff/sfx
+/langkahi-dulu/postproduction/editor/sfx
+/live-uji-nyali/assets
+/live-uji-nyali/postproduction/capcut_handoff/sfx
+/merinding/assets
+/ngaca-peuting/assets
+/ngaca-peuting/research
+/nguap-nular/research
+/paket-nyasar/postproduction/capcut_handoff/sfx
+/paket-nyasar/research
+/panggilan-nama/assets
+/pasukan-gajah/audio
+/pasukan-gajah/postproduction/capcut_handoff/sfx
+/pasukan-gajah/postproduction/editor/sfx
+/penghuni-lemari/research
+/pocong-folklore/assets
+/pocong-folklore/research
+/pocong-ketuk-panto/assets
+/pocong-ketuk-panto/research
+/productions/holder_motor_capcut_v001/sfx
+/productions/holder_motor_production_v001/assets
+/produk affiliate
+/rice-cooker-matang/assets
+/rice-cooker-matang/audio
+/rice-cooker-matang/postproduction/sfx
+/rice-cooker-matang/research
+/riset-naskah dan kisah
+/semut-zombie/assets
+/semut-zombie/research
+/sticker-langganan/export
+/sticker-langganan/raw
+/tidur-duluan/assets
+/tidur-duluan/postproduction/capcut_handoff/sfx
+/tidur-duluan/research
+/tools/post/sfx_cc0
+/transkrip
+/trio-nyemil-bel-sekolah/assets
+/tukang-ledeng/assets
+/tukang-ledeng/postproduction/capcut_handoff/sfx
+/tukang-ledeng/research
+/tuyul-folklore/assets
+/tuyul-folklore/research
+/ChatGPT Image Nov 8, 2026, 08_47_09 PM.png
+/Voice Over Holder Motor Bisa Merusak Kamera iPhone.mp3
+/Voice Over bh.mp3
+/astronaut-mikrogravitasi/Voice over astronaut.mp3
+/banaspati-folklore/voice over.mp3
+/begadang-subuh/voice over begadang.mp3
+/bulu-kuduk/voice over.mp3
+/chat-arwah-part2/voice over chat arwah part 2.mp3
+/chat-arwah/voice over chat arwah part 1.mp3
+/demo-iphone-kit.png
+/desa-anu-batu-ginyal/voice over.mp3
+/disket-btk/voice over.mp3
+/dukun-as/bebeja.mp3
+/dukun-as/jawaban bebeja.mp3
+/dukun-as/voice over dukun orang hilang.mp3
+/enfield-poltergeist/voice over enfield-poltergeist.mp3
+/foto-bertiga/ElevenLabs_2026-12-08T18_15_34_gurfon_s50_sim75_v4.mp3
+/foto-bertiga/voice over foto-bertiga.mp3
+/foto-continuity-set-horor/vo_continuity.mp3
+/gali-terus/dark joke.mp3
+/hypnic-jerk/vo_hypnic.mp3
+/iphone-duo-fold/Voice O.mp3
+/iphone-satellite-sos/voice over iphone satellite sos.mp3
+/jule-ngecas-pusar/voice over.mp3
+/jule-nyemil-ban-stum/voice over jule2.mp3
+/jule-nyemil-ban-stum/voice over.mp3
+/jule-nyemil-batu-nisan/voice over.mp3
+/kalo-maneh-hamil-ban-stum/ElevenLabs_2026-12-19T21_58_23_gurfon_ivc_s50_sim75_v4.mp3
+/kalo-maneh-hamil-ban-stum/ElevenLabs_2026-12-19T22_00_58_gurfon_ivc_s50_sim75_v4.mp3
+/kalo-maneh-hamil-ban-stum/voice over (1).mp3
+/kalo-maneh-hamil-ban-stum/voice over (2).mp3
+/kalo-maneh-hamil-ban-stum/voice_preview_nagisa - bright, friendly & clear (1).mp3
+/kalo-maneh-hamil-ban-stum/voice_preview_nagisa - bright, friendly & clear.mp3
+/kelong-wewe-folklore/voice over.mp3
+/kesurupan-massal-sekolah/voice over.mp3
+/ketika-maneh-jadi-mie-ayam/voice over mie ayam.mp3
+/ketindihan-sosok/vo_ketindihan.mp3
+/ketindihan/voice over ketindihan.mp3
+/kuping-ngiung/voice over kuping.mp3
+/langkahi-dulu/vo.mp3
+/live-uji-nyali/ElevenLabs_2026-12-20T21_38_31_gurfon_ivc_s50_sim75_v4.mp3
+/live-uji-nyali/ElevenLabs_2026-12-20T21_53_47_gurfon_ivc_s50_sim75_v4.mp3
+/live-uji-nyali/ElevenLabs_2026-12-20T21_54_23_gurfon_ivc_s50_sim75_v4.mp3
+/live-uji-nyali/ElevenLabs_2026-12-20T21_54_28_gurfon_s50_sim75_v4.mp3
+/live-uji-nyali/ElevenLabs_2026-12-20T21_55_34_gurfon_ivc_s50_sim75_v4.mp3
+/live-uji-nyali/voice over.mp3
+/merinding/vo_merinding.mp3
+/mie-ayam/voice over mie ayam.mp3
+/ngaca-peuting/vo_ngaca.mp3
+/ngaca-peuting/vo_ngaca_part2.mp3
+/panggilan-nama/vo_panggilan.mp3
+/pocong-folklore/voice over.mp3
+/productions/holder_motor_production_v001/holder_motor_mount_concept_v008.blend
+/productions/indonesia_street/01_jalan.blend
+/productions/indonesia_street/02_bangunan.blend
+/productions/indonesia_street/03_identitas_indonesia.blend
+/productions/indonesia_street/04_indonesia_street_final.blend
+/productions/indonesia_street/05_indonesia_street.blend
+/productions/wireless_final_v001/wireless_final_render.blend
+/productions/wireless_story_v001/wireless_story_v001.blend
+/productions/wireless_story_v002/wireless_story_v002.blend
+/scenes/05_proximity_test.blend
+/scenes/06_signal_processing_test.blend
+/scenes/07_touch_response_test.blend
+/scenes/09_final_animation.blend
+/scenes/09_final_animation_clean.blend
+/scenes/09_final_animation_optimized.blend
+/scenes/10_final_animation_temporal_qa.blend
+/semut-zombie/voice over.mp3
+/tidur-duluan/voice over.mp3
+/trio-nyemil-bel-sekolah/vo.mp3
+/tukang-ledeng/revisi Keisukkan harinyah, you buka lagih tutupnyah..mp3
+/tukang-ledeng/revisi si Dia yang bilang paling ayam goyeng..mp3
+/tukang-ledeng/vo tukang ledeng.mp3
+/tuyul-folklore/voice over.mp3
+# <<< sambungan library

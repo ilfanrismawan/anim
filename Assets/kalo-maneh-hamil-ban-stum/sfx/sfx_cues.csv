@@ -1,0 +1,46 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.800,kegugurin,plok_jatuh,sfx_01_plok_jatuh.mp3,-8,0.56410
+2,1.820,ban stum,mesin_stum,sfx_02_mesin_stum.mp3,-14,0.30362
+3,3.300,manggil,tombol_113,sfx_03_tombol_113.mp3,-14,0.56410
+4,3.760,damkar,klakson_damkar,sfx_04_klakson_damkar.mp3,-10,0.25423
+5,3.950,damkar,semprot_air,sfx_05_semprot_air.mp3,-9,0.56410
+6,5.300,kalemin weh,damkar_pergi,sfx_06_damkar_pergi.mp3,-15,0.30073
+7,5.940,serangga,suasana_serangga,sfx_07_suasana_serangga.mp3,-26,0.09451
+8,6.980,tangkal toge,daun_toge,sfx_08_daun_toge.mp3,-15,0.32111
+9,7.750,di camping,ban_mantul,sfx_09_ban_mantul.mp3,-12,0.56410
+10,8.740,Gehu,kriuk_gehu,sfx_10_kriuk_gehu.mp3,-13,0.56410
+11,10.300,Kunti Baddie,angin_kunti,sfx_11_angin_kunti.mp3,-15,0.41152
+12,13.550,bawa Dajjal,langkah_kain,sfx_12_langkah_kain.mp3,-17,0.22894
+13,16.100,tasyrabusy-syaaya,seruput_teh,sfx_13_seruput_teh.mp3,-16,0.46601
+14,20.710,Dajjal,mesin_stum,sfx_14_mesin_stum.mp3,-15,0.27060
+15,21.710,ngagaleuy,kertas_remuk,sfx_15_kertas_remuk.mp3,-9,0.56410
+16,25.410,rata,gepeng,sfx_16_gepeng.mp3,-11,0.56410
+17,27.610,ngambek,gembung,sfx_17_gembung.mp3,-14,0.29472
+18,28.600,berubah,puff,sfx_18_puff.mp3,-12,0.56410
+19,29.230,bel,bel_sekolah,sfx_19_bel_sekolah.mp3,-12,0.26857
+20,31.330,alarm subuh,alarm,sfx_20_alarm.mp3,-9,0.37937
+21,32.950,di DND,tombol_dnd,sfx_21_tombol_dnd.mp3,-11,0.56410
+22,34.300,hari ini,kalender_sobek,sfx_22_kalender_sobek.mp3,-10,0.56410
+23,35.300,hari tahun depan,kalender_sobek,sfx_23_kalender_sobek.mp3,-11,0.56410
+24,40.970,juara,sorak,sfx_24_sorak.mp3,-16,0.26660
+25,41.700,balap karung,karung_lompat,sfx_25_karung_lompat.mp3,-12,0.44920
+26,42.000,balap karung,karung_lompat,sfx_26_karung_lompat.mp3,-12,0.44920
+27,42.250,balap karung,karung_lompat,sfx_27_karung_lompat.mp3,-12,0.44920
+28,45.610,nitipin ban stum,ban_mantul,sfx_28_ban_mantul.mp3,-12,0.56410
+29,46.300,tukang cilok,gerobak,sfx_29_gerobak.mp3,-16,0.56410
+30,48.050,jualan seblak,seblak_mendidih,sfx_30_seblak_mendidih.mp3,-14,0.56410
+31,49.200,terus jadi,puff,sfx_31_puff.mp3,-12,0.56410
+32,49.530,Kkajhe,tinju,sfx_32_tinju.mp3,-7,0.56410
+33,50.270,kostum,jubah_terpal,sfx_33_jubah_terpal.mp3,-13,0.38853
+34,51.670,ngelawan,tinju,sfx_34_tinju.mp3,-8,0.56410
+35,52.050,Dr. Doom,tinju,sfx_35_tinju.mp3,-8,0.56410
+36,53.690,admin menfess,notif_menfess,sfx_36_notif_menfess.mp3,-12,0.24604
+37,58.210,ngepel,pel_seblak,sfx_37_pel_seblak.mp3,-12,0.42224
+38,59.230,seblak,seblak_basah,sfx_38_seblak_basah.mp3,-14,0.55141
+39,62.400,kelilipan,bulu_melayang,sfx_39_bulu_melayang.mp3,-18,0.15966
+40,64.050,angin,suasana_angin,sfx_40_suasana_angin.mp3,-22,0.19597
+41,66.790,gugur,dentum_jauh,sfx_41_dentum_jauh.mp3,-13,0.37150
+42,67.290,pertempuran,tank_idle,sfx_42_tank_idle.mp3,-16,0.43204
+43,69.790,eut eut,sedot_oli,sfx_43_sedot_oli.mp3,-13,0.34798
+44,70.710,tank baja,tank_idle,sfx_44_tank_idle.mp3,-17,0.38506
+45,72.950,kemarin,mesin_stum,sfx_45_mesin_stum.mp3,-15,0.27320

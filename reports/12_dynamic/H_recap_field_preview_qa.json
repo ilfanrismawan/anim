@@ -1,0 +1,21 @@
+{
+  "shot": "H_recap_field",
+  "purpose": "Recap the original same coupling event; no new touch event",
+  "timeline_frames": [1396, 1440],
+  "source_frames": [841, 885],
+  "preview_resolution_percent": 20,
+  "render_samples": 32,
+  "motion_preview_frames": 45,
+  "motion_preview_mean_seconds_per_frame": 5.31,
+  "motion_preview_total_render_seconds": 239.1,
+  "representative_frames_reviewed": [1396, 1418, 1424, 1440],
+  "findings": {
+    "camera_motion": "smooth gradual move from an oblique grid view toward the finger-field interaction",
+    "field_visibility": "visible and legible after reframing toward the front of the electrode grid",
+    "finger_and_grid": "both remain in frame; no hand occlusion of the focal interaction at the reviewed middle and final frames",
+    "temporal_artifacts": "no obvious flicker or jump in the 45-frame low-resolution motion preview",
+    "limitations": "this is a low-resolution motion QA preview, not a final-resolution render; final rendering remains gated on saving and verifying G in CapCut"
+  },
+  "source_blend_modified": false,
+  "full_render_started": false
+}

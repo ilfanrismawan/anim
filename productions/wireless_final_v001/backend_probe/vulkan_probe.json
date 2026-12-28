@@ -1,0 +1,22 @@
+{
+  "backend": "VULKAN",
+  "device": "AMD 15D8:C9",
+  "timings": [
+    {
+      "frame": 148,
+      "seconds": 33.83575081825256
+    },
+    {
+      "frame": 149,
+      "seconds": 3.6276416778564453
+    },
+    {
+      "frame": 597,
+      "seconds": 4.848472356796265
+    },
+    {
+      "frame": 598,
+      "seconds": 3.452224016189575
+    }
+  ]
+}

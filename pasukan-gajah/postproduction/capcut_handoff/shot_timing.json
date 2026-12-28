@@ -1,0 +1,46 @@
+{
+ "fps": 60,
+ "vo": "voice_over_final.wav",
+ "shots": [
+  {
+   "shot": "S01",
+   "start_frame": 1,
+   "end_frame": 300
+  },
+  {
+   "shot": "S02",
+   "start_frame": 301,
+   "end_frame": 660
+  },
+  {
+   "shot": "S03",
+   "start_frame": 661,
+   "end_frame": 960
+  },
+  {
+   "shot": "S04",
+   "start_frame": 961,
+   "end_frame": 1380
+  },
+  {
+   "shot": "S05",
+   "start_frame": 1381,
+   "end_frame": 1680
+  },
+  {
+   "shot": "S06A",
+   "start_frame": 1681,
+   "end_frame": 1890
+  },
+  {
+   "shot": "S06B",
+   "start_frame": 1891,
+   "end_frame": 2100
+  },
+  {
+   "shot": "S07",
+   "start_frame": 2101,
+   "end_frame": 2400
+  }
+ ]
+}

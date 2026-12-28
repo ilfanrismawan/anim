@@ -1,0 +1,240 @@
+{
+  "existing": [
+    {
+      "id": "PHONE",
+      "path": "D:/Anim/Assets/01_existing_iphone_prepared.blend",
+      "reuse": "Reuse iPhone 14 Max collection; PHONE_AnimationRoot.",
+      "limitations": "24 objek/5 mesh. Pakai ponsel dari file minimal agar tidak menduplikasi scene touchscreen. Skala sumber belum ukuran fisik; nama asset bukan bukti SKU.",
+      "status": "audited_candidate_not_production_approved"
+    },
+    {
+      "id": "BATTERY",
+      "path": "D:/Anim/Assets/iphone14-battery/iphone14-battery.blend",
+      "reuse": "Reuse mesh casing, flex, konektor, material yang perlu saja.",
+      "limitations": "55 objek/40 mesh termasuk studio, label dan Cube ekstra; pilih assembly baterai. Belum divalidasi cocok dimensi/sku ponsel.",
+      "status": "audited_candidate_not_production_approved"
+    },
+    {
+      "id": "HAND",
+      "path": "D:/Anim/Assets/02_human_hand.blend",
+      "reuse": "Reuse HAND_Asset / HAND_Rig.",
+      "limitations": "15 objek/6 mesh; 19 tulang. Posisi pegangan baru perlu dibuat nanti; audit ini tidak menguji deformasi.",
+      "status": "audited_candidate_not_production_approved"
+    },
+    {
+      "id": "ENV",
+      "path": "D:/Anim/Assets/08_cinematic_environment.blend",
+      "reuse": "Link koleksi ENV_EverydayDesk, ENV_ProductStudio atau ENV_TechnicalStudio; kamera dan lampu sesuai kebutuhan.",
+      "limitations": "897 objek total karena mengandung banyak modul lama. Jangan append seluruh scene; framing dan pencahayaan wireless perlu QA baru.",
+      "status": "audited_candidate_not_production_approved"
+    },
+    {
+      "id": "UI",
+      "path": "D:/Anim/Assets/07_touch_response_ui.blend",
+      "reuse": "Reuse gaya material dan surface UI; rencanakan ikon charging baru.",
+      "limitations": "848 objek total termasuk modul lama. Hanya bagian UI terkait; jangan membawa animasi touchscreen.",
+      "status": "audited_candidate_not_production_approved"
+    },
+    {
+      "id": "SCREEN_OPTIONAL",
+      "path": "D:/Anim/Assets/03_touchscreen_layers.blend",
+      "reuse": "Opsional untuk referensi tepi/stack visual.",
+      "limitations": "59 objek/17 mesh; tidak diperlukan untuk reveal kumparan belakang. Jangan mengklaim layer ini CAD Apple.",
+      "status": "audited_candidate_not_production_approved"
+    }
+  ],
+  "missing": [
+    {
+      "id": "PAD",
+      "name": "Charger pad + kabel dan indikator sumber daya",
+      "difficulty": 2,
+      "scenes": "SC01–SC09",
+      "limits": "Bentuk produk generik; jangan mengarang sertifikasi atau label model MagSafe resmi.",
+      "status": "planned_not_created"
+    },
+    {
+      "id": "TX",
+      "name": "Kumparan pemancar + representasi driver",
+      "difficulty": 3,
+      "scenes": "SC03–SC09",
+      "limits": "Winding, dimensi dan frekuensi konseptual.",
+      "status": "planned_not_created"
+    },
+    {
+      "id": "RX",
+      "name": "Kumparan penerima belakang ponsel + backing konseptual",
+      "difficulty": 3,
+      "scenes": "SC04–SC09",
+      "limits": "Posisi relatif pedagogis; bukan layout teardown terukur.",
+      "status": "planned_not_created"
+    },
+    {
+      "id": "POWER",
+      "name": "Diagram penyearah/filter dan pengatur pengisian",
+      "difficulty": 2,
+      "scenes": "SC05",
+      "limits": "Blok fungsi, tidak perlu model motherboard penuh.",
+      "status": "planned_not_created"
+    },
+    {
+      "id": "MAGNET",
+      "name": "Cincin penyelaras MagSafe konseptual",
+      "difficulty": 2,
+      "scenes": "SC07",
+      "limits": "Terpisah jelas dari TX/RX; geometri belum dari CAD Apple.",
+      "status": "planned_not_created"
+    },
+    {
+      "id": "FX",
+      "name": "Medan magnet berubah, panah AC/DC, legenda, overlay panas",
+      "difficulty": 3,
+      "scenes": "SC03–SC08",
+      "limits": "Efek edukasi, bukan solver elektromagnetik/termal. Shader lama boleh referensi; geometri medan listrik sentuh tidak dipakai langsung.",
+      "status": "planned_not_created"
+    },
+    {
+      "id": "UI_CHARGE",
+      "name": "Ikon charging dan label diagram",
+      "difficulty": 1,
+      "scenes": "SC01, SC05–SC09",
+      "limits": "2D CapCut untuk teks; ikon 3D hanya bila perlu melekat layar. Tidak membuat SRT sebelum VO bertiming.",
+      "status": "planned_not_created"
+    }
+  ],
+  "controls": [
+    [
+      "WC_Master",
+      "tx_enabled",
+      "bool",
+      "Mematikan transfer saat sumber daya pad off."
+    ],
+    [
+      "WC_Master",
+      "alignment_offset",
+      "vector",
+      "Offset ilustratif, bukan nilai efisiensi terukur."
+    ],
+    [
+      "WC_Master",
+      "ac_phase",
+      "float",
+      "Fase visual yang sama untuk panah TX dan loop medan; bukan frekuensi nyata."
+    ],
+    [
+      "WC_Master",
+      "receiver_active",
+      "derived bool",
+      "Diturunkan dari skenario transfer; tidak keyframe independen."
+    ],
+    [
+      "WC_Master",
+      "cutaway_amount",
+      "0–1",
+      "Exploded view; gap ilustratif diberi label."
+    ],
+    [
+      "WC_Master",
+      "heat_overlay",
+      "0–1",
+      "Representasi kualitatif tanpa angka temperatur."
+    ]
+  ],
+  "phases": [
+    {
+      "phase": "1",
+      "name": "Riset dan verifikasi",
+      "deliverables": "Register klaim dan sumber; batas konsep versus perangkat spesifik.",
+      "quality_gate": "Tidak mengandung watt/frekuensi universal atau detail proprietary tanpa bukti.",
+      "dependencies": "Brief",
+      "status": "Selesai untuk klaim naskah; batas model tetap dicatat."
+    },
+    {
+      "phase": "2",
+      "name": "Naskah VO",
+      "deliverables": "Naskah Indonesia, tanpa CTA; target 60 detik.",
+      "quality_gate": "Rekam dry read; semua kalimat dapat dipahami audiens umum. Durasi belum tervalidasi rekaman.",
+      "dependencies": "Tahap 1",
+      "status": "Draf selesai; uji baca berikutnya."
+    },
+    {
+      "phase": "3",
+      "name": "Storyboard",
+      "deliverables": "9 scene; frame 1–1800; mapping klaim dan kebutuhan aset.",
+      "quality_gate": "Tidak ada celah/overlap frame; satu poin utama per scene.",
+      "dependencies": "Tahap 2",
+      "status": "Rencana tertulis selesai; timing provisional."
+    },
+    {
+      "phase": "4",
+      "name": "Audit aset existing",
+      "deliverables": "Audit data 12 blend, dependensi, hash; shortlist reuse.",
+      "quality_gate": "Tidak mengubah sumber; jelaskan scope audit tanpa render.",
+      "dependencies": "Workspace",
+      "status": "Audit data selesai; QA visual/deformasi nanti."
+    },
+    {
+      "phase": "5",
+      "name": "Rencana aset",
+      "deliverables": "Daftar modul minimal dan dependency.",
+      "quality_gate": "Reuse ponsel/baterai/tangan/set; tidak membangun ulang sumber.",
+      "dependencies": "Tahap 3–4",
+      "status": "Dokumen selesai; STOP pada tahap ini."
+    },
+    {
+      "phase": "6",
+      "name": "Produksi aset satu per satu",
+      "deliverables": "PAD → TX → RX → POWER → MAGNET → FX/UI; file fase terpisah.",
+      "quality_gate": "Satu modul lolos skala, anchor, material, dan silhouette sebelum modul berikutnya.",
+      "dependencies": "Otorisasi produksi setelah rencana",
+      "status": "Belum dimulai."
+    },
+    {
+      "phase": "7",
+      "name": "Rig dan kendali",
+      "deliverables": "Root per modul, anchor alignment, visibility, cutaway; tabel kontrol.",
+      "quality_gate": "Pose deterministik; scrub balik/acak tidak mengubah hasil.",
+      "dependencies": "Aset lolos QA",
+      "status": "Belum dimulai."
+    },
+    {
+      "phase": "8",
+      "name": "Visualisasi mekanisme",
+      "deliverables": "Driver AC, fase medan, RX, alur penyearahan dan panas konseptual.",
+      "quality_gate": "Sebab-akibat benar; tidak ada elektron menyeberang celah.",
+      "dependencies": "Kendali siap",
+      "status": "Belum dimulai."
+    },
+    {
+      "phase": "9",
+      "name": "Set, lighting, kamera",
+      "deliverables": "Adaptasi ENV dan kamera 9:16; blocking still per scene.",
+      "quality_gate": "Label terbaca di layar ponsel; diagram tidak tertutup DOF/overlay platform.",
+      "dependencies": "Aset mekanisme",
+      "status": "Belum dimulai."
+    },
+    {
+      "phase": "10",
+      "name": "Assembly animasi",
+      "deliverables": "Scene baru dengan durasi tetap 1800 frame.",
+      "quality_gate": "Shot kontinu, VO dan peristiwa mengikuti satu timeline; sumber tidak diubah.",
+      "dependencies": "VO final dan scene blocking",
+      "status": "Belum dimulai."
+    },
+    {
+      "phase": "11",
+      "name": "Preview dan QA",
+      "deliverables": "Stills → tes gerak bagian risiko → preview 540×960.",
+      "quality_gate": "Cek alignment, clipping, flicker, kontinuitas, akurasi sains, timing audio; reopen blend.",
+      "dependencies": "Assembly",
+      "status": "Belum dimulai."
+    },
+    {
+      "phase": "12",
+      "name": "Render dan handoff CapCut",
+      "deliverables": "PNG per shot → FFmpeg → klip 30 fps + EDL + VO + panduan SFX.",
+      "quality_gate": "1080×1920, total 1800 frame/60 detik; periksa metadata dan playback. SRT hanya timing VO terverifikasi.",
+      "dependencies": "Preview lolos",
+      "status": "Belum dimulai."
+    }
+  ]
+}

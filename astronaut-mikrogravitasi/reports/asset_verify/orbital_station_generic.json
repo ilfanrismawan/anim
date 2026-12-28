@@ -1,0 +1,38 @@
+{
+ "file": "D:\\Anim\\astronaut-mikrogravitasi\\assets\\orbital_station_generic.blend",
+ "blender": "5.2.3 LTS",
+ "engine": "BLENDER_EEVEE",
+ "collections": [
+  "STATION_generic"
+ ],
+ "objects": 83,
+ "meshes": 73,
+ "anchors": [
+  "ANCHOR_CabinInterior",
+  "ANCHOR_CamTarget",
+  "ANCHOR_Cupola",
+  "ANCHOR_Nadir",
+  "ANCHOR_Velocity"
+ ],
+ "roots": [
+  "STATION_Root"
+ ],
+ "controls": {
+  "STATION_Root.solar_wing_angle": {
+   "default": 0.0,
+   "min": -180.0,
+   "max": 180.0,
+   "desc": "Solar wing rotation about truss (deg)"
+  },
+  "STATION_Root.window_glow": {
+   "default": 1.0,
+   "min": 0.0,
+   "max": 5.0,
+   "desc": "Interior light glow through windows"
+  }
+ },
+ "drivers": 5,
+ "missing_material": [],
+ "issues": [],
+ "scrub_deterministic": true
+}

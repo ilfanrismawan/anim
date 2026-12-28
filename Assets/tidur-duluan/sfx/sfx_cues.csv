@@ -1,0 +1,47 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.000,malam,jangkrik_malam,sfx_01_jangkrik_malam.mp3,-27,0.08109
+2,0.900,molor,ngorok,sfx_02_ngorok.mp3,-16,0.36179
+3,3.760,dicoret,spidol_coret,sfx_03_spidol_coret.mp3,-12,0.56732
+4,8.300,jam salapan,jam_berdetak,sfx_04_jam_berdetak.mp3,-14,0.49353
+5,13.200,spidol,tutup_spidol,sfx_05_tutup_spidol.mp3,-11,0.56732
+6,14.860,video call,nada_video_call,sfx_06_nada_video_call.mp3,-12,0.23577
+7,19.200,malam,jangkrik_malam,sfx_07_jangkrik_malam.mp3,-27,0.08109
+8,22.200,telat (kumisan),spidol_coret,sfx_08_spidol_coret.mp3,-12,0.56732
+9,26.980,parno,detak_jantung,sfx_09_detak_jantung.mp3,-11,0.56732
+10,32.620,minum kopi dua galon,glek_galon,sfx_10_glek_galon.mp3,-10,0.56732
+11,35.480,mules,perut_bergemuruh,sfx_11_perut_bergemuruh.mp3,-13,0.56732
+12,38.100,ke WC,pintu_wc,sfx_12_pintu_wc.mp3,-11,0.56732
+13,38.400,malam,jangkrik_malam,sfx_13_jangkrik_malam.mp3,-27,0.08109
+14,44.600,ngambil helm,helm_diangkat,sfx_14_helm_diangkat.mp3,-15,0.56732
+15,46.520,ditutup,kaca_helm_klek,sfx_15_kaca_helm_klek.mp3,-7,0.56732
+16,48.000,coret tuh kacanya,spidol_coret,sfx_16_spidol_coret.mp3,-11,0.56732
+17,55.560,buka kacanya,kaca_helm_buka,sfx_17_kaca_helm_buka.mp3,-9,0.56732
+18,57.200,anginnya,angin_celah,sfx_18_angin_celah.mp3,-18,0.16471
+19,57.600,malam,jangkrik_malam,sfx_19_jangkrik_malam.mp3,-27,0.08109
+20,60.560,duduk,kasur_berderit,sfx_20_kasur_berderit.mp3,-12,0.56732
+21,74.200,tidur lagi,ngorok,sfx_21_ngorok.mp3,-15,0.40593
+22,76.800,malam,jangkrik_malam,sfx_22_jangkrik_malam.mp3,-27,0.08477
+23,84.450,poek (gelap),lampu_mati,sfx_23_lampu_mati.mp3,-8,0.56732
+24,85.740,kebangun,selimut,sfx_24_selimut.mp3,-14,0.29506
+25,89.900,ke WC,pintu_wc,sfx_25_pintu_wc.mp3,-11,0.56732
+26,90.800,nyalain lampu,lampu_nyala,sfx_26_lampu_nyala.mp3,-7,0.56732
+27,97.300,malam,jangkrik_malam,sfx_27_jangkrik_malam.mp3,-28,0.07228
+28,114.560,rumah kardus,kardus,sfx_28_kardus.mp3,-12,0.56732
+29,116.500,malam,jangkrik_malam,sfx_29_jangkrik_malam.mp3,-28,0.07228
+30,118.900,masih miskin,koin_terakhir,sfx_30_koin_terakhir.mp3,-13,0.56732
+31,124.900,molor,ngorok,sfx_31_ngorok.mp3,-17,0.32244
+32,135.700,malam,jangkrik_malam,sfx_32_jangkrik_malam.mp3,-28,0.07228
+33,151.000,narik selimut,selimut,sfx_33_selimut.mp3,-12,0.43913
+34,152.200,lima menit dei,jam_berdetak,sfx_34_jam_berdetak.mp3,-15,0.56732
+35,154.900,malam,jangkrik_malam,sfx_35_jangkrik_malam.mp3,-28,0.07228
+36,157.300,kumpul (puzzle),puzzle_menyatu,sfx_36_puzzle_menyatu.mp3,-14,0.56732
+37,157.650,kumpul (puzzle),puzzle_menyatu,sfx_37_puzzle_menyatu.mp3,-14,0.56732
+38,158.000,kumpul (puzzle),puzzle_menyatu,sfx_38_puzzle_menyatu.mp3,-14,0.56732
+39,164.900,molor,ngorok,sfx_39_ngorok.mp3,-16,0.36179
+40,170.550,spidol,tutup_spidol,sfx_40_tutup_spidol.mp3,-11,0.56732
+41,172.840,dicoret,spidol_coret,sfx_41_spidol_coret.mp3,-12,0.56732
+42,174.100,malam,jangkrik_malam,sfx_42_jangkrik_malam.mp3,-28,0.07228
+43,190.400,mejanya aku makan,gigit_meja,sfx_43_gigit_meja.mp3,-9,0.56732
+44,191.380,teroret,toa_hajatan,sfx_44_toa_hajatan.mp3,-14,0.10985
+45,193.300,malam,jangkrik_malam,sfx_45_jangkrik_malam.mp3,-28,0.07207
+46,195.000,dicoret kabeh,spidol_coret,sfx_46_spidol_coret.mp3,-14,0.56732

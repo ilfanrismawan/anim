@@ -1,0 +1,12 @@
+{
+ "shot": "SHOT_07",
+ "notes": "Fall continues; ball floats and spins slowly beside the kid's hand.",
+ "animated_objects": [
+  "ASTRO_Rig",
+  "PLACE_ASTRO_Root",
+  "PLACE_BALL_Root",
+  "SHAFT_Mover"
+ ],
+ "time_lapse": "x1",
+ "fps": 30
+}

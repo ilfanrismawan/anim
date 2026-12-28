@@ -1,0 +1,40 @@
+{
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "engine": "BLENDER_EEVEE",
+  "samples": 32,
+  "clips": [
+    {
+      "id": "shot02_explode",
+      "shot": 2,
+      "start": 338,
+      "end": 349,
+      "reason": "Consecutive frames during actual exploded-layer movement and transparent overlap."
+    },
+    {
+      "id": "shot04_approach",
+      "shot": 4,
+      "start": 918,
+      "end": 933,
+      "reason": "Consecutive late-approach frames while finger, field distortion and electrode response change."
+    },
+    {
+      "id": "shot06_press",
+      "shot": 6,
+      "start": 1227,
+      "end": 1232,
+      "reason": "Frames bracketing actual TOUCH_BEGIN at1229 and icon press response."
+    },
+    {
+      "id": "shot06_open",
+      "shot": 6,
+      "start": 1254,
+      "end": 1291,
+      "reason": "Actual TOUCH_END1254, opening1260, complete app1290, including finger withdrawal and alpha fades."
+    }
+  ],
+  "scope": "72 consecutive test frames across four short clips, no complete shot or film render."
+}

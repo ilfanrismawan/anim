@@ -1,0 +1,634 @@
+{
+  "schema_version": "1.0",
+  "project": "ketindihan",
+  "units": "meters, Z up",
+  "render_engine": "BLENDER_EEVEE (Blender 5.2.3 LTS)",
+  "assets": [
+    {
+      "id": "SET_bedroom",
+      "path": "assets/SET_bedroom.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "SET_bedroom",
+      "dependencies": [],
+      "anchors": {
+        "root": "SET_Root",
+        "list": [
+          "ANCHOR_BedFoot",
+          "ANCHOR_Ceiling",
+          "ANCHOR_Clock",
+          "ANCHOR_DarkCorner",
+          "ANCHOR_SleepHead",
+          "ANCHOR_SleepPelvis",
+          "ANCHOR_WindowOutside"
+        ]
+      },
+      "controls": {
+        "SET_Root.blanket_covered": {
+          "default": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "desc": "Blanket hump over a lying child 0=flat 1=covered"
+        },
+        "SET_Root.moon": {
+          "default": 1.0,
+          "min": 0.0,
+          "max": 3.0,
+          "desc": "Moonlight intensity multiplier (night mood)"
+        },
+        "SET_Root.lamp_on": {
+          "default": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "desc": "Bedside lamp 0=off 1=on (warm)"
+        },
+        "SET_Root.morning": {
+          "default": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "desc": "Morning sunlight 0=night 1=full morning"
+        },
+        "SET_Root.phone_screen": {
+          "default": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "desc": "Phone screen glow 0..1 (diegetic, no UI text)"
+        },
+        "SET_Root.clock_hours": {
+          "default": 2.0,
+          "min": 0.0,
+          "max": 24.0,
+          "desc": "Alarm clock time in hours (e.g. 2.0 = 02:00, 6.5 = 06:30)"
+        },
+        "SET_Root.front_wall_visible": {
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "desc": "1 = render front (-Y) wall; 0 = hide for cutaway cameras"
+        }
+      },
+      "source_sha256": "29d2224019a94a987628195dd6ae5c14118ad9166749d284e9ddb31cf8752963",
+      "build_script": "scripts/build_bedroom.py",
+      "world": "WORLD_Night (append with kt_pose.set_world_from)",
+      "objects": 105,
+      "qa_previews": [
+        "previews/assets/bedroom_sheet.png",
+        "previews/assets/bedroom_sheet2.png",
+        "previews/assets/_sheet3.png",
+        "previews/assets/bedroom_polish_sheet.png"
+      ],
+      "shots": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S10",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20"
+      ],
+      "notes": "Wardrobe sits in the (-X,-Y) dark corner; the chair/desk sit at +X,-Y. Front wall hides for cutaway cameras. Stylized set, not a real location. Polish: plank floor, two-tone wall, wood grain, starry blanket, ring rug, starry window sky, LIGHT_MoonSpot (window-frame shadow), child drawings (shapes only, no text), slippers/toys/desk props.",
+      "polish_pass": "2026-11-20: colour fixing (kt_look), procedural detail materials (kt_mats)"
+    },
+    {
+      "id": "CHR_kid",
+      "path": "assets/CHR_kid.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "CHR_kid",
+      "dependencies": [],
+      "anchors": {
+        "root": "KID_Root",
+        "rig": "KID_Rig",
+        "list": [
+          "ANCHOR_Brainstem",
+          "ANCHOR_Chest",
+          "ANCHOR_Diaphragm",
+          "ANCHOR_EyeL",
+          "ANCHOR_Forehead",
+          "ANCHOR_HandL",
+          "ANCHOR_HandR",
+          "ANCHOR_HeadCenter",
+          "ANCHOR_Mouth",
+          "ANCHOR_ThighL"
+        ]
+      },
+      "controls": {
+        "KID_Root.breath": {
+          "default": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "desc": "Chest breathing 0=exhaled 1=inhaled (scales torso depth/width)"
+        },
+        "KID_Root.mouth_open": {
+          "default": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "desc": "Mouth opening 0=closed 1=wide (silent scream in S04 ~0.5)"
+        },
+        "KID_Root.eyes_open": {
+          "default": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "desc": "Upper eyelids 0=closed 1=open"
+        },
+        "KID_Root.eye_look_x": {
+          "default": 0.0,
+          "min": -1.0,
+          "max": 1.0,
+          "desc": "Gaze left/right -1..1 (+ = character's left)"
+        },
+        "KID_Root.eye_look_y": {
+          "default": 0.0,
+          "min": -1.0,
+          "max": 1.0,
+          "desc": "Gaze down/up -1..1"
+        },
+        "KID_Root.brow_worry": {
+          "default": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "desc": "Brows inner-raise 0=neutral 1=scared"
+        }
+      },
+      "bones_for_animation": "pelvis, spine, neck, head, upperarm/forearm/hand/finger1-4/thumb/thigh/shin/foot .L/.R",
+      "source_sha256": "36f4b1b2cc0d447597cfca6bfe1c2117233833a676da02a7d96886fc21e3029e",
+      "build_script": "scripts/build_kid.py",
+      "pose_helpers": "kt_pose.place_kid_lying, place_kid_sitting, pose_hand_on_blanket, aim_bone, twist_bone, reset_pose",
+      "objects": 87,
+      "qa_previews": [
+        "previews/assets/kid_sheet.png",
+        "previews/assets/kid_sheet_hand.png",
+        "previews/assets/kid_polish_sheet.png"
+      ],
+      "shots": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S06",
+        "S07",
+        "S08",
+        "S10",
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "notes": "Stylized child (~1.15 m), no real-person likeness. ANCHOR_Brainstem is approximate (stylized anatomy) for the S08/S11/S14 cameras. Polish: mustard/navy striped pyjamas (Generated coords per part), SSS skin + cheek blush, hair strands, catchlights (auto-hidden when eyes closed), lash line.",
+      "known_limitations": [
+        "Finger pose in pose_hand_on_blanket is bunched; refine in the S03 shot pass",
+        "Standing body still segmented; only sitting/lying poses are used"
+      ],
+      "polish_pass": "2026-11-20: colour fixing (kt_look), procedural detail materials (kt_mats)"
+    },
+    {
+      "id": "FX_dream",
+      "path": "assets/FX_dream.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "FX_dream",
+      "dependencies": [],
+      "anchors": {
+        "root": "FX_Root",
+        "list": [
+          "ANCHOR_FigureHead",
+          "FX_Stream_Start",
+          "FX_Stream_End"
+        ]
+      },
+      "objects": [
+        "FX_ShadowFigure (metaball, ~1.75 m, no face)",
+        "FX_ChestWeight (metaball blob)",
+        "FX_DreamStream (Geometry Nodes)"
+      ],
+      "materials": [
+        "MAT_ShadowSmoke",
+        "MAT_DreamGhost",
+        "MAT_DreamParticle"
+      ],
+      "controls": {
+        "FX_ShadowFigure.fx_form": {
+          "default": 1.0,
+          "min": 0,
+          "max": 1,
+          "desc": "0 = dissolved/invisible, 1 = solid silhouette (keyframe to form/fade)"
+        },
+        "FX_ShadowFigure.fx_density": {
+          "default": 0.95,
+          "min": 0,
+          "max": 1,
+          "desc": "overall opacity"
+        },
+        "FX_ShadowFigure.fx_rim": {
+          "default": 0.4,
+          "min": 0,
+          "max": 1,
+          "desc": "faint cool edge glow"
+        },
+        "FX_ChestWeight.fx_form / fx_density / fx_rim": {
+          "desc": "same as figure"
+        },
+        "FX_Root.time_scale": {
+          "default": 1.0,
+          "min": 0,
+          "max": 5,
+          "desc": "smoke churn speed (driver on noise W, frame-based)"
+        },
+        "FX_DreamStream GN inputs (properties.inputs.<Socket>.value)": {
+          "desc": "Count 160, Speed 0.25 cycles/s, Grow 0..1 (reveal from start), Arc 0.25 m, Spread 0.06 m, Size 0.008 m; ids in object prop gn_inputs"
+        },
+        "dream projection copy: <part>.fx_density": {
+          "desc": "opacity of MAT_DreamGhost per part (set by kt_fx.make_dream_projection)"
+        }
+      },
+      "source_sha256": "cc87bc2aabc5c665b4c01feadb89da2a1ae9aabe910dd4ccd84fb976e35bc839",
+      "build_script": "scripts/build_fx.py",
+      "shot_helpers": "scripts/kt_fx.py (append_fx, place_shadow_figure, place_chest_weight, set_stream, make_dream_projection, pose_running)",
+      "qa_previews": [
+        "previews/assets/fx_sheet.png",
+        "previews/assets/fx_sheet2.png",
+        "previews/assets/fx_polish_sheet.png"
+      ],
+      "shots": [
+        "S05",
+        "S06",
+        "S07",
+        "S10",
+        "S16",
+        "S17"
+      ],
+      "scientific_label": "Illustrative: shadow figure / chest weight = how the hallucination feels (claim c06); stream & ghost = dream metaphor. Not real entities.",
+      "performance": "No volumetrics; alpha-blended shaders, metaballs (render_resolution 0.028/0.0175), ~260 ico instances",
+      "known_limitations": [
+        "S06 chest blob reads as upper chest/neck from a low foot camera; final framing in S06 shot pass",
+        "Particles read bluish-white; tune Strength in MAT_DreamParticle if too bright in motion tests",
+        "Smoke churn only verified on stills; motion test pending"
+      ],
+      "polish_pass": "2026-11-20: colour fixing (kt_look), procedural detail materials (kt_mats)"
+    },
+    {
+      "path": "assets/ASSET_neuro.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "dependencies": [],
+      "source_sha256": "2d629e0934a5281dd59a2aef7b0a010cee55e7fcd5b98ddf84d1dddf5f258dec",
+      "build_script": "scripts/build_neuro.py",
+      "shot_helpers": "scripts/kt_neuro.py",
+      "qa_previews": [
+        "previews/assets/neuro_sheet.png",
+        "previews/assets/neuro_polish_sheet.png"
+      ],
+      "scientific_label": "Illustrative/stylized anatomy; gate & pulses are metaphors for GABA/glycine inhibition of motor neurons (claim c04, mainly animal evidence).",
+      "id": "NEURO_brain",
+      "collection": "NEURO_brain",
+      "anchors": {
+        "root": "BRAIN_Root",
+        "list": [
+          "ANCHOR_BrainTop",
+          "ANCHOR_BrainFront",
+          "ANCHOR_BrainstemHold",
+          "ANCHOR_SpinalTop",
+          "ANCHOR_CervicalGate",
+          "ANCHOR_BrainSide"
+        ]
+      },
+      "controls": {
+        "BRAIN_Root.dream_glow": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "moving blue-violet dream glow"
+        },
+        "BRAIN_Root.awake_glow": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "warm glow = awake (no specific region claimed)"
+        },
+        "BRAIN_Root.hold_signal": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "cyan brainstem glow = sending hold message"
+        },
+        "BRAIN_Root.gate_closed": {
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "desc": "cervical motor-neuron gate symbol"
+        },
+        "BRAIN_Root.cutaway": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "hide right hemisphere (medial view)"
+        }
+      },
+      "scale": "1 BU = 1 m at kid-head scale (fits CHR_kid head); scale x10 for hero shots",
+      "shots": [
+        "S08",
+        "S09",
+        "S13",
+        "S14"
+      ],
+      "notes": "attach_brain_to_kid() bone-parents BRAIN_Root to the kid head; hide_head_shell() is a stand-in until CHR_kid_xray exists",
+      "polish_pass": "2026-11-20: colour fixing (kt_look), procedural detail materials (kt_mats)"
+    },
+    {
+      "path": "assets/ASSET_neuro.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "dependencies": [],
+      "source_sha256": "2d629e0934a5281dd59a2aef7b0a010cee55e7fcd5b98ddf84d1dddf5f258dec",
+      "build_script": "scripts/build_neuro.py",
+      "shot_helpers": "scripts/kt_neuro.py",
+      "qa_previews": [
+        "previews/assets/neuro_sheet.png"
+      ],
+      "scientific_label": "Illustrative/stylized anatomy; gate & pulses are metaphors for GABA/glycine inhibition of motor neurons (claim c04, mainly animal evidence).",
+      "id": "NEURO_path",
+      "collection": "NEURO_path",
+      "anchors": {
+        "root": "NPATH_Root",
+        "list": [
+          "ANCHOR_PathTop",
+          "ANCHOR_Lumbar",
+          "ANCHOR_ThighMuscle"
+        ]
+      },
+      "controls": {
+        "NPATH_Root.signal_pos": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "cyan hold pulse brainstem->lumbar motor neuron"
+        },
+        "NPATH_Root.signal_on": {
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "desc": "pulse visibility"
+        },
+        "NPATH_Root.motor_activity": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "warm glow on motor nerve + thigh muscle"
+        },
+        "NPATH_Root.gate_closed": {
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "desc": "lumbar motor-neuron gate"
+        }
+      },
+      "scale": "CHR_kid REST space (attach_path_to_kid aligns with KID_Root; valid while spine/legs unposed)",
+      "shots": [
+        "S11",
+        "S13"
+      ]
+    },
+    {
+      "path": "assets/ASSET_neuro.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "dependencies": [],
+      "source_sha256": "2d629e0934a5281dd59a2aef7b0a010cee55e7fcd5b98ddf84d1dddf5f258dec",
+      "build_script": "scripts/build_neuro.py",
+      "shot_helpers": "scripts/kt_neuro.py",
+      "qa_previews": [
+        "previews/assets/neuro_sheet.png",
+        "previews/assets/neuro_polish_sheet.png"
+      ],
+      "scientific_label": "Illustrative/stylized anatomy; gate & pulses are metaphors for GABA/glycine inhibition of motor neurons (claim c04, mainly animal evidence).",
+      "id": "NEURO_synapse",
+      "collection": "NEURO_synapse",
+      "anchors": {
+        "root": "SYN_Root",
+        "list": [
+          "ANCHOR_Soma",
+          "ANCHOR_Bouton",
+          "ANCHOR_Gate",
+          "ANCHOR_EndPlate",
+          "ANCHOR_Fibers"
+        ]
+      },
+      "controls": {
+        "SYN_Root.hold_release": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "hold messages drift from inhibitory bouton into motor neuron"
+        },
+        "SYN_Root.gate_closed": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "gate at the motor axon start"
+        },
+        "SYN_Root.motor_pulse": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "activity pulse along motor axon (keep 0 when gate closed)"
+        },
+        "SYN_Root.motor_pulse_on": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "pulse visibility"
+        },
+        "SYN_Root.muscle_relax": {
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "desc": "1 relaxed (long/thin), 0 contracted"
+        }
+      },
+      "scale": "macro, illustrative (~1 BU ~ 10 um); SYN_Root authored at x=10 to avoid overlap - move to origin in its own shot",
+      "shots": [
+        "S12"
+      ],
+      "notes": "Simplified: in reality motor neuron soma is in the spinal cord and the muscle is far away; the macro set juxtaposes them for clarity (record in S12 disclaimer)",
+      "polish_pass": "2026-11-20: colour fixing (kt_look), procedural detail materials (kt_mats)"
+    },
+    {
+      "id": "CHR_kid_xray",
+      "path": "assets/ASSET_xray.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "XRAY_body",
+      "dependencies": [
+        "CHR_kid"
+      ],
+      "source_sha256": "95df5b8144360dc26840239b073d037f21fd7b90fb31b04a109d4aeb536cbc0f",
+      "build_script": "scripts/build_xray.py",
+      "shot_helpers": "scripts/kt_xray.py (append_xray, attach_xray_to_kid, apply_xray_skin, ghost_set_objects)",
+      "anchors": {
+        "root": "XRAY_Root",
+        "list": [
+          "ANCHOR_LungL",
+          "ANCHOR_DiaphragmTop",
+          "ANCHOR_ChestSide"
+        ]
+      },
+      "contains": [
+        "MAT_KidXray (shot-scoped override of CHR_kid materials)",
+        "XRAY_Lung.L/R",
+        "XRAY_Diaphragm (= ASSET_diaphragm)",
+        "XRAY_Rib0-5, XRAY_Vert00-09 (orientation hints)"
+      ],
+      "controls": {
+        "XRAY_Root.breath": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "driven from KID_Root.breath by attach_xray_to_kid: lungs inflate, diaphragm flattens/moves down"
+        },
+        "XRAY_Root.diaphragm_glow": {
+          "default": 0.6,
+          "min": 0,
+          "max": 1,
+          "desc": "warm 'still working' highlight on the diaphragm"
+        },
+        "<kid part>.fx_density": {
+          "desc": "x-ray opacity per part (apply_xray_skin density)"
+        }
+      },
+      "qa_previews": [
+        "previews/assets/xray_sheet.png"
+      ],
+      "shots": [
+        "S11",
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "scientific_label": "Illustrative simplified anatomy (claim c05: breathing muscles keep working). Not to medical scale.",
+      "known_limitations": [
+        "Blanket must be hidden and pillow ghosted in x-ray shots (done by helpers/shot scripts)",
+        "Awake glow in S14 is subtle under moonlight; tune per shot"
+      ]
+    },
+    {
+      "id": "CHR_parent",
+      "path": "assets/CHR_parent.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "CHR_parent",
+      "dependencies": [],
+      "build_script": "scripts/build_parent.py",
+      "anchors": {
+        "root": "PAR_Root",
+        "rig": "PAR_Rig",
+        "list": [
+          "ANCHOR_ParHead",
+          "ANCHOR_ParHandL",
+          "ANCHOR_ParHandR"
+        ]
+      },
+      "controls": {
+        "PAR_Root.smile": {
+          "default": 0.6,
+          "min": 0,
+          "max": 1,
+          "desc": "warm smile"
+        },
+        "PAR_Root.eye_look_x": {
+          "default": 0,
+          "min": -1,
+          "max": 1,
+          "desc": "gaze"
+        },
+        "PAR_Root.eyes_open": {
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "desc": "lids"
+        }
+      },
+      "pose_helpers": "kt_pose.place_parent_on_bed_edge(seat, reach_target), twist_bone, reset_pose",
+      "qa_previews": [
+        "previews/assets/final_s19_parent.png"
+      ],
+      "shots": [
+        "S19"
+      ],
+      "notes": "Stylized adult caregiver (~1.65 m), sage knit top, neutral design, no real-person likeness; mitten hands (medium-wide only).",
+      "known_limitations": [
+        "Segmented 'mannequin' limbs are visible in close framing; keep S19 medium-wide / over-the-shoulder"
+      ],
+      "source_sha256": "362b527f97d01e4612bc141049f790c0763f7eada11fce1a870bb15841ebddc7"
+    },
+    {
+      "id": "SET_house_exterior",
+      "path": "assets/SET_house_exterior.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "SET_house_exterior",
+      "dependencies": [
+        "SET_bedroom (shared coordinates)"
+      ],
+      "build_script": "scripts/build_exterior.py",
+      "anchors": {
+        "root": "EXT_Root",
+        "list": [
+          "ANCHOR_ExtKidWindow",
+          "ANCHOR_ExtPullbackEnd",
+          "ANCHOR_ExtHouseCenter"
+        ]
+      },
+      "controls": {
+        "EXT_Root.moon": {
+          "default": 1,
+          "min": 0,
+          "max": 3,
+          "desc": "moon sun strength"
+        },
+        "EXT_Root.fill": {
+          "default": 1,
+          "min": 0,
+          "max": 2,
+          "desc": "cool facade fill"
+        },
+        "EXT_Root.other_windows": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "warm glow of the other window"
+        }
+      },
+      "qa_previews": [
+        "previews/assets/final_s20_start_inside.png",
+        "previews/assets/final_s20_mid_window.png",
+        "previews/assets/final_s20_end_outside.png"
+      ],
+      "shots": [
+        "S20"
+      ],
+      "notes": "Append with SET_bedroom; hide SET_WindowSky in S20. Facade outer face x=1.95; kid window aligned with the bedroom opening.",
+      "known_limitations": [
+        "Only the bedroom interior exists; the door and other window must stay closed/opaque"
+      ],
+      "source_sha256": "186c191454706e7f1ad2e3fe141574ef0b18c681194bca18d47001c160730ffd"
+    }
+  ],
+  "pending_assets": [],
+  "covered_by_existing": {
+    "SET_bedroom_morning": "SET_bedroom with SET_Root.morning=1 + kt_look 'morning'",
+    "PROP_clock": "PROP_Clock in SET_bedroom (SET_Root.clock_hours)",
+    "PROP_gadget": "PROP_Phone in SET_bedroom (SET_Root.phone_screen)"
+  },
+  "phase_status": {
+    "02-master-assets": "complete (2026-11-20)",
+    "vo": "recorded: 'voice over ketindihan.mp3' (80.8 s); word-aligned 155/167 matched; listen-check pending (postproduction/vo_alignment/LISTEN_CHECK.md)",
+    "07-cinematography": "camera blocking for S01-S20 in scenes/shot_SXX.blend, VO-timed, 60 fps (render_config.json); contact sheet in review",
+    "next": "motion tests for high-risk moves (S05, S08, S11, S14, S16, S17, S20) -> per-shot final render at 60 fps"
+  },
+  "render_config": "render_config.json (60 fps native)"
+}

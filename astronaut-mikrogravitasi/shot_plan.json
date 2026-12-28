@@ -1,0 +1,1980 @@
+{
+  "fps": 30,
+  "total_frames": 1744,
+  "shots": [
+    {
+      "id": "SHOT_01",
+      "beat": "hook",
+      "start_frame": 1,
+      "end_frame": 100,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Kenalkan astronot melayang sebagai pertanyaan visual.",
+      "new_information": "Kenalkan astronot melayang sebagai pertanyaan visual.",
+      "narration": "Pernah lihat astronot melayang di dalam stasiun antariksa?",
+      "subject": "Astronaut in generic station",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "wide-established",
+      "shot_size": "wide",
+      "camera_move": "locked",
+      "camera_angle_reason": "Memperjelas Astronaut in generic station.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Astronaut in generic station",
+      "movement_start": "Lorong kabin dari ujung belakang; astronot melayang miring di tengah, benda melayang di depannya.",
+      "movement_end": "Komposisi sama (kamera terkunci).",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_01.blend",
+        "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles.",
+        "animated_objects": [
+          "ASTRO_Rig",
+          "PLACE_ASTRO_Root",
+          "PLACE_PROP_Notebook_Root",
+          "PLACE_PROP_Pen_Root",
+          "PLACE_PROP_WaterBlob_Root",
+          "PROP_WaterBlob_Root"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_01_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 100,
+      "duration_seconds": 3.333,
+      "vo_start_seconds": 0.0,
+      "vo_end_seconds": 3.14,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "cabin",
+        "scene_file": "scenes/shots/SHOT_01.blend",
+        "camera": "CAM_SHOT_01",
+        "lens_mm": 18.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          -2.0,
+          -0.42,
+          -0.2
+        ],
+        "cam_out": [
+          -2.0,
+          -0.42,
+          -0.2
+        ],
+        "target_in": [
+          0.5,
+          0.05,
+          0.05
+        ],
+        "target_out": [
+          0.5,
+          0.05,
+          0.05
+        ],
+        "render_frames": [
+          1,
+          112
+        ],
+        "edit_in_out": [
+          7,
+          106
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            225
+          ],
+          "edit_in_out": [
+            14,
+            213
+          ],
+          "edit_frames": 200
+        }
+      }
+    },
+    {
+      "id": "SHOT_02",
+      "beat": "hook",
+      "start_frame": 101,
+      "end_frame": 164,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Tanyakan apakah gravitasi hilang.",
+      "new_information": "Tanyakan apakah gravitasi hilang.",
+      "narration": "Apa gravitasi di sana hilang?",
+      "subject": "Earth in orbital background",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "front-on",
+      "shot_size": "medium",
+      "camera_move": "dolly-push",
+      "camera_angle_reason": "Memperjelas Earth in orbital background.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Earth in orbital background",
+      "movement_start": "Stasiun kecil di tengah, Bumi melengkung di bawah.",
+      "movement_end": "Dorong pelan; stasiun lebih besar, cakrawala tetap di sepertiga bawah.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_02.blend",
+        "notes": "Earth turns under station at true orbital rate (0.162 deg over shot).",
+        "animated_objects": [
+          "CAM_SHOT_02",
+          "CAM_SHOT_02_Target",
+          "ORBIT_EarthTurn"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_02_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 64,
+      "duration_seconds": 2.133,
+      "vo_start_seconds": 3.62,
+      "vo_end_seconds": 5.58,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "near_orbit",
+        "scene_file": "scenes/shots/SHOT_02.blend",
+        "camera": "CAM_SHOT_02",
+        "lens_mm": 28.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          55.6547,
+          -7.9455,
+          9.9455
+        ],
+        "cam_out": [
+          37.3453,
+          -5.0545,
+          7.0545
+        ],
+        "target_in": [
+          0.0,
+          0.0,
+          -1.9818
+        ],
+        "target_out": [
+          0.0,
+          0.0,
+          -1.0182
+        ],
+        "render_frames": [
+          1,
+          76
+        ],
+        "edit_in_out": [
+          7,
+          70
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            153
+          ],
+          "edit_in_out": [
+            14,
+            141
+          ],
+          "edit_frames": 128
+        }
+      }
+    },
+    {
+      "id": "SHOT_03",
+      "beat": "gravity",
+      "start_frame": 165,
+      "end_frame": 286,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Bumi tetap menjadi sumber tarikan.",
+      "new_information": "Bumi tetap menjadi sumber tarikan.",
+      "narration": "Ternyata, gravitasi Bumi masih menarik stasiun itu.",
+      "subject": "Earth beneath orbital station",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "three-quarter",
+      "shot_size": "medium",
+      "camera_move": "locked",
+      "camera_angle_reason": "Memperjelas Earth beneath orbital station.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Earth beneath orbital station",
+      "movement_start": "Dari atas-belakang 3/4: stasiun di atas, Bumi memenuhi bawah frame (arah tarikan).",
+      "movement_end": "Terkunci.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_03.blend",
+        "notes": "Earth turns under station at true orbital rate (0.287 deg over shot).",
+        "animated_objects": [
+          "ORBIT_EarthTurn"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_03_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 122,
+      "duration_seconds": 4.067,
+      "vo_start_seconds": 5.96,
+      "vo_end_seconds": 9.5,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "near_orbit",
+        "scene_file": "scenes/shots/SHOT_03.blend",
+        "camera": "CAM_SHOT_03",
+        "lens_mm": 24.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          -36.0,
+          -30.0,
+          26.0
+        ],
+        "cam_out": [
+          -36.0,
+          -30.0,
+          26.0
+        ],
+        "target_in": [
+          0.0,
+          0.0,
+          -6.0
+        ],
+        "target_out": [
+          0.0,
+          0.0,
+          -6.0
+        ],
+        "render_frames": [
+          1,
+          134
+        ],
+        "edit_in_out": [
+          7,
+          128
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            269
+          ],
+          "edit_in_out": [
+            14,
+            257
+          ],
+          "edit_frames": 244
+        }
+      }
+    },
+    {
+      "id": "SHOT_04",
+      "beat": "gravity",
+      "start_frame": 287,
+      "end_frame": 376,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Tarikan tidak lenyap hanya karena wahana tinggi.",
+      "new_information": "Tarikan tidak lenyap hanya karena wahana tinggi.",
+      "narration": "Bahkan, tarikan Bumi di sana masih kuat.",
+      "subject": "Earth horizon",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "profile",
+      "shot_size": "close",
+      "camera_move": "small-orbit",
+      "camera_angle_reason": "Memperjelas Earth horizon.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Earth horizon",
+      "movement_start": "Profil tepi Bumi; jalur orbit dan penanda stasiun menempel dekat permukaan.",
+      "movement_end": "Orbit kecil; jarak stasiun-permukaan tetap terbaca tipis.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "Separate orbit-scale set (1 BU = 1000 km); station is an exaggerated marker.",
+      "scale_transition_strategy": "Matched scaled set; cut (not continuous travel) from near-orbit/cabin shots.",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_04.blend",
+        "notes": "Station marker travels 13.1 deg along the orbit ring (time-lapse x60); camera follows station.",
+        "animated_objects": [
+          "CAM_SHOT_04",
+          "CAM_SHOT_04_Target",
+          "ORBIT_StationSpin"
+        ],
+        "time_lapse": "x60",
+        "motion_test": "renders/motion_tests_anim/SHOT_04_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 90,
+      "duration_seconds": 3.0,
+      "vo_start_seconds": 9.8,
+      "vo_end_seconds": 12.68,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "orbit_scale",
+        "scene_file": "scenes/shots/SHOT_04.blend",
+        "camera": "CAM_SHOT_04",
+        "lens_mm": 45.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          5.1795,
+          -4.2201,
+          -1.5412
+        ],
+        "cam_out": [
+          5.3243,
+          -4.0749,
+          -1.4196
+        ],
+        "target_in": [
+          5.2568,
+          -3.6263,
+          -1.9282
+        ],
+        "target_out": [
+          5.2568,
+          -3.6263,
+          -1.9282
+        ],
+        "render_frames": [
+          1,
+          102
+        ],
+        "edit_in_out": [
+          7,
+          96
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            205
+          ],
+          "edit_in_out": [
+            14,
+            193
+          ],
+          "edit_frames": 180
+        }
+      },
+      "scale_note": "Stasiun diperbesar x5000 sebagai penanda; ketinggian 420 km sesuai skala."
+    },
+    {
+      "id": "SHOT_05",
+      "beat": "question",
+      "start_frame": 377,
+      "end_frame": 467,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Susun pertanyaan tentang mengapa tidak menempel ke lantai.",
+      "new_information": "Susun pertanyaan tentang mengapa tidak menempel ke lantai.",
+      "narration": "Jadi, kenapa astronot tidak jatuh ke lantai?",
+      "subject": "Earth gravity context",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "over-shoulder",
+      "shot_size": "medium",
+      "camera_move": "locked",
+      "camera_angle_reason": "Memperjelas Earth gravity context.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Earth gravity context",
+      "movement_start": "Dari atas bahu astronot ke lantai (deck) dan jendela; kaki melayang di atas lantai.",
+      "movement_end": "Terkunci.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_05.blend",
+        "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles.",
+        "animated_objects": [
+          "ASTRO_Rig",
+          "PLACE_ASTRO_Root",
+          "PLACE_PROP_Notebook_Root",
+          "PLACE_PROP_Pen_Root",
+          "PLACE_PROP_WaterBlob_Root",
+          "PROP_WaterBlob_Root"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_05_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 91,
+      "duration_seconds": 3.033,
+      "vo_start_seconds": 12.86,
+      "vo_end_seconds": 15.36,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "cabin",
+        "scene_file": "scenes/shots/SHOT_05.blend",
+        "camera": "CAM_SHOT_05",
+        "lens_mm": 20.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          -0.85,
+          -0.4,
+          0.62
+        ],
+        "cam_out": [
+          -0.85,
+          -0.4,
+          0.62
+        ],
+        "target_in": [
+          1.5,
+          0.05,
+          -0.95
+        ],
+        "target_out": [
+          1.5,
+          0.05,
+          -0.95
+        ],
+        "render_frames": [
+          1,
+          103
+        ],
+        "edit_in_out": [
+          7,
+          97
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            207
+          ],
+          "edit_in_out": [
+            14,
+            195
+          ],
+          "edit_frames": 182
+        }
+      }
+    },
+    {
+      "id": "SHOT_06",
+      "beat": "analogy",
+      "start_frame": 468,
+      "end_frame": 580,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Perumpamaan lift dan bola dimulai dengan jelas.",
+      "new_information": "Perumpamaan lift dan bola dimulai dengan jelas.",
+      "narration": "Bayangkan kamu dan bola jatuh bersama di dalam lift.",
+      "subject": "Elevator and ball analogy",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "side-profile",
+      "shot_size": "medium",
+      "camera_move": "lateral-truck",
+      "camera_angle_reason": "Memperjelas Elevator and ball analogy.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Elevator and ball analogy",
+      "movement_start": "Lift tanpa dinding depan (cutaway); anak dan bola melayang di kabin.",
+      "movement_end": "Truk lateral kiri→kanan.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Bumi, orbit, stasiun, dan kabin digambarkan skematis; ukuran relatif serta gerak dipadatkan demi keterbacaan. Lift adalah perumpamaan yang disebut eksplisit di VO.",
+      "orientation_anchor": "Dinding lantai lift terlihat agar arah jatuh terbaca.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_06.blend",
+        "notes": "Kid holds ball; at 'jatuh' the car free-falls (shaft streams up), ball stays beside the hand, body relaxes.",
+        "animated_objects": [
+          "ASTRO_Rig",
+          "CAM_SHOT_06",
+          "CAM_SHOT_06_Target",
+          "PLACE_ASTRO_Root",
+          "PLACE_BALL_Root",
+          "SHAFT_Mover"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_06_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 113,
+      "duration_seconds": 3.767,
+      "vo_start_seconds": 15.88,
+      "vo_end_seconds": 19.18,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "elevator",
+        "scene_file": "scenes/shots/SHOT_06.blend",
+        "camera": "CAM_SHOT_06",
+        "lens_mm": 28.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          -0.7918,
+          -2.35,
+          5.0
+        ],
+        "cam_out": [
+          0.3918,
+          -2.35,
+          5.0
+        ],
+        "target_in": [
+          0.0003,
+          0.0,
+          4.95
+        ],
+        "target_out": [
+          0.0497,
+          0.0,
+          4.95
+        ],
+        "render_frames": [
+          1,
+          125
+        ],
+        "edit_in_out": [
+          7,
+          119
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            251
+          ],
+          "edit_in_out": [
+            14,
+            239
+          ],
+          "edit_frames": 226
+        }
+      },
+      "scale_note": "Perumpamaan; dinding depan disembunyikan (koleksi tidak di-instance)."
+    },
+    {
+      "id": "SHOT_07",
+      "beat": "analogy",
+      "start_frame": 581,
+      "end_frame": 650,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Bola tampak tidak menekan lantai relatif terhadap lift.",
+      "new_information": "Bola tampak tidak menekan lantai relatif terhadap lift.",
+      "narration": "Bola tampak melayang di sampingmu.",
+      "subject": "Ball relative to elevator",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "close",
+      "shot_size": "close",
+      "camera_move": "locked",
+      "camera_angle_reason": "Memperjelas Ball relative to elevator.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Ball relative to elevator",
+      "movement_start": "Close bola di samping tangan anak, lantai lift di bawah.",
+      "movement_end": "Terkunci.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Bumi, orbit, stasiun, dan kabin digambarkan skematis; ukuran relatif serta gerak dipadatkan demi keterbacaan. Lift adalah perumpamaan yang disebut eksplisit di VO.",
+      "orientation_anchor": "Dinding lantai lift terlihat agar arah jatuh terbaca.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_07.blend",
+        "notes": "Fall continues; ball floats and spins slowly beside the kid's hand.",
+        "animated_objects": [
+          "ASTRO_Rig",
+          "PLACE_ASTRO_Root",
+          "PLACE_BALL_Root",
+          "SHAFT_Mover"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_07_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 70,
+      "duration_seconds": 2.333,
+      "vo_start_seconds": 19.76,
+      "vo_end_seconds": 21.54,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "elevator",
+        "scene_file": "scenes/shots/SHOT_07.blend",
+        "camera": "CAM_SHOT_07",
+        "lens_mm": 35.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          0.62,
+          -1.25,
+          5.3
+        ],
+        "cam_out": [
+          0.62,
+          -1.25,
+          5.3
+        ],
+        "target_in": [
+          0.18,
+          -0.08,
+          4.72
+        ],
+        "target_out": [
+          0.18,
+          -0.08,
+          4.72
+        ],
+        "render_frames": [
+          1,
+          82
+        ],
+        "edit_in_out": [
+          7,
+          76
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            165
+          ],
+          "edit_in_out": [
+            14,
+            153
+          ],
+          "edit_frames": 140
+        }
+      }
+    },
+    {
+      "id": "SHOT_08",
+      "beat": "clarification",
+      "start_frame": 651,
+      "end_frame": 756,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Tegaskan analogi bukan kondisi aktual di orbit.",
+      "new_information": "Tegaskan analogi bukan kondisi aktual di orbit.",
+      "narration": "Itu hanya perumpamaan untuk membantu kita membayangkannya.",
+      "subject": "Analogy resolves",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "front-on",
+      "shot_size": "medium",
+      "camera_move": "dolly-pull",
+      "camera_angle_reason": "Memperjelas Analogy resolves.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Analogy resolves",
+      "movement_start": "Depan lift, anak dan bola.",
+      "movement_end": "Tarik mundur jauh; lift mengecil di lorong gelap (kembali ke dunia nyata).",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Bumi, orbit, stasiun, dan kabin digambarkan skematis; ukuran relatif serta gerak dipadatkan demi keterbacaan. Lift adalah perumpamaan yang disebut eksplisit di VO.",
+      "orientation_anchor": "Dinding lantai lift terlihat agar arah jatuh terbaca.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_08.blend",
+        "notes": "Frozen moment: kid and ball held at the end state of SHOT_07; only the camera pulls back.",
+        "animated_objects": [
+          "CAM_SHOT_08",
+          "CAM_SHOT_08_Target"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_08_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 106,
+      "duration_seconds": 3.533,
+      "vo_start_seconds": 21.96,
+      "vo_end_seconds": 25.0,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "elevator",
+        "scene_file": "scenes/shots/SHOT_08.blend",
+        "camera": "CAM_SHOT_08",
+        "lens_mm": 30.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          0.0,
+          -2.3625,
+          5.1114
+        ],
+        "cam_out": [
+          0.0,
+          -10.4375,
+          6.5886
+        ],
+        "target_in": [
+          0.0,
+          0.0,
+          5.0603
+        ],
+        "target_out": [
+          0.0,
+          0.0,
+          6.3897
+        ],
+        "render_frames": [
+          1,
+          118
+        ],
+        "edit_in_out": [
+          7,
+          112
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            237
+          ],
+          "edit_in_out": [
+            14,
+            225
+          ],
+          "edit_frames": 212
+        }
+      }
+    },
+    {
+      "id": "SHOT_09",
+      "beat": "orbit-mechanism",
+      "start_frame": 757,
+      "end_frame": 870,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Perlihatkan stasiun dan kru jatuh bersama.",
+      "new_information": "Perlihatkan stasiun dan kru jatuh bersama.",
+      "narration": "Di orbit, astronot dan stasiun sama-sama jatuh.",
+      "subject": "Station trajectory around Earth",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "isometric",
+      "shot_size": "wide",
+      "camera_move": "multiscale-pullback",
+      "camera_angle_reason": "Memperjelas Station trajectory around Earth.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Station trajectory around Earth",
+      "movement_start": "Dekat stasiun di tepi Bumi.",
+      "movement_end": "Tarik mundur ke sudut isometrik; seluruh Bumi + cincin orbit.",
+      "reveal_technique": "multiscale_pullback",
+      "reveal_reason": "Peralihan skala dari Bumi dan orbit ke kabin diperlukan untuk menghubungkan gerak stasiun dengan pengalaman astronot.",
+      "geometry_visibility_strategy": "Switch from isolated orbital set to cabin view at the cut; no camera is shown passing through opaque walls.",
+      "scale_transition_strategy": "Separate large-scale Earth/orbit collection and interior-scale cabin collection; matched motion direction at cut. This is a visual scale jump, not continuous physical travel.",
+      "scientific_disclaimer": "Bumi, orbit, stasiun, dan kabin digambarkan skematis; ukuran relatif serta gerak dipadatkan demi keterbacaan. Lift adalah perumpamaan yang disebut eksplisit di VO.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_09.blend",
+        "notes": "Station marker travels 16.2 deg along the orbit ring (time-lapse x60); camera follows station.",
+        "animated_objects": [
+          "CAM_SHOT_09",
+          "CAM_SHOT_09_Target",
+          "ORBIT_StationSpin"
+        ],
+        "time_lapse": "x60",
+        "motion_test": "renders/motion_tests_anim/SHOT_09_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 114,
+      "duration_seconds": 3.8,
+      "vo_start_seconds": 25.48,
+      "vo_end_seconds": 29.02,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "orbit_scale",
+        "scene_file": "scenes/shots/SHOT_09.blend",
+        "camera": "CAM_SHOT_09",
+        "lens_mm": 35.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          5.2349,
+          -4.1751,
+          -1.8633
+        ],
+        "cam_out": [
+          1.8557,
+          -23.5029,
+          3.7137
+        ],
+        "target_in": [
+          5.3156,
+          -3.6669,
+          -1.9497
+        ],
+        "target_out": [
+          0.0358,
+          -0.0247,
+          -0.0131
+        ],
+        "render_frames": [
+          1,
+          126
+        ],
+        "edit_in_out": [
+          7,
+          120
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            253
+          ],
+          "edit_in_out": [
+            14,
+            241
+          ],
+          "edit_frames": 228
+        }
+      },
+      "scale_note": "Lompatan skala visual (bukan perjalanan fisik); stasiun x5000."
+    },
+    {
+      "id": "SHOT_10",
+      "beat": "orbit-mechanism",
+      "start_frame": 871,
+      "end_frame": 964,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Benda kabin juga bergerak bersama stasiun.",
+      "new_information": "Benda kabin juga bergerak bersama stasiun.",
+      "narration": "Benda-benda di dalamnya ikut jatuh bersama mereka.",
+      "subject": "Astronaut and station interior",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "interior-pov",
+      "shot_size": "medium",
+      "camera_move": "locked",
+      "camera_angle_reason": "Memperjelas Astronaut and station interior.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Astronaut and station interior",
+      "movement_start": "Dari sudut atas-depan: astronot dengan pena, buku, dan air melayang di sekelilingnya.",
+      "movement_end": "Terkunci.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_10.blend",
+        "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles.",
+        "animated_objects": [
+          "ASTRO_Rig",
+          "PLACE_ASTRO_Root",
+          "PLACE_PROP_Notebook_Root",
+          "PLACE_PROP_Pen_Root",
+          "PLACE_PROP_WaterBlob_Root",
+          "PROP_WaterBlob_Root"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_10_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 94,
+      "duration_seconds": 3.133,
+      "vo_start_seconds": 29.02,
+      "vo_end_seconds": 31.94,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "cabin",
+        "scene_file": "scenes/shots/SHOT_10.blend",
+        "camera": "CAM_SHOT_10",
+        "lens_mm": 20.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          1.95,
+          0.5,
+          0.45
+        ],
+        "cam_out": [
+          1.95,
+          0.5,
+          0.45
+        ],
+        "target_in": [
+          0.55,
+          -0.05,
+          -0.1
+        ],
+        "target_out": [
+          0.55,
+          -0.05,
+          -0.1
+        ],
+        "render_frames": [
+          1,
+          106
+        ],
+        "edit_in_out": [
+          7,
+          100
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            213
+          ],
+          "edit_in_out": [
+            14,
+            201
+          ],
+          "edit_frames": 188
+        }
+      }
+    },
+    {
+      "id": "SHOT_11",
+      "beat": "forward-motion",
+      "start_frame": 965,
+      "end_frame": 1059,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Perkenalkan gerak maju stasiun.",
+      "new_information": "Perkenalkan gerak maju stasiun.",
+      "narration": "Tapi stasiun juga melaju sangat cepat ke depan.",
+      "subject": "Orbital station velocity",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "low-angle",
+      "shot_size": "close",
+      "camera_move": "follow",
+      "camera_angle_reason": "Memperjelas Orbital station velocity.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Orbital station velocity",
+      "movement_start": "Sudut rendah dari bawah stasiun, Bumi di dasar frame.",
+      "movement_end": "Kamera ikut stasiun; Bumi berputar di bawah dengan percepatan waktu x60 (awan jelas bergeser ke belakang).",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_11.blend",
+        "notes": "Phase-7 time-lapse x60 Earth turn kept as the subject motion.",
+        "animated_objects": [
+          "ORBIT_EarthTurn"
+        ],
+        "time_lapse": "x60",
+        "motion_test": "renders/motion_tests_anim/SHOT_11_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 95,
+      "duration_seconds": 3.167,
+      "vo_start_seconds": 32.36,
+      "vo_end_seconds": 35.42,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "near_orbit",
+        "scene_file": "scenes/shots/SHOT_11.blend",
+        "camera": "CAM_SHOT_11",
+        "lens_mm": 18.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          242.334,
+          -17.0,
+          -11.0
+        ],
+        "cam_out": [
+          26807.0,
+          -17.0,
+          -11.0
+        ],
+        "target_in": [
+          8.0,
+          0.0,
+          -4.0
+        ],
+        "target_out": [
+          8.0,
+          0.0,
+          -4.0
+        ],
+        "render_frames": [
+          1,
+          107
+        ],
+        "edit_in_out": [
+          7,
+          101
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "time_lapse": "x60",
+        "render_60": {
+          "range": [
+            2,
+            215
+          ],
+          "edit_in_out": [
+            14,
+            203
+          ],
+          "edit_frames": 190
+        }
+      },
+      "scale_note": "Percepatan waktu x60 (disetujui user 19 Nov 2026): kecepatan nyata ~7,66 km/s hampir tak terlihat dari 420 km. Eksagerasi visual, bukan kecepatan sebenarnya."
+    },
+    {
+      "id": "SHOT_12",
+      "beat": "orbit-mechanism",
+      "start_frame": 1060,
+      "end_frame": 1157,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Gerak maju membentuk lintasan melingkari Bumi.",
+      "new_information": "Gerak maju membentuk lintasan melingkari Bumi.",
+      "narration": "Saat jatuh, ia terus bergerak mengitari Bumi.",
+      "subject": "Station motion around Earth",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "wide-established",
+      "shot_size": "wide",
+      "camera_move": "crane",
+      "camera_angle_reason": "Memperjelas Station motion around Earth.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Station motion around Earth",
+      "movement_start": "Cincin orbit tampak dari samping (garis) di sisi siang Bumi.",
+      "movement_end": "Crane naik; cincin terbuka menjadi elips mengelilingi Bumi.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "Separate orbit-scale set (1 BU = 1000 km); station is an exaggerated marker.",
+      "scale_transition_strategy": "Matched scaled set; cut (not continuous travel) from near-orbit/cabin shots.",
+      "scientific_disclaimer": "Bumi, orbit, stasiun, dan kabin digambarkan skematis; ukuran relatif serta gerak dipadatkan demi keterbacaan. Lift adalah perumpamaan yang disebut eksplisit di VO.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_12.blend",
+        "notes": "Station marker travels 14.1 deg along the orbit ring (time-lapse x60); camera fixed, station travels along ring.",
+        "animated_objects": [
+          "CAM_SHOT_12",
+          "CAM_SHOT_12_Target",
+          "ORBIT_StationSpin"
+        ],
+        "time_lapse": "x60",
+        "motion_test": "renders/motion_tests_anim/SHOT_12_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 98,
+      "duration_seconds": 3.267,
+      "vo_start_seconds": 35.64,
+      "vo_end_seconds": 38.42,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "orbit_scale",
+        "scene_file": "scenes/shots/SHOT_12.blend",
+        "camera": "CAM_SHOT_12",
+        "lens_mm": 35.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          12.8806,
+          -15.3209,
+          -6.2874
+        ],
+        "cam_out": [
+          7.0772,
+          -16.2056,
+          11.1917
+        ],
+        "target_in": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "target_out": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "render_frames": [
+          1,
+          110
+        ],
+        "edit_in_out": [
+          7,
+          104
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            221
+          ],
+          "edit_in_out": [
+            14,
+            209
+          ],
+          "edit_frames": 196
+        }
+      },
+      "scale_note": "Stasiun x15000 agar tetap terlihat."
+    },
+    {
+      "id": "SHOT_13",
+      "beat": "orbit-mechanism",
+      "start_frame": 1158,
+      "end_frame": 1248,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Tunjukkan lengkungan Bumi sebagai acuan.",
+      "new_information": "Tunjukkan lengkungan Bumi sebagai acuan.",
+      "narration": "Permukaan Bumi melengkung menjauh di bawahnya.",
+      "subject": "Curved Earth horizon",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "top-down",
+      "shot_size": "wide",
+      "camera_move": "locked",
+      "camera_angle_reason": "Memperjelas Curved Earth horizon.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Curved Earth horizon",
+      "movement_start": "Dari atas stasiun ke bawah; cakrawala melengkung di atas frame.",
+      "movement_end": "Terkunci.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Bumi, orbit, stasiun, dan kabin digambarkan skematis; ukuran relatif serta gerak dipadatkan demi keterbacaan. Lift adalah perumpamaan yang disebut eksplisit di VO.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_13.blend",
+        "notes": "Earth turns under station at true orbital rate (0.220 deg over shot).",
+        "animated_objects": [
+          "ORBIT_EarthTurn"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_13_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 91,
+      "duration_seconds": 3.033,
+      "vo_start_seconds": 38.78,
+      "vo_end_seconds": 41.56,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "near_orbit",
+        "scene_file": "scenes/shots/SHOT_13.blend",
+        "camera": "CAM_SHOT_13",
+        "lens_mm": 22.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          -42.0,
+          -6.0,
+          48.0
+        ],
+        "cam_out": [
+          -42.0,
+          -6.0,
+          48.0
+        ],
+        "target_in": [
+          12.0,
+          0.0,
+          -22.0
+        ],
+        "target_out": [
+          12.0,
+          0.0,
+          -22.0
+        ],
+        "render_frames": [
+          1,
+          103
+        ],
+        "edit_in_out": [
+          7,
+          97
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            207
+          ],
+          "edit_in_out": [
+            14,
+            195
+          ],
+          "edit_frames": 182
+        }
+      }
+    },
+    {
+      "id": "SHOT_14",
+      "beat": "orbit-mechanism",
+      "start_frame": 1249,
+      "end_frame": 1384,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Lintasan jatuh mengikuti lengkungan, mengitari Bumi.",
+      "new_information": "Lintasan jatuh mengikuti lengkungan, mengitari Bumi.",
+      "narration": "Jadi, stasiun terus jatuh, tetapi terus meleset dari tanah.",
+      "subject": "Orbiting station path",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "diagonal",
+      "shot_size": "wide",
+      "camera_move": "small-orbit",
+      "camera_angle_reason": "Memperjelas Orbiting station path.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Orbiting station path",
+      "movement_start": "Stasiun di tengah pada cincin orbit dekat tepi Bumi.",
+      "movement_end": "Orbit kecil di sekitar jalur; lengkung jalur mengikuti permukaan.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "Separate orbit-scale set (1 BU = 1000 km); station is an exaggerated marker.",
+      "scale_transition_strategy": "Matched scaled set; cut (not continuous travel) from near-orbit/cabin shots.",
+      "scientific_disclaimer": "Bumi, orbit, stasiun, dan kabin digambarkan skematis; ukuran relatif serta gerak dipadatkan demi keterbacaan. Lift adalah perumpamaan yang disebut eksplisit di VO.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_14.blend",
+        "notes": "Station marker travels 19.0 deg along the orbit ring (time-lapse x60); camera fixed, station travels along ring.",
+        "animated_objects": [
+          "CAM_SHOT_14",
+          "CAM_SHOT_14_Target",
+          "ORBIT_StationSpin"
+        ],
+        "time_lapse": "x60",
+        "motion_test": "renders/motion_tests_anim/SHOT_14_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 136,
+      "duration_seconds": 4.533,
+      "vo_start_seconds": 41.94,
+      "vo_end_seconds": 46.2,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "orbit_scale",
+        "scene_file": "scenes/shots/SHOT_14.blend",
+        "camera": "CAM_SHOT_14",
+        "lens_mm": 35.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          11.9682,
+          -4.261,
+          2.9337
+        ],
+        "cam_out": [
+          10.7929,
+          -6.6003,
+          3.4997
+        ],
+        "target_in": [
+          4.9768,
+          -3.4332,
+          -1.8254
+        ],
+        "target_out": [
+          4.9768,
+          -3.4332,
+          -1.8254
+        ],
+        "render_frames": [
+          1,
+          148
+        ],
+        "edit_in_out": [
+          7,
+          142
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            297
+          ],
+          "edit_in_out": [
+            14,
+            285
+          ],
+          "edit_frames": 272
+        }
+      },
+      "scale_note": "Stasiun x15000."
+    },
+    {
+      "id": "SHOT_15",
+      "beat": "shared-fall",
+      "start_frame": 1385,
+      "end_frame": 1467,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Astronot dan stasiun berbagi gerak.",
+      "new_information": "Astronot dan stasiun berbagi gerak.",
+      "narration": "Astronot ikut jatuh bersama stasiun itu.",
+      "subject": "Astronaut inside station",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "interior-pov",
+      "shot_size": "medium",
+      "camera_move": "locked",
+      "camera_angle_reason": "Memperjelas Astronaut inside station.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Astronaut inside station",
+      "movement_start": "Sudut rendah dari dekat lantai ke astronot yang melayang.",
+      "movement_end": "Terkunci.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_15.blend",
+        "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles.",
+        "animated_objects": [
+          "ASTRO_Rig",
+          "PLACE_ASTRO_Root",
+          "PLACE_PROP_Notebook_Root",
+          "PLACE_PROP_Pen_Root",
+          "PLACE_PROP_WaterBlob_Root",
+          "PROP_WaterBlob_Root"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_15_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 83,
+      "duration_seconds": 2.767,
+      "vo_start_seconds": 46.4,
+      "vo_end_seconds": 48.76,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "cabin",
+        "scene_file": "scenes/shots/SHOT_15.blend",
+        "camera": "CAM_SHOT_15",
+        "lens_mm": 18.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          1.7,
+          -0.45,
+          -0.68
+        ],
+        "cam_out": [
+          1.7,
+          -0.45,
+          -0.68
+        ],
+        "target_in": [
+          0.25,
+          0.1,
+          0.25
+        ],
+        "target_out": [
+          0.25,
+          0.1,
+          0.25
+        ],
+        "render_frames": [
+          1,
+          95
+        ],
+        "edit_in_out": [
+          7,
+          89
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            191
+          ],
+          "edit_in_out": [
+            14,
+            179
+          ],
+          "edit_frames": 166
+        }
+      }
+    },
+    {
+      "id": "SHOT_16",
+      "beat": "shared-fall",
+      "start_frame": 1468,
+      "end_frame": 1556,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Benda kabin tampak melayang relatif pada astronaut.",
+      "new_information": "Benda kabin tampak melayang relatif pada astronaut.",
+      "narration": "Karena itulah mereka tampak melayang di dalamnya.",
+      "subject": "Astronaut and floating object",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "profile-macro",
+      "shot_size": "close",
+      "camera_move": "slow-dolly-pull",
+      "camera_angle_reason": "Memperjelas Astronaut and floating object.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Astronaut and floating object",
+      "movement_start": "Profil wajah astronot, gumpalan air tajam di depan (DOF f/2.8).",
+      "movement_end": "Tarik mundur pelan; pena dan palka ikut terlihat.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_16.blend",
+        "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles.",
+        "animated_objects": [
+          "ASTRO_Rig",
+          "CAM_SHOT_16",
+          "CAM_SHOT_16_Target",
+          "PLACE_ASTRO_Root",
+          "PLACE_PROP_Notebook_Root",
+          "PLACE_PROP_Pen_Root",
+          "PLACE_PROP_WaterBlob_Root",
+          "PROP_WaterBlob_Root"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_16_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 89,
+      "duration_seconds": 2.967,
+      "vo_start_seconds": 49.12,
+      "vo_end_seconds": 51.86,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "cabin",
+        "scene_file": "scenes/shots/SHOT_16.blend",
+        "camera": "CAM_SHOT_16",
+        "lens_mm": 50.0,
+        "dof": {
+          "on": true,
+          "focus": "PLACE_PROP_WaterBlob_Root",
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          0.5067,
+          -0.3804,
+          0.2204
+        ],
+        "cam_out": [
+          1.1433,
+          -0.4196,
+          0.2596
+        ],
+        "target_in": [
+          0.0,
+          -0.14,
+          0.19
+        ],
+        "target_out": [
+          0.0,
+          -0.14,
+          0.19
+        ],
+        "render_frames": [
+          1,
+          101
+        ],
+        "edit_in_out": [
+          7,
+          95
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            203
+          ],
+          "edit_in_out": [
+            14,
+            191
+          ],
+          "edit_frames": 178
+        }
+      }
+    },
+    {
+      "id": "SHOT_17",
+      "beat": "synthesis",
+      "start_frame": 1557,
+      "end_frame": 1623,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Tarikan gravitasi dan orbit hadir bersamaan.",
+      "new_information": "Tarikan gravitasi dan orbit hadir bersamaan.",
+      "narration": "Mereka bukan jauh dari gravitasi.",
+      "subject": "Earth and station relation",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "three-quarter",
+      "shot_size": "medium",
+      "camera_move": "locked",
+      "camera_angle_reason": "Memperjelas Earth and station relation.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Earth and station relation",
+      "movement_start": "3/4 stasiun di atas Bumi, sisi matahari.",
+      "movement_end": "Terkunci.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_17.blend",
+        "notes": "Earth turns under station at true orbital rate (0.168 deg over shot).",
+        "animated_objects": [
+          "ORBIT_EarthTurn"
+        ],
+        "time_lapse": "x1",
+        "motion_test": "renders/motion_tests_anim/SHOT_17_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 67,
+      "duration_seconds": 2.233,
+      "vo_start_seconds": 52.1,
+      "vo_end_seconds": 53.98,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "near_orbit",
+        "scene_file": "scenes/shots/SHOT_17.blend",
+        "camera": "CAM_SHOT_17",
+        "lens_mm": 26.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          30.0,
+          -37.0,
+          15.0
+        ],
+        "cam_out": [
+          30.0,
+          -37.0,
+          15.0
+        ],
+        "target_in": [
+          0.0,
+          0.0,
+          -3.0
+        ],
+        "target_out": [
+          0.0,
+          0.0,
+          -3.0
+        ],
+        "render_frames": [
+          1,
+          79
+        ],
+        "edit_in_out": [
+          7,
+          73
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            159
+          ],
+          "edit_in_out": [
+            14,
+            147
+          ],
+          "edit_frames": 134
+        }
+      }
+    },
+    {
+      "id": "SHOT_18",
+      "beat": "ending",
+      "start_frame": 1624,
+      "end_frame": 1744,
+      "duration_seconds_provisional": 3.333,
+      "purpose": "Simpulkan: jatuh mengitari Bumi bersama stasiun.",
+      "new_information": "Simpulkan: jatuh mengitari Bumi bersama stasiun.",
+      "narration": "Mereka jatuh mengitari Bumi bersama rumah antariksa mereka.",
+      "subject": "Wide Earth and station ending",
+      "assets": [
+        "astronaut_generic",
+        "orbital_station_generic",
+        "earth_stylized",
+        "floating_object",
+        "elevator_analogy_set",
+        "ball"
+      ],
+      "camera": "NEW_PER_SHOT_CAMERA",
+      "angle_family": "wide-established",
+      "shot_size": "wide",
+      "camera_move": "dolly-pull",
+      "camera_angle_reason": "Memperjelas Wide Earth and station ending.",
+      "camera_movement_reason": "Gerak kamera hanya dipakai untuk memperlihatkan perubahan fokus; shot lain ditahan agar orientasi mudah diikuti.",
+      "focal_target": "Wide Earth and station ending",
+      "movement_start": "Dekat stasiun di tepi Bumi.",
+      "movement_end": "Tarik mundur jauh; Bumi utuh dengan cincin orbit di tengah frame.",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "Separate orbit-scale set (1 BU = 1000 km); station is an exaggerated marker.",
+      "scale_transition_strategy": "Matched scaled set; cut (not continuous travel) from near-orbit/cabin shots.",
+      "scientific_disclaimer": "Stasiun generik; bukan rekonstruksi ISS presisi.",
+      "orientation_anchor": "Bumi atau bingkai kabin dipertahankan sebagai penanda arah.",
+      "transition_intent": "Potong saat arah gerak atau fokus visual berubah; transisi akhir diserahkan ke CapCut.",
+      "fact_status": "verified; see research/claims.json",
+      "animation": {
+        "scene_file": "scenes/shots_anim/SHOT_18.blend",
+        "notes": "Station marker travels 17.1 deg along the orbit ring (time-lapse x60); camera follows station.",
+        "animated_objects": [
+          "CAM_SHOT_18",
+          "CAM_SHOT_18_Target",
+          "ORBIT_StationSpin"
+        ],
+        "time_lapse": "x60",
+        "motion_test": "renders/motion_tests_anim/SHOT_18_motiontest.mp4",
+        "status": "animated; ready for final render after review"
+      },
+      "qa": "Cek framing 9:16, gerak relatif jelas, tanpa teks/label/overlay editor, hindari menyatakan ilustrasi sebagai rekonstruksi presisi.",
+      "duration_frames": 121,
+      "duration_seconds": 4.033,
+      "vo_start_seconds": 54.3,
+      "vo_end_seconds": 57.86,
+      "timing_source": "VO-aligned (faster-whisper word timestamps + ffmpeg silencedetect cut points)",
+      "cinematography": {
+        "set": "orbit_scale",
+        "scene_file": "scenes/shots/SHOT_18.blend",
+        "camera": "CAM_SHOT_18",
+        "lens_mm": 35.0,
+        "dof": {
+          "on": false,
+          "focus": null,
+          "fstop": 2.799999952316284
+        },
+        "cam_in": [
+          6.2611,
+          -2.9422,
+          -2.3072
+        ],
+        "cam_out": [
+          19.3879,
+          2.2784,
+          -9.9371
+        ],
+        "target_in": [
+          5.3192,
+          -3.6694,
+          -1.9607
+        ],
+        "target_out": [
+          0.0322,
+          -0.0222,
+          -1.6022
+        ],
+        "render_frames": [
+          1,
+          133
+        ],
+        "edit_in_out": [
+          7,
+          127
+        ],
+        "samples_final": 32,
+        "contact_still": "renders/contact/",
+        "status": "camera_lighting_ready; subject animation pending",
+        "render_60": {
+          "range": [
+            2,
+            267
+          ],
+          "edit_in_out": [
+            14,
+            255
+          ],
+          "edit_frames": 242
+        }
+      },
+      "scale_note": "Stasiun x5000; menghilang saat jauh (sesuai skala)."
+    }
+  ],
+  "voiceover": {
+    "file": "Voice over astronaut.mp3",
+    "duration_seconds": 58.122,
+    "alignment": "postproduction/vo_alignment/word_captions.json",
+    "status": "aligned; manual listen-check pending"
+  },
+  "render_handle_frames_recommended": 6,
+  "phase7": {
+    "date": "2026-11-19",
+    "sets": {
+      "cabin": "linked station_cabin_interior collections + appended astronaut/props",
+      "elevator": "linked elevator_analogy_set (front wall not instanced = cutaway) + appended astronaut (scaled 0.8 as child) + ball",
+      "near_orbit": "meters; linked station on ORBIT_Carrier; appended Earth adapter x1e6, 420 km below, rotated (-80,0,200) deg",
+      "orbit_scale": "BU = 1000 km; appended Earth adapter at origin; linked station marker exaggerated x5000/x15000; 3D orbit ring"
+    },
+    "sun_dir_world": [
+      1.0,
+      -0.4,
+      0.3
+    ]
+  },
+  "final_render": {
+    "fps": 60,
+    "authoring_fps": 30,
+    "config": "render_config.json",
+    "preset_script": "scripts/render_preset.py",
+    "frame_units_note": "All start/end/duration frames in this file are 30 fps authoring frames. 60 fps frame = 2 x authored frame."
+  }
+}

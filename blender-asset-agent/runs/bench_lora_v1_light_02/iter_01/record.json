@@ -1,0 +1,66 @@
+{
+ "time": "2026-11-23T21:08:42",
+ "run": "bench_lora_v1_light_02",
+ "iter": 1,
+ "prompt": "a pendant lamp with a glass globe hanging from a cable",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\n\nroot = am3d.new_asset(\"PendantLamp\")\n\n# Materials\nglobe_mat = am3d.mat_glass(\"GlobeGlass\", tint=(0.9, 0.95, 1.0))\ncable_mat = am3d.mat_plastic(\"CablePlastic\", color=(0.8, 0.1, 0.1), rough=0.35)\n\n# Dimensions\nglobe_radius = 0.06\nglobe_height = 0.2\ncable_length = 0.7\ncable_radius = 0.004\n\n# Globe\nam3d.vessel(\"Globe\", radius=globe_radius, height=globe_height, wall=0.008, mat=globe_mat, parent=root)\n\n# Cable\ncable_start = (0, 0, globe_height)\ncable_end = (0, 0, -cable_length)\nam3d.rod(\"Cable\", cable_start, cable_end, radius=cable_radius, mat=cable_mat, parent=root)\n\n# Anchor for hanging\nam3d.anchor(\"ANCHOR_GlobeHanger\", (0, 0, globe_height))\n\nam3d.finish()",
+ "guard_problems": [],
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 4,
+  "meshes": 2,
+  "faces": 538,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.06,
+   -0.06,
+   -0.7
+  ],
+  "bbox_max": [
+   0.06,
+   0.06,
+   0.2
+  ],
+  "dims_m": [
+   0.12,
+   0.12,
+   0.9
+  ],
+  "no_material": [],
+  "floating_parts": [],
+  "issues": [
+   "Asset does not rest on the ground: lowest point z=-0.700 m (should be 0). Shift the parts that reach z=-0.700 by +0.700 m in Z (move the parts, not the root)."
+  ]
+ },
+ "critique": {
+  "prompt_match": 2,
+  "proportions": 2,
+  "craft": 2,
+  "materials": 2,
+  "aesthetic": 2,
+  "issues": [
+   "The asset does not rest on the ground: lowest point z=-0.700 m (should be 0). Shift the parts that reach z=-0.700 by +0.700 m in Z (move the parts, not the root)."
+  ],
+  "fixes": [
+   "Move the parts that reach z=-0.700 by +0.700 m in Z (move the parts, not the root)."
+  ],
+  "source": "vlm"
+ },
+ "score": 1.5,
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_light_02\\iter_01\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_light_02\\iter_01\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_light_02\\iter_01\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_light_02\\iter_01\\view_top34.png"
+ ],
+ "review_sheet": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_light_02\\iter_01\\review_sheet.png",
+ "feedback": "It ran. Dimensions (m): [0.12, 0.12, 0.9], faces: 538, meshes: 2.\n\nAutomatic checks found:\n- Asset does not rest on the ground: lowest point z=-0.700 m (should be 0). Shift the parts that reach z=-0.700 by +0.700 m in Z (move the parts, not the root).\n\nArt director notes:\n- The asset does not rest on the ground: lowest point z=-0.700 m (should be 0). Shift the parts that reach z=-0.700 by +0.700 m in Z (move the parts, not the root).\n\nRequested fixes:\n- Move the parts that reach z=-0.700 by +0.700 m in Z (move the parts, not the root).\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 24.8
+}

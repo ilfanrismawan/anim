@@ -1,0 +1,69 @@
+{
+ "nama": "mie_ayam",
+ "vo": "voice over mie ayam.mp3",
+ "dur": 54.75,
+ "masuk": "renders/oneshot_final_vo.mp4",
+ "keluar": "renders/mie_ayam_FINAL.mp4",
+ "teks": {
+  "baris": [
+   [
+    "@0.0 Kalau @0.22 kamu @0.7 kebangun @1.24 pas @1.4 lagi @1.64 tidur, @2.22 terus @2.36 jadi @2.58 mie ayam, @3.44 tenang, @4.7 jangan @5.02 galau, @6.08 jangan @6.24 risau,",
+    6.9
+   ],
+   [
+    "@7.26 minta @7.62 aja @8.0 tanda @8.24 tangan @8.6 ke tiang @8.94 listrik.",
+    9.5
+   ],
+   [
+    "@9.78 Di situ @10.24 ada @10.5 sundel @10.92 bawa @11.16 helm @11.44 bogo,",
+    12.1
+   ],
+   [
+    "@12.16 INNAMAA @12.58 SYUDUDUU!!",
+    13.55
+   ],
+   [
+    "@13.74 tapi @14.28 risoles @15.02 isi vario @15.72 160 @16.1 cc @17.1 itu @17.46 ternyata @18.08 bubur @18.44 lemu @18.84 milik @19.12 Pak @19.3 Wowo.",
+    19.95
+   ],
+   [
+    "@20.16 Nah, @20.78 Pak @20.92 Wowo @21.2 marah, @22.06 terus @22.26 berubah @22.92 jadi @23.12 speaker @23.38 masjid, @24.18 padahal @24.84 hari @25.22 ini, @25.78 hari @26.0 Pahlawan @26.52 Nasional.",
+    27.4
+   ],
+   [
+    "@29.08 Makanya, @30.26 jangan @30.48 sekali-kali @31.12 nyimpan @31.52 KTP @32.08 di @32.24 dalam @32.42 ramen @32.74 matcha @33.12 yang @33.32 lagi @33.52 hangat.",
+    34.2
+   ],
+   [
+    "@34.32 Nanti @34.8 kipas @35.14 anginnya @35.58 scroll @35.82 TikTok, @36.6 terus @36.84 daftar @37.28 PNS @37.7 jadi @38.06 streamer @38.5 jomok.",
+    39.2
+   ],
+   [
+    "@39.4 Padahal, @40.18 alumni @40.54 grup @40.8 WA @41.18 keluarga @41.72 udah @41.88 tahu @42.38 ini @42.58 dari @42.8 zaman dulu.",
+    43.5
+   ],
+   [
+    "@43.72 Makanya, @44.5 mereka @44.72 bersihin @45.18 WC @45.68 pakai @45.98 guling @46.24 ngambek.",
+    46.95
+   ],
+   [
+    "@47.2 Jadi @47.5 kesimpulannya, @48.58 kalau @48.76 kamu @49.26 lagi @49.46 ada @49.68 badai @49.98 cicilan, @50.74 kamu @51.14 harus @51.32 pakai @51.78 kipas @52.1 masuk @52.32 angin.",
+    52.85
+   ],
+   [
+    "@53.04 Sampai @53.34 ketemu @53.56 tahun @53.76 depan @54.06 kemarin.",
+    54.7
+   ]
+  ],
+  "kartu": [
+   [
+    27.55,
+    29.0,
+    "اَلْعِلْمُ قُوَّةٌ",
+    "Al-'ilmu quwwatun!"
+   ]
+  ],
+  "hook": [],
+  "y": null
+ }
+}

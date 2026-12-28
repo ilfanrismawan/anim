@@ -1,0 +1,22 @@
+{
+  "project": "pocong-folklore",
+  "fps": 60,
+  "resolution": [1080, 1920],
+  "aspect": "9:16",
+  "engine": "BLENDER_EEVEE",
+  "samples_preview": 16,
+  "samples_final": 32,
+  "note_60fps": "Native 60 fps project (user request 2026-11-26). All shot scenes (scenes/shot_SHOT_XX.blend) will be authored directly at 60 fps; audio duration and cut points remain unchanged.",
+  "output": {
+    "png_sequence": "renders/frames/SHOT_XX/f####.png",
+    "mp4_per_shot": "renders/final/SHOT_XX.mp4",
+    "ffmpeg": "ffmpeg -framerate 60 -i f%04d.png -c:v libx264 -crf 16 -preset medium -pix_fmt yuv420p -r 60 SHOT_XX.mp4",
+    "never_concatenate": true
+  },
+  "capcut": {
+    "project_fps": 60,
+    "export": "1080x1920 H.264 60 fps + AAC, from CapCut Pro ONLY"
+  },
+  "preview_policy": "Contact sheets, blocking stills, and motion tests may use 540x960 at 16 Eevee samples; full render uses 1080x1920 at 60 fps, 32 Eevee samples (one shot at a time with CapCut import gate).",
+  "cost_note": "60 fps doubles Eevee frame count (~4,842 frames across ~80.7 s total)."
+}

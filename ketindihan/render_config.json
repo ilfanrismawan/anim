@@ -1,0 +1,22 @@
+{
+  "project": "ketindihan",
+  "fps": 60,
+  "authoring_base_fps": 30,
+  "frame_scale_from_authoring": 2,
+  "resolution": [1080, 1920],
+  "aspect": "9:16",
+  "engine": "BLENDER_EEVEE",
+  "samples_preview": 16,
+  "samples_final": 32,
+  "note_60fps": "Native 60 fps project (user request 2026-11-20). Shot scenes are authored in 30-fps units for readability, then every keyframe is scaled x2 by build_shot_scenes.py; frame-based drivers (frame/30) are rewritten to frame/60 inside each shot scene (assets untouched). Timing in seconds is unchanged.",
+  "handles_frames": 12,
+  "output": {
+    "png_sequence": "renders/final/SXX/f####.png",
+    "mp4_per_shot": "renders/final/SXX.mp4",
+    "ffmpeg": "ffmpeg -framerate 60 -i f%04d.png -c:v libx264 -crf 16 -preset medium -pix_fmt yuv420p -r 60 SXX.mp4",
+    "never_concatenate": true
+  },
+  "capcut": {"project_fps": 60, "export": "1080x1920 H.264 60 fps + AAC, from CapCut only"},
+  "preview_policy": "Contact sheets / stills / motion tests may use 50% resolution and 16 samples; final shots 100% at 60 fps.",
+  "cost_note": "60 fps doubles Eevee frame count: about 4,880 frames for the 81.4 s film plus handles."
+}

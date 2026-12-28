@@ -1,0 +1,1670 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "blend_path": "d:\\Anim\\banaspati-folklore\\assets\\SET_swamp_cutaway_macro.blend",
+  "scenes": [
+    "Scene"
+  ],
+  "collections": [
+    "SET_swamp_cutaway_macro"
+  ],
+  "objects": [
+    {
+      "name": "ANCHOR_ColdGasSurface",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_DecayHeroLeaf",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.15,
+        0.1,
+        -1.2
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_MicrobeCluster",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.15,
+        0.1,
+        -1.16
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_MudFloor",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -1.25
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_WaterSurface",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ASSET_decaying_leaves",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        -1.24
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ASSET_microbe_schematic",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.15,
+        0.1,
+        -1.16
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "CUTAWAY_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": [
+        "front_cutaway_open",
+        "water_surface_alpha",
+        "microbe_pulse"
+      ]
+    },
+    {
+      "name": "ENV_CutawayFrontCap",
+      "type": "MESH",
+      "dimensions": [
+        4.6,
+        0.5,
+        0.9
+      ],
+      "location": [
+        0.0,
+        -1.45,
+        -1.7
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ENV_CutawayMudBed",
+      "type": "MESH",
+      "dimensions": [
+        4.6,
+        3.6,
+        0.973332
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ENV_CutawayWaterSurface",
+      "type": "MESH",
+      "dimensions": [
+        6.0,
+        6.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ENV_CutawayWaterVolumeBox",
+      "type": "MESH",
+      "dimensions": [
+        4.2,
+        3.6,
+        1.24
+      ],
+      "location": [
+        0.0,
+        0.3,
+        -0.62
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_CutawayRim",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        2.2,
+        -2.6,
+        -0.75
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_SwampSunFilter",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -0.4,
+        1.8
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CUTAWAY_Root",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICROBE_Schematic_00",
+      "type": "MESH",
+      "dimensions": [
+        0.048,
+        0.082,
+        0.048
+      ],
+      "location": [
+        -0.09,
+        -0.06,
+        0.005
+      ],
+      "rotation_euler": [
+        0.244346,
+        -0.0,
+        0.558505
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ASSET_microbe_schematic",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICROBE_Schematic_01",
+      "type": "MESH",
+      "dimensions": [
+        0.047137,
+        0.078,
+        0.047137
+      ],
+      "location": [
+        0.03,
+        -0.02,
+        0.01
+      ],
+      "rotation_euler": [
+        -0.314159,
+        -0.0,
+        1.884956
+      ],
+      "scale": [
+        1.071297,
+        1.0,
+        1.071297
+      ],
+      "parent": "ASSET_microbe_schematic",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICROBE_Schematic_02",
+      "type": "MESH",
+      "dimensions": [
+        0.051105,
+        0.084,
+        0.051105
+      ],
+      "location": [
+        -0.02,
+        0.09,
+        0.002
+      ],
+      "rotation_euler": [
+        0.174533,
+        -0.0,
+        -0.698132
+      ],
+      "scale": [
+        1.06468,
+        1.0,
+        1.06468
+      ],
+      "parent": "ASSET_microbe_schematic",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICROBE_Schematic_03",
+      "type": "MESH",
+      "dimensions": [
+        0.039495,
+        0.07,
+        0.039495
+      ],
+      "location": [
+        -0.14,
+        0.05,
+        -0.002
+      ],
+      "rotation_euler": [
+        -0.20944,
+        0.0,
+        1.256637
+      ],
+      "scale": [
+        0.98738,
+        1.0,
+        0.98738
+      ],
+      "parent": "ASSET_microbe_schematic",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "MICROBE_Schematic_04",
+      "type": "MESH",
+      "dimensions": [
+        0.038803,
+        0.072,
+        0.038803
+      ],
+      "location": [
+        0.11,
+        -0.09,
+        0.002
+      ],
+      "rotation_euler": [
+        0.383972,
+        0.0,
+        2.583087
+      ],
+      "scale": [
+        0.923872,
+        1.0,
+        0.923872
+      ],
+      "parent": "ASSET_microbe_schematic",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_00",
+      "type": "MESH",
+      "dimensions": [
+        0.1913,
+        0.402737,
+        0.074756
+      ],
+      "location": [
+        1.076815,
+        -0.249302,
+        0.021858
+      ],
+      "rotation_euler": [
+        0.180149,
+        -0.21499,
+        2.992284
+      ],
+      "scale": [
+        1.006842,
+        1.006842,
+        1.006842
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_01",
+      "type": "MESH",
+      "dimensions": [
+        0.233025,
+        0.490579,
+        0.091061
+      ],
+      "location": [
+        0.400799,
+        -0.637236,
+        0.042973
+      ],
+      "rotation_euler": [
+        0.000346,
+        0.196102,
+        0.178136
+      ],
+      "scale": [
+        1.226447,
+        1.226447,
+        1.226447
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_02",
+      "type": "MESH",
+      "dimensions": [
+        0.142111,
+        0.29918,
+        0.055534
+      ],
+      "location": [
+        -1.178353,
+        0.798714,
+        -0.001426
+      ],
+      "rotation_euler": [
+        0.187487,
+        -0.177117,
+        2.019933
+      ],
+      "scale": [
+        0.74795,
+        0.74795,
+        0.74795
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_03",
+      "type": "MESH",
+      "dimensions": [
+        0.191531,
+        0.403223,
+        0.074846
+      ],
+      "location": [
+        1.003389,
+        0.198032,
+        0.020799
+      ],
+      "rotation_euler": [
+        -0.172194,
+        -0.234042,
+        1.257466
+      ],
+      "scale": [
+        1.008057,
+        1.008057,
+        1.008057
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_04",
+      "type": "MESH",
+      "dimensions": [
+        0.210657,
+        0.443489,
+        0.08232
+      ],
+      "location": [
+        -0.224492,
+        0.564161,
+        -0.053023
+      ],
+      "rotation_euler": [
+        0.189605,
+        0.269247,
+        -1.635522
+      ],
+      "scale": [
+        1.108724,
+        1.108724,
+        1.108724
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_05",
+      "type": "MESH",
+      "dimensions": [
+        0.144127,
+        0.303425,
+        0.056322
+      ],
+      "location": [
+        1.259079,
+        -0.745913,
+        0.019491
+      ],
+      "rotation_euler": [
+        -0.234946,
+        0.157257,
+        -2.902996
+      ],
+      "scale": [
+        0.758562,
+        0.758562,
+        0.758562
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_06",
+      "type": "MESH",
+      "dimensions": [
+        0.221105,
+        0.465483,
+        0.086403
+      ],
+      "location": [
+        -0.19887,
+        0.72021,
+        0.009128
+      ],
+      "rotation_euler": [
+        -0.211405,
+        0.243985,
+        0.354332
+      ],
+      "scale": [
+        1.163708,
+        1.163708,
+        1.163708
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_07",
+      "type": "MESH",
+      "dimensions": [
+        0.210137,
+        0.442393,
+        0.082117
+      ],
+      "location": [
+        1.70647,
+        0.664775,
+        0.065201
+      ],
+      "rotation_euler": [
+        0.017296,
+        -0.156851,
+        2.967479
+      ],
+      "scale": [
+        1.105982,
+        1.105982,
+        1.105982
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_08",
+      "type": "MESH",
+      "dimensions": [
+        0.170416,
+        0.358771,
+        0.066595
+      ],
+      "location": [
+        0.966639,
+        -0.123695,
+        0.111993
+      ],
+      "rotation_euler": [
+        -0.259651,
+        -0.002339,
+        0.247917
+      ],
+      "scale": [
+        0.896928,
+        0.896928,
+        0.896928
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_09",
+      "type": "MESH",
+      "dimensions": [
+        0.182274,
+        0.383734,
+        0.071228
+      ],
+      "location": [
+        1.761482,
+        -0.69652,
+        0.067635
+      ],
+      "rotation_euler": [
+        0.226261,
+        0.105152,
+        0.351583
+      ],
+      "scale": [
+        0.959334,
+        0.959334,
+        0.959334
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_10",
+      "type": "MESH",
+      "dimensions": [
+        0.229523,
+        0.483206,
+        0.089692
+      ],
+      "location": [
+        0.691039,
+        -0.745338,
+        0.003275
+      ],
+      "rotation_euler": [
+        -0.227968,
+        0.19185,
+        -0.532439
+      ],
+      "scale": [
+        1.208015,
+        1.208015,
+        1.208015
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_11",
+      "type": "MESH",
+      "dimensions": [
+        0.135793,
+        0.28588,
+        0.053065
+      ],
+      "location": [
+        0.902737,
+        0.287504,
+        0.002201
+      ],
+      "rotation_euler": [
+        -0.010375,
+        0.145562,
+        -1.533266
+      ],
+      "scale": [
+        0.7147,
+        0.7147,
+        0.7147
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_12",
+      "type": "MESH",
+      "dimensions": [
+        0.225353,
+        0.474427,
+        0.088063
+      ],
+      "location": [
+        -1.770451,
+        -0.760442,
+        0.061705
+      ],
+      "rotation_euler": [
+        -0.215887,
+        -0.061291,
+        2.990175
+      ],
+      "scale": [
+        1.186067,
+        1.186067,
+        1.186067
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_13",
+      "type": "MESH",
+      "dimensions": [
+        0.233138,
+        0.490816,
+        0.091105
+      ],
+      "location": [
+        -1.311751,
+        -0.387715,
+        0.014006
+      ],
+      "rotation_euler": [
+        -0.231244,
+        -0.187519,
+        0.157673
+      ],
+      "scale": [
+        1.22704,
+        1.22704,
+        1.22704
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_14",
+      "type": "MESH",
+      "dimensions": [
+        0.184155,
+        0.387694,
+        0.071964
+      ],
+      "location": [
+        -0.959949,
+        0.12825,
+        -0.052848
+      ],
+      "rotation_euler": [
+        0.268945,
+        0.118432,
+        -2.506312
+      ],
+      "scale": [
+        0.969236,
+        0.969236,
+        0.969236
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_15",
+      "type": "MESH",
+      "dimensions": [
+        0.180416,
+        0.379822,
+        0.070502
+      ],
+      "location": [
+        -0.8359,
+        0.8543,
+        -0.047736
+      ],
+      "rotation_euler": [
+        0.068018,
+        -0.11447,
+        1.735773
+      ],
+      "scale": [
+        0.949556,
+        0.949556,
+        0.949556
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_16",
+      "type": "MESH",
+      "dimensions": [
+        0.224777,
+        0.473214,
+        0.087838
+      ],
+      "location": [
+        -1.119184,
+        0.322448,
+        -0.08079
+      ],
+      "rotation_euler": [
+        -0.268746,
+        -0.200321,
+        0.565115
+      ],
+      "scale": [
+        1.183035,
+        1.183035,
+        1.183035
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_17",
+      "type": "MESH",
+      "dimensions": [
+        0.181096,
+        0.381255,
+        0.070768
+      ],
+      "location": [
+        0.037421,
+        0.509281,
+        0.045795
+      ],
+      "rotation_euler": [
+        -0.186905,
+        0.252079,
+        2.414644
+      ],
+      "scale": [
+        0.953137,
+        0.953137,
+        0.953137
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_18",
+      "type": "MESH",
+      "dimensions": [
+        0.159233,
+        0.335228,
+        0.062225
+      ],
+      "location": [
+        -0.042049,
+        0.544838,
+        0.039773
+      ],
+      "rotation_euler": [
+        -0.170906,
+        0.18336,
+        2.689903
+      ],
+      "scale": [
+        0.838069,
+        0.838069,
+        0.838069
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_19",
+      "type": "MESH",
+      "dimensions": [
+        0.234382,
+        0.493435,
+        0.091591
+      ],
+      "location": [
+        1.311489,
+        0.924807,
+        0.056163
+      ],
+      "rotation_euler": [
+        -0.098591,
+        0.231153,
+        -1.408253
+      ],
+      "scale": [
+        1.233588,
+        1.233588,
+        1.233588
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_20",
+      "type": "MESH",
+      "dimensions": [
+        0.185702,
+        0.390951,
+        0.072568
+      ],
+      "location": [
+        0.917478,
+        1.199556,
+        -0.00965
+      ],
+      "rotation_euler": [
+        0.139204,
+        0.157045,
+        -2.988177
+      ],
+      "scale": [
+        0.977379,
+        0.977379,
+        0.977379
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_21",
+      "type": "MESH",
+      "dimensions": [
+        0.16531,
+        0.34802,
+        0.064599
+      ],
+      "location": [
+        -0.358518,
+        0.917327,
+        -0.007671
+      ],
+      "rotation_euler": [
+        0.137692,
+        0.034548,
+        -1.841494
+      ],
+      "scale": [
+        0.870051,
+        0.870051,
+        0.870051
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_22",
+      "type": "MESH",
+      "dimensions": [
+        0.228202,
+        0.480425,
+        0.089176
+      ],
+      "location": [
+        -1.515997,
+        0.501547,
+        -0.046535
+      ],
+      "rotation_euler": [
+        -0.078436,
+        0.15725,
+        0.307851
+      ],
+      "scale": [
+        1.201063,
+        1.201063,
+        1.201063
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_23",
+      "type": "MESH",
+      "dimensions": [
+        0.194291,
+        0.409034,
+        0.075925
+      ],
+      "location": [
+        0.319913,
+        0.256214,
+        0.056223
+      ],
+      "rotation_euler": [
+        -0.247439,
+        -0.266902,
+        -1.755711
+      ],
+      "scale": [
+        1.022586,
+        1.022586,
+        1.022586
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_24",
+      "type": "MESH",
+      "dimensions": [
+        0.186886,
+        0.393444,
+        0.073031
+      ],
+      "location": [
+        0.502052,
+        0.819824,
+        -0.007424
+      ],
+      "rotation_euler": [
+        -0.189363,
+        0.261893,
+        0.379997
+      ],
+      "scale": [
+        0.983609,
+        0.983609,
+        0.983609
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_25",
+      "type": "MESH",
+      "dimensions": [
+        0.197809,
+        0.416439,
+        0.077299
+      ],
+      "location": [
+        0.446273,
+        1.10349,
+        -0.046567
+      ],
+      "rotation_euler": [
+        0.113023,
+        -0.235236,
+        2.851336
+      ],
+      "scale": [
+        1.041098,
+        1.041098,
+        1.041098
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_26",
+      "type": "MESH",
+      "dimensions": [
+        0.221876,
+        0.467107,
+        0.086704
+      ],
+      "location": [
+        1.25587,
+        -0.848611,
+        0.047973
+      ],
+      "rotation_euler": [
+        -0.196122,
+        -0.053232,
+        -0.118058
+      ],
+      "scale": [
+        1.167768,
+        1.167768,
+        1.167768
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_27",
+      "type": "MESH",
+      "dimensions": [
+        0.217372,
+        0.457625,
+        0.084944
+      ],
+      "location": [
+        -1.52395,
+        -0.940151,
+        -0.047514
+      ],
+      "rotation_euler": [
+        0.156865,
+        -0.257833,
+        -1.351308
+      ],
+      "scale": [
+        1.144061,
+        1.144061,
+        1.144061
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_DecayLeaf_Hero",
+      "type": "MESH",
+      "dimensions": [
+        0.2565,
+        0.54,
+        0.089097
+      ],
+      "location": [
+        0.15,
+        0.1,
+        0.04
+      ],
+      "rotation_euler": [
+        0.10472,
+        -0.139626,
+        0.418879
+      ],
+      "scale": [
+        1.35,
+        1.35,
+        1.2
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SubmergedTwig_00",
+      "type": "MESH",
+      "dimensions": [
+        0.049006,
+        0.051528,
+        0.862496
+      ],
+      "location": [
+        1.016312,
+        0.97651,
+        0.077714
+      ],
+      "rotation_euler": [
+        1.653494,
+        -0.270357,
+        1.729907
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SubmergedTwig_01",
+      "type": "MESH",
+      "dimensions": [
+        0.051644,
+        0.054302,
+        0.539173
+      ],
+      "location": [
+        1.569028,
+        -0.093146,
+        0.066695
+      ],
+      "rotation_euler": [
+        1.564862,
+        0.169295,
+        1.013071
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SubmergedTwig_02",
+      "type": "MESH",
+      "dimensions": [
+        0.047203,
+        0.049632,
+        0.919897
+      ],
+      "location": [
+        -0.099942,
+        -0.479715,
+        0.049597
+      ],
+      "rotation_euler": [
+        1.647121,
+        0.035639,
+        0.614562
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SubmergedTwig_03",
+      "type": "MESH",
+      "dimensions": [
+        0.048382,
+        0.050872,
+        0.947037
+      ],
+      "location": [
+        0.628386,
+        -0.43719,
+        0.035209
+      ],
+      "rotation_euler": [
+        1.653617,
+        -0.100796,
+        2.024007
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SubmergedTwig_04",
+      "type": "MESH",
+      "dimensions": [
+        0.053913,
+        0.056688,
+        0.556594
+      ],
+      "location": [
+        -0.98777,
+        0.126318,
+        0.043834
+      ],
+      "rotation_euler": [
+        1.344413,
+        -0.214821,
+        2.105399
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SubmergedTwig_05",
+      "type": "MESH",
+      "dimensions": [
+        0.042984,
+        0.045197,
+        0.601227
+      ],
+      "location": [
+        1.060172,
+        0.177252,
+        0.023077
+      ],
+      "rotation_euler": [
+        1.844722,
+        -0.01266,
+        2.141823
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SubmergedTwig_06",
+      "type": "MESH",
+      "dimensions": [
+        0.02883,
+        0.030313,
+        0.597936
+      ],
+      "location": [
+        -0.707003,
+        -0.512536,
+        0.055425
+      ],
+      "rotation_euler": [
+        1.55073,
+        0.073343,
+        2.171645
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SubmergedTwig_07",
+      "type": "MESH",
+      "dimensions": [
+        0.050748,
+        0.05336,
+        0.852388
+      ],
+      "location": [
+        1.20498,
+        0.713834,
+        0.077529
+      ],
+      "rotation_euler": [
+        1.516858,
+        0.260878,
+        2.807393
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "PROP_SubmergedTwig_08",
+      "type": "MESH",
+      "dimensions": [
+        0.042423,
+        0.044606,
+        0.825869
+      ],
+      "location": [
+        -0.364972,
+        0.841343,
+        -0.015646
+      ],
+      "rotation_euler": [
+        1.602016,
+        0.280736,
+        1.378067
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ASSET_decaying_leaves",
+      "collections": [
+        "SET_swamp_cutaway_macro"
+      ],
+      "custom_properties": []
+    }
+  ],
+  "missing_images": []
+}

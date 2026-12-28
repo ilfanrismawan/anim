@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "project": "iphone-duo-fold",
+  "topic": "Bagaimana layar iPhone Duo bisa dilipat tanpa pecah?",
+  "research": "../iphone-facts/research/topic_candidates_round2.json (id: engsel-duo)",
+  "assets": [
+    {
+      "id": "duo_exterior",
+      "path": "assets/duo_exterior.blend",
+      "collection": "ASSET_Duo",
+      "units": "metres; lies flat, inner screen +Z, hinge along Y; assumed half 78 x 118 x 4.8 mm",
+      "anchors": {
+        "root": "DUO_Root",
+        "hinge": "ANCHOR_Hinge",
+        "screens": "ANCHOR_ScreenCenter_L / _R",
+        "camera_target": "CAM_Target_Duo"
+      },
+      "controls": {
+        "fold": {
+          "type": "float",
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "on": "DUO_Root",
+          "affects": "each half turns 90 degrees about its pivot"
+        },
+        "inner_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 1.2,
+          "on": "DUO_Root",
+          "affects": "inner display emission"
+        },
+        "outer_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0.8,
+          "on": "DUO_Root",
+          "affects": "outer display emission"
+        }
+      },
+      "phase": "mechanism-assets",
+      "status": "complete",
+      "dependencies": [],
+      "generator": "scripts/build_duo_assets.py",
+      "previews": "previews/",
+      "notes": "conceptual illustration: Apple publishes no dimensions, layer thicknesses or hinge internals",
+      "source_sha256": "ae2e3f369fc83453631333be7cdaa6c0761c1186f5c4a394460b647f86fd789c"
+    },
+    {
+      "id": "fold_layers_concept",
+      "path": "assets/fold_layers_concept.blend",
+      "collection": "ASSET_FoldLayers",
+      "units": "macro set, thickness exaggerated; fold zone 1.0, wings 0.9",
+      "anchors": {
+        "root": "FOLD_Root",
+        "centre": "ANCHOR_FoldCentre",
+        "camera_target": "CAM_Target_FoldLayers"
+      },
+      "controls": {
+        "fold": {
+          "type": "float",
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "on": "FOLD_Root",
+          "affects": "bends all eight layers 0-180 degrees through four exact poses; layers keep their length and slide"
+        },
+        "adhesive_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0.6,
+          "on": "FOLD_Root",
+          "affects": "adhesive emission"
+        },
+        "panel_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 1.0,
+          "on": "FOLD_Root",
+          "affects": "panel emission"
+        }
+      },
+      "phase": "mechanism-assets",
+      "status": "complete",
+      "dependencies": [],
+      "generator": "scripts/build_duo_assets.py",
+      "previews": "previews/",
+      "notes": "conceptual illustration: Apple publishes no dimensions, layer thicknesses or hinge internals",
+      "source_sha256": "890b5d720d22c8412b7a0d72b996f6383bac681b6c1316f8f7a372a5ebaa1d69"
+    },
+    {
+      "id": "hinge_concept",
+      "path": "assets/hinge_concept.blend",
+      "collection": "ASSET_Hinge",
+      "units": "macro set, about 2.8 x 2.6 units when open",
+      "anchors": {
+        "root": "HINGE_Root",
+        "edges": "ANCHOR_PlateEdge_L / _R",
+        "camera_target": "CAM_Target_Hinge"
+      },
+      "controls": {
+        "fold": {
+          "type": "float",
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "on": "HINGE_Root",
+          "affects": "plates turn 90 degrees each, gears counter-rotate, centre support sinks 0.20"
+        },
+        "magnet_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0,
+          "on": "HINGE_Root",
+          "affects": "magnet emission"
+        }
+      },
+      "phase": "mechanism-assets",
+      "status": "complete",
+      "dependencies": [],
+      "generator": "scripts/build_duo_assets.py",
+      "previews": "previews/",
+      "notes": "conceptual illustration: Apple publishes no dimensions, layer thicknesses or hinge internals",
+      "source_sha256": "906adf06e3a79c132198b3b7e5d8a100192eab5dc3b6534b62df69aad7e7faaa"
+    },
+    {
+      "id": "duo_exterior_v2",
+      "path": "assets/duo_exterior_v2.blend",
+      "collection": "ASSET_Duo",
+      "units": "metres; lies flat, inner screen +Z, hinge along Y; assumed half 78 x 118 x 4.8 mm",
+      "anchors": {
+        "root": "DUO_Root",
+        "hinge": "ANCHOR_Hinge",
+        "screens": "ANCHOR_ScreenCenter_L / _R",
+        "camera_target": "CAM_Target_Duo"
+      },
+      "controls": {
+        "fold": {
+          "type": "float",
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "on": "DUO_Root",
+          "affects": "each half turns 90 degrees about its pivot"
+        },
+        "inner_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 1.2,
+          "on": "DUO_Root",
+          "affects": "inner display emission"
+        },
+        "outer_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0.8,
+          "on": "DUO_Root",
+          "affects": "outer display emission"
+        }
+      },
+      "phase": "polish",
+      "status": "complete",
+      "dependencies": [
+        "duo_exterior"
+      ],
+      "generator": "scripts/polish_duo.py",
+      "previews": "previews/polish_after/",
+      "notes": "polish v2: dim screen UI (icons, no text) so inner_glow default no longer burns white; flexible display strip DUO_HingeStrip bridges the hinge gap (shape keys driven by fold); hinge cover lowered 1.6 mm + knuckles; brushed/frosted materials; lens rings. Conceptual illustration.",
+      "source_sha256": "bbe06a8e65a18ffc077e9698d543c4e1144ff0acc643c7d2160ef79b9537cd81",
+      "supersedes": "duo_exterior"
+    },
+    {
+      "id": "fold_layers_concept_v2",
+      "path": "assets/fold_layers_concept_v2.blend",
+      "collection": "ASSET_FoldLayers",
+      "units": "macro set, thickness exaggerated; fold zone 1.0, wings 0.9",
+      "anchors": {
+        "root": "FOLD_Root",
+        "centre": "ANCHOR_FoldCentre",
+        "camera_target": "CAM_Target_FoldLayers"
+      },
+      "controls": {
+        "fold": {
+          "type": "float",
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "on": "FOLD_Root",
+          "affects": "bends all eight layers 0-180 degrees through four exact poses; layers keep their length and slide"
+        },
+        "adhesive_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0.6,
+          "on": "FOLD_Root",
+          "affects": "adhesive emission"
+        },
+        "panel_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 1.0,
+          "on": "FOLD_Root",
+          "affects": "panel emission"
+        }
+      },
+      "phase": "polish",
+      "status": "complete",
+      "dependencies": [
+        "fold_layers_concept"
+      ],
+      "generator": "scripts/polish_layers.py",
+      "previews": "previews/polish_after/",
+      "notes": "polish v2: materials only (geometry, shape keys, drivers untouched); distinct per-layer look; marker lines glued to each layer make the sliding visible. Conceptual illustration.",
+      "source_sha256": "3ac2d81da7fdda994ac50168c16f0df1710084faef1d76f19bba46b3cdae7e95",
+      "supersedes": "fold_layers_concept"
+    },
+    {
+      "id": "hinge_concept_v2",
+      "path": "assets/hinge_concept_v2.blend",
+      "collection": "ASSET_Hinge",
+      "units": "macro set, about 2.8 x 2.6 units when open",
+      "anchors": {
+        "root": "HINGE_Root",
+        "edges": "ANCHOR_PlateEdge_L / _R",
+        "camera_target": "CAM_Target_Hinge"
+      },
+      "controls": {
+        "fold": {
+          "type": "float",
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "on": "HINGE_Root",
+          "affects": "plates turn 90 degrees each, gears counter-rotate, centre support sinks 0.20"
+        },
+        "magnet_glow": {
+          "type": "float",
+          "min": 0,
+          "max": 10,
+          "default": 0,
+          "on": "HINGE_Root",
+          "affects": "magnet emission"
+        }
+      },
+      "phase": "polish",
+      "status": "complete",
+      "dependencies": [
+        "hinge_concept"
+      ],
+      "generator": "scripts/polish_hinge.py",
+      "previews": "previews/polish_after/",
+      "notes": "polish v2: teeth tapered in place, right gears second metal tone; gear pairs moved along their own pivot axes to the hinge ends (outside the display span) so nothing rises above the plate/support plane; cover, caps and axles lengthened; flush screws, grooves and inlaid support ribs; brushed metals. Pivots, plates, magnets, support and all control tests unchanged. Conceptual illustration.",
+      "source_sha256": "7cd9f463ee948f84dbb2d07f3b98ad1da0970f1a1d73ec1d60deaa7e2a5d1561",
+      "supersedes": "hinge_concept"
+    },
+    {
+      "id": "preview_lighting",
+      "path": "assets/preview_lighting.blend",
+      "collection": "PREVIEW_Lighting",
+      "units": "unit-scale rig around the origin; scale LIGHT_RigRoot to the asset and multiply each light's energy_ref by scale^2",
+      "anchors": {
+        "root": "LIGHT_RigRoot"
+      },
+      "controls": {},
+      "phase": "polish",
+      "status": "complete",
+      "dependencies": [],
+      "generator": "scripts/build_preview_lighting.py",
+      "previews": "previews/polish_after/",
+      "notes": "3 area lights (key/fill/rim) + neutral dark world PREVIEW_World_Dark; for previews only, not a final lighting design",
+      "source_sha256": "a6cd5fa114919e066311749221b14f79a3fd7b597415781625ce5f68d27aebb4"
+    },
+    {
+      "id": "duo_exterior_v2_user_resave",
+      "path": "assets/_user_resave_2026-11-15/duo_exterior_v2.blend",
+      "phase": "polish",
+      "status": "backup",
+      "collection": "ASSET_Duo",
+      "dependencies": [],
+      "superseded_by": "duo_exterior_v2",
+      "notes": "Backup of the v2 file the user re-saved on 2026-11-15: inner screen, screen strip, gears and magnets fell back to one plain material and the inner_glow / adhesive_glow / magnet_glow drivers are broken. Kept for reference only; the current v2 was rebuilt from v1 (reports/integration_repair.md).",
+      "source_sha256": "d0720b91a0f054d04a6e7feb133d6a94caedbd02010ad23f3e8931aa18da331e"
+    },
+    {
+      "id": "fold_layers_concept_v2_user_resave",
+      "path": "assets/_user_resave_2026-11-15/fold_layers_concept_v2.blend",
+      "phase": "polish",
+      "status": "backup",
+      "collection": "ASSET_FoldLayers",
+      "dependencies": [],
+      "superseded_by": "fold_layers_concept_v2",
+      "notes": "Backup of the v2 file the user re-saved on 2026-11-15: inner screen, screen strip, gears and magnets fell back to one plain material and the inner_glow / adhesive_glow / magnet_glow drivers are broken. Kept for reference only; the current v2 was rebuilt from v1 (reports/integration_repair.md).",
+      "source_sha256": "896e58d73fcaac72e998fddee6a412a866105c61905ad13dec3cb9db9fbb72f6"
+    },
+    {
+      "id": "hinge_concept_v2_user_resave",
+      "path": "assets/_user_resave_2026-11-15/hinge_concept_v2.blend",
+      "phase": "polish",
+      "status": "backup",
+      "collection": "ASSET_Hinge",
+      "dependencies": [],
+      "superseded_by": "hinge_concept_v2",
+      "notes": "Backup of the v2 file the user re-saved on 2026-11-15: inner screen, screen strip, gears and magnets fell back to one plain material and the inner_glow / adhesive_glow / magnet_glow drivers are broken. Kept for reference only; the current v2 was rebuilt from v1 (reports/integration_repair.md).",
+      "source_sha256": "6dbaadfa4d2982e72cb798c7d79ff2a6df8119c2de3a83490a3473f0805fdf1f"
+    },
+    {
+      "id": "iphone_duo_fold_master",
+      "path": "assets/iphone_duo_fold_master.blend",
+      "phase": "integration",
+      "status": "legacy",
+      "collection": "",
+      "dependencies": [
+        "duo_exterior_v2",
+        "hinge_concept_v2",
+        "fold_layers_concept_v2"
+      ],
+      "used_by": [
+        "assets/render_animated_shots.py"
+      ],
+      "superseded_by": "scripts/build_shots.py -> scenes/shots/SHOT_XX.blend",
+      "notes": "User working file from 2026-11-15: all three assets merged at one origin at different scales, 1920x1080 at 60 fps, one set for every shot. Not for production; kept as-is (reports/integration_repair.md).",
+      "source_sha256": "4c0d8d464470bcc58f1470c552576c824f249fe4c168a2ea139fa0bff2c62ac1"
+    },
+    {
+      "id": "iphone_duo_fold_polished",
+      "path": "assets/iphone_duo_fold_polished.blend",
+      "phase": "integration",
+      "status": "legacy",
+      "collection": "",
+      "dependencies": [
+        "duo_exterior_v2",
+        "hinge_concept_v2",
+        "fold_layers_concept_v2"
+      ],
+      "superseded_by": "scripts/build_shots.py -> scenes/shots/SHOT_XX.blend",
+      "notes": "Earlier user working file from 2026-11-15, saved before iphone_duo_fold_master.blend. Not for production; kept as-is (reports/integration_repair.md).",
+      "source_sha256": "1aac8c28523831598920505c73cec5ca662948c28e7f50c1a22d7096f42ab81e"
+    }
+  ],
+  "reuse_do_not_recreate": [
+    "iphone-crash-detection/scripts/asset_lib.py (imported, not copied)",
+    "Asset/Assets/Assets (user's own models: living rooms, street, girl, iPhone 14 Max)"
+  ],
+  "pending_assets": []
+}

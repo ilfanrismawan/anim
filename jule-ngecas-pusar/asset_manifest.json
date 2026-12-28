@@ -1,0 +1,30 @@
+{
+  "updated": "2026-12-19",
+  "assets": [
+    {
+      "file": "assets/chr_jule/CHR_Jule_Pusar.blend",
+      "bytes": 366916,
+      "sha256": "c2e9ff41bb88e46c0f8700db347e0a6f3f59dd964203fcbc27d496d2181c596a"
+    },
+    {
+      "file": "assets/chr_pendukung/CHR_Pendukung.blend",
+      "bytes": 6365153,
+      "sha256": "8e73bff30eb91c8b710a9801cfc0ab77d4a9c73be86605aefacda0cfa0b55d77"
+    },
+    {
+      "file": "assets/props_jule/PROP_Jule.blend",
+      "bytes": 493026,
+      "sha256": "631b3129c1fe31479e8fefbe2cf1db0d5834c30ca51468349710d53707bc9431"
+    },
+    {
+      "file": "assets/sets_jule/SET_Interior_Jule.blend",
+      "bytes": 884153,
+      "sha256": "a0100ed418bc9e4ba0fef7209d4103ad6c412b9a50e99a174e5a84d9d835aabb"
+    },
+    {
+      "file": "assets/sets_jule/SET_Konter.blend",
+      "bytes": 521909,
+      "sha256": "bdbb6dc4a387ab96790af453411b7555418f15830b9e9854f154a5a8e33deaf3"
+    }
+  ]
+}

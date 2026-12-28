@@ -1,0 +1,730 @@
+{
+  "claims": [
+    {
+      "id": "C_T01",
+      "topic_id": "T01",
+      "claim": "Jari mengubah kopling medan dan kapasitansi elektroda; controller mengubah pola pengukuran menjadi posisi sentuhan.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S01",
+          "publisher": "Microchip",
+          "title": "Introduction to Peripheral Touch Controller",
+          "url": "https://developerhelp.microchip.com/xwiki/bin/view/applications/touch/ptc/",
+          "inspection": "Halaman dibuka; bagian Mutual-Capacitance Method diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Pola elektroda dan algoritme iPhone tidak dipastikan; benda konduktif dan stylus yang sesuai juga dapat bekerja.",
+      "model_variation": "Semua iPhone memakai sentuh kapasitif; susunan lapisan dan controller bergantung model."
+    },
+    {
+      "id": "C_T02",
+      "topic_id": "T02",
+      "claim": "TrueDepth memakai pola titik inframerah dan citra inframerah untuk memperoleh informasi wajah; representasi matematis dibandingkan dengan data terdaftar.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S02",
+          "publisher": "Apple",
+          "title": "About Face ID advanced technology",
+          "url": "https://support.apple.com/en-us/102381",
+          "inspection": "Isi hasil pencarian diperiksa; buka langsung kemudian terkena HTTP 429.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Jangan menjanjikan selalu berhasil; penutup wajah, perhatian, posisi, dan aksesibilitas memengaruhi operasi.",
+      "model_variation": "Hanya model dengan Face ID; generasi TrueDepth dan dukungan masker berbeda."
+    },
+    {
+      "id": "C_T03",
+      "topic_id": "T03",
+      "claim": "Arus bolak-balik di kumparan pemancar menimbulkan medan magnet berubah yang menginduksi tegangan pada penerima. Magnet MagSafe membantu penyelarasan.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S03",
+          "publisher": "Wireless Power Consortium",
+          "title": "Principle of Inductive Power",
+          "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/principle-of-inductive-power/",
+          "inspection": "Halaman dibuka; penjelasan dua kumparan dan coupling diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S04",
+          "publisher": "Apple",
+          "title": "How to use your MagSafe Charger",
+          "url": "https://support.apple.com/en-ca/105047",
+          "inspection": "Kutipan substantif hasil pencarian diperiksa; locale NZ gagal dibuka.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Ada rugi energi; posisi dan jarak memengaruhi coupling. Jangan menyebut efisiensi atau watt universal.",
+      "model_variation": "iPhone 8 dan model Qi yang kompatibel; MagSafe hanya model pendukung, bukan setiap iPhone setelah 12."
+    },
+    {
+      "id": "C_T04",
+      "topic_id": "T04",
+      "claim": "OLED memancarkan cahaya pada pikselnya sendiri; area hitam dapat tidak memancarkan cahaya, berbeda dari LCD dengan backlight.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S05",
+          "publisher": "Apple",
+          "title": "About Super Retina and Super Retina XDR",
+          "url": "https://support.apple.com/en-ca/109039",
+          "inspection": "Halaman dibuka dan hasil pencarian diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S28",
+          "publisher": "Samsung Display",
+          "title": "Learn Display 42: Evaporation",
+          "url": "https://global.samsungdisplay.com/29396/",
+          "inspection": "Isi hasil pencarian tentang RGB, vakum, dan FMM diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Elektronik panel dan sistem tetap memakai energi; penghematan tergantung konten dan kecerahan.",
+      "model_variation": "Hanya iPhone OLED; iPhone 11 biasa dan sejumlah model lama memakai LCD."
+    },
+    {
+      "id": "C_T06",
+      "topic_id": "T06",
+      "claim": "Air dapat mengubah jalur kopling kapasitif sehingga pengukuran menyerupai atau mengganggu sentuhan.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S07",
+          "publisher": "Microchip",
+          "title": "Capacitive Touch Sensor Design Guide",
+          "url": "https://www.microchip.com/content/dam/mchp/documents/TXFG/ApplicationNotes/ApplicationNotes/Capacitive-Touch-Sensor-Design-Guide-DS00002934-B.pdf",
+          "inspection": "Kutipan PDF hasil pencarian tentang air dan false touch diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S01",
+          "publisher": "Microchip",
+          "title": "Introduction to Peripheral Touch Controller",
+          "url": "https://developerhelp.microchip.com/xwiki/bin/view/applications/touch/ptc/",
+          "inspection": "Halaman dibuka; bagian Mutual-Capacitance Method diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Ghost touch juga bisa punya sebab lain; efek bergantung bentuk air, grounding, firmware, dan kerusakan.",
+      "model_variation": "Respons air dan penolakan sentuhan berbeda antar panel/model."
+    },
+    {
+      "id": "C_T05",
+      "topic_id": "T05",
+      "claim": "iPhone mengurangi arus pengisian ketika mendekati penuh untuk membatasi panas dan beban baterai.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S06",
+          "publisher": "Apple",
+          "title": "Charge and maintain your iPhone battery",
+          "url": "https://support.apple.com/en-gb/105105?os=ios",
+          "inspection": "Kutipan hasil pencarian tentang pengurangan arus dan suhu dingin diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S15",
+          "publisher": "Apple",
+          "title": "Batteries: Why Lithium-ion?",
+          "url": "https://www.apple.com/batteries/why-lithium-ion/",
+          "inspection": "Halaman dibuka; pengisian dan definisi siklus diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Jangan menggambar baterai sebagai tangki penuh elektron; 80% bukan ambang fisik tetap untuk semua kondisi.",
+      "model_variation": "Kurva dipengaruhi model, adaptor, suhu, pemakaian, dan pengaturan."
+    },
+    {
+      "id": "C_T07",
+      "topic_id": "T07",
+      "claim": "Penuaan kimia mengurangi kapasitas maksimum; kemampuan memasok daya puncak juga dapat menurun saat impedansi meningkat.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S08",
+          "publisher": "Apple",
+          "title": "iPhone battery and performance",
+          "url": "https://support.apple.com/en-euro/101575",
+          "inspection": "Kutipan substantif hasil pencarian tentang kapasitas, impedansi, dan tegangan diperiksa; buka langsung HTTP 429.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Angka adalah estimasi, bukan hitungan pasti kerusakan molekul. Jangan mengarang laju degradasi harian.",
+      "model_variation": "Semua baterai iPhone menua; pelaporan, kalibrasi, dan target siklus berbeda model."
+    },
+    {
+      "id": "C_T09",
+      "topic_id": "T09",
+      "claim": "Optimized Battery Charging mempelajari rutinitas lalu menunda pengisian melewati 80% pada situasi tertentu agar waktu dalam keadaan penuh berkurang.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S10",
+          "publisher": "Apple",
+          "title": "Charge Limit and Optimised Battery Charging",
+          "url": "https://support.apple.com/en-ie/108055",
+          "inspection": "Isi substantif hasil pencarian diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Bedakan jeda optimasi, Charge Limit, dan pembatasan suhu; rutinitas yang tidak konsisten bisa tidak memicu fitur.",
+      "model_variation": "Charge Limit dan lokasi menu berbeda model/iOS; jangan menyamakan kedua fitur."
+    },
+    {
+      "id": "C_T13",
+      "topic_id": "T13",
+      "claim": "Satu siklus terkumpul setelah total penggunaan setara 100% kapasitas, yang dapat terbagi dalam beberapa hari.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S15",
+          "publisher": "Apple",
+          "title": "Batteries: Why Lithium-ion?",
+          "url": "https://www.apple.com/batteries/why-lithium-ion/",
+          "inspection": "Halaman dibuka; pengisian dan definisi siklus diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Contoh 75% lalu 25% adalah ilustrasi akumulasi, bukan prediksi umur baterai.",
+      "model_variation": "Definisi umum sama; target ketahanan siklus berbeda model."
+    },
+    {
+      "id": "C_T08",
+      "topic_id": "T08",
+      "claim": "Beban kerja memakai energi dan menghasilkan panas; pengelolaan termal dapat membatasi kerja perangkat ketika suhu tidak sesuai.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S09",
+          "publisher": "Apple",
+          "title": "If your iPhone or iPad gets too hot or too cold",
+          "url": "https://support.apple.com/en-au/118431",
+          "inspection": "Cuplikan hasil pencarian diperiksa; buka langsung HTTP 429.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S34",
+          "publisher": "Apple",
+          "title": "Thermally Limited Charging",
+          "url": "https://support.apple.com/en-in/guide/iphone/iph3006fbee4/27/ios/27",
+          "inspection": "Isi substantif hasil pencarian tentang pembatasan panas/dingin diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Suhu permukaan bukan suhu junction; jangan menambahkan vapor chamber pada model yang belum diverifikasi.",
+      "model_variation": "Jalur pendinginan dan ambang kendali berbeda; versi OS juga berpengaruh."
+    },
+    {
+      "id": "C_T11",
+      "topic_id": "T11",
+      "claim": "Aktuator resonan linear memakai massa yang berosilasi pada sistem pegas; pola kendali menghasilkan sensasi getaran berbeda.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S12",
+          "publisher": "Texas Instruments",
+          "title": "Haptics: Touch Feedback that Really Moves You",
+          "url": "https://www.ti.com/kr/lit/pdf/slyt418",
+          "inspection": "Kutipan hasil pencarian membedakan ERM dan sistem massa-pegas LRA; PDF penuh belum berhasil dibuka.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Sumber TI mendukung kelas LRA, bukan dimensi atau geometri persis Taptic Engine Apple; cek modul model sebelum close-up literal.",
+      "model_variation": "Modul dan respons haptic berbeda generasi."
+    },
+    {
+      "id": "C_T25",
+      "topic_id": "T25",
+      "claim": "Subpiksel emisi RGB dikendalikan dengan intensitas berbeda sehingga dilihat sebagai beragam warna pada skala tampilan.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S28",
+          "publisher": "Samsung Display",
+          "title": "Learn Display 42: Evaporation",
+          "url": "https://global.samsungdisplay.com/29396/",
+          "inspection": "Isi hasil pencarian tentang RGB, vakum, dan FMM diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Susunan dan ukuran subpiksel tidak selalu sama; jangan mengklaim pola panel persis tanpa data.",
+      "model_variation": "OLED dan LCD memiliki struktur berbeda; gunakan contoh OLED konseptual."
+    },
+    {
+      "id": "C_T10",
+      "topic_id": "T10",
+      "claim": "Pada kamera yang memakai sensor-shift OIS, sensor digerakkan untuk mengompensasi sebagian gerakan kamera selama pengambilan gambar.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S11",
+          "publisher": "Apple",
+          "title": "iPhone 15 Pro technical specifications",
+          "url": "https://support.apple.com/en-au/111829",
+          "inspection": "Kutipan spesifikasi sensor-shift diperiksa; buka langsung HTTP 429.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S17",
+          "publisher": "Apple",
+          "title": "Apple introduces iPhone 12 Pro and Pro Max",
+          "url": "https://www.apple.com/newsroom/2020/10/apple-introduces-iphone-12-pro-and-iphone-12-pro-max-with-5g/",
+          "inspection": "Halaman dibuka; LiDAR, sensor-shift, dan pemakaian kamera diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Kompensasi terbatas; gerakan subjek berbeda dari goyangan tangan; jangan mencampur OIS dan stabilisasi digital.",
+      "model_variation": "Tipe stabilisasi berbeda menurut model dan lensa; pilih contoh sensor-shift yang terverifikasi."
+    },
+    {
+      "id": "C_T12",
+      "topic_id": "T12",
+      "claim": "Night mode dapat memakai waktu capture lebih lama dan pemrosesan untuk memperoleh foto rendah cahaya yang lebih jelas.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S14",
+          "publisher": "Apple",
+          "title": "Use Night mode on your iPhone",
+          "url": "https://support.apple.com/en-ie/102519",
+          "inspection": "Isi hasil pencarian tentang capture time dan kestabilan diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S13",
+          "publisher": "Apple",
+          "title": "Apple introduces dual camera iPhone 11",
+          "url": "https://www.apple.com/newsroom/2019/09/apple-introduces-dual-camera-iphone-11/",
+          "inspection": "Halaman dibuka; bagian kamera, Night mode, dan Deep Fusion diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Gerakan membuat hasil sulit; waktu capture bukan bukti satu exposure tunggal. Jangan mengarang jumlah frame fusion.",
+      "model_variation": "Dukungan Night mode berbeda model, lensa, dan mode kamera."
+    },
+    {
+      "id": "C_T14",
+      "topic_id": "T14",
+      "claim": "Baterai menyimpan energi secara kimia; elektron mengalir melalui rangkaian luar sementara ion bergerak dalam elektrolit.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S16",
+          "publisher": "US Department of Energy",
+          "title": "DOE Explains Batteries",
+          "url": "https://www.energy.gov/science/doe-explainsbatteries",
+          "inspection": "Isi hasil pencarian tentang energi kimia, ion, elektron diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Penampang adalah penyederhanaan; komposisi elektroda/elektrolit iPhone tertentu tidak diasumsikan.",
+      "model_variation": "Bentuk sel dan formulasi berbeda; prinsip energi kimia berlaku umum."
+    },
+    {
+      "id": "C_T15",
+      "topic_id": "T15",
+      "claim": "Dingin dapat meningkatkan impedansi dan mengurangi kemampuan baterai memasok daya; sebagian penurunan performa bersifat sementara.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S08",
+          "publisher": "Apple",
+          "title": "iPhone battery and performance",
+          "url": "https://support.apple.com/en-euro/101575",
+          "inspection": "Kutipan substantif hasil pencarian tentang kapasitas, impedansi, dan tegangan diperiksa; buka langsung HTTP 429.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S06",
+          "publisher": "Apple",
+          "title": "Charge and maintain your iPhone battery",
+          "url": "https://support.apple.com/en-gb/105105?os=ios",
+          "inspection": "Kutipan hasil pencarian tentang pengurangan arus dan suhu dingin diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Jangan menyimpulkan semua shutdown disebabkan dingin atau menjanjikan pemulihan sel yang sudah rusak.",
+      "model_variation": "Efek bergantung umur baterai, charge, model, dan suhu."
+    },
+    {
+      "id": "C_T17",
+      "topic_id": "T17",
+      "claim": "Accelerometer mendeteksi percepatan termasuk kontribusi gravitasi; pada MEMS kapasitif, massa kecil bergerak relatif terhadap elektroda.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S18",
+          "publisher": "STMicroelectronics",
+          "title": "How MEMS sensors work",
+          "url": "https://www.st.com/content/st_com/en/support/learning/essentials-and-insights/mems/how-does-a-mems-sensor-work.html",
+          "inspection": "Isi hasil pencarian tentang proof mass, pegas, kapasitansi diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S19",
+          "publisher": "Apple",
+          "title": "Core Motion",
+          "url": "https://developer.apple.com/documentation/CoreMotion",
+          "inspection": "Isi substantif hasil pencarian tentang sensor dan data gerak diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Gerak dinamis bisa mengganggu perkiraan kemiringan; bentuk MEMS bukan replika part Apple.",
+      "model_variation": "Pemrosesan dan sensor berbeda model; orientasi dapat menggabungkan beberapa sensor."
+    },
+    {
+      "id": "C_T19",
+      "topic_id": "T19",
+      "claim": "Magnetometer mengukur medan magnet; medan sekitar dan bias perangkat ikut masuk ke pembacaan.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S21",
+          "publisher": "Apple",
+          "title": "Magnetometer magneticField",
+          "url": "https://developer.apple.com/documentation/coremotion/cmmagnetometerdata/magneticfield",
+          "inspection": "Kutipan hasil pencarian tentang medan bumi ditambah bias diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S19",
+          "publisher": "Apple",
+          "title": "Core Motion",
+          "url": "https://developer.apple.com/documentation/CoreMotion",
+          "inspection": "Isi substantif hasil pencarian tentang sensor dan data gerak diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Logam/magnet lokal mengganggu; heading butuh kalibrasi dan konteks orientasi.",
+      "model_variation": "Sensor dan algoritme berbeda; jangan mengklaim lokasi komponen tanpa referensi."
+    },
+    {
+      "id": "C_T22",
+      "topic_id": "T22",
+      "claim": "Tag NFC pasif dapat diberi daya oleh reader; iPhone pendukung membaca data tag untuk membuka informasi atau aksi aplikasi.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S25",
+          "publisher": "Apple",
+          "title": "Background Tag Reading",
+          "url": "https://developer.apple.com/documentation/corenfc/adding-support-for-background-tag-reading",
+          "inspection": "Isi hasil pencarian tentang iPhone XS dan batas operasi diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S26",
+          "publisher": "NXP",
+          "title": "NTAG I2C plus applications",
+          "url": "https://www.nxp.com/docs/en/brochure/75017701.pdf",
+          "inspection": "Kutipan PDF hasil pencarian tentang passive tags diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Jenis tag, proteksi, dan API membatasi akses; bedakan data tag dari pembayaran. Tidak mengasumsikan Apple Pay tersedia lokal.",
+      "model_variation": "Background tag reading didokumentasikan mulai XS; dukungan protokol dan OS berbeda."
+    },
+    {
+      "id": "C_T24",
+      "topic_id": "T24",
+      "claim": "OLED dapat mengalami image persistence dan burn-in dalam kondisi tertentu; Apple memakai pengelolaan untuk mengurangi dampaknya.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S05",
+          "publisher": "Apple",
+          "title": "About Super Retina and Super Retina XDR",
+          "url": "https://support.apple.com/en-ca/109039",
+          "inspection": "Halaman dibuka dan hasil pencarian diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Jangan mendiagnosis layar dari cerita saja atau memberi waktu pasti munculnya burn-in.",
+      "model_variation": "Hanya OLED untuk penjelasan ini; panel dan mitigasi berbeda model."
+    },
+    {
+      "id": "C_T23",
+      "topic_id": "T23",
+      "claim": "Receiver memakai sinyal waktu dan posisi satelit untuk memperkirakan jarak dan posisi; penentuan posisi standar juga harus menangani kesalahan jam receiver.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S27",
+          "publisher": "GPS.gov",
+          "title": "Trilateration",
+          "url": "https://www.gps.gov/trilateration",
+          "inspection": "Isi substantif hasil pencarian tentang waktu tempuh dan geometri diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Ilustrasi bola jarak disederhanakan; lokasi ponsel juga dapat memakai sumber lain. Jangan menyebut tiga satelit cukup untuk solusi 3D biasa tanpa jam diketahui.",
+      "model_variation": "Konstelasi, band GNSS, dan metode bantuan berbeda model."
+    },
+    {
+      "id": "C_T28",
+      "topic_id": "T28",
+      "claim": "Apple menjelaskan Ceramic Shield iPhone 12 dengan kristal nano-keramik dalam matriks kaca melalui tahap kristalisasi suhu tinggi.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S30",
+          "publisher": "Apple",
+          "title": "iPhone 12 and mini in purple",
+          "url": "https://www.apple.com/au/newsroom/2021/04/apple-introduces-iphone-12-and-iphone-12-mini-in-a-stunning-new-purple/",
+          "inspection": "Kutipan hasil pencarian tentang nano-ceramic crystals diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Jangan menyamakan ketahanan gores dan jatuh; resep, ukuran, dan distribusi kristal tidak dipublikasikan di sumber ini.",
+      "model_variation": "Gunakan iPhone 12 sebagai contoh historis; jangan menyalin klaim ke semua generasi."
+    },
+    {
+      "id": "C_T16",
+      "topic_id": "T16",
+      "claim": "LiDAR Scanner pada model pendukung membantu memperoleh informasi kedalaman untuk AR dan fungsi kamera tertentu.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S17",
+          "publisher": "Apple",
+          "title": "Apple introduces iPhone 12 Pro and Pro Max",
+          "url": "https://www.apple.com/newsroom/2020/10/apple-introduces-iphone-12-pro-and-iphone-12-pro-max-with-5g/",
+          "inspection": "Halaman dibuka; LiDAR, sensor-shift, dan pemakaian kamera diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Peta kedalaman tidak selalu sempurna; geometri sensor dan pengukuran waktu spesifik belum diverifikasi dalam riset awal.",
+      "model_variation": "Contoh pasti iPhone 12 Pro/Pro Max; cek setiap model berikutnya."
+    },
+    {
+      "id": "C_T18",
+      "topic_id": "T18",
+      "claim": "Gyroscope melaporkan laju rotasi; contoh MEMS memakai massa bergetar yang merespons rotasi melalui efek Coriolis.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S19",
+          "publisher": "Apple",
+          "title": "Core Motion",
+          "url": "https://developer.apple.com/documentation/CoreMotion",
+          "inspection": "Isi substantif hasil pencarian tentang sensor dan data gerak diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S20",
+          "publisher": "STMicroelectronics",
+          "title": "LPR5150AL datasheet",
+          "url": "https://www.st.com/resource/en/datasheet/cd00237211.pdf",
+          "inspection": "PDF dibuka; halaman 1 menjelaskan massa berosilasi dan prinsip Coriolis. Dokumen 2009; contoh prinsip, bukan identifikasi part iPhone.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Integrasi laju bisa drift; datasheet ST adalah contoh kelas sensor, bukan bukti vendor iPhone.",
+      "model_variation": "Jumlah sumbu, noise, dan fusion bergantung perangkat."
+    },
+    {
+      "id": "C_T21",
+      "topic_id": "T21",
+      "claim": "UWB dapat dipakai untuk ranging berbasis waktu tempuh; Nearby Interaction menyediakan jarak dan arah pada perangkat pendukung.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S23",
+          "publisher": "Apple",
+          "title": "Nearby Interaction",
+          "url": "https://developer.apple.com/documentation/nearbyinteraction",
+          "inspection": "Isi hasil pencarian tentang jarak dan arah pada perangkat UWB diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S24",
+          "publisher": "Qorvo",
+          "title": "Ultra-Wideband Enables Smart Factory of the Future",
+          "url": "https://www.qorvo.com/-/media/files/qorvopublic/white-papers/qorvo-ultra-wideband-uwb-enables-smart-factory-of-the-future-white-paper.pdf",
+          "inspection": "Kutipan PDF hasil pencarian tentang time of flight diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Jangan menganggap GPS, Bluetooth, dan UWB saling menggantikan; halangan memengaruhi hasil.",
+      "model_variation": "Chip UWB, aksesori, region, dan fitur aplikasi harus kompatibel."
+    },
+    {
+      "id": "C_T27",
+      "topic_id": "T27",
+      "claim": "Encapsulation menghambat oksigen dan kelembapan mencapai lapisan organik sensitif; TFE dapat menumpuk lapisan organik dan anorganik.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S29",
+          "publisher": "Samsung Display",
+          "title": "Learn Display 50: Thin Film Encapsulation",
+          "url": "https://global.samsungdisplay.com/29678",
+          "inspection": "Isi hasil pencarian tentang hambatan oksigen/kelembapan diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Bedakan proteksi panel dari seal perangkat; jumlah dan ketebalan lapisan iPhone tidak diketahui.",
+      "model_variation": "Teknik rigid/flexible dan struktur panel berbeda."
+    },
+    {
+      "id": "C_T20",
+      "topic_id": "T20",
+      "claim": "Core Motion menyediakan informasi ketinggian berbasis sensor barometrik pada perangkat yang mendukungnya.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S19",
+          "publisher": "Apple",
+          "title": "Core Motion",
+          "url": "https://developer.apple.com/documentation/CoreMotion",
+          "inspection": "Isi substantif hasil pencarian tentang sensor dan data gerak diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        },
+        {
+          "id": "S22",
+          "publisher": "Apple",
+          "title": "CMAltimeter",
+          "url": "https://developer.apple.com/documentation/coremotion/cmaltimeter",
+          "inspection": "Isi hasil pencarian; ketersediaan relatif/absolut diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Cuaca juga mengubah tekanan; beda relatif dan absolut, serta cek ketersediaan data.",
+      "model_variation": "Tidak semua perangkat mendukung API/kemampuan altitude yang sama."
+    },
+    {
+      "id": "C_T29",
+      "topic_id": "T29",
+      "claim": "Pada contoh Gorilla Glass, ion natrium digantikan ion kalium lebih besar sehingga membentuk tegangan kompresi permukaan.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S31",
+          "publisher": "Corning",
+          "title": "Gorilla Glass FAQ",
+          "url": "https://www.corning.com/gorillaglass/worldwide/en/faqs.html",
+          "inspection": "Isi substantif hasil pencarian tentang pertukaran Na/K dan kompresi diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Ini prinsip kimia penguatan kaca; bukan bukti resep identik untuk Ceramic Shield atau semua cover iPhone.",
+      "model_variation": "Komposisi dan proses berbeda produk/generasi; perlu sumber model sebelum klaim literal."
+    },
+    {
+      "id": "C_T30",
+      "topic_id": "T30",
+      "claim": "Litografi memindahkan pola ke photoresist; pengembangan, etching, dan proses lain diulang untuk membangun lapisan chip.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S32",
+          "publisher": "ASML",
+          "title": "How microchips are made",
+          "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+          "inspection": "Isi substantif hasil pencarian tentang resist, litografi, etching, dan pengulangan lapisan diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Litografi hanya satu bagian proses; angka node bukan ukuran semua transistor. Jangan mengklaim mask/layout Apple asli.",
+      "model_variation": "Node, arsitektur, dan langkah fab berbeda generasi chip."
+    },
+    {
+      "id": "C_T26",
+      "topic_id": "T26",
+      "claim": "Salah satu proses OLED menguapkan bahan di ruang vakum dan mendepositkannya melalui fine metal mask pada area yang dituju.",
+      "status": "qualified",
+      "sources": [
+        {
+          "id": "S28",
+          "publisher": "Samsung Display",
+          "title": "Learn Display 42: Evaporation",
+          "url": "https://global.samsungdisplay.com/29396/",
+          "inspection": "Isi hasil pencarian tentang RGB, vakum, dan FMM diperiksa.",
+          "accessed": "2026-11-10",
+          "publication_date": null
+        }
+      ],
+      "visualization_type": "conceptual",
+      "caveat": "Tidak semua teknologi OLED memakai proses identik; dokumentasi Samsung bukan rekaman lini produksi panel iPhone tertentu.",
+      "model_variation": "Pemasok, backplane, mask, dan generasi panel berbeda."
+    }
+  ]
+}

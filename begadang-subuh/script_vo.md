@@ -48,7 +48,7 @@
 "Kucing tidur di atas kursi." Cara baca: **al-qith-tha-tu ta-naa-mu 'a-lal kur-siy-yi**.
 
 ## QC Naskah (aturan 21) — versi rekaman
-- Topik & pertanyaan inti tetap jelas: teks hook dtk 0 + kejadian baris 1–3 ✓.
+- Topik & pertanyaan inti tetap jelas: kejadian baris 1–3 (tanpa teks hook) ✓.
 - Jembatan antar babak tetap ada ("Gara-gara…", "Tapi pas pelajaran", "Tapi balik nyakolah", "Terus, di wayah…", "Makanyah urutannyah pas sama cerita tadi") ✓.
 - Tambahan komedi (sirit, "again", "molor, tot", tonjok Netflix) tidak memutus alur; hanya "sirit" yang bentrok aturan (lihat keputusan no. 1).
 

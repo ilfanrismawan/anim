@@ -1,0 +1,11 @@
+{
+ "shot": "SHOT_04",
+ "notes": "Station marker travels 13.1 deg along the orbit ring (time-lapse x60); camera follows station.",
+ "animated_objects": [
+  "CAM_SHOT_04",
+  "CAM_SHOT_04_Target",
+  "ORBIT_StationSpin"
+ ],
+ "time_lapse": "x60",
+ "fps": 30
+}

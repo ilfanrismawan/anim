@@ -1,0 +1,19 @@
+{
+  "shot": "K_closing_ui",
+  "status": "visually_verified_in_active_capcut_editor",
+  "file": "D:\\Anim\\exports\\12_dynamic\\K_closing_ui.mp4",
+  "sha256": "9C4C05175280AB487D3E50BA49130DEB24E62F74A99B38A25161BCC8150E5251",
+  "bytes": 1190903,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "samples": 32,
+  "frames": 90,
+  "duration_seconds": 3,
+  "planned_timeline_seconds": "57.0-60.0",
+  "render_wall_seconds": 945,
+  "visual_verification": "Macro visible at 57:11 and 60:03; base footage resumes by 60:22; no upper title block",
+  "timeline_duration": "01:01:12",
+  "cloud_version_api_verified": false,
+  "source_blend_modified": false,
+  "full_film_blender_render_started": false
+}

@@ -1,0 +1,349 @@
+{
+ "fps": 60,
+ "estimasi": false,
+ "sumber": "voice over.mp3 + Whisper small (19 Des 2026)",
+ "audio_end_s": 198.92,
+ "total_frames": 11995,
+ "shots": [
+  {
+   "shot": "S01",
+   "start_s": 0.0,
+   "end_s": 4.65,
+   "start_frame": 1,
+   "end_frame": 279,
+   "cuts": [],
+   "vo": "Maneh ulah molor! Yang tidur tiheula, mukanyah dicoret."
+  },
+  {
+   "shot": "S02",
+   "start_s": 4.65,
+   "end_s": 8.15,
+   "start_frame": 280,
+   "end_frame": 489,
+   "cuts": [],
+   "vo": "Malam ini, maneh nginep bertilu di imasi Asep Stum."
+  },
+  {
+   "shot": "S03",
+   "start_s": 8.15,
+   "end_s": 14.11,
+   "start_frame": 490,
+   "end_frame": 847,
+   "cuts": [],
+   "vo": "Jam salapan lebih 10 jam, si Abel Gehu ges molor. Asep Stum langsung menyokot spidol."
+  },
+  {
+   "shot": "S04",
+   "start_s": 14.11,
+   "end_s": 19.55,
+   "start_frame": 848,
+   "end_frame": 1173,
+   "cuts": [],
+   "vo": "Tapi Jule di video kol ngomong. Eh, gak menang! Nanti arwahnya tuh bisa balik."
+  },
+  {
+   "shot": "S05",
+   "start_s": 19.55,
+   "end_s": 21.63,
+   "start_frame": 1174,
+   "end_frame": 1298,
+   "cuts": [],
+   "vo": "Ntengenali mukanya sorangan."
+  },
+  {
+   "shot": "S06",
+   "start_s": 21.63,
+   "end_s": 26.83,
+   "start_frame": 1299,
+   "end_frame": 1610,
+   "cuts": [],
+   "vo": "Keburut telat, Abel Gehu udah kumisan. Dan si Gia, ntegerak."
+  },
+  {
+   "shot": "S07",
+   "start_s": 26.83,
+   "end_s": 31.81,
+   "start_frame": 1611,
+   "end_frame": 1909,
+   "cuts": [],
+   "vo": "Maneh langsung parnoi. Pokoknya malam ini, maneh ngenggak menang tidur duluan."
+  },
+  {
+   "shot": "S08",
+   "start_s": 31.81,
+   "end_s": 34.65,
+   "start_frame": 1910,
+   "end_frame": 2079,
+   "cuts": [],
+   "vo": "Jadi maneh teh minum kopi dua galon langsung."
+  },
+  {
+   "shot": "S09",
+   "start_s": 34.65,
+   "end_s": 38.69,
+   "start_frame": 2080,
+   "end_frame": 2321,
+   "cuts": [],
+   "vo": "Tapi malah Jule mules hayang nodol angkot. Maneh lari ke WC."
+  },
+  {
+   "shot": "S10",
+   "start_s": 38.69,
+   "end_s": 43.75,
+   "start_frame": 2322,
+   "end_frame": 2625,
+   "cuts": [],
+   "vo": "Asep Stum nunguin di depan pantok, memawas spidol. Udah sigasat pamol, nunguin maling."
+  },
+  {
+   "shot": "S11",
+   "start_s": 43.75,
+   "end_s": 49.05,
+   "start_frame": 2626,
+   "end_frame": 2943,
+   "cuts": [],
+   "vo": "Jadi maneh ngambil helm. Dipakekin, kacanya ditutup. Sok, corretah kacanya."
+  },
+  {
+   "shot": "S12",
+   "start_s": 49.05,
+   "end_s": 54.59,
+   "start_frame": 2944,
+   "end_frame": 3275,
+   "cuts": [],
+   "vo": "Tapi di dalam helm teh, hanet siga encet. Poek! Laa, malah tambah tunuh."
+  },
+  {
+   "shot": "S13",
+   "start_s": 54.59,
+   "end_s": 58.13,
+   "start_frame": 3276,
+   "end_frame": 3488,
+   "cuts": [],
+   "vo": "Jadi maneh buka kacanya saat dik, biar ada anginnya."
+  },
+  {
+   "shot": "S14",
+   "start_s": 58.13,
+   "end_s": 68.53,
+   "start_frame": 3489,
+   "end_frame": 4112,
+   "cuts": [],
+   "vo": "Tapi pas itu, Abel Gehu jol duduk. Matahnya kosong, sepi, siga isi hati. Dia nanya pelan. Iya, dimana?"
+  },
+  {
+   "shot": "S15",
+   "start_s": 68.53,
+   "end_s": 74.81,
+   "start_frame": 4113,
+   "end_frame": 4489,
+   "cuts": [],
+   "vo": "Terus dia ngomong. Asama kula yel basul khudah. Langsung tidur lagi."
+  },
+  {
+   "shot": "S16",
+   "start_s": 74.81,
+   "end_s": 78.87,
+   "start_frame": 4490,
+   "end_frame": 4732,
+   "cuts": [],
+   "vo": "Asep Stum nabisik. Tuh kan, arwahnya salah alamat."
+  },
+  {
+   "shot": "S17",
+   "start_s": 78.87,
+   "end_s": 82.49,
+   "start_frame": 4733,
+   "end_frame": 4949,
+   "cuts": [],
+   "vo": "Jadi maneh teh sama Asep Stum janjian. Mual ada yang tidur."
+  },
+  {
+   "shot": "S18",
+   "start_s": 82.49,
+   "end_s": 85.13,
+   "start_frame": 4950,
+   "end_frame": 5108,
+   "cuts": [],
+   "vo": "Tapi 5 menit kemudian, poek!"
+  },
+  {
+   "shot": "S19",
+   "start_s": 85.13,
+   "end_s": 89.05,
+   "start_frame": 5109,
+   "end_frame": 5343,
+   "cuts": [],
+   "vo": "Maneh kehudangin. Kepala berat seberat sirem gajah."
+  },
+  {
+   "shot": "S20",
+   "start_s": 89.05,
+   "end_s": 94.73,
+   "start_frame": 5344,
+   "end_frame": 5684,
+   "cuts": [],
+   "vo": "Maneh jalan ke WC. Nyalain lampu, dicermin ayah oyang yang maneh tekenal."
+  },
+  {
+   "shot": "S21",
+   "start_s": 94.73,
+   "end_s": 97.19,
+   "start_frame": 5685,
+   "end_frame": 5831,
+   "cuts": [],
+   "vo": "Inama shududuk!"
+  },
+  {
+   "shot": "S22",
+   "start_s": 97.19,
+   "end_s": 105.51,
+   "start_frame": 5832,
+   "end_frame": 6331,
+   "cuts": [],
+   "vo": "Ternyata muka maneh soringin. Kumis lele, kacamata bulet, alis nyambung. Mukak suram, bibir pecah -pecah."
+  },
+  {
+   "shot": "S22B",
+   "start_s": 105.51,
+   "end_s": 115.69,
+   "start_frame": 6332,
+   "end_frame": 6941,
+   "cuts": [
+    6526
+   ],
+   "vo": "Anjing miskin, sulit, susah, ripuh, busung lapar, homeless, gondore, sipilis, HIV, AIDS, rumah kardus."
+  },
+  {
+   "shot": "S23",
+   "start_s": 115.69,
+   "end_s": 118.13,
+   "start_frame": 6942,
+   "end_frame": 7088,
+   "cuts": [],
+   "vo": "Maneh seuri. Tapi terus sadar,"
+  },
+  {
+   "shot": "S23B",
+   "start_s": 118.13,
+   "end_s": 119.95,
+   "start_frame": 7089,
+   "end_frame": 7197,
+   "cuts": [],
+   "vo": "kalo maneh masih miskin."
+  },
+  {
+   "shot": "S23C",
+   "start_s": 119.95,
+   "end_s": 123.45,
+   "start_frame": 7198,
+   "end_frame": 7407,
+   "cuts": [],
+   "vo": "Dan barusan, maneh beneran tekenali muka sorangan."
+  },
+  {
+   "shot": "S24",
+   "start_s": 123.45,
+   "end_s": 129.93,
+   "start_frame": 7408,
+   "end_frame": 7796,
+   "cuts": [
+    7538
+   ],
+   "vo": "Di kamar, Abel Gehu masih molor susah ripuh, busung lapar, homeless, miskin struktural."
+  },
+  {
+   "shot": "S25",
+   "start_s": 129.93,
+   "end_s": 137.73,
+   "start_frame": 7797,
+   "end_frame": 8264,
+   "cuts": [
+    8043,
+    8162
+   ],
+   "vo": "Tapi maneh tebisa ngetawain dia. Abel Gehu lupa iya dimana. Maneh lupa muka sorangan. Masa arwah maneh salah alamat juga."
+  },
+  {
+   "shot": "S26",
+   "start_s": 137.73,
+   "end_s": 153.71,
+   "start_frame": 8265,
+   "end_frame": 9223,
+   "cuts": [
+    8704,
+    8909
+   ],
+   "vo": "Urusan arwah mah, wallahu alam. Tapi yang bikin linglung tadi teh, otak maneh belum kahudangkin semua. Matah udah ngemuka. Kaki udah bisa jalan ke garut. Tapi bagian otak yang tukang mikir, masih narik simut. 5 menit dei."
+  },
+  {
+   "shot": "S27",
+   "start_s": 153.71,
+   "end_s": 160.45,
+   "start_frame": 9224,
+   "end_frame": 9627,
+   "cuts": [],
+   "vo": "Etatah yang sok disebut nyawa, belum kumpul kebo. Didiukin dulu sabentar. Biasanya kumpul sorangan."
+  },
+  {
+   "shot": "S28",
+   "start_s": 160.45,
+   "end_s": 173.45,
+   "start_frame": 9628,
+   "end_frame": 10407,
+   "cuts": [
+    10018,
+    10158
+   ],
+   "vo": "Tapi siapa yang manyoret maneh? Maneh ngaliek. Asepstum udah molor. Pake helm maneh. Kacanya kabuka sasa sedikit. Jadinya maneh teh menyokot speedol. Terus giliran muka asepstum yang dicoret."
+  },
+  {
+   "shot": "S29",
+   "start_s": 173.45,
+   "end_s": 180.55,
+   "start_frame": 10408,
+   "end_frame": 10833,
+   "cuts": [],
+   "vo": "Pas asepstum kahudangkin terus ngaca, dia ngajerit. Iya saha. Saha weh hayang apalwae."
+  },
+  {
+   "shot": "S30",
+   "start_s": 180.55,
+   "end_s": 185.33,
+   "start_frame": 10834,
+   "end_frame": 11120,
+   "cuts": [],
+   "vo": "Maneh sama Abel Gehu jawab bareng. Arwahnya salah alamat."
+  },
+  {
+   "shot": "S30B",
+   "start_s": 185.33,
+   "end_s": 192.43,
+   "start_frame": 11121,
+   "end_frame": 11546,
+   "cuts": [
+    11235,
+    11475
+   ],
+   "vo": "Si dia pake alamat palsu. Ayu ting ting kalau ada makanan di meja. Mejanya aku makan. Teroret, teroret."
+  },
+  {
+   "shot": "S31",
+   "start_s": 192.43,
+   "end_s": 196.09,
+   "start_frame": 11547,
+   "end_frame": 11765,
+   "cuts": [],
+   "vo": "Ayennya mah, bertilu geh. Udah dicoret kabeh."
+  },
+  {
+   "shot": "S32",
+   "start_s": 196.09,
+   "end_s": 199.92,
+   "start_frame": 11766,
+   "end_frame": 11995,
+   "cuts": [],
+   "vo": "Jadi maneh bisa tidur tenang."
+  }
+ ]
+}

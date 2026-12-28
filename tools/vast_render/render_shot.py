@@ -20,6 +20,7 @@ assert sc.render.engine.startswith("BLENDER_EEVEE"), f"engine is {sc.render.engi
 sc.render.fps, sc.render.fps_base = 60, 1.0
 sc.render.resolution_x, sc.render.resolution_y = 1080, 1920
 sc.render.resolution_percentage = int(opt.get("--scale", 100))
+sc.eevee.shadow_pool_size = opt.get("--shadow-pool", "1024")     # MB; 512 overflows ("Shadow buffer full") on dense sets and drops shadows
 if "--samples" in opt:           # default: keep the samples each project stored in its .blend
     sc.eevee.taa_render_samples = int(opt["--samples"])
 missing = [i.filepath for i in bpy.data.images if i.source == "FILE" and i.filepath and not i.packed_file]

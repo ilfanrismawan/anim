@@ -1,0 +1,20 @@
+{
+  "frames": [
+    487,
+    548,
+    1183,
+    1265,
+    1431,
+    1535,
+    1902,
+    1976,
+    2020
+  ],
+  "dimensions": [
+    360,
+    640
+  ],
+  "preview_samples": 8,
+  "timeline_fps": 30,
+  "visual_sampling_fps": 10
+}

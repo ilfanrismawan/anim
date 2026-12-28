@@ -1,0 +1,162 @@
+{
+ "CHR_ant_actions": {
+  "ACT_bite_lock": {
+   "range": [
+    1.0,
+    60.0
+   ],
+   "cyclic": false,
+   "fake_user": true
+  },
+  "ACT_climb_cycle": {
+   "range": [
+    1.0,
+    24.0
+   ],
+   "cyclic": true,
+   "fake_user": true
+  },
+  "ACT_convulse_fall": {
+   "range": [
+    1.0,
+    40.0
+   ],
+   "cyclic": false,
+   "fake_user": true
+  },
+  "ACT_dead_hang": {
+   "range": [
+    1.0,
+    1.0
+   ],
+   "cyclic": false,
+   "fake_user": true
+  },
+  "ACT_walk_cycle": {
+   "range": [
+    1.0,
+    24.0
+   ],
+   "cyclic": true,
+   "fake_user": true
+  },
+  "ACT_walk_erratic": {
+   "range": [
+    1.0,
+    96.0
+   ],
+   "cyclic": false,
+   "fake_user": true
+  }
+ },
+ "CHR_ant_dead_stalk": {
+  "stage_0.0": {
+   "stalk_grow": 0.0,
+   "mycelium": 0.0,
+   "ascoma_scale_z": 0.0001
+  },
+  "stage_0.5": {
+   "stalk_grow": 0.545,
+   "mycelium": 1.0,
+   "ascoma_scale_z": 0.0001
+  },
+  "stage_1.0": {
+   "stalk_grow": 1.0,
+   "mycelium": 1.0,
+   "ascoma_scale_z": 0.14
+  },
+  "jaw_to_bite_dist_bu": 0.0,
+  "bite_height_bu": 25.05,
+  "stalk_root_to_head_back_bu": 0.0001,
+  "mandible_open": 0.0
+ },
+ "FX_spores": {
+  "FX_spores_discharge": [
+   {
+    "t": 0.0,
+    "verts": 0,
+    "min_z": null
+   },
+   {
+    "t": 1.0,
+    "verts": 6562,
+    "min_z": -10.01
+   },
+   {
+    "t": 3.0,
+    "verts": 20400,
+    "min_z": -23.55
+   },
+   {
+    "t": 10.0,
+    "verts": 20400,
+    "min_z": -23.55
+   }
+  ],
+  "FX_spores_drift": [
+   {
+    "t": 0.0,
+    "verts": 0,
+    "min_z": null
+   },
+   {
+    "t": 1.0,
+    "verts": 2040,
+    "min_z": -1.99
+   },
+   {
+    "t": 3.0,
+    "verts": 2040,
+    "min_z": -3.29
+   },
+   {
+    "t": 10.0,
+    "verts": 2040,
+    "min_z": -6.91
+   }
+  ]
+ },
+ "CHR_ant_signal": {
+  "haze_response": [
+   {
+    "pulse_t": 0.5,
+    "doubt": 1.0,
+    "haze": 0.0
+   },
+   {
+    "pulse_t": 1.15,
+    "doubt": 1.0,
+    "haze": 1.0
+   },
+   {
+    "pulse_t": 1.15,
+    "doubt": 0.0,
+    "haze": 0.0
+   }
+  ],
+  "pulse_paths_from_thorax": 6,
+  "paths_parented_to_head": 0
+ },
+ "FX_daynight": [
+  {
+   "t": 0.0,
+   "sun_from_zenith_deg": 173,
+   "sun_energy": 0.0
+  },
+  {
+   "t": 0.5,
+   "sun_from_zenith_deg": 7,
+   "sun_energy": 4.5
+  },
+  {
+   "t": 1.0,
+   "sun_from_zenith_deg": 173,
+   "sun_energy": 0.0
+  },
+  {
+   "t": 1.5,
+   "sun_from_zenith_deg": 7,
+   "sun_energy": 4.5
+  }
+ ]
+}

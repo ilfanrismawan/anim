@@ -1,0 +1,13 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "preview_review": "First, middle, last inspected; sensor silhouette visible; cover-glass hidden only in this insert. Fine transparency grain remains at approved 32 samples.",
+  "render_seconds": 1076.0674903392792,
+  "shot": "C_sensor_layer",
+  "frames": 45,
+  "source_unchanged": true,
+  "decoded_frame_count_verified": 45,
+  "seconds_per_frame": 23.912610896428426
+}

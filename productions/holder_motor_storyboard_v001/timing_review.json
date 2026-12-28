@@ -1,0 +1,26 @@
+{
+  "audio_duration_seconds": 81.475875,
+  "timeline_duration_seconds": 81.5,
+  "total_frames": 2445,
+  "source_script_paragraphs": 18,
+  "shot_count": 22,
+  "alignment_method": "ASR-guided editorial shot boundaries; no manual auditory verification",
+  "editorial_review_required": [
+    "SHOT_01/02 first adlib: ASR writes Inama sududu; preserve exact source spelling.",
+    "SHOT_03 eukeur and SHOT_05 ngilu/sampe: source text is authoritative.",
+    "SHOT_07 adlib recognized imperfectly; whole audio segment retained.",
+    "SHOT_08/09 boundary at 26.90: ASR joins sentence boundary at 26.86; refine in CapCut if coarticulation audible.",
+    "SHOT_11 ngageser eta nampan: spelling from source.",
+    "SHOT_15/16 boundary at 55.80: ASR joins rusak/Akibatnna; review against waveform and listening.",
+    "SHOT_20 ipon maneh recognized as ipon manis: preserve source.",
+    "SHOT_22 KEPROK ATUHH: check actual clap before adding any SFX."
+  ],
+  "not_performed": [
+    "Manual listening verification",
+    "Forced alignment exact transcript",
+    "Blender inspection or changes",
+    "Contact sheet/motion tests/render",
+    "CapCut editing",
+    "Word-level subtitle generation"
+  ]
+}

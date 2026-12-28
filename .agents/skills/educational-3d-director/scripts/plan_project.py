@@ -34,7 +34,7 @@ def main():
     root=pathlib.Path(args.output or slug(args.topic)).expanduser().resolve()
     for d in ['assets','scripts','scenes','renders/frames','previews','reports','prompts','references','research','postproduction']:
         (root/d).mkdir(parents=True,exist_ok=True)
-    brief={"topic":args.topic,"niche":args.niche,"audience":"general curiosity","language":args.language,"narrative_question":args.topic,"duration_seconds":args.duration,"fps":args.fps,"resolution":[args.width,args.height],"visual_style":"stylized realistic educational 3D","render_engine":"Eevee ONLY", "editorial_assembly":"CapCut Pro ONLY", "shot_delivery":"one verified shot at a time; CapCut edit gate","voiceover_source":None,"existing_assets_to_inspect":[],"scientific_claims_to_verify":[],"production_status":"planning"}
+    brief={"topic":args.topic,"niche":args.niche,"audience":"general curiosity","language":args.language,"narrative_question":args.topic,"duration_seconds":args.duration,"fps":args.fps,"resolution":[args.width,args.height],"visual_style":"stylized realistic educational 3D","render_engine":"Eevee ONLY", "editorial_assembly":"Editor Video ONLY", "shot_delivery":"one MP4 per shot; load all with tools/post/masuk_editor.py after QA","voiceover_source":None,"existing_assets_to_inspect":[],"scientific_claims_to_verify":[],"production_status":"planning"}
     save(root/'project_brief.json', brief)
     save(root/'research'/'topic_candidates.json', {'topics': [], 'note':'Research leads must be externally verified before promotion to factual claims.'})
     save(root/'research'/'claims.json', {'claims': []})
@@ -86,7 +86,7 @@ def main():
     4. Run the agent one phase at a time using prompts in `prompts/`.
     5. Render blocking previews before a final frame sequence.
     6. Render one Eevee shot at a time. Encode its own MP4; do not create a Blender or FFmpeg final edit.
-    7. Import AND edit each verified shot in the SAME CapCut Pro project before the next render (unless explicit batch permission).
+    7. When all shots pass QA, load them into Editor Video: python tools/post/masuk_editor.py <project> --buka
     8. Validate shot diversity AND virtual camera planning with scripts/validate_shot_diversity.py and scripts/validate_virtual_cinematography.py; generate camera briefs with scripts/build_camera_briefs.py. Generate editorial handoff with build_postproduction.py.
 
     Target: {args.duration}s, {args.fps} FPS, {args.width}x{args.height}.

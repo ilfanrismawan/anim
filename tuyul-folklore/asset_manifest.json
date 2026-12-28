@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "project": "tuyul-kenapa-cerita-hantu-pencuri-uang-ini-populer-saat-krisis-1929",
+  "assets": [
+    {
+      "id": "SRC_rupiah_stack",
+      "path": "../Assets/indonesian_money_100k_rupiah_stacked/scene.gltf",
+      "phase": "00_discover",
+      "status": "existing_source_inspected",
+      "source_sha256": "9577d4c0274e44d59bce4413686a5135ec8e44c8c28b033825f7bf033686a439",
+      "reuse_shots": [
+        "SHOT_01",
+        "SHOT_02",
+        "SHOT_18"
+      ],
+      "notes": "Inspected in Blender 5.2.3 LTS (bbox 24.51x11.18x2.21); normalized at 0.0065 scale inside SET_room_and_money_adapter.blend without modifying source."
+    },
+    {
+      "id": "SRC_living_room",
+      "path": "../Assets/low_poly_living_room/scene.gltf",
+      "phase": "00_discover",
+      "status": "existing_source_inspected",
+      "source_sha256": "e1745cd21d49389c5ad742ac9164af5bb2002e1e0fbbacbf41e60c4196db1d8b",
+      "reuse_shots": [
+        "SHOT_01",
+        "SHOT_02",
+        "SHOT_03",
+        "SHOT_04",
+        "SHOT_17",
+        "SHOT_18"
+      ],
+      "notes": "Inspected in Blender 5.2.3 LTS (bbox 400x400x244.6 cm); normalized at 0.01 scale inside SET_room_and_money_adapter.blend without modifying source."
+    },
+    {
+      "id": "SRC_indonesia_street",
+      "path": "../Assets/indonesia_street/05_indonesia_street.blend",
+      "phase": "00_discover",
+      "status": "existing_source_inspected",
+      "source_sha256": "8746c6744f6466aa3b7746e5fee816420bd6dd45303f5b9495215291cf31f110",
+      "reuse_shots": [
+        "SHOT_15",
+        "SHOT_16"
+      ],
+      "notes": "Inspected in Blender 5.2.3 LTS (3988 objects across Identitas/Jalan/Kamera_Lampu/Utilitas/Vegetasi); keep read-only and link/override only needed street/fence props in shot integration."
+    },
+    {
+      "id": "SRC_kid_rig",
+      "path": "../ketindihan/assets/CHR_kid.blend",
+      "phase": "00_discover",
+      "status": "existing_source_inspected",
+      "source_sha256": "36f4b1b2cc0d447597cfca6bfe1c2117233833a676da02a7d96886fc21e3029e",
+      "reuse_shots": [
+        "SHOT_03",
+        "SHOT_06",
+        "SHOT_10",
+        "SHOT_15"
+      ],
+      "notes": "Inspected & previewed in Blender 5.2.3 LTS (height ~1.16m, collection CHR_kid, KID_Root controls: mouth_open, eyes_open, eye_look_x, eye_look_y, brow_worry)."
+    },
+    {
+      "id": "SRC_house_exterior",
+      "path": "../ketindihan/assets/SET_house_exterior.blend",
+      "phase": "00_discover",
+      "status": "existing_source_inspected",
+      "source_sha256": "186c191454706e7f1ad2e3fe141574ef0b18c681194bca18d47001c160730ffd",
+      "reuse_shots": [
+        "SHOT_15",
+        "SHOT_16"
+      ],
+      "notes": "Inspected & previewed in Blender 5.2.3 LTS (collection SET_house_exterior, EXT_Root controls: moon, fill, other_windows)."
+    },
+    {
+      "id": "SET_room_and_money_adapter",
+      "path": "assets/SET_room_and_money_adapter.blend",
+      "phase": "02_master-assets",
+      "status": "completed_previewed",
+      "collection": "SET_room_and_money_adapter",
+      "dependencies": [
+        "SRC_living_room",
+        "SRC_rupiah_stack"
+      ],
+      "anchors": [
+        "ROOM_Root",
+        "ANCHOR_TableTop",
+        "ANCHOR_Cashbox",
+        "ANCHOR_ObserverStand",
+        "EMPTY_cashbox_modern",
+        "EMPTY_floating_bill",
+        "EMPTY_warm_lamp"
+      ],
+      "controls": {
+        "ROOM_Root.time_of_day": "0.0..1.0 (default 0.0)",
+        "ROOM_Root.lamp_warmth": "0.0..2.5 (default 1.0)"
+      },
+      "source_sha256": "73d13937c97dbbb1b3b33c810576728bb1dc2cb00f2e7a95aee8c21c179743cb",
+      "preview_paths": [
+        "previews/assets/set_room_adapter_v1.png"
+      ],
+      "notes": "Metric-normalized living room + rupiah stack + wooden table, warm lamp, locked door, and single animatable 100k bill."
+    },
+    {
+      "id": "CHR_tuyul_silhouette",
+      "path": "assets/CHR_tuyul_silhouette.blend",
+      "phase": "02_master-assets",
+      "status": "completed_previewed",
+      "collection": "CHR_tuyul_silhouette",
+      "dependencies": [],
+      "anchors": [
+        "TUYUL_Root",
+        "ANCHOR_Head",
+        "ANCHOR_Hands",
+        "ANCHOR_Feet"
+      ],
+      "controls": {
+        "TUYUL_Root.smoke_mode": "0.0..1.0 (default 0.0)",
+        "TUYUL_Root.walk_phase": "0.0..200.0 rad (default 0.0)",
+        "TUYUL_Root.head_tilt": "-0.6..0.6 rad (default 0.0)",
+        "TUYUL_Root.coin_carry": "0.0..1.0 (default 1.0)"
+      },
+      "source_sha256": "a83570cda14833784fb3cadc70d4cc303e07704d713f5be157c02ece10071d9f",
+      "preview_paths": [
+        "previews/assets/chr_tuyul_v1.png"
+      ],
+      "notes": "Kid-friendly ~0.56m stylized bald silhouette with solid/translucent-smoke dual shader and sneak-walk rig."
+    },
+    {
+      "id": "ASSET_coins_and_cashbox",
+      "path": "assets/ASSET_coins_and_cashbox.blend",
+      "phase": "02_master-assets",
+      "status": "completed_previewed",
+      "collection": "ASSET_coins_and_cashbox",
+      "dependencies": [],
+      "anchors": [
+        "CASHBOX_Root",
+        "COIN1929_Root",
+        "CHEST_Root",
+        "SCALE_Root",
+        "SCHEMATIC_Root"
+      ],
+      "controls": {
+        "CASHBOX_Root.lid_open": "0.0..1.0 (default 0.65)",
+        "CHEST_Root.xray_alpha": "0.05..1.0 (default 0.25)",
+        "CHEST_Root.coin_fill": "0.05..1.0 (default 1.0)",
+        "SCALE_Root.tilt_angle": "-0.45..0.45 rad (default -0.22)"
+      },
+      "source_sha256": "5bb6ba9307ac867b64f4dcc7df12476b4b365fcb9259a8dc3ae48c0da1001248",
+      "preview_paths": [
+        "previews/assets/prop_cashbox_v1.png",
+        "previews/assets/prop_coin_1929_v1.png",
+        "previews/assets/prop_chest_xray_v1.png",
+        "previews/assets/prop_scale_v1.png"
+      ],
+      "notes": "Contains modern cashbox, diegetic 1929 silver coin, X-ray merchant chest, village rice/coin scale, and orthographic schematic board."
+    },
+    {
+      "id": "SET_java_1929_diorama",
+      "path": "assets/SET_java_1929_diorama.blend",
+      "phase": "02_master-assets",
+      "status": "completed_previewed",
+      "collection": "SET_java_1929_diorama",
+      "dependencies": [],
+      "anchors": [
+        "DIORAMA_Root",
+        "MILL_Root",
+        "EMPTY_diorama_village",
+        "EMPTY_sugar_mill_gears",
+        "EMPTY_coin_stream_lead"
+      ],
+      "controls": {
+        "DIORAMA_Root.gear_spin": "0.0..200.0 rad (default 0.0)",
+        "DIORAMA_Root.crisis_mood": "0.0..1.0 (default 0.0)",
+        "DIORAMA_Root.coin_stream": "0.0..1.0 (default 1.0)"
+      },
+      "source_sha256": "55580888560d4f57eb27f5b75BEB6177C90AE79AA8BAF4A6D40AE79DD4B95130",
+      "preview_paths": [
+        "previews/assets/set_java_diorama_v1.png"
+      ],
+      "notes": "Java relief map, terraced rice paddies, sugarcane rows, open-sided sugar mill with rotating gears and sugar sacks, village huts, dock, and glowing coin stream."
+    },
+    {
+      "id": "ASSET_trade_exploded_set",
+      "path": "assets/ASSET_trade_exploded_set.blend",
+      "phase": "02_master-assets",
+      "status": "completed_previewed",
+      "collection": "ASSET_trade_exploded_set",
+      "dependencies": [],
+      "anchors": [
+        "TRADE_Root",
+        "TRADE_FloorLayer",
+        "TRADE_WallsLayer",
+        "TRADE_RoofLayer",
+        "EMPTY_trade_ledger"
+      ],
+      "controls": {
+        "TRADE_Root.explode_factor": "0.0..1.0 (default 0.75)"
+      },
+      "source_sha256": "a285473e0dc9223d6fd21268655236c224be349719da6dc2772f48340aa694f4",
+      "preview_paths": [
+        "previews/assets/asset_trade_exploded_v1.png"
+      ],
+      "notes": "Exploded 1929 trade house revealing ledger desk, miniature trading ship, and under-floor blue coin channels."
+    }
+  ],
+  "notes": "Phase 2 master assets built in Blender 5.2.3 LTS (Eevee, 60 fps target) and previewed; source workspace files remain untouched."
+}

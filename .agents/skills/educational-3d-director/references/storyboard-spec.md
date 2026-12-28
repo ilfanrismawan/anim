@@ -20,7 +20,9 @@ Writing a 60-s Indonesian narrative: use measured voice-over if provided; otherw
 - final pullback to everyday object
 
 ## 9:16 composition
-1080×1920/30fps default. Reserve text and app-UI-safe space; adjust camera to subjects rather than shrinking all diagrams. Labels large enough to read on mobile. Avoid focus blur hiding scientific evidence. Animate within subject scale and do not bury detail in overly broad scene shots.
+1080×1920 / **60 fps** default. Follow `references/composition-framing.md`: subject on thirds/phi points in the safe zone (`x 0.06–0.86, y 0.34–0.91`), nothing important in the subtitle band (`y 0.234–0.323`), caption zone or right button column; adjust camera to subjects rather than shrinking all diagrams. Labels large enough to read on mobile. Avoid focus blur hiding scientific evidence. Animate within subject scale and do not bury detail in overly broad scene shots.
+
+Every shot records: `shot_size`, `angle` (height + tilt), `lens_mm`, `subject_screen_pos` (e.g. `eyes (0.667, 0.667)`), `composition_rule` (`thirds` / `phi` / `center_symmetry — reason` / `negative_space`), `foreground`, `negative_space`, and for moving cameras `composition_start → composition_end`. Each shot gets a **QC Komposisi** line from the checklist in `composition-framing.md`.
 
 ## Multi-shot dependencies
 Carry shared event/trajectory/phase data across shots: same finger/contact, same machine movement, same flow path, same coordinate in UI. The effects should be caused by prior steps, not independently keyframed. If a time-remap is used, document it.

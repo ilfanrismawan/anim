@@ -1,0 +1,31 @@
+{
+  "project": "ketika-maneh-jadi-mie-ayam",
+  "purpose": "Reusable stylized 3D assets for the supplied absurd VO",
+  "blender_version_built": "5.2.3 LTS",
+  "render_engine": "EEVEE",
+  "fps": 60,
+  "units": "meters",
+  "style": "clay/stylized, matte procedural materials",
+  "front_axis": "-Y",
+  "combined_library": "assets/absurd_assets.blend",
+  "qa_preview": "qa/assets_lineup.png",
+  "polished_library": "assets/polished/absurd_assets_polished.blend",
+  "polished_qa_preview": "qa/polished_assets_lineup.png",
+  "assets": [
+    {"collection": "CHR_MieAyam_Transformed", "file": "assets/chr_mieayam_transformed.blend", "root": "MIE_AYAM_Root", "script_beats": ["jadi mie ayam"]},
+    {"collection": "CHR_Sundel_Bogo_Helmet", "file": "assets/chr_sundel_bogo_helmet.blend", "root": "SUNDEL_BOGO_Root", "script_beats": ["sundel bawa helm bogo"]},
+    {"collection": "PROP_Risoles_Vario_160_Hybrid", "file": "assets/prop_risoles_vario_160_hybrid.blend", "root": "RISOLES_VARIO_Root", "script_beats": ["risoles isi vario 160cc"]},
+    {"collection": "CHR_PakWowo_to_SpeakerMasjid", "file": "assets/chr_pakwowo_to_speakermasjid.blend", "root": "PAK_WOWO_Root", "script_beats": ["bubur lemu milik Pak Wowo", "berubah jadi speaker masjid"]},
+    {"collection": "PROP_Ramen_Matcha_KTP", "file": "assets/prop_ramen_matcha_ktp.blend", "root": "RAMEN_KTP_Root", "script_beats": ["KTP di dalam ramen matcha"]},
+    {"collection": "PROP_Kipas_Scroll_Phone", "file": "assets/prop_kipas_scroll_phone.blend", "root": "FAN_PHONE_Root", "script_beats": ["kipas angin scroll TikTok"]},
+    {"collection": "CHR_PNS_StreamCreator", "file": "assets/chr_pns_streamcreator.blend", "root": "PNS_STREAMER_Root", "script_beats": ["daftar PNS jadi streamer"]},
+    {"collection": "PROP_Bolster_Ngambek_WC", "file": "assets/prop_bolster_ngambek_wc.blend", "root": "BOLSTER_WC_Root", "script_beats": ["bersihin WC pake guling ngambek"]},
+    {"collection": "PROP_Cicilan_Storm_Fan", "file": "assets/prop_cicilan_storm_fan.blend", "root": "CICILAN_STORM_Root", "script_beats": ["badai cicilan", "kipas masuk angin"]},
+    {"collection": "PROP_Tiang_TTD_BuburLemu", "file": "assets/prop_tiang_ttd_buburlemu.blend", "root": "TIANG_BUBUR_Root", "script_beats": ["tanda tangan ke tiang listrik", "bubur lemu"]}
+  ],
+  "notes": [
+    "No animation or shot integration is included in this asset phase.",
+    "Phone feed, PNS uniform details, and identity cards are generic and unbranded.",
+    "All absurd transformations are visual metaphors based on the supplied script."
+  ]
+}

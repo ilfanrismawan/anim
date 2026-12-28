@@ -1,0 +1,505 @@
+{
+  "videos": 24,
+  "word_captions": 141,
+  "SFX": 10,
+  "transitions": 6,
+  "duration_ms": 67333,
+  "VO_reused": true,
+  "API_ID_serialization_only": true,
+  "authorized_full_replacement": true,
+  "cloud_saved": true,
+  "audit": [
+    {
+      "operation": "final S01",
+      "added": [
+        "video:7e434098bc84402d8afbd38121567519"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S02",
+      "added": [
+        "video:cb24f6b94f0447a5bddc09707358ddb4"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S03",
+      "added": [
+        "video:c8d4c4bdb98745518a8cacb333c72876"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S04",
+      "added": [
+        "video:21a3ce4afffc4cbf89305a1a85c3b83c"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S05",
+      "added": [
+        "video:12f04836c08b4cbeb33034bb802a7020"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S06",
+      "added": [
+        "video:771268aa86f646a2aaf773c7b7b18401"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S07",
+      "added": [
+        "video:19220807250a4ebbbcaa2ea7e188e9cc"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S08",
+      "added": [
+        "video:d734a979ca5948538c00d6c43dd528a6"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S09",
+      "added": [
+        "video:8e676b84c98c4720bb289252fc1a279f"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S10",
+      "added": [
+        "video:7be61f8774a6484192ee4ac92db886a8"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S11",
+      "added": [
+        "video:365f32f62f424d679407947db996d3a0"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S12",
+      "added": [
+        "video:bd55e7c7d84d47d0a0a3e1d47b9bdf87"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S13",
+      "added": [
+        "video:3492c60ba8a9494284f019e21d69079e"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S14",
+      "added": [
+        "video:8cf7da84524840d1a9f1e92b70668eec"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S15",
+      "added": [
+        "video:65004edb2e7044d6a14ec37e36319723"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S16",
+      "added": [
+        "video:d6ca6476b55445cda630e6b76cd972b6"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S17",
+      "added": [
+        "video:74b40fc30c394f66adaab2fc02c94b9f"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S18",
+      "added": [
+        "video:fcc7463deece44b9ab60a7f6745fe9ca"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S19",
+      "added": [
+        "video:1d99cb91e7ff4e4aadcec4062ec21461"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S20",
+      "added": [
+        "video:80671e68105a4ed2aefaf4c04b535273"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S21",
+      "added": [
+        "video:a9a58aed3be940bba9cf4e592ba84915"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S22",
+      "added": [
+        "video:7e9026a3a8554adfb7f98bd1f0f0edde"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S23",
+      "added": [
+        "video:ada67ea9c54f40b4b366e1e531a91be9"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "final S24",
+      "added": [
+        "video:fa62c317de4b4413a7488d95ad5757d9"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "original VO",
+      "added": [
+        "audio:87b46739ecbc4f0983c48f8973cb0466"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "141 approved script words",
+      "added": [
+        "text:0420ca65c878493bbdf8f06a9da7e23a",
+        "text:96520d58bea747ac90a42e29e7ca96a6",
+        "text:4a68a22361194461b7a9763d7f433204",
+        "text:d31a4ae5dd4549b696b44ada8a4e24c2",
+        "text:398c1f33aca94ddaad9d0a68f3dbbfa3",
+        "text:f2c66e562fce438a8e0e9880272c92fe",
+        "text:107229cc2679455f8584a0856341b18a",
+        "text:113885e5f1e64be7814ef37725c4d190",
+        "text:1f329f3ba75d4d4cb873c11a12056813",
+        "text:a268ac5050024069b3df1d619a2db60d",
+        "text:505ea7748ad14d2c9e3d0f449fcc89db",
+        "text:864621a40f4549e2aedb221dde3cd79f",
+        "text:ea92ce07e4534ea2b687316987a60b17",
+        "text:a22abb894c5f4c87a2ebdfe527e2bc96",
+        "text:27687633f3c74c9aaf592a695a765962",
+        "text:0ce6f53fc1504e7fbc9608afb5d3ff4d",
+        "text:13e24303438e4acbb83e082d83ca1248",
+        "text:5de9f46648be4a86ba542e59e81a1e20",
+        "text:8bfb01c2d9754de7a71797e771afd058",
+        "text:81d774e5160f4ad198a02af48e6f53d8",
+        "text:2db425fbe8c34edbbcbae3189d924aba",
+        "text:baa74dac0f9d480a9e2a6f821dca1897",
+        "text:02faa59d358c4272b18323e97f94758b",
+        "text:bc05d0a6eb5f427887cc08a40761d93a",
+        "text:52d294d298c6415392dcbf8eef4d0697",
+        "text:1c3f8fdad86348d7857aa03eadd58d36",
+        "text:dea47ca90ac145ce8491b841efb5bba5",
+        "text:f69cb74048d64a06b0026725009fe2d3",
+        "text:a1d66446f4ba4b378a2b1e328f5cc719",
+        "text:ba9be4f9198d4809b2b0f54cc9e18559",
+        "text:a4ee35fa19df472faaf6dcf7b45f3f4c",
+        "text:bb3a3b2b03984ff8880a87ca39c0ca84",
+        "text:85107ce3c5954bb18b3343c130b758b2",
+        "text:869c3fc62fca4400b43c0b76c4b83d61",
+        "text:3b44c864e1d346afa6b5bdfbf15bb212",
+        "text:a7e7de1c244a4d71aed73835c2c5ba33",
+        "text:fcef66c1d61341568727060c8b103cf3",
+        "text:b5a65697ddd94867930edf77862cceb1",
+        "text:b59bb42c692f4ba3bc39ef70b0a9dfe4",
+        "text:3cccc3614f8246b0a7e3b37db93b3d3b",
+        "text:5d96680aae8d4c20b71b0b0bf722d83c",
+        "text:9009d5c20bd5481297b141ac1ca2b87d",
+        "text:bf36413a9cc944c3a3f4195ebd88eb9b",
+        "text:a614924d28b941f8bef05f1ea5a810c8",
+        "text:88e80c8c94dd45a5bafd58f008bcc455",
+        "text:b862270f8863462d8540a9bbf547facc",
+        "text:026a0b888a9f4be7b1c72b87ed38f5eb",
+        "text:641300193fe146e9bafde91a65149246",
+        "text:c27362ceba4c49d4a85962be1604229e",
+        "text:b54d4ca5187f427f8f129dec1645b9cf",
+        "text:db6da24e3b564f2fb47d31c946c9527f",
+        "text:4f7334b0247f44f5b4e796dd2df84525",
+        "text:e9f59c05b17b4d1a87b6041c1751e5fc",
+        "text:c7fd259016ff4a1099d94a8c6abe48b2",
+        "text:f0abc1231afe4f3f8b655ba071e4bdd9",
+        "text:0b60c021fdf743848c15fc19148f9e91",
+        "text:5002e3f572e845379c263d11c653206c",
+        "text:6e1ea2d52785407491524acdc4ecc40b",
+        "text:aba166abb8ea49aab4ff9357f7e25cb6",
+        "text:959a89f438824d138aea6abcfe71baa4",
+        "text:0b4492c741cd4d5f818059133faa1344",
+        "text:2c2d2f7de501430b92ef911fc837c035",
+        "text:9c9683785fc0403e89f0ad103f733c1a",
+        "text:0fff4adf8ddc4011891e4402bba0e0c1",
+        "text:9551034d03c04cc387cad27a3e235b18",
+        "text:22359c14c5b547b3bde9afab730bb507",
+        "text:dd65491cf9234c73b74dcee0fb7fb52d",
+        "text:7b672d72eed749f6bdb61f5894d4e2a1",
+        "text:7c05de496f674b5bbcafc8aac93957be",
+        "text:9c19f04bcd8543e89f714ca2de96f07b",
+        "text:386e58f9537d4f378d8320045d4b63cc",
+        "text:f6347c14419845a0aa7b8f400b05a157",
+        "text:7bd06a8b8d474c0883f5b020c9e6f763",
+        "text:309a4b4bf47e4aee9442cc56dc1bf60b",
+        "text:a349cff1a29140968c4291a8d6685fb5",
+        "text:25079585c21d436bbc60c9892c9851a2",
+        "text:0982b68416014bc1b36011c90dfa1f73",
+        "text:e64d4c7381b748e78043ace54e288eda",
+        "text:c0001f95fd5d4aec9a68a553c3d40e1a",
+        "text:f6566df6acb44c218e89e9114b4973dc",
+        "text:087685082fd447648f78e1095e46d359",
+        "text:bf55c17b818c40ee95e54c0a5acf3104",
+        "text:1f64899041134872aa41ac78b933e31b",
+        "text:e4b7f280cfd04f57a28fc4f0d2a09d19",
+        "text:32534140af2a40978744876269b14265",
+        "text:a1e2b715aa584b55a66103169fa68d9a",
+        "text:a1f757d383c34778b8636f86d1e6df4c",
+        "text:dfdc5a932a954d69b671ba69398b540d",
+        "text:3c6fc76c555740f28e1751097b5879b1",
+        "text:d5daf60ecaaa4d7ab77814112cbd2ec8",
+        "text:e39115b5f3e148d2bdb38efbf7232e2e",
+        "text:e596a743586346958b447486e2b97055",
+        "text:e758e20ac1534a8b8ed7f598f083049d",
+        "text:dc55d5ecec034a95b8c549e26c135395",
+        "text:b0deec5c6dc04ee298b719b3f0e0464b",
+        "text:285e7f81d78342d1a93fcb12df5a703b",
+        "text:34a19054e1d042e3a4fa7bd1c943fa60",
+        "text:f7a81a4611bb4ea69bcaac372654f3fb",
+        "text:eac051b0d01341bba1619fa46985f55b",
+        "text:25dd2b34ad5548f8ab832f1299307428",
+        "text:a66211bb4bec4210a9afa01808f87738",
+        "text:bedca4cc52cd4c44abeb6a32654b0633",
+        "text:4d2efc79891e42bf983bbb9620671114",
+        "text:5c248565ab464c37a5dd6e29e221bae1",
+        "text:5219315054114b9ba02888bc9ea9fb33",
+        "text:b26387fb4f74488ba67320ff4c0966ed",
+        "text:fa11544306fc4783a7ff4bfa042ba4f6",
+        "text:39e8cd9c6bce4437a6950bc651bf80f1",
+        "text:5750a0ba89f24da5b46e0c0a25308ab3",
+        "text:f2d4d992dac6422a8ef26cdf1625acd1",
+        "text:2e7262567a1a421880c681ab8ad9891b",
+        "text:b596dd7b2b2548479fa7a97a795e09f3",
+        "text:90e6b0dbfbf84cc280da6f78313fa66b",
+        "text:6aa80f1d48b84770b73c02f5e3d7c7ee",
+        "text:955a508d360f471fa623c4c8f15a965f",
+        "text:3437785e9ebc4995a23fab650d7f0bfd",
+        "text:551291f05ccc42fcacc985191d62e11f",
+        "text:b3023011fdc743d7b3ae729d2c7efc85",
+        "text:04f66319e0bd4f59ad265aa475d7136b",
+        "text:acd0f190ef0f49b2855e54b49c4385d5",
+        "text:bbb27044970b40ecb6b04eb653c37dfa",
+        "text:c4979ccc9ca64522a6c45c857612948d",
+        "text:035ab98166f948cf92df24651e8a7715",
+        "text:a44a15e08ab54b93b5df767788589b69",
+        "text:a941ec87e7ea4b8fa3fefa0a2379d3a8",
+        "text:82ba55a145a7424ca6d41db4878e90ca",
+        "text:6f9f512787404c34b9b24b11e310a93e",
+        "text:3111835f5f93425495b3ac5cbcabca82",
+        "text:ed4dfc110e0747abbda52c7be6834fe7",
+        "text:9c4e21c600ea4f33862bea6224b70c60",
+        "text:be6c165908a04ccc993a9c6eb5a081f8",
+        "text:d193125f837e43a5ab57496dc972073e",
+        "text:1dee97d669904d1fae78f80d95fdc3c0",
+        "text:109af0d3a39946009ef7de0c83ef6734",
+        "text:44f4ac4bf42a415085a5b681852342d7",
+        "text:55874dbc6b164ddb92f88f704cc67d8d",
+        "text:1d1a138b432d49458b4cd0b3988eafd3",
+        "text:25e95ee8125c4e1aaafc0b7bcad32671",
+        "text:16a11a1351654b75b63f4fa3bb491203",
+        "text:f2df96db2e664f1fbdd2c6ec2e2c4806",
+        "text:90039f62eb234047a1483396ec4d1860"
+      ],
+      "warnings": []
+    },
+    {
+      "operation": "SFX transition S06 to S07",
+      "added": [
+        "audio:340d58c6fed7477c99cb561d2ba12607"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX transition S09 to S10",
+      "added": [
+        "audio:75e1f6703fd2439bb5a2df63e6b50259"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX transition S12 to S13",
+      "added": [
+        "audio:2b9873b12d214416b26c65cb28e8a9bf"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX transition S15 to S16",
+      "added": [
+        "audio:def6768ba97f4d8f8acefc01fe416b78"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX transition S18 to S19",
+      "added": [
+        "audio:3265a5fbb51f4894ac074f8cb174af77"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX transition S22 to S23",
+      "added": [
+        "audio:ab4b674bbd024fc884a5923e8e6414e1"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX charging icon",
+      "added": [
+        "audio:e0e64cbaaaea469b852939fba0b48b1c"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX magnet aligned",
+      "added": [
+        "audio:2e31c06d71aa4d7cb1395fd394a67cd9"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX phone returns to pad",
+      "added": [
+        "audio:45596a675fab4c81ab49c0673af669c1"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX illustrative digital pulse at field reveal",
+      "added": [
+        "audio:9ed5ced751c14a8ab64f5da37155d592"
+      ],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "transition S06 to S07",
+      "added": [],
+      "warnings": []
+    },
+    {
+      "operation": "transition S09 to S10",
+      "added": [],
+      "warnings": []
+    },
+    {
+      "operation": "transition S12 to S13",
+      "added": [],
+      "warnings": []
+    },
+    {
+      "operation": "transition S15 to S16",
+      "added": [],
+      "warnings": []
+    },
+    {
+      "operation": "transition S18 to S19",
+      "added": [],
+      "warnings": []
+    },
+    {
+      "operation": "transition S22 to S23",
+      "added": [],
+      "warnings": []
+    }
+  ]
+}

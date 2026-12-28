@@ -1,0 +1,64 @@
+{
+ "shot": "SHOT_15",
+ "file": "SHOT_15.blend",
+ "engine": "BLENDER_EEVEE",
+ "resolution": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "samples": 32,
+ "frame_range": [
+  1,
+  95
+ ],
+ "markers": {
+  "IN": 7,
+  "OUT": 89
+ },
+ "camera": "CAM_SHOT_15",
+ "lens_mm": 18.0,
+ "clip": [
+  0.019999999552965164,
+  60.0
+ ],
+ "dof": {
+  "on": false,
+  "focus": null,
+  "fstop": 2.799999952316284
+ },
+ "cam_in": [
+  1.7,
+  -0.45,
+  -0.68
+ ],
+ "target_in": [
+  0.25,
+  0.1,
+  0.25
+ ],
+ "cam_out": [
+  1.7,
+  -0.45,
+  -0.68
+ ],
+ "target_out": [
+  0.25,
+  0.1,
+  0.25
+ ],
+ "moving": false,
+ "sets": [
+  "SET_Cabin",
+  "ACTORS",
+  "CAMERA_LIGHTS"
+ ],
+ "libraries": [
+  "//..\\..\\assets\\station_cabin_interior.blend"
+ ],
+ "lights": [
+  "LGT_CabinFill"
+ ],
+ "text_objects": [],
+ "exposure": 0.0
+}

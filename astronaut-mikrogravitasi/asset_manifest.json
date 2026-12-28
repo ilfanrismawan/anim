@@ -1,0 +1,1055 @@
+{
+  "schema_version": "1.0",
+  "project": "astronaut-mikrogravitasi",
+  "assets": [
+    {
+      "id": "earth_stylized",
+      "path": "assets/earth_stylized.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "EARTH_stylized",
+      "dependencies": [],
+      "anchors": {
+        "root": "EARTH_Root",
+        "list": [
+          "ANCHOR_Center",
+          "ANCHOR_LEO_Orbit",
+          "ANCHOR_NorthPole"
+        ]
+      },
+      "controls": {
+        "EARTH_Root.spin_deg": {
+          "default": 0.0,
+          "min": -3.4028234663852886e+38,
+          "max": 3.4028234663852886e+38,
+          "desc": "Earth spin about its axis (degrees, keyframe per shot)"
+        },
+        "EARTH_Root.atmo_strength": {
+          "default": 1.0,
+          "min": 0.0,
+          "max": 5.0,
+          "desc": "Atmosphere rim glow multiplier"
+        },
+        "EARTH_Root.cloud_opacity": {
+          "default": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "desc": "Cloud layer opacity"
+        },
+        "EARTH_Root.show_orbit_guide": {
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "desc": "1 = render the faint 3D orbit ring"
+        }
+      },
+      "source_sha256": "ffefd288cf8dc3b7c535e7b79a9998885efb6c9b71c7831a407d66083cf2b61e",
+      "size_bytes": 1227469,
+      "build_script": "scripts/build_earth.py",
+      "scale": "1 BU = 1000 km; LEO ~420 km to scale vs radius",
+      "notes": "Procedural stylized continents (not an accurate map). Atmosphere rim lit via node SunDir (set per shot to match the sun).",
+      "previews": [
+        "renders/asset_previews/earth_v1.png",
+        "renders/asset_previews/earth_v2.png"
+      ],
+      "verification": "reports/asset_verify/earth_stylized.json",
+      "blender": "5.2.3 LTS",
+      "engine": "BLENDER_EEVEE"
+    },
+    {
+      "id": "orbital_station_generic",
+      "path": "assets/orbital_station_generic.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "STATION_generic",
+      "dependencies": [],
+      "anchors": {
+        "root": "STATION_Root",
+        "list": [
+          "ANCHOR_CabinInterior",
+          "ANCHOR_CamTarget",
+          "ANCHOR_Cupola",
+          "ANCHOR_Nadir",
+          "ANCHOR_Velocity"
+        ]
+      },
+      "controls": {
+        "STATION_Root.solar_wing_angle": {
+          "default": 0.0,
+          "min": -180.0,
+          "max": 180.0,
+          "desc": "Solar wing rotation about truss (deg)"
+        },
+        "STATION_Root.window_glow": {
+          "default": 1.0,
+          "min": 0.0,
+          "max": 5.0,
+          "desc": "Interior light glow through windows"
+        }
+      },
+      "source_sha256": "8461c29376a44d5f904c73349dcbe9ffc49003bb026c0769a3e2a5b82be61876",
+      "size_bytes": 266764,
+      "build_script": "scripts/build_station.py",
+      "scale": "meters; +X velocity, -Z nadir, truss along Y; ~34 x 50 m",
+      "notes": "Generic modular station, not an ISS reconstruction. Must be shown in a matched scaled set vs earth_stylized (scale exaggeration when both share a frame).",
+      "previews": [
+        "renders/asset_previews/station_v1.png",
+        "renders/asset_previews/station_v3.png"
+      ],
+      "verification": "reports/asset_verify/orbital_station_generic.json",
+      "blender": "5.2.3 LTS",
+      "engine": "BLENDER_EEVEE"
+    },
+    {
+      "id": "station_cabin_interior",
+      "path": "assets/station_cabin_interior.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "CABIN_interior",
+      "dependencies": [],
+      "anchors": {
+        "root": "CABIN_Root",
+        "list": [
+          "ANCHOR_AstronautFloat",
+          "ANCHOR_DeckCenter",
+          "ANCHOR_FloatingObjects",
+          "ANCHOR_HatchAft",
+          "ANCHOR_HatchFwd",
+          "ANCHOR_Window"
+        ]
+      },
+      "controls": {
+        "CABIN_Root.light_level": {
+          "default": 1.0,
+          "min": 0.0,
+          "max": 4.0,
+          "desc": "Cabin light intensity multiplier"
+        }
+      },
+      "source_sha256": "da9575e09e71c6f001791c881ccb6c42bb1d28275cde27ba69874362c285819a",
+      "size_bytes": 272310,
+      "build_script": "scripts/build_cabin.py",
+      "scale": "meters; 2 x 2 x 8 m corridor; +Z overhead, -Z deck",
+      "notes": "Cutaway = hide collection CABIN_Wall_<Port|Starboard|Overhead|Deck>. Nadir window with stylized outside view plate (conceptual).",
+      "previews": [
+        "renders/asset_previews/cabin_v1.png",
+        "renders/asset_previews/cabin_v2.png",
+        "renders/asset_previews/cabin_cutaway_v1.png"
+      ],
+      "verification": "reports/asset_verify/station_cabin_interior.json",
+      "blender": "5.2.3 LTS",
+      "engine": "BLENDER_EEVEE"
+    },
+    {
+      "id": "astronaut_generic",
+      "path": "assets/astronaut_generic.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "ASTRO_generic",
+      "dependencies": [],
+      "anchors": {
+        "root": "ASTRO_Root",
+        "list": [
+          "ANCHOR_CenterOfMass",
+          "ANCHOR_HandL",
+          "ANCHOR_HandR",
+          "ANCHOR_HeadLook"
+        ]
+      },
+      "controls": {
+        "ASTRO_Root.height_m": {
+          "default": 1.75,
+          "min": -3.4028234663852886e+38,
+          "max": 3.4028234663852886e+38,
+          "desc": null
+        }
+      },
+      "source_sha256": "2935a9f5173277a030589d3ddea526fe12df02902f77618dba8b066b5e30ebef",
+      "size_bytes": 377063,
+      "build_script": "scripts/build_astronaut.py",
+      "scale": "meters; 1.75 m; faces -Y",
+      "notes": "Stylized crew member in flight coverall (no spacesuit inside pressurized cabin). Rigid bone-parented rig ASTRO_Rig (pelvis, spine, neck, head, upperarm/forearm/hand, thigh/shin/foot .L/.R). Default pose = approximate neutral body posture; Clear Transform returns A-pose.",
+      "previews": [
+        "renders/asset_previews/astronaut_v1.png",
+        "renders/asset_previews/astronaut_v2.png",
+        "renders/asset_previews/astronaut_v3.png"
+      ],
+      "verification": "reports/asset_verify/astronaut_generic.json",
+      "blender": "5.2.3 LTS",
+      "engine": "BLENDER_EEVEE"
+    },
+    {
+      "id": "floating_object",
+      "path": "assets/floating_objects.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "PROPS_floating",
+      "dependencies": [],
+      "anchors": {
+        "root": "PROP_Pen_Root",
+        "list": []
+      },
+      "controls": {
+        "PROP_WaterBlob_Root.wobble": {
+          "default": 0.0,
+          "min": 0.0,
+          "max": 1.0,
+          "desc": "Surface wobble amount (0-1), keyframe per shot"
+        }
+      },
+      "source_sha256": "ffd04446e3d2df7a30a860148eb47d6f5eb9a366c0701ca8c4615a791e65a8c6",
+      "size_bytes": 138548,
+      "build_script": "scripts/build_props.py",
+      "scale": "meters; pen 14 cm, notebook 15x21 cm, water blob r 3.5 cm",
+      "notes": "Three independent props each with own *_Root (PROP_Pen_Root, PROP_Notebook_Root, PROP_WaterBlob_Root). Water blob dithered transmission looks grainy on empty bg; verify inside cabin.",
+      "previews": [
+        "renders/asset_previews/floating_v1.png"
+      ],
+      "verification": "reports/asset_verify/floating_objects.json",
+      "blender": "5.2.3 LTS",
+      "engine": "BLENDER_EEVEE"
+    },
+    {
+      "id": "ball",
+      "path": "assets/ball.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "BALL",
+      "dependencies": [],
+      "anchors": {
+        "root": "BALL_Root",
+        "list": []
+      },
+      "controls": {},
+      "source_sha256": "672b4f44e8957ee9e4a5d792398654f5b3afcad55a41a15659233a23f7cd481a",
+      "size_bytes": 128252,
+      "build_script": "scripts/build_props.py",
+      "scale": "meters; r 11 cm",
+      "notes": "Banded ball so spin reads on camera.",
+      "previews": [
+        "renders/asset_previews/ball_v1.png"
+      ],
+      "verification": "reports/asset_verify/ball.json",
+      "blender": "5.2.3 LTS",
+      "engine": "BLENDER_EEVEE"
+    },
+    {
+      "id": "elevator_analogy_set",
+      "path": "assets/elevator_analogy_set.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "ELEV_analogy",
+      "dependencies": [],
+      "anchors": {
+        "root": "ELEV_Root",
+        "list": [
+          "ANCHOR_BallStart",
+          "ANCHOR_CamFrontCutaway",
+          "ANCHOR_CarCenter",
+          "ANCHOR_CarFloor",
+          "ANCHOR_KidStand"
+        ]
+      },
+      "controls": {
+        "ELEV_Root.car_height": {
+          "default": 4.0,
+          "min": 0.0,
+          "max": 11.2,
+          "desc": "Car floor height in shaft (m); keyframe for the imagined fall"
+        }
+      },
+      "source_sha256": "0f4541ec03cebecf5d0c0dab5147165c9c04f1d83542d942991ece07fa2ee27f",
+      "size_bytes": 118610,
+      "build_script": "scripts/build_elevator.py",
+      "scale": "meters; car 1.6 x 1.5 x 2.3 m; shaft 14 m",
+      "notes": "Thought-experiment set (perumpamaan). Cutaway = hide ELEV_FrontWall / ELEV_SideWallL. Anchors are car children and fall with it. No signage/text.",
+      "previews": [
+        "renders/asset_previews/elevator_cutaway_v1.png",
+        "renders/asset_previews/elevator_closed_v1.png"
+      ],
+      "verification": "reports/asset_verify/elevator_analogy_set.json",
+      "blender": "5.2.3 LTS",
+      "engine": "BLENDER_EEVEE"
+    },
+    {
+      "id": "shot_scene_SHOT_01",
+      "path": "scenes/shots/SHOT_01.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_Cabin, ACTORS, CAMERA_LIGHTS",
+      "dependencies": [
+        "station_cabin_interior",
+        "astronaut_generic",
+        "floating_object"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_01",
+        "target": "CAM_SHOT_01_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 106
+        },
+        "lens_mm": 18.0
+      },
+      "source_sha256": "440d3757c4895c256811c318d21ef07d4eab5087d0e5d89dd4f7d207338f667a",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_02",
+      "path": "scenes/shots/SHOT_02.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_NearOrbit, CAMERA_LIGHTS",
+      "dependencies": [
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_02",
+        "target": "CAM_SHOT_02_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 70
+        },
+        "lens_mm": 28.0
+      },
+      "source_sha256": "3ded6b557c3c19514461f976be11d7196efbea1776426977fb5c5e2100bb0fba",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_03",
+      "path": "scenes/shots/SHOT_03.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_NearOrbit, CAMERA_LIGHTS",
+      "dependencies": [
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_03",
+        "target": "CAM_SHOT_03_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 128
+        },
+        "lens_mm": 24.0
+      },
+      "source_sha256": "b4748f6ee340a1196e3706c8689700181b6b94bff1cce9705cd883866469922f",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_04",
+      "path": "scenes/shots/SHOT_04.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_OrbitScale, CAMERA_LIGHTS",
+      "dependencies": [
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_04",
+        "target": "CAM_SHOT_04_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 96
+        },
+        "lens_mm": 45.0
+      },
+      "source_sha256": "72a268eca3fe7e0a87b3118973ffb03df0c8eed181a415c97ad0697bf9e74c57",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_05",
+      "path": "scenes/shots/SHOT_05.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_Cabin, ACTORS, CAMERA_LIGHTS",
+      "dependencies": [
+        "station_cabin_interior",
+        "astronaut_generic",
+        "floating_object"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_05",
+        "target": "CAM_SHOT_05_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 97
+        },
+        "lens_mm": 20.0
+      },
+      "source_sha256": "105e4c77cc6fe5736c3f3724e45a20bf769153e3b680967af3a2aa621af5f0dd",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_06",
+      "path": "scenes/shots/SHOT_06.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_Elevator, ACTORS, CAMERA_LIGHTS",
+      "dependencies": [
+        "elevator_analogy_set",
+        "astronaut_generic",
+        "ball"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_06",
+        "target": "CAM_SHOT_06_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 119
+        },
+        "lens_mm": 28.0
+      },
+      "source_sha256": "d383cb4513fd58a161083d17e2f195c8a11bb11a2f8f3633fe1b42cee267e98b",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_07",
+      "path": "scenes/shots/SHOT_07.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_Elevator, ACTORS, CAMERA_LIGHTS",
+      "dependencies": [
+        "elevator_analogy_set",
+        "astronaut_generic",
+        "ball"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_07",
+        "target": "CAM_SHOT_07_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 76
+        },
+        "lens_mm": 35.0
+      },
+      "source_sha256": "12aa469488238778ba2772b43ea3ba3e245cf558dd03463f59fe3f8bcf8674ab",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_08",
+      "path": "scenes/shots/SHOT_08.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_Elevator, ACTORS, CAMERA_LIGHTS",
+      "dependencies": [
+        "elevator_analogy_set",
+        "astronaut_generic",
+        "ball"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_08",
+        "target": "CAM_SHOT_08_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 112
+        },
+        "lens_mm": 30.0
+      },
+      "source_sha256": "ac4e702d2dd924f9d8048baa5e79610ff2cfd6db04560d95a261c166e5b464dc",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_09",
+      "path": "scenes/shots/SHOT_09.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_OrbitScale, CAMERA_LIGHTS",
+      "dependencies": [
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_09",
+        "target": "CAM_SHOT_09_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 120
+        },
+        "lens_mm": 35.0
+      },
+      "source_sha256": "45df5bebb2cad24e5906d674ec235ef42a38776bb638a947ed6e9eab6c412fbb",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_10",
+      "path": "scenes/shots/SHOT_10.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_Cabin, ACTORS, CAMERA_LIGHTS",
+      "dependencies": [
+        "station_cabin_interior",
+        "astronaut_generic",
+        "floating_object"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_10",
+        "target": "CAM_SHOT_10_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 100
+        },
+        "lens_mm": 20.0
+      },
+      "source_sha256": "da8833a9e428326c9182cc65a4431812f70568f6409ba85030f1c75b57dc3406",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_11",
+      "path": "scenes/shots/SHOT_11.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_NearOrbit, CAMERA_LIGHTS",
+      "dependencies": [
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_11",
+        "target": "CAM_SHOT_11_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 101
+        },
+        "lens_mm": 18.0
+      },
+      "source_sha256": "46da730035a26d387bc04c7bff2707107e2a60b41b726e383348c0a0d0cce6ba",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending. Time-lapse x60: Earth turns 13.7 deg under the fixed station/camera (ORBIT_EarthTurn)."
+    },
+    {
+      "id": "shot_scene_SHOT_12",
+      "path": "scenes/shots/SHOT_12.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_OrbitScale, CAMERA_LIGHTS",
+      "dependencies": [
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_12",
+        "target": "CAM_SHOT_12_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 104
+        },
+        "lens_mm": 35.0
+      },
+      "source_sha256": "f9966c76a28bdc845cd26645efc2652753cff7ab4d6282f4ae0ca8c3ebd2383a",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_13",
+      "path": "scenes/shots/SHOT_13.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_NearOrbit, CAMERA_LIGHTS",
+      "dependencies": [
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_13",
+        "target": "CAM_SHOT_13_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 97
+        },
+        "lens_mm": 22.0
+      },
+      "source_sha256": "b22f89e11c4ae2227eb8700779b58fc3f8393d0ad2b9357e5f3dc566f027f23f",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_14",
+      "path": "scenes/shots/SHOT_14.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_OrbitScale, CAMERA_LIGHTS",
+      "dependencies": [
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_14",
+        "target": "CAM_SHOT_14_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 142
+        },
+        "lens_mm": 35.0
+      },
+      "source_sha256": "594211b4b92c0a98cbbfeabfae438bebf923a8a00b5a2be9e7aa206093c91faa",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_15",
+      "path": "scenes/shots/SHOT_15.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_Cabin, ACTORS, CAMERA_LIGHTS",
+      "dependencies": [
+        "station_cabin_interior",
+        "astronaut_generic",
+        "floating_object"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_15",
+        "target": "CAM_SHOT_15_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 89
+        },
+        "lens_mm": 18.0
+      },
+      "source_sha256": "52f3764d78b62bccfe0969a02c1e209e0311b41c3d828ca4618b723b929f5d2b",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_16",
+      "path": "scenes/shots/SHOT_16.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_Cabin, ACTORS, CAMERA_LIGHTS",
+      "dependencies": [
+        "station_cabin_interior",
+        "astronaut_generic",
+        "floating_object"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_16",
+        "target": "CAM_SHOT_16_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 95
+        },
+        "lens_mm": 50.0
+      },
+      "source_sha256": "39037297709b11a7d1a5b2416979d7c436a1f189de856f989cd3db4e88def617",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_17",
+      "path": "scenes/shots/SHOT_17.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_NearOrbit, CAMERA_LIGHTS",
+      "dependencies": [
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_17",
+        "target": "CAM_SHOT_17_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 73
+        },
+        "lens_mm": 26.0
+      },
+      "source_sha256": "9a0c0de14d4681f50b77028f4bcd0f20fc9a545f62e6f93c2db90b1a79486af8",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_scene_SHOT_18",
+      "path": "scenes/shots/SHOT_18.blend",
+      "phase": "07-cinematography",
+      "status": "camera_lighting_ready",
+      "collection": "(scene) SET_OrbitScale, CAMERA_LIGHTS",
+      "dependencies": [
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "anchors": {
+        "camera": "CAM_SHOT_18",
+        "target": "CAM_SHOT_18_Target"
+      },
+      "controls": {
+        "edit_in_out": {
+          "IN": 7,
+          "OUT": 127
+        },
+        "lens_mm": 35.0
+      },
+      "source_sha256": "412575c0ed35f4344bca73de16e6ffe62d96007d0600176b24a8942a4e444390",
+      "build_script": "scripts/build_shots.py",
+      "notes": "Static sets linked (relative paths); astronaut/props/ball/Earth appended as local copies (sources untouched). Subject animation pending."
+    },
+    {
+      "id": "shot_anim_SHOT_01",
+      "path": "scenes/shots_anim/SHOT_01.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_01",
+        "station_cabin_interior",
+        "astronaut_generic",
+        "floating_object"
+      ],
+      "source_sha256": "134aa077c006748183d4c4ee056a04418684d4dd32374c2b77c996d561546554",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles."
+    },
+    {
+      "id": "shot_anim_SHOT_02",
+      "path": "scenes/shots_anim/SHOT_02.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_02",
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "source_sha256": "4f3842b408ff872e430aaa6ac3c2a5c74c2979baa3711ff26d32e565a9d0bf96",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Earth turns under station at true orbital rate (0.162 deg over shot)."
+    },
+    {
+      "id": "shot_anim_SHOT_03",
+      "path": "scenes/shots_anim/SHOT_03.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_03",
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "source_sha256": "a6de657e7f21a36a50a7caa731bad098237535a1d5d97d753a3e8605210ad09c",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Earth turns under station at true orbital rate (0.287 deg over shot)."
+    },
+    {
+      "id": "shot_anim_SHOT_04",
+      "path": "scenes/shots_anim/SHOT_04.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_04",
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "source_sha256": "0890f85b7419852e47cddfbc368e0a204fb268f35261a30aa6aa1cc8dfeb8535",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Station marker travels 13.1 deg along the orbit ring (time-lapse x60); camera follows station."
+    },
+    {
+      "id": "shot_anim_SHOT_05",
+      "path": "scenes/shots_anim/SHOT_05.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_05",
+        "station_cabin_interior",
+        "astronaut_generic",
+        "floating_object"
+      ],
+      "source_sha256": "0ae721152651ec94e6a5ce6e4c33ff9b7606754d991e8869cb67f86cb8f7b16b",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles."
+    },
+    {
+      "id": "shot_anim_SHOT_06",
+      "path": "scenes/shots_anim/SHOT_06.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_06",
+        "elevator_analogy_set",
+        "astronaut_generic",
+        "ball"
+      ],
+      "source_sha256": "330213191c0e3aa87b2273139efbcfb5a1cfeaca4892e966cb1843bbe8765d28",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Kid holds ball; at 'jatuh' the car free-falls (shaft streams up), ball stays beside the hand, body relaxes."
+    },
+    {
+      "id": "shot_anim_SHOT_07",
+      "path": "scenes/shots_anim/SHOT_07.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_07",
+        "elevator_analogy_set",
+        "astronaut_generic",
+        "ball"
+      ],
+      "source_sha256": "0fd68095792cd83f0c261059fc8862081ff6d6ca390266e8cb5d2d833f28a45b",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Fall continues; ball floats and spins slowly beside the kid's hand."
+    },
+    {
+      "id": "shot_anim_SHOT_08",
+      "path": "scenes/shots_anim/SHOT_08.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_08",
+        "elevator_analogy_set",
+        "astronaut_generic",
+        "ball"
+      ],
+      "source_sha256": "24fa8a1a91a09918da5b78059857fcd888564df27b6f3968d96daa1b26ac8f2b",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Frozen moment: kid and ball held at the end state of SHOT_07; only the camera pulls back."
+    },
+    {
+      "id": "shot_anim_SHOT_09",
+      "path": "scenes/shots_anim/SHOT_09.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_09",
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "source_sha256": "4a8db4bbbd9cfbf986014f916d9f340b209030c6979e65b1e270668917f1cfab",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Station marker travels 16.2 deg along the orbit ring (time-lapse x60); camera follows station."
+    },
+    {
+      "id": "shot_anim_SHOT_10",
+      "path": "scenes/shots_anim/SHOT_10.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_10",
+        "station_cabin_interior",
+        "astronaut_generic",
+        "floating_object"
+      ],
+      "source_sha256": "6210a34b767fdda04066af7e61ed21bb585252b96f81b6187c80ce11d651fca9",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles."
+    },
+    {
+      "id": "shot_anim_SHOT_11",
+      "path": "scenes/shots_anim/SHOT_11.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_11",
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "source_sha256": "5024b8725a19d68129c789ac85b080cc080a778e907ddae0f6f936cbd3311b2a",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Phase-7 time-lapse x60 Earth turn kept as the subject motion."
+    },
+    {
+      "id": "shot_anim_SHOT_12",
+      "path": "scenes/shots_anim/SHOT_12.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_12",
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "source_sha256": "71542febbe00061e3e250975f522d22dd1cc2d3a5e372a64f4fd5d0058ce8351",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Station marker travels 14.1 deg along the orbit ring (time-lapse x60); camera fixed, station travels along ring."
+    },
+    {
+      "id": "shot_anim_SHOT_13",
+      "path": "scenes/shots_anim/SHOT_13.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_13",
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "source_sha256": "70ee17a2b8a9f1820a1ce5e16802f6adad1fe16721642b7cd7e265f50970f50f",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Earth turns under station at true orbital rate (0.220 deg over shot)."
+    },
+    {
+      "id": "shot_anim_SHOT_14",
+      "path": "scenes/shots_anim/SHOT_14.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_14",
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "source_sha256": "eb561096b622c543569466fd115be57325835018b1c5f1a104f55c2e310da071",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Station marker travels 19.0 deg along the orbit ring (time-lapse x60); camera fixed, station travels along ring."
+    },
+    {
+      "id": "shot_anim_SHOT_15",
+      "path": "scenes/shots_anim/SHOT_15.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_15",
+        "station_cabin_interior",
+        "astronaut_generic",
+        "floating_object"
+      ],
+      "source_sha256": "1b9afcd2f5bd0a7fdcd8cbbf2d9f9e8266eb71cdbbfcba9bf5713386084861f1",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles."
+    },
+    {
+      "id": "shot_anim_SHOT_16",
+      "path": "scenes/shots_anim/SHOT_16.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_16",
+        "station_cabin_interior",
+        "astronaut_generic",
+        "floating_object"
+      ],
+      "source_sha256": "b364aef81c3107fa3a481c2456662fcf33da2bfdaa4dd8f0bbfd25c056fdcf89",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles."
+    },
+    {
+      "id": "shot_anim_SHOT_17",
+      "path": "scenes/shots_anim/SHOT_17.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_17",
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "source_sha256": "6a87c0f362ff9281628849f19b5d4bd8c5cfc56f5557ea606a88dc3be2e31497",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Earth turns under station at true orbital rate (0.168 deg over shot)."
+    },
+    {
+      "id": "shot_anim_SHOT_18",
+      "path": "scenes/shots_anim/SHOT_18.blend",
+      "phase": "04-behavior-animation",
+      "status": "animated",
+      "collection": "(scene)",
+      "dependencies": [
+        "shot_scene_SHOT_18",
+        "orbital_station_generic",
+        "earth_stylized"
+      ],
+      "source_sha256": "c50fe4dd27b8a38c0f835648b6166103eb2f456e515d4507aef81a0f44bae031",
+      "build_script": "scripts/animate_shots.py",
+      "notes": "Station marker travels 17.1 deg along the orbit ring (time-lapse x60); camera follows station."
+    }
+  ],
+  "audit": {
+    "workspace": "D:\\Anim",
+    "date": "2026-11-18",
+    "result": "Tidak ditemukan proyek atau aset khusus mikrogravitasi, orbit, atau astronot dalam inventaris proyek.",
+    "reused_assets": [],
+    "note": "Phase 2 (19 Nov 2026): 7 assets built procedurally by scripts in scripts/, reopened and verified headless (Blender 5.2.3). No existing file outside this project was modified.",
+    "reuse_candidates": [
+      {
+        "path": "D:\\Anim\\iphone-satellite-sos\u0007ssets\\space_set_v2.blend",
+        "contents": "EARTH_Root with ocean, clouds, atmosphere and per-island land meshes focused on Asia-Pacific/Indonesia (radius 10 BU), plus a satellite",
+        "status": "declined by user 19 Nov 2026: use earth_stylized for orbit shots; space_set_v2 left untouched"
+      }
+    ]
+  },
+  "planned_assets": [
+    {
+      "name": "earth_stylized",
+      "status": "complete"
+    },
+    {
+      "name": "orbital_station_generic",
+      "status": "complete"
+    },
+    {
+      "name": "station_cabin_interior",
+      "status": "complete"
+    },
+    {
+      "name": "astronaut_generic",
+      "status": "complete"
+    },
+    {
+      "name": "floating_object",
+      "status": "complete"
+    },
+    {
+      "name": "ball",
+      "status": "complete"
+    },
+    {
+      "name": "elevator_analogy_set",
+      "status": "complete"
+    }
+  ]
+}

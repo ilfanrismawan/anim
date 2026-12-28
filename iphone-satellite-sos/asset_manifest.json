@@ -1,0 +1,555 @@
+{
+ "schema_version": "1.0",
+ "project": "bagaimana-iphone-mengirim-pesan-darurat-ke-satelit-tanpa-sinyal",
+ "assets": [
+  {
+   "id": "env_mountain",
+   "path": "assets/env_mountain.blend",
+   "phase": "02_assets",
+   "status": "built_validated",
+   "collection": "ENV_Mountain, ENV_Sky",
+   "dependencies": [],
+   "build_scripts": [
+    "scripts/build_env_mountain.py"
+   ],
+   "anchors": [
+    "ANCHOR_HikerSpot",
+    "ANCHOR_Boulder",
+    "ANCHOR_ClearingCenter",
+    "ANCHOR_RidgeView"
+   ],
+   "controls": {
+    "ENV_Root.dusk": "0..1 afternoon->night",
+    "ENV_Root.sat_glow": "0..50 satellite dot"
+   },
+   "shots": [
+    "SHOT_01",
+    "SHOT_04",
+    "SHOT_07",
+    "SHOT_08",
+    "SHOT_09",
+    "SHOT_14",
+    "SHOT_16",
+    "SHOT_18"
+   ],
+   "source_sha256": "5ba20297aec95407a0a0d8ef3cb686c57380ca4ccbc30beb5d052ed639f7aa14",
+   "preview": "previews/assets/env_mountain__*.png",
+   "visualization": "illustrative, not to scale",
+   "shots_note": "v1 reference only; shots use the *_v2 file (see that entry for actual shot usage)"
+  },
+  {
+   "id": "char_hiker",
+   "path": "assets/char_hiker.blend",
+   "phase": "02_assets",
+   "status": "built_validated",
+   "collection": "CHAR_Hiker",
+   "dependencies": [
+    "phone_exterior_v2 (preview only)"
+   ],
+   "build_scripts": [
+    "scripts/build_characters.py"
+   ],
+   "anchors": [
+    "ANCHOR_PhoneGrip",
+    "ANCHOR_Eyes",
+    "CAM_Target_Face"
+   ],
+   "controls": {
+    "actions": "POSE_Stand, POSE_HoldPhone, POSE_Sit, ANIM_LookAround"
+   },
+   "shots": [
+    "SHOT_01",
+    "SHOT_02",
+    "SHOT_03",
+    "SHOT_07",
+    "SHOT_08",
+    "SHOT_09",
+    "SHOT_16",
+    "SHOT_18"
+   ],
+   "source_sha256": "2dbe09ead095b1ba32953ee9b49993924db5a74f6809b6e529bb264fd7ff3740",
+   "preview": "previews/assets/char_hiker__*.png",
+   "visualization": "illustrative, not to scale",
+   "shots_note": "v1 reference only; shots use the *_v2 file (see that entry for actual shot usage)"
+  },
+  {
+   "id": "char_operator",
+   "path": "assets/char_operator.blend",
+   "phase": "02_assets",
+   "status": "built_validated",
+   "collection": "CHAR_Operator",
+   "dependencies": [],
+   "build_scripts": [
+    "scripts/build_characters.py"
+   ],
+   "anchors": [
+    "ANCHOR_Eyes",
+    "CAM_Target_Face"
+   ],
+   "controls": {
+    "actions": "POSE_SitDesk"
+   },
+   "shots": [
+    "SHOT_15"
+   ],
+   "source_sha256": "e95a69812a767b19df8e0ca3e75b3bac5dc46e8a8f38e251819461b403b8bc4c",
+   "preview": "previews/assets/char_operator__*.png",
+   "visualization": "illustrative, not to scale",
+   "shots_note": "v1 reference only; shots use the *_v2 file (see that entry for actual shot usage)"
+  },
+  {
+   "id": "relay_room",
+   "path": "assets/relay_room.blend",
+   "phase": "02_assets",
+   "status": "built_validated",
+   "collection": "ENV_RelayRoom, CHAR_Operator",
+   "dependencies": [
+    "char_operator"
+   ],
+   "build_scripts": [
+    "scripts/build_relay_room.py"
+   ],
+   "anchors": [
+    "ANCHOR_MainMonitor",
+    "ANCHOR_OperatorSeat",
+    "CAM_Target_Operator"
+   ],
+   "controls": {
+    "RELAY_Root.msg_on_screen": "0..1",
+    "RELAY_Root.screen_glow": "0..10"
+   },
+   "shots": [
+    "SHOT_15"
+   ],
+   "source_sha256": "fa8d351d777421b9775ef49db04bae9767cf281453f4605ac8b8dd5b5888704a",
+   "preview": "previews/assets/relay_room__*.png",
+   "visualization": "illustrative, not to scale",
+   "shots_note": "v1 reference only; shots use the *_v2 file (see that entry for actual shot usage)"
+  },
+  {
+   "id": "space_set",
+   "path": "assets/space_set.blend",
+   "phase": "02_assets",
+   "status": "built_validated",
+   "collection": "SPACE_Earth, SPACE_Satellite, SPACE_Light",
+   "dependencies": [],
+   "build_scripts": [
+    "scripts/build_space.py"
+   ],
+   "anchors": [
+    "ANCHOR_Indonesia",
+    "ANCHOR_HikerLocation",
+    "SAT_Orbit",
+    "CAM_Target_Earth"
+   ],
+   "controls": {
+    "SPACE_Root.earth_spin": "deg (hiker in daylight ~190)",
+    "SPACE_Root.orbit_deg": "deg",
+    "SPACE_Root.panel_deploy": "0..1",
+    "SPACE_Root.cloud_amount": "0..1"
+   },
+   "shots": [
+    "SHOT_05",
+    "SHOT_06",
+    "SHOT_11",
+    "SHOT_15",
+    "SHOT_17"
+   ],
+   "source_sha256": "0cddafd34b9d687057cbcfeabdba880c4d2b67e80f54925dc5b0688ff0608069",
+   "preview": "previews/assets/space_set__*.png",
+   "visualization": "illustrative, not to scale",
+   "shots_note": "v1 reference only; shots use the *_v2 file (see that entry for actual shot usage)"
+  },
+  {
+   "id": "fx_concepts",
+   "path": "assets/fx_concepts.blend",
+   "phase": "02_assets",
+   "status": "built_validated",
+   "collection": "FX_BlockerSet, FX_Pipe, FX_Message",
+   "dependencies": [],
+   "build_scripts": [
+    "scripts/build_fx.py"
+   ],
+   "anchors": [
+    "ANCHOR_Spot_Open",
+    "ANCHOR_Spot_Tree",
+    "ANCHOR_Spot_Hill",
+    "ANCHOR_Spot_Building",
+    "ANCHOR_SatDirection",
+    "ANCHOR_PipeTop",
+    "ANCHOR_PipeMouth",
+    "ANCHOR_MsgCenter"
+   ],
+   "controls": {
+    "FXB_Root.ray_*": "0..1 ray travel",
+    "FXB_Root.block_flash": "0..1",
+    "MSG_Root.compress": "0..1 (3 blocks -> 1)",
+    "MSG_Root.icon_pin/altitude/battery": "0..1",
+    "MSG_Root.msg_glow": "0..20"
+   },
+   "shots": [
+    "SHOT_10",
+    "SHOT_11",
+    "SHOT_13",
+    "SHOT_14",
+    "SHOT_15"
+   ],
+   "source_sha256": "21c25be711cef9378e327570967fbdf4d9ae8057bd43ab4fa68a62d4193cf2b6",
+   "preview": "previews/assets/fx_concepts__*.png",
+   "visualization": "illustrative, not to scale",
+   "shots_note": "v1 reference only; shots use the *_v2 file (see that entry for actual shot usage)"
+  },
+  {
+   "id": "phone_ui_sos",
+   "path": "assets/phone_ui_sos.blend",
+   "phase": "02_assets",
+   "status": "built_validated",
+   "collection": "ASSET_PhoneUI_SOS",
+   "dependencies": [
+    "phone_exterior_v2"
+   ],
+   "build_scripts": [
+    "scripts/build_ui.py"
+   ],
+   "anchors": [],
+   "controls": {
+    "PHONEUI_SOS_Root.*_visible": "nosignal/pointing/questions/sent",
+    "sat_angle/arrow_angle": "deg",
+    "connected/progress/sent": "0..1",
+    "answer_1..3": "0..1",
+    "ui_glow": "0..10"
+   },
+   "shots": [
+    "SHOT_02",
+    "SHOT_07",
+    "SHOT_12",
+    "SHOT_16",
+    "SHOT_18"
+   ],
+   "source_sha256": "7eaba11e25dbe4581194392cec1f1eb0a8962f7ef8f6c56bb189a6870327dd36",
+   "preview": "previews/assets/phone_ui_sos__*.png",
+   "visualization": "illustrative, not to scale",
+   "shots_note": "v1 reference only; shots use the *_v2 file (see that entry for actual shot usage)"
+  },
+  {
+   "id": "env_mountain_v2",
+   "path": "assets/env_mountain_v2.blend",
+   "phase": "polish",
+   "status": "polished_validated",
+   "collection": "ENV_Mountain, ENV_Sky",
+   "dependencies": [],
+   "build_scripts": [
+    "scripts/build_env_mountain.py",
+    "scripts/polish_v2.py"
+   ],
+   "anchors": [
+    "ANCHOR_HikerSpot",
+    "ANCHOR_Boulder",
+    "ANCHOR_ClearingCenter",
+    "ANCHOR_RidgeView"
+   ],
+   "controls": {
+    "ENV_Root.dusk": "0..1 afternoon->night",
+    "ENV_Root.sat_glow": "0..50 satellite dot"
+   },
+   "shots": [
+    "SHOT_01",
+    "SHOT_02",
+    "SHOT_03",
+    "SHOT_04",
+    "SHOT_07",
+    "SHOT_08",
+    "SHOT_09",
+    "SHOT_18"
+   ],
+   "source_sha256": "a97c3d81b3c038926ba12d0fd9fe41d1ab68209efafef1f0b9656eeebabcf48c",
+   "preview": "previews/polish_after/env_mountain_v2__*.png",
+   "visualization": "illustrative, not to scale",
+   "supersedes": "env_mountain",
+   "shot_overrides": [
+    "SHOT_09, SHOT_18: shot_common.conform_trail() rebuilds ENV_Trail as ENV_Trail_Conformed draped on the terrain (asset trail floats between samples)",
+    "SHOT_18: ENV_Mat_Dirt base colour 0.52/0.44/0.33 -> 0.27/0.22/0.16 (night)"
+   ],
+   "known_issues": [
+    "ENV_Trail in the asset is a coarse strip that floats/sinks; fixed per shot, not in the asset",
+    "ENV_Mat_Dirt reads as pale concrete at night"
+   ]
+  },
+  {
+   "id": "char_hiker_v2",
+   "path": "assets/char_hiker_v2.blend",
+   "phase": "polish",
+   "status": "polished_validated",
+   "collection": "CHAR_Hiker",
+   "dependencies": [
+    "phone_exterior_v2 (preview only)"
+   ],
+   "build_scripts": [
+    "scripts/build_characters.py",
+    "scripts/polish_v2.py"
+   ],
+   "anchors": [
+    "ANCHOR_PhoneGrip",
+    "ANCHOR_Eyes",
+    "CAM_Target_Face"
+   ],
+   "controls": {
+    "actions": "POSE_Stand, POSE_HoldPhone, POSE_Sit, ANIM_LookAround"
+   },
+   "shots": [
+    "SHOT_01",
+    "SHOT_02",
+    "SHOT_03",
+    "SHOT_04",
+    "SHOT_07",
+    "SHOT_08",
+    "SHOT_09",
+    "SHOT_18"
+   ],
+   "source_sha256": "759b21b46facb6677451f433427a31cc760cef36e515ab92995492230475f1b1",
+   "preview": "previews/polish_after/char_hiker_v2__*.png",
+   "visualization": "illustrative, not to scale",
+   "supersedes": "char_hiker"
+  },
+  {
+   "id": "char_operator_v2",
+   "path": "assets/char_operator_v2.blend",
+   "phase": "polish",
+   "status": "polished_validated",
+   "collection": "CHAR_Operator",
+   "dependencies": [],
+   "build_scripts": [
+    "scripts/build_characters.py",
+    "scripts/polish_v2.py"
+   ],
+   "anchors": [
+    "ANCHOR_Eyes",
+    "CAM_Target_Face"
+   ],
+   "controls": {
+    "actions": "POSE_SitDesk"
+   },
+   "shots": [
+    "SHOT_15"
+   ],
+   "source_sha256": "6e89ed4bba79d950e59e0036627fc883adde353f5b7c1ed66840cd22403f377d",
+   "preview": "previews/polish_after/char_operator_v2__*.png",
+   "visualization": "illustrative, not to scale",
+   "supersedes": "char_operator",
+   "used_via": "relay_room_v2 (CHAR_Operator collection appended from relay_room_v2.blend; this file is not appended directly)"
+  },
+  {
+   "id": "space_set_v2",
+   "path": "assets/space_set_v2.blend",
+   "phase": "polish",
+   "status": "polished_validated",
+   "collection": "SPACE_Earth, SPACE_Satellite, SPACE_Light",
+   "dependencies": [],
+   "build_scripts": [
+    "scripts/build_space.py",
+    "scripts/polish_v2.py"
+   ],
+   "anchors": [
+    "ANCHOR_Indonesia",
+    "ANCHOR_HikerLocation",
+    "SAT_Orbit",
+    "CAM_Target_Earth"
+   ],
+   "controls": {
+    "SPACE_Root.earth_spin": "deg (hiker in daylight ~190)",
+    "SPACE_Root.orbit_deg": "deg",
+    "SPACE_Root.panel_deploy": "0..1",
+    "SPACE_Root.cloud_amount": "0..1"
+   },
+   "shots": [
+    "SHOT_05",
+    "SHOT_06",
+    "SHOT_11",
+    "SHOT_17"
+   ],
+   "source_sha256": "b1ba889b924a2df897b735c71db2be1460c8a798f83db771f6d61c5b5b7027a7",
+   "preview": "previews/polish_after/space_set_v2__*.png",
+   "visualization": "illustrative, not to scale",
+   "supersedes": "space_set",
+   "shot_overrides": [
+    "SHOT_05/06: SAT_OrbitPivot rotation_mode ZXY, clouds/atmosphere visible_shadow off, update_tag before reads",
+    "SHOT_17: SAT_OrbitPivot re-parented under SHOT17_OrbitFrame (z = Indonesia longitude - 90 deg), inclination 16 deg, orbit_deg 81.5->98.5 so the satellite crosses the top third over Indonesia (illustrative, not a real orbit); SPACE_Satellite visible_shadow off"
+   ],
+   "known_issues": [
+    "Orbit fix (ZXY, frame empty, shadow flags) lives in shot scripts; space_set v3 should carry it in the asset"
+   ]
+  },
+  {
+   "id": "fx_concepts_v2",
+   "path": "assets/fx_concepts_v2.blend",
+   "phase": "polish",
+   "status": "polished_validated",
+   "collection": "FX_BlockerSet, FX_Pipe, FX_Message",
+   "dependencies": [],
+   "build_scripts": [
+    "scripts/build_fx.py",
+    "scripts/polish_v2.py"
+   ],
+   "anchors": [
+    "ANCHOR_Spot_Open",
+    "ANCHOR_Spot_Tree",
+    "ANCHOR_Spot_Hill",
+    "ANCHOR_Spot_Building",
+    "ANCHOR_SatDirection",
+    "ANCHOR_PipeTop",
+    "ANCHOR_PipeMouth",
+    "ANCHOR_MsgCenter"
+   ],
+   "controls": {
+    "FXB_Root.ray_*": "0..1 ray travel",
+    "FXB_Root.block_flash": "0..1",
+    "MSG_Root.compress": "0..1 (3 blocks -> 1)",
+    "MSG_Root.icon_pin/altitude/battery": "0..1",
+    "MSG_Root.msg_glow": "0..20"
+   },
+   "shots": [
+    "SHOT_10",
+    "SHOT_11",
+    "SHOT_13",
+    "SHOT_14"
+   ],
+   "source_sha256": "83f4e2d90a72110a9650d061be8015af5a3c1f0339130d1e011505b6c7a4852c",
+   "preview": "previews/polish_after/fx_concepts_v2__*.png",
+   "visualization": "illustrative, not to scale",
+   "supersedes": "fx_concepts",
+   "known_issues": [
+    "FXB_Root.block_flash has no driver on the burst objects; SHOT_10 keys the property but it has no visible effect"
+   ]
+  },
+  {
+   "id": "relay_room_v2",
+   "path": "assets/relay_room_v2.blend",
+   "phase": "polish",
+   "status": "polished_validated",
+   "collection": "ENV_RelayRoom, CHAR_Operator",
+   "dependencies": [
+    "char_operator_v2"
+   ],
+   "build_scripts": [
+    "scripts/build_relay_room.py",
+    "scripts/polish_v2.py"
+   ],
+   "anchors": [
+    "ANCHOR_MainMonitor",
+    "ANCHOR_OperatorSeat",
+    "CAM_Target_Operator"
+   ],
+   "controls": {
+    "RELAY_Root.msg_on_screen": "0..1",
+    "RELAY_Root.screen_glow": "0..10"
+   },
+   "shots": [
+    "SHOT_15"
+   ],
+   "source_sha256": "5bf305b73a713b05fdb26803cdb4c942ea1ac30662a7807237e56273136fa393",
+   "preview": "previews/polish_after/relay_room_v2__*.png",
+   "visualization": "illustrative, not to scale",
+   "supersedes": "relay_room",
+   "shot_overrides": [
+    "SHOT_15: RELAY_MonShape_1_0_* and RELAY_MonMap_1_0 hide_render keyed off from frame 52 so only RELAY_MsgBubble shows; operator lean is relative to OPERATOR_Rig.location.y",
+    "SHOT_15: read ANCHOR_* after view_layer.update() (appended objects have stale matrix_world)"
+   ]
+  },
+  {
+   "id": "phone_ui_sos_v2",
+   "path": "assets/phone_ui_sos_v2.blend",
+   "phase": "polish",
+   "status": "polished_validated",
+   "collection": "ASSET_PhoneUI_SOS",
+   "dependencies": [
+    "phone_exterior_v2"
+   ],
+   "build_scripts": [
+    "scripts/build_ui.py",
+    "scripts/polish_v2.py"
+   ],
+   "anchors": [],
+   "controls": {
+    "PHONEUI_SOS_Root.*_visible": "nosignal/pointing/questions/sent",
+    "sat_angle/arrow_angle": "deg",
+    "connected/progress/sent": "0..1",
+    "answer_1..3": "0..1",
+    "ui_glow": "0..10"
+   },
+   "shots": [
+    "SHOT_02",
+    "SHOT_03",
+    "SHOT_04",
+    "SHOT_07",
+    "SHOT_08",
+    "SHOT_09",
+    "SHOT_12",
+    "SHOT_16",
+    "SHOT_18"
+   ],
+   "source_sha256": "448727a98a9f0718fc1bbb6f7aa25f95cb214bbbc1c601c7fc7f66335e938518",
+   "preview": "previews/polish_after/phone_ui_sos_v2__*.png",
+   "visualization": "illustrative, not to scale",
+   "supersedes": "phone_ui_sos",
+   "shot_overrides": [
+    "SHOT_12: PHONEUI_SOS_QLine0/1 get material SHOT12_CardInk (dark navy); thumb is a shot-local mesh (SHOT12_ThumbMesh + SHOT12_ThumbNail) built in stage_shot_12.py",
+    "SHOT_12: ui_glow 1.0 (3.0 blew the light background to white)"
+   ],
+   "known_issues": [
+    "PHONEUI_SOS_Mat_Grey (emission 1.0) clips to white on the light questionnaire background, hiding the question lines and battery outline",
+    "Shots with the hiker append ASSET_Phone via shot_common.hiker(); the phone model comes from phone_exterior_v2 (iphone-crash-detection)"
+   ]
+  }
+ ],
+ "notes": "All built assets reopened and validated (Eevee, no text objects, anchors/controls/actions present, scrub-deterministic). Satellite, Earth coastlines and FX are illustrative.",
+ "validation_report": "reports/asset_validation.json",
+ "polish": {
+  "findings": "reports/polish_before_findings.md",
+  "baseline": "reports/polish_baseline.json",
+  "after": "reports/polish_after_inventory.json",
+  "validation": "reports/polish_validation.json",
+  "reopen_check": "reports/asset_validation_v2.json",
+  "summary": "reports/polish_summary.md",
+  "use_for_shots": "*_v2 files; v1 kept unchanged for reference"
+ },
+ "external_media": [
+  {
+   "id": "vo_final",
+   "path": "voice over iphone satellite sos.mp3",
+   "type": "voice-over",
+   "duration_s": 72.751,
+   "status": "final (chosen by user 2026-11-19)",
+   "alignment": "postproduction/vo/vo_words.json (faster-whisper medium, local)",
+   "superseded": "script/voice over sos.mp3 (71.6 s, 2026-11-18)"
+  },
+  {
+   "id": "capcut_bgm",
+   "source": "CapCut music library",
+   "title": "Calm Ambient (Ember)",
+   "used_in": "CapCut project Satelit SOS, 00:00-01:13:23, -20 dB",
+   "license": "CapCut library terms; check before commercial use"
+  },
+  {
+   "id": "capcut_sfx",
+   "source": "CapCut sound effects library",
+   "items": [
+    "Tap sound (smartphone) x2 @ 00:44:09, 00:45:20",
+    "Follow/like notification ding @ 00:57:12",
+    "Notification Sound 3 (Confirmation, Message Sent) @ 01:09:10"
+   ],
+   "license": "CapCut library terms"
+  }
+ ],
+ "deliverables": {
+  "shot_clips": "renders/shots/SHOT_01..18.mp4 (1080x1920, 60 fps, H.264 CRF 16)",
+  "edit_package": [
+   "postproduction/CAPCUT_EDIT_GUIDE.md",
+   "postproduction/edit_decisions.csv",
+   "postproduction/word_captions.srt",
+   "postproduction/word_captions.csv"
+  ],
+  "capcut_project": "Satelit SOS (C:/Users/user/AppData/Local/CapCut/User Data/Projects/com.lveditor.draft/1119)",
+  "capcut_status": "postproduction/capcut_status.json"
+ },
+ "last_synced": "2026-11-19: shot usage re-derived from scripts/stage_shot_*.py; shot overrides and known issues added; asset files unchanged (sha256 verified)"
+}

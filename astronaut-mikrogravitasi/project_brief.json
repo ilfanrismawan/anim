@@ -1,0 +1,29 @@
+{
+  "topic": "Kenapa astronot tampak melayang jika gravitasi masih ada?",
+  "niche": "fisika antariksa",
+  "audience": "Penonton TikTok Indonesia; bahasa sederhana setara anak usia sekitar 7 tahun",
+  "language": "id-ID",
+  "narrative_question": "Jika gravitasi Bumi masih menarik stasiun antariksa, kenapa astronot di dalamnya tampak melayang?",
+  "duration_seconds": 60,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "Animasi 3D edukasi sinematik, Bumi dan stasiun antariksa generik; tanpa logo atau rekonstruksi ISS yang diklaim presisi",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": "Voice over astronaut.mp3",
+  "existing_assets_to_inspect": [
+    "D:\\Anim (audit 18 Nov 2026): tidak ditemukan proyek, scene, atau aset khusus mikrogravitasi/orbit/astronot. Proyek iPhone dan wireless charging yang sudah ada tidak dipakai ulang karena tidak relevan."
+  ],
+  "scientific_claims_to_verify": [
+    "Gravitasi Bumi tetap bekerja pada orbit rendah; astronot dan stasiun tampak melayang karena sama-sama berada dalam jatuh bebas.",
+    "Kecepatan ke depan membuat stasiun terus jatuh mengitari Bumi alih-alih langsung menabrak permukaan."
+  ],
+  "production_status": "Phase 0-2 complete: research, VO-aligned storyboard, 7 master assets verified. Cinematography/render not started.",
+  "voiceover_timing": "Aligned 19 Nov 2026: 58.12 s VO, 127/127 words match the script (faster-whisper medium + ffmpeg silencedetect). Shots retimed to 1744 frames. Manual listen-check of the SRT is still pending.",
+  "authoring_fps": 30,
+  "render_fps_note": "Final shot renders at 60 fps (user request 19 Nov 2026) via Blender time remap x2; authoring timeline, VO alignment and shot_plan frames stay at 30 fps. See render_config.json."
+}

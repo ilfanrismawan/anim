@@ -1,0 +1,56 @@
+# Listen check — Enfield Poltergeist
+
+- VO: 133.33 detik; Whisper: 297 cue kata.
+- SRT lama dan render dirancang untuk 82 detik; VO yang diberikan berdurasi 133.33 detik. Draft memakai VO penuh, dan beberapa shot diulang dengan pacing sedikit diperlambat.
+- Timing Whisper dibuat otomatis. Dengarkan ulang sebelum publikasi; ini bukan verifikasi manual.
+- Baris yang berbeda dari SRT lama setelah normalisasi:
+- SRT lama: gak; Whisper: nggak
+- SRT lama: ini; Whisper: ia
+- SRT lama: inggris; Whisper: england
+- SRT lama: hodgson; Whisper: hodson
+- SRT lama: bercanda; Whisper: becanda
+- SRT lama: mereka; Whisper: manehna
+- SRT lama: ada; Whisper: ayah
+- SRT lama: ش ر ب الق ه و ة ك ل ص ب اح; Whisper: (kosong)
+- SRT lama: (kosong); Whisper: si
+- SRT lama: itu; Whisper: eta
+- SRT lama: dan gokilnya ini; Whisper: jenggokil nateh ia
+- SRT lama: doang; Whisper: wungkul
+- SRT lama: bernama; Whisper: yang namanya
+- SRT lama: heeps sampe; Whisper: heaps sampai
+- SRT lama: liat; Whisper: lihat
+- SRT lama: apa pun; Whisper: apapun
+- SRT lama: jir; Whisper: co
+- SRT lama: maurice grosse; Whisper: morris gross
+- SRT lama: sampe; Whisper: sampai
+- SRT lama: dari; Whisper: (kosong)
+- SRT lama: di situ; Whisper: didinya
+- SRT lama: kayak; Whisper: sigak
+- SRT lama: penghuni; Whisper: pemhuni
+- SRT lama: meninggal; Whisper: die
+- SRT lama: gak; Whisper: nggak
+- SRT lama: tidurnya innammaa syududu tunggu; Whisper: tidur na kehela
+- SRT lama: ilmuwan; Whisper: ilmuan
+- SRT lama: milbourne; Whisper: milborne
+- SRT lama: hasilnya; Whisper: hasil na
+- SRT lama: ketangkep; Whisper: ke tangkep
+- SRT lama: ngebengkokin; Whisper: nge bengkokin
+- SRT lama: ada; Whisper: ayah
+- SRT lama: tetep; Whisper: tetap
+- SRT lama: sisanya; Whisper: sisana
+- SRT lama: sampe sekarang; Whisper: nepika ayena
+- SRT lama: itu; Whisper: eta
+- SRT lama: aja; Whisper: weh
+
+- Kata berkeyakinan Whisper rendah (<0.45):
+  - Tapi (~25.14s; confidence 0.01)
+  - pas (~25.82s; confidence 0.36)
+  - eta (~28.68s; confidence 0.29)
+  - co. (~50.16s; confidence 0.26)
+  - Morris (~53.82s; confidence 0.43)
+  - die (~68.04s; confidence 0.32)
+  - na. (~78.06s; confidence 0.24)
+  - Kehela, (~80.12s; confidence 0.30)
+  - Milborne (~86.22s; confidence 0.45)
+  - na? (~89.20s; confidence 0.03)
+  - ke (~92.10s; confidence 0.36)

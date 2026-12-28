@@ -1,3 +1,5 @@
+> Arsip. Langkah CapCut di bawah tidak berlaku lagi; perakitan memakai `references/editor-video.md`.
+
 # Repair existing v3 project: editor-first, dynamic shot revision
 
 Use in Codex or Claude Code after installing v4:

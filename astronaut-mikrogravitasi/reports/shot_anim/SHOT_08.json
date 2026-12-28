@@ -1,0 +1,10 @@
+{
+ "shot": "SHOT_08",
+ "notes": "Frozen moment: kid and ball held at the end state of SHOT_07; only the camera pulls back.",
+ "animated_objects": [
+  "CAM_SHOT_08",
+  "CAM_SHOT_08_Target"
+ ],
+ "time_lapse": "x1",
+ "fps": 30
+}

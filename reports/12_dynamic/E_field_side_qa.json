@@ -1,0 +1,13 @@
+{
+  "resolution": [
+    1080,
+    1920
+  ],
+  "shot": "E_field_side",
+  "source_unchanged": true,
+  "decoded_frame_count_verified": 45,
+  "frames": 45,
+  "render_seconds": 573.3859422206879,
+  "qa": "Three final keyframes and nine-frame motion contact sheet inspected. Finger and original conceptual field curves visible; no top editorial overlay. No geometry, shader or source event changes.",
+  "seconds_per_frame": 12.741909827126397
+}

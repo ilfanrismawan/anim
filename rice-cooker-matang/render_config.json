@@ -1,0 +1,36 @@
+{
+  "updated": "2026-11-20",
+  "decided_by": "user request (2026-11-20): full render 60 fps, rendered bertahap (one shot at a time)",
+  "engine": "BLENDER_EEVEE",
+  "resolution": [1080, 1920],
+  "final_fps": 60,
+  "authoring_fps": 30,
+  "time_remap": {
+    "frame_map_old": 100,
+    "frame_map_new": 200,
+    "why": "Animation, VO alignment and shot_plan frame numbers stay on the 30 fps authoring timeline; Blender time remapping renders 2 frames per authored frame at unchanged real-time speed."
+  },
+  "frame_mapping_30_to_60": {
+    "render_range_60": "[2*frame_start, 2*frame_end + 1]",
+    "edit_in_60": "2*IN",
+    "edit_out_60": "2*OUT + 1",
+    "handles_60": "12 frames each side (6 authored frames x 2)"
+  },
+  "samples_final": 32,
+  "staged_delivery": {
+    "rule": "Render ONE shot -> frame QA -> encode that shot's MP4 -> CapCut handoff -> STOP for user confirmation before the next shot.",
+    "order": "SHOT_01 .. SHOT_20 unless the user asks otherwise",
+    "status_file": "postproduction/capcut_gate_status.json"
+  },
+  "output": {
+    "png_sequence": "renders/final/SHOT_XX/f####.png",
+    "mp4_per_shot": "postproduction/capcut_handoff/SHOT_XX.mp4",
+    "ffmpeg": "ffmpeg -framerate 60 -start_number START -i f%04d.png -c:v libx264 -crf 16 -preset medium -pix_fmt yuv420p -r 60 SHOT_XX.mp4",
+    "never_concatenate": true
+  },
+  "capcut": {
+    "project_fps": 60,
+    "export": "1080x1920 H.264 60 fps + AAC, from CapCut only"
+  },
+  "preview_policy": "Contact stills and motion tests stay at 30 fps / low res; only final shot renders use this 60 fps preset."
+}

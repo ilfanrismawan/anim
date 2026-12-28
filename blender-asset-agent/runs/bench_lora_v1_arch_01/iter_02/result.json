@@ -1,0 +1,8 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_arch_01\\iter_02\\asset.py",
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_arch_01\\iter_02\\asset.py\", line 33, in <module>\n    am3d.attach(am3d.mirror_x(am3d.array(am3d.rotate(am3d.find(root, \"Handle\"), (0, 0, math.pi / 4)), count=1, offset=(handle_length, 0, 0))), am3d.find(root, \"PanelRight\"))\n                                         ^^^^^^^^^^^\nAttributeError: module 'am3d' has no attribute 'rotate'\n",
+ "checks": {},
+ "renders": [],
+ "blender": "5.2.3 LTS"
+}

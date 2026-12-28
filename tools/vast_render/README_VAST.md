@@ -1,6 +1,31 @@
 # Render final Eevee di vast.ai (multi-proyek)
 
-Tool ini merender scene shot `scenes/shot_<ID>.blend` atau `shots/shot_<ID>.blend` dari satu atau beberapa proyek sekaligus di satu instance GPU vast.ai. Hasilnya **satu MP4 per shot**. Shot tidak pernah digabung; perakitan, VO, subtitle, dan SFX tetap dikerjakan di CapCut.
+Tool ini merender scene shot `scenes/shot_<ID>.blend` atau `shots/shot_<ID>.blend` dari satu atau beberapa proyek sekaligus di satu instance GPU vast.ai. Hasilnya **satu MP4 per shot**. Shot tidak pernah digabung; perakitan, VO, subtitle, dan SFX dikerjakan di Editor Video.
+
+## 0. Alur baku (WAJIB, sejak 20 Des 2026): 4 perintah dari PC, tanpa langkah manual di instance
+```bash
+# 1) cek & bundle
+blender -b --factory-startup --python tools/vast_render/cek_siap.py -- <proyek>/scenes/*.blend
+bash tools/vast_render/make_bundle.sh <proyek> [...]
+# 2) bagi shot seimbang (jangan bagi dengan tangan)
+python tools/vast_render/bagi_shot.py --instance 2 <proyek> [<proyek>:1.5 ...]
+# 3) sewa: host macet loading > 12 menit / SSH gagal / GPU tak terlihat DIHAPUS & DIGANTI otomatis
+bash tools/vast_render/sewa_vast.sh 2            # -> exports/instances_<stamp>.txt
+# 4) per instance (Git Bash terpisah / background): upload, uji GPU, render SEMUA proyek dalam satu run, download otomatis
+bash tools/vast_render/jalankan_vast.sh <ip> <port> "<SHOTS dari langkah 2>" exports/vast_bundle_X.tar -- <proyek> [...]
+```
+Kode keluar `jalankan_vast.sh` 3 = uji GPU gagal: destroy instance itu (`vastai destroy instance <id> -y`) lalu sewa satu lagi.
+
+**Kesalahan 20 Des 2026 dan pencegahannya** (rugi $0,06 sewa disk + $0,01 GPU menganggur, jule mundur ±45 menit):
+| Kesalahan | Pencegahan |
+|---|---|
+| 3 host macet "loading"/gagal tarik image (SSL), ditunggu sampai 45 menit | `sewa_vast.sh`: batas 12 menit lalu ganti otomatis; hanya host reliabilitas ≥0,99 + internet >800 Mbps; mesin gagal tidak dicoba lagi |
+| Disk 90 GB ikut ditagih selama loading | disk default 60 GB (PNG dihapus `pull_vast.sh` begitu MP4 turun) |
+| Antrean "tunggu run lain selesai" pakai `pgrep -f run_vast.sh` mencocokkan dirinya sendiri, GPU menganggur | semua proyek dalam SATU `run_vast.sh`; tidak ada rantai run |
+| `pkill -f <pola>` lewat ssh ikut membunuh sesi ssh-nya (pola ada di perintah ssh) | skrip remote dikirim sebagai file; tidak pakai pkill -f di perintah ssh |
+| Shot tidur-duluan dibagi tangan 9.223 vs 2.772 frame padahal instance ke-2 2x lebih cepat | `bagi_shot.py` (LPT, pakai `--kecepatan` dari hasil uji) |
+| SHOTS="S01" juga cocok ke proyek lain yang punya ID sama | SHOTS sekarang boleh `proyek/ID` |
+| Uji GPU harus dijalankan & dicek manual | `run_vast.sh` UJI=1 bawaan: 2 frame dulu, batal kalau renderer bukan NVIDIA |
 
 ## 1. Bikin bundle (di PC, Git Bash, dari `D:\Anim`)
 ```bash
@@ -46,4 +71,72 @@ scp -P <port> root@<ip>:/workspace/ngaca-peuting/renders/final/{render_log.txt,m
 `mp4_check.txt` mencatat jumlah frame, fps, dan resolusi tiap MP4. Cocokkan dengan `shot_timing.json` proyek. Hentikan (destroy) instance setelah semua file turun.
 
 ## 5. Setelah render
-Lakukan QC tiap MP4, lalu import ke CapCut **satu per satu** sesuai gate CapCut di skill: konfirmasi tiap shot sebelum lanjut ke shot berikutnya. Proyek CapCut diset 60 fps.
+Lakukan QC tiap MP4 di `renders/final/`, lalu masukkan semuanya ke Editor Video: `python tools/post/masuk_editor.py <proyek> --buka` (aturan: `.agents/skills/educational-3d-director/references/editor-video.md`).
+
+## 6. Paket 17 Des 2026: mie ayam (one-shot) + begadang-subuh
+Bundle: `exports/vast_bundle_20261217_0820.tar` (82 MB), 3.285 + 7.846 = 11.131 frame, 32 sample.
+**Buat ulang bundle kalau ada scene yang direvisi:** `bash tools/vast_render/make_bundle.sh ketika-maneh-jadi-mie-ayam begadang-subuh`
+
+Project one-shot memakai `<proyek>/segments.txt` (`<ID> <blend> <awal> <akhir>`): satu .blend dirender sebagai beberapa rentang frame (OS01–OS11), lalu digabung lagi di PC.
+
+```bash
+# di instance: uji dulu, lihat GPU_RENDERER dan lama per potongan
+SHOTS="OS01" CRF=14 bash vast_render/run_vast.sh ketika-maneh-jadi-mie-ayam
+# lalu semuanya (yang sudah selesai dilewati)
+PARALLEL=2 CRF=14 bash vast_render/run_vast.sh ketika-maneh-jadi-mie-ayam begadang-subuh
+# di PC, selama render
+bash tools/vast_render/pull_vast.sh <ip> <port> ketika-maneh-jadi-mie-ayam begadang-subuh
+# di PC, sebelum destroy instance
+python ketika-maneh-jadi-mie-ayam/scripts/gabung_final.py   # renders/oneshot_final_vo.mp4
+python begadang-subuh/scripts/verify_renders.py              # renders/preview_final_vo.mp4
+```
+
+Hasil 17 Des: 1x RTX 3090 (Ryzen 5600X, $0,211/jam), `PARALLEL=3`, 11.131 frame, kredit terpakai $0,27 termasuk tes. `render_shot.py` memakai shadow pool 1024 MB karena 512 MB meluap di babak risoles ("Shadow buffer full").
+
+## 7. Paket 19 Des 2026: tidur-duluan
+Bundle: `exports/vast_bundle_20261219_1921.tar` (34 MB), berisi 36 shot dan 11.995 frame dengan 32 sample. Preflight lolos (`tidur-duluan/scripts/preflight_td.py`); whip pan 8 frame di S21 memang disengaja. Render uji S26 di PC: ±16 dtk/frame dengan resolusi penuh. Font "GARUT" sudah di-pack.
+**Buat ulang bundle kalau ada scene yang direvisi:** jalankan preflight lalu `bash tools/vast_render/make_bundle.sh tidur-duluan`.
+
+```bash
+# di PC
+scp -P <port> exports/vast_bundle_20261219_1921.tar root@<ip>:/workspace/
+# di instance
+cd /workspace && tar -xf vast_bundle_20261219_1921.tar && tmux new -s render
+SHOTS="S21" bash vast_render/run_vast.sh tidur-duluan          # uji: cek GPU_RENDERER + detik per frame
+PARALLEL=3 CRF=14 bash vast_render/run_vast.sh tidur-duluan     # semuanya (yang sudah selesai dilewati)
+# di PC, selama render (Git Bash kedua)
+bash tools/vast_render/pull_vast.sh <ip> <port> tidur-duluan
+# di PC, sebelum destroy instance
+python tidur-duluan/scripts/verify_renders_td.py               # cek 36 MP4 -> renders/preview_final_vo.mp4
+```
+Perkiraan dari paket 17 Des (11.131 frame, 1x RTX 3090, `PARALLEL=3`, $0,27): ±1,5 jam, kredit ±$0,3–0,5.
+
+## 8. Paket 20 Des 2026: ban stum + jule-ngecas-pusar + tidur-duluan (3 instance paralel)
+Cek kesiapan (tanpa mengubah file): `blender -b --factory-startup --python tools/vast_render/cek_siap.py -- <proyek>/scenes/*.blend`. Ketiganya SIAP (1080×1920, 32 sample, tanpa file hilang).
+
+| Proyek | Bundle | Isi | Frame |
+|---|---|---|---|
+| kalo-maneh-hamil-ban-stum | `exports/vast_bundle_20261220_0050.tar` (230 MB) | 17 segmen `segments.txt` (`scenes/anim/Sxx_anim.blend`), motion blur | 4.435 |
+| jule-ngecas-pusar | `exports/vast_bundle_20261220_0001.tar` (45 MB) | 18 segmen | 6.924 |
+| tidur-duluan | `exports/vast_bundle_20261219_1921.tar` (34 MB) | 36 shot, motion blur | 11.995 |
+| (gabungan, cadangan 1 instance) | `exports/vast_bundle_20261220_0048.tar` (308 MB) | ketiganya | 23.354 |
+
+Satu instance per proyek supaya yang selesai duluan langsung turun ke PC. Di tiap instance: uji 1 segmen dulu, lalu `PARALLEL=3 CRF=14 bash vast_render/run_vast.sh <proyek>`; di PC: `bash tools/vast_render/pull_vast.sh <ip> <port> <proyek>`. Setelah semua turun: `python kalo-maneh-hamil-ban-stum/scripts/gabung_final.py`, `python jule-ngecas-pusar/scripts/gabung_final.py`, `python tidur-duluan/scripts/verify_renders_td.py`, baru destroy.
+Render uji PC ban stum (resolusi penuh): ±12–19 dtk/frame.
+
+## Cara paling aman untuk 1 GPU (24 Des 2026)
+`bash tools/vast_render/sewa_render.sh exports/<bundle>.tar <proyek> S06 S18 S20`
+Satu perintah: sewa, unggah, render, unduh, cek jumlah frame/ukuran, lalu **GPU dihapus otomatis**, termasuk saat gagal
+atau menganggur. Hasil di `<proyek>/renders/baru/`. Cek dulu gambarnya sebelum menggantikan `renders/final/`.
+
+## 9. Paket 24 Des 2026: disket-btk (belum disewa)
+Bundle: `exports/vast_bundle_20261224_1749.tar` (22 MB), 33 shot, 5.389 frame, 64 sample, tanpa motion blur. Sudah diuji di PC dari folder
+terpisah: semua gambar ter-pack, jumlah frame cocok dengan `shot_timing.json`, frame berurutan S29 (160-167) dan S22 (80-85) tanpa kedipan.
+Render uji PC: 23-52 dtk/frame.
+**Buat ulang bundle kalau ada scene yang direvisi:** `bash tools/vast_render/make_bundle.sh disket-btk`, lalu ganti nama tar di perintah.
+
+```bash
+# Git Bash, dari D:\Anim. Menyewa GPU berbayar; GPU dihapus otomatis saat selesai/gagal. BATAS 90 menit.
+BATAS=5400 bash tools/vast_render/sewa_render.sh exports/vast_bundle_20261224_1749.tar disket-btk $(seq -f 'S%02g' 1 33)
+```
+Hasil: `disket-btk/renders/baru/Sxx.mp4` (satu MP4 per shot, tidak digabung).

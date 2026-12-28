@@ -1,0 +1,33 @@
+{
+  "shot_id": "SHOT_15",
+  "status": "RENDERED_QA_PASSED_WAITING_FOR_CAPCUT",
+  "engine": "BLENDER_EEVEE",
+  "blender_version": "5.2.3 LTS",
+  "resolution": "1080x1920",
+  "fps": 60,
+  "frames": 240,
+  "source_frame_range": "3109-3348",
+  "duration_seconds": 4.0,
+  "codec": "h264 / yuv420p",
+  "video_file": "S15_holder_motor_full_1080x1920_60fps.mp4",
+  "scene_file": "shot_15_full_60fps_1080.blend",
+  "build_script": "build_shot_15.py",
+  "narration": "sistem penstabil serta pengatur fokus kamera bisa terganggu hingga rusak.",
+  "qa": {
+    "png_frames": 240,
+    "continuous": true,
+    "png_sizes": [
+      [
+        1080,
+        1920
+      ]
+    ],
+    "mp4_frames": 240,
+    "mp4_fps": "60/1",
+    "audio_embedded": false
+  },
+  "scientific_caveat": "Ilustrasi penurunan fungsi yang mungkin terjadi, bukan simulasi mekanisme kerusakan spesifik atau diagnosis.",
+  "audio": "none; narration and SFX remain in CapCut",
+  "text_embedded": false,
+  "capcut_import_confirmed": false
+}

@@ -1,0 +1,69 @@
+{
+  "shot_id": "SHOT_02",
+  "status": "WAITING_FOR_CAPCUT_IMPORT",
+  "source_scene": "shot_02_preview_scene_v003.blend",
+  "preview_kind": "PNG_STILLS_ONLY",
+  "preview_video_created": false,
+  "preview_frames": [
+    {
+      "path": "preview_png_v003/S02_preview_0271.png",
+      "width": 540,
+      "height": 960,
+      "bytes": 545158
+    },
+    {
+      "path": "preview_png_v003/S02_preview_0277.png",
+      "width": 540,
+      "height": 960,
+      "bytes": 548101
+    },
+    {
+      "path": "preview_png_v003/S02_preview_0283.png",
+      "width": 540,
+      "height": 960,
+      "bytes": 548134
+    }
+  ],
+  "preview_resolution": [
+    540,
+    960
+  ],
+  "fps_reference": 60,
+  "planned_range": {
+    "duration_seconds": 2.1,
+    "end_frame": 396,
+    "start_frame": 271,
+    "frame_count": 126
+  },
+  "full_render_target": {
+    "samples": 32,
+    "duration_seconds": 2.1,
+    "engine": "BLENDER_EEVEE",
+    "status": "RENDERED_QA_PASSED",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "frames": 126,
+    "fps": 60,
+    "completed_frames": 126
+  },
+  "audio_embedded": false,
+  "text_embedded": false,
+  "capcut_import_confirmed": false,
+  "note": "Preview uses shot-local black matte nylon, blackened steel, and rubber shaders. Motion amplitude is an illustrative cue, not a measurement.",
+  "clip_path": "S02_holder_motor_full_1080x1920_60fps.mp4",
+  "qa": {
+    "frame_count": 126,
+    "first_frame": 271,
+    "last_frame": 396,
+    "all_frames_continuous": true,
+    "all_dimensions_1080x1920": true,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "frame_rate": "60/1",
+    "duration_seconds": 2.1,
+    "audio_embedded": false,
+    "text_embedded": false
+  }
+}

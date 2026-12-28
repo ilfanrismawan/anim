@@ -1,0 +1,12 @@
+﻿id,title,start_frame,end_frame,start_seconds,end_seconds,narration
+SC01,Hook: baterai terisi tanpa colokan ponsel,1,295,0.0,9.833333333333334,"ipon ieu teu dicolok kabel. Innamma Syududu!! Tapi batrena terisi. Listrikna masuk lewat mana?
+
+Innamaqolli Innama Qolla."
+SC02,Sumber energi yang tetap berkabel,296,486,9.833333333333334,16.2,Charger-nya tetap terhubung ka listrik. Sambungan tanpa kabel cuma ada antara charger dan iPhone.
+SC03,Pemancar: arus bolak-balik,487,708,16.2,23.6,"Di dalam charger ada kumparan. Rangkaian elektronik mengalirkan arus bolak-balik, menghasilkan medan magnet yang terus berubah."
+SC04,Reveal: kumparan penerima,709,955,23.6,31.833333333333332,"Medan ieu menjangkau kumparan penerima di balik bodi ipon, lalu menimbulkan tegangan. Kedua kumparannya bahkan nggak saling bersentuhan."
+SC05,Dari AC menuju daya pengisian,956,1182,31.833333333333332,39.4,"Penye-arah mengubah listrik bolak-balik tadi menjadi arus searah. Lalu, rangkaian pengisian mengatur daya yang masuk ke baterai."
+SC06,Baterai menyimpan energi,1183,1430,39.4,47.666666666666664,"Listrikna kemudian disimpan secara kimia. Jadi, bukan elektron yang melompat dari charger, menyeberang celah, langsung masuk ke baterai."
+SC07,Peran magnet MagSafe,1431,1676,47.666666666666664,55.86666666666667,Magnet MagSafe membantu kedua kumparan tetap sejajar. Tugasnya menjaga posisi. Listrik pengisiannya tetap berasal dari listrik charger.
+SC08,Kenapa terasa hangat,1677,1847,55.86666666666667,61.56666666666667,Sebagian energi berubah menjadi panas. Posisi yang kurang pas juga bisa mengganggu transfer.
+SC09,Resolusi kembali ke keseharian,1848,2020,61.56666666666667,67.33333333333333,Kabel berhenti di charger. Medan magnet meneruskan transfer energinya. KEPROK ATUHH!!

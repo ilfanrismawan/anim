@@ -1,0 +1,159 @@
+{
+  "round": "penghuni-lemari_2026-12-28",
+  "claims": [
+    {
+      "id": "pl-c01",
+      "topic_id": "penghuni-lemari",
+      "status": "verified",
+      "claim": "Pada Mei 2008 seorang perempuan 58 tahun ditangkap karena masuk dan tinggal di rumah seorang pria 57 tahun di Fukuoka, Jepang.",
+      "sources": [
+        "s01",
+        "s03",
+        "s04",
+        "s06"
+      ],
+      "notes": "Penangkapan 28 Mei 2008 (s04, s06). Sumber Jepang menyebut kota Shime; sumber Inggris menyebut Kasuya (nama distrik dan kantor polisinya). VO cukup 'di Jepang'."
+    },
+    {
+      "id": "pl-c02",
+      "topic_id": "penghuni-lemari",
+      "status": "verified",
+      "claim": "Pria itu tinggal sendiri dan curiga karena makanan di rumahnya sering hilang.",
+      "sources": [
+        "s01",
+        "s04",
+        "s06"
+      ],
+      "notes": "'Beberapa bulan' hanya dari s01/s02."
+    },
+    {
+      "id": "pl-c03",
+      "topic_id": "penghuni-lemari",
+      "status": "verified",
+      "claim": "Ia memasang kamera yang mengirim gambar ke ponselnya saat ada orang bergerak.",
+      "sources": [
+        "s01",
+        "s04"
+      ],
+      "notes": "s04: alarm pendeteksi sosok orang, gambar dikirim lewat email ke ponsel."
+    },
+    {
+      "id": "pl-c04",
+      "topic_id": "penghuni-lemari",
+      "status": "qualified",
+      "claim": "Ia pergi sekitar pukul 14.00, dan belasan menit kemudian gambar orang masuk ke ponselnya. Penangkapan sekitar pukul 15.10.",
+      "sources": [
+        "s04"
+      ],
+      "notes": "Rincian waktu hanya dari satu jalur sumber. s01 dan s03 cocok bahwa ia sedang di luar rumah."
+    },
+    {
+      "id": "pl-c05",
+      "topic_id": "penghuni-lemari",
+      "status": "verified",
+      "claim": "Ia menelepon polisi, lalu polisi menggeledah rumahnya.",
+      "sources": [
+        "s01",
+        "s03",
+        "s04"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pl-c06",
+      "topic_id": "penghuni-lemari",
+      "status": "qualified",
+      "claim": "Saat polisi datang, pintu terkunci dan jendela tertutup.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "Satu jalur sumber (AP)."
+    },
+    {
+      "id": "pl-c07",
+      "topic_id": "penghuni-lemari",
+      "status": "qualified",
+      "claim": "Polisi memeriksa semua tempat yang bisa dipakai orang bersembunyi, menggeser pintu lemari, dan menemukan perempuan itu meringkuk.",
+      "sources": [
+        "s05"
+      ],
+      "notes": "Kutipan juru bicara polisi, dibaca lewat Wikinews."
+    },
+    {
+      "id": "pl-c08",
+      "topic_id": "penghuni-lemari",
+      "status": "verified",
+      "claim": "Ia ditemukan di bagian atas lemari dinding Jepang (tenbukuro di atas oshiire).",
+      "sources": [
+        "s01",
+        "s04",
+        "s06"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pl-c09",
+      "topic_id": "penghuni-lemari",
+      "status": "verified",
+      "claim": "Di dalamnya ada kasur; ada juga beberapa botol plastik.",
+      "sources": [
+        "s01",
+        "s03",
+        "s04"
+      ],
+      "notes": "Botol plastik dari s03."
+    },
+    {
+      "id": "pl-c10",
+      "topic_id": "penghuni-lemari",
+      "status": "qualified",
+      "claim": "Ia mengaku pertama kali masuk sekitar setahun sebelumnya, saat pintu tidak dikunci.",
+      "sources": [
+        "s01",
+        "s02",
+        "s05"
+      ],
+      "notes": "Pengakuan, satu jalur sumber (AP). s03 menulis cara masuknya belum jelas. Pakai 'dia ngaku'."
+    },
+    {
+      "id": "pl-c11",
+      "topic_id": "penghuni-lemari",
+      "status": "verified",
+      "claim": "Menurut polisi, ia tampaknya tinggal di sana sekitar setahun, tapi tidak terus-menerus.",
+      "sources": [
+        "s01",
+        "s03"
+      ],
+      "notes": "Laporan awal Jepang belum memastikan lamanya. Pakai 'cenah'."
+    },
+    {
+      "id": "pl-c12",
+      "topic_id": "penghuni-lemari",
+      "status": "verified",
+      "claim": "Ia bilang kepada polisi bahwa ia tidak punya tempat tinggal.",
+      "sources": [
+        "s03"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pl-c13",
+      "topic_id": "penghuni-lemari",
+      "status": "lemah",
+      "claim": "Hukuman akhirnya.",
+      "sources": [],
+      "notes": "Tidak ditemukan. JANGAN masuk VO."
+    },
+    {
+      "id": "pl-c14",
+      "topic_id": "penghuni-lemari",
+      "status": "lemah",
+      "claim": "Ia berpindah-pindah dari lemari satu rumah ke rumah lain.",
+      "sources": [
+        "s03"
+      ],
+      "notes": "Baru dugaan polisi. JANGAN masuk VO."
+    }
+  ]
+}

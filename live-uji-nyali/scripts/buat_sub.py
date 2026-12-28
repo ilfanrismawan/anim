@@ -8,10 +8,22 @@ from pathlib import Path
 A = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(A.parent / "tools/post"))
 from kit import Proyek  # noqa: E402
+sys.path.insert(0, str(A / "scripts"))
+import re  # noqa: E402
+import timemap as T  # noqa: E402
 
-DUR = 203.55
-P = Proyek(A, "voice over.mp3", DUR, "liveujinyali")
-P.subtitle([
+# Semua waktu di bawah = timeline VO LAMA ("voice over.mp3"); M() memetakannya ke VO final (voice_over_final.wav,
+# sesudah tambalan ElevenLabs). Baris 111 dtk: "akun Pak RT asli" -> "akun Pak Wowo asli" (tambalan).
+
+
+def M(lines):
+    return [(re.sub(r"@(\d+(?:\.\d+)?)", lambda m: "@%.3f" % T.remap(float(m.group(1))), txt), round(T.remap(end), 3))
+            for txt, end in lines]
+
+
+DUR = T.DUR_NEW
+P = Proyek(A, "postproduction/capcut_handoff/voice_over_final.wav", DUR, "liveujinyali")
+P.subtitle(M([
     ("@0.0 Kamu @0.4 lihat @0.64 itu? @1.12 Ada @1.64 yang @1.8 berdiri @2.34 di @2.5 belakang @2.84 kamu, @3.3 Asep!", 3.62),
     ("@3.86 Asep @4.4 Stum @4.66 lagi @4.94 live @5.3 uji @5.54 nyali @5.84 di @6.04 rumah @6.22 terbengkalai @6.88 ujung gang.", 7.4),
     ("@7.7 Semua @8.34 penonton @8.7 lihat, @9.4 kecuali @10.2 Asep @10.46 Stum.", 10.9),
@@ -42,7 +54,7 @@ P.subtitle([
     ("@103.28 Sep, @104.02 iuran @104.4 sampah. @105.42 Tiga @105.7 bulan.", 106.14),
     ("@106.64 Mau @106.76 dibayar @107.4 atau @107.76 mau @107.94 dibungakan?", 108.58),
     ("@109.04 Semua @109.46 lega.", 109.9),
-    ("@109.92 Tapi @110.6 di @110.84 komentar @111.3 muncul @112.0 akun @112.44 Pak @112.74 RT @113.18 asli.", 113.8),
+    ("@109.92 Tapi @110.6 di @110.84 komentar @111.3 muncul @111.839 akun @112.334 Pak @112.648 Wowo @113.233 asli.", 113.8),
     ("@113.94 Sep, @114.74 aku @115.08 di @115.28 rumah.", 116.0),
     ("@116.22 Terus @116.58 yang @116.94 tadi… @117.4 siapa?", 118.28),
     ("@118.8 Jadi @119.2 kamu @119.92 kirim @120.22 gift @120.56 paling @120.98 mahal.", 121.48),
@@ -76,4 +88,152 @@ P.subtitle([
     ("@194.86 SERAM @195.16 BANGET!!!\"", 195.94),
     ("@195.96 Habis @196.64 itu, @197.38 Asep @197.66 Stum @197.98 dan @198.12 Abel @198.4 Gehu @198.78 langsung @199.44 salat @199.76 zuhur @200.04 online,", 200.38),
     ("@200.4 bareng @201.0 teman-temannya @201.86 Jule @202.22 lewat @202.74 video @202.98 call.", 203.3),
-], kartu=[(62.9, 65.32, "اَلْجَارُ يَبِيْعُ الْبَطِّيْخَ", "Al-jaaru yabii'ul-baththiikh", 480)])
+], ), kartu=[(T.remap(62.9), T.remap(65.32), "اَلْجَارُ يَبِيْعُ الْبَطِّيْخَ", "Al-jaaru yabii'ul-baththiikh", 480)])
+
+# ======================================================================= SFX & BGM (python scripts/buat_sub.py)
+# Semua detik ditulis di timeline LAMA (sama dengan subtitle di atas); R() memetakannya ke VO final.
+# Rekaman asli CC0 lewat rek() (tools/post/sfx_cc0), satu bunyi per benda/aksi yang disebut VO.
+# Bunyi layar HP (notif, gift, telepon) memang digital, jadi pakai sintesis kit.
+sys.path.insert(0, str(A.parent / "tools/post"))
+from horor import DM, BB, GM, A7, Horor, rek, ruang  # noqa: E402
+from kit import bisik_headset, ketik, koin, notif, pop, rangkai  # noqa: E402
+import numpy as np  # noqa: E402
+
+R = T.remap
+P.perintah("renders/animatic.mp4", "renders/liveujinyali_FINAL.mp4")
+
+
+def amb(nama, a, z, db, a0=0., per=19.0, **kw):
+    """Suasana diulang per `per` detik (rekaman pendek disambung)."""
+    out, t = [], a
+    while z - t > 1:
+        out.append((t, "suasana", nama.split("|")[-1], rek(nama.split("|")[0], a0, min(per + .6, z - t), .6, .8, **kw), db))
+        t += per
+    return out
+
+
+def tok(nd=1.0):          # ketukan pintu kayu: pukulan pendek, nada tinggi, tanpa ekor
+    return rek("pukul", .73, .16, .002, .07, nd, 90, 5000)
+
+
+def langkah(a, z, jeda=.27):
+    return [(t, "lari-larian", "langkah_lari", rek("pukul", .73, .14, .002, .08, .55 + .06 * (k % 2), 50, 2500), -16)
+            for k, t in enumerate(np.arange(a, z, jeda))]
+
+
+def nada_tunggu(n=2):     # nada sambung telepon "tuut… tuut"
+    u = np.arange(int(.9 * 44100)) / 44100
+    x = (np.sin(2 * np.pi * 425 * u)) * (u < .55)
+    return np.concatenate([x] * n)
+
+
+
+
+CUE = [
+    # S01–S02: live di rumah kosong / kamar gelap
+    *amb("angin|angin_rumah_kosong", 0, 11.3, -26, 2.0, nada_=.8, lo=60, hi=3000),
+    (0.45, "lihat itu", "komentar_masuk", pop(900, .07), -16), (1.2, "berdiri", "komentar_masuk", pop(1000, .07), -17), (2.4, "belakang", "komentar_masuk", pop(950, .07), -16),
+    (4.94, "live", "notif_live", notif((79, 86)), -13), *((t, "penonton", "komentar_masuk", pop(900 + 60 * k, .06), -18) for k, t in enumerate((8.4, 8.6, 8.75, 8.95))),
+    # S03 kilas balik sore, S04 Jule
+    (13.36, "kasih tahu", "pagar_berderit", rek("pintu", 2.22, .75, nada_=.85), -14),
+    (20.76, "Jule", "video_call_masuk", notif((76, 83)), -12), (25.48, "masuk FYP", "notif_fyp", notif((84, 91)), -13),
+    # S05–S07 live, joget, jalan tol
+    (27.22, "buka live", "notif_live", notif((79, 86)), -12), (28.3, "ring light", "ring_light_klik", rek("saklar", .22, .12), -9),
+    *amb("dengung_listrik|dengung_rumah", 31.7, 47.0, -28, 0, per=4.0, nada_=.7),
+    (35.38, "sosok", "lantai_berderit", rek("pintu", 6.0, .8, .01, .3, .7), -15),
+    *((t, "jalan tol", "aspal_ditaruh", rek("pukul", .73, .24, .004, .08, .5, 40, 2500), -10) for t in (38.3, 38.75, 39.15)),
+    (39.35, "jalan tol", "cone_plastik", rek("snare", .04, .35, nada_=.6), -18),
+    # S08–S09 tugas maneh, komentar tenggelam
+    (46.0, "menelan", "telan", rek("tuang", 1.0, .75, .05, .25, .6), -16),
+    *((t, "mengetik", "ketik_hp", ketik(), -16) for t in (47.5, 47.68, 47.86, 48.05, 48.24)), (48.75, "Sep", "kirim_komentar", pop(700, .08), -12),
+    (51.22, "gift", "hujan_gift", koin(), -10), (51.5, "karedok", "gift_koin", rek("koin", .16, 1.3, .01, .4), -13), (52.8, "Toko Material", "gift_koin", rek("koin", 1.98, 1.0, .01, .4), -15),
+    # S10–S11 sosok di tengah lorong, Abel mengigau
+    (55.2, "tahu-tahu", "ketawa_hihihi", ruang(rek("tawa", 4.3, 1.4, .05, .5, 1.35, 400, 7000), 1.6, .55), -22),
+    (59.3, "tidur", "ngorok", rek("ngorok", 8.65, 1.6, .1, .4), -14), (61.2, "ngelantur", "ngorok", rek("ngorok", 29.1, 1.2, .1, .3), -16),
+    # S12–S13 telepon, HP ngambek, Vario
+    (66.8, "menelepon", "nada_sambung", nada_tunggu(2), -18), (69.6, "menolak", "telepon_ditolak", rangkai(.5, (0, pop(480, .12), 1), (.18, pop(360, .14), 1)), -13),
+    (74.5, "Vario", "motor_vario", rek("motor", .4, .95, .02, .35, 1.1), -11), (85.3, "gift", "gift_koin", rek("koin", 7.4, .9), -16), (88.4, "valio", "motor_vario", rek("motor", .35, .8, .03, .3, 1.15), -16),
+    # S14–S15 dalang & wayang, menoleh
+    (90.9, "menunduk", "hoodie_gesek", rek("jaket", 1.4, .6), -14),
+    (93.25, "dalang", "kendang_dung", rek("pukul", .73, .3, .004, .1, .5, 40, 900), -10), (93.55, "wayang", "kendang_tak", rek("pukul", .73, .16, .002, .06, 1.4, 300, 6000), -13),
+    (94.1, "Jekjeknong", "kendang_dung", rek("pukul", .73, .3, .004, .1, .45, 40, 900), -10),
+    (97.9, "menoleh", "hoodie_gesek", rek("jaket", 2.5, .6, nada_=.8), -13), (98.6, "pelan", "detak_jantung", rek("jantung", 0, .85, .02, .3, 1.1, 45, 900), -10),
+    # S16–S17 Pak Wowo, akun asli
+    (101.35, "ternyata", "lampu_nyala", rek("saklar", .2, .2, nada_=.8), -6), (104.05, "iuran sampah", "buku_iuran", rek("kertas", 1.76, .7, .01, .2), -11),
+    *((t, "dibungakan", "kalkulator", ketik(), -14) for t in (107.45, 107.6, 107.75)),
+    (110.84, "komentar", "komentar_masuk", pop(900, .07), -12), (116.5, "yang tadi", "pintu_berderit", rek("pintu", 8.22, 1.0, .02, .4, .75), -14),
+    # S18–S20 gift termahal, burok, kamera depan
+    (120.25, "gift", "gift_mahal", koin(), -9), (120.5, "paling mahal", "gift_koin", rek("koin", 1.98, 1.2, .01, .4), -12),
+    (123.5, "sekeras", "kendang_dung", rek("pukul", .73, .3, .004, .1, .5, 40, 900), -9), (123.72, "burok", "kendang_tak", rek("pukul", .73, .16, .002, .06, 1.4, 300, 6000), -12),
+    (124.0, "burok", "terompet_toa", rek("toa", .35, .75, .02, .15), -12),
+    (126.5, "@666", "bisikan_samar", ruang(bisik_headset(1.2), 1.2, .45), -19),
+    (132.1, "kamera depan", "kamera_dibalik", rek("saklar", .78, .2), -9), (135.6, "bukan", "detak_jantung", rek("jantung", 0, 1.6, .02, .4, 1.0, 45, 900), -9),
+    # S21–S22 voice note, batu
+    (137.6, "voice note", "voice_note", notif((84, 91)), -13), (148.75, "batu", "batu_jatuh", rek("pukul", .73, .3, .004, .12, .42, 40, 1800), -8),
+    # S23 masjid, S25 kepanasan
+    *((t, "membangun", "bata_disusun", rek("pukul", .73, .14, .002, .06, 1.05 + .08 * k, 200, 6000), -14) for k, t in enumerate((152.4, 152.62, 152.84, 153.06))),
+    (153.35, "masjid", "toa_masjid", rek("toa", .6, .8, .02, .2), -14), (156.0, "kepanasan", "uap_panas", rek("ketel", 30.0, 1.0, .2, .4), -18),
+    (161.2, "panas", "mendesis", rek("air_mendidih", 2.0, 6.6, .4, 1.0), -22), (163.9, "badan", "asap", rek("ketel", 40.0, 1.6, .3, .6), -20),
+    # S26–S27 lari ke rumah Abel, ketuk pintu
+    *amb("serangga|serangga_malam", 168.0, 181.0, -24, 0, hi=8000, lo=1500), *langkah(168.95, 171.4), *langkah(174.5, 176.3),
+    (172.2, "melorot", "celana_melorot", rek("jaket", 5.83, .55, nada_=.75), -11),
+    *((t, "gedar-gedor", "gedor_pintu", tok(.85), -7) for t in (176.65, 176.9, 177.15, 177.4)),
+    *((t, "tok", "ketuk_pintu", tok(1.0), -7) for t in (178.22, 178.56, 178.68)),
+    # S28–S29 Jule, live pargoy, teriak
+    (184.75, "live", "notif_live", notif((79, 86)), -11), (193.98, "berteriak", "hp_hampir_jatuh", rek("jaket", 4.5, .5), -14),
+    # S30 siang, salat zuhur online
+    *amb("kipas|kipas_angin_siang", 196.0, 203.5, -27, .5, per=8.0),
+    (200.45, "video call", "video_call_masuk", notif((76, 83)), -14),
+]
+CUE = [(R(t), *c) for t, *c in CUE]
+
+# ----------------------------------------------------------------- BGM horor-misteri, babak per babak (timeline lama)
+M = Horor(DUR)
+M.dengung(R(0), R(3.8), 46.25, .05, .08)                    # konflik frame 1: sosok sudah berdiri
+M.kilap(R(1.0), R(3.8), .012)
+M.bed(R(3.86), R(11.2), .9)
+M.lapis(R(11.3), R(17.9), (50, 57, 62, 66), .06, .8, .5)    # kilas balik sore: hangat tapi tetap gelap
+M.piano(R(11.4), 62, .05, 2.6)
+M.sub(R(18.38), .10)                                        # "Angker!"
+M.dengung(R(18.38), R(19.2), 43.65, .06, .02)
+M.bed(R(19.26), R(26.6), .85, denyut=True)
+M.bed(R(26.7), R(34.7), .9, okt=1, denyut=True)
+M.dengung(R(34.76), R(39.7), 46.25, .02, .09)               # sosok mulai jalan, membangun jalan tol
+M.kilap(R(37.0), R(39.7), .013)
+M.bed(R(39.72), R(54.6), .9, denyut=True, prog=(DM, BB))
+M.riser(R(54.7), .8)
+M.dengung(R(54.7), R(57.6), 46.25, .03, .09)
+M.bed(R(57.68), R(62.6), .7, tik=False, prog=(GM, A7))
+M.kotak_musik(R(65.4), 81, .06, 0, -20)                     # sesudah kalimat Arab
+M.bed(R(65.64), R(78.5), .85)
+M.bed(R(78.58), R(90.2), .8, okt=1)
+M.dengung(R(90.28), R(99.4), 46.25, .01, .10)               # wayang di belakang punuk -> INNAMAA
+M.kilap(R(95.2), R(99.4), .016)
+M.riser(R(99.44), 1.4, .04)
+M.lapis(R(101.4), R(108.9), (50, 53, 57, 62), .07, .3, .6)  # ternyata Pak Wowo: lega palsu
+M.piano(R(101.5), 62, .06, 2.6)
+M.lapis(R(109.04), R(110.5), (50, 57, 62, 66), .07, .3, .4)
+M.sub(R(113.2), .10)                                        # akun Pak Wowo asli
+M.dengung(R(110.6), R(118.6), 46.25, .02, .10)
+M.kilap(R(114.0), R(118.6), .016)
+M.bed(R(118.8), R(131.3), .9, denyut=True)
+M.bed(R(131.36), R(133.6), .8, tik=False)
+M.dengung(R(133.62), R(137.4), 43.65, .015, .05)            # musik hilang: tangan bukan tangan Asep
+M.bed(R(137.5), R(150.4), .85, prog=(DM, BB))
+M.dengung(R(150.48), R(157.0), 46.25, .02, .10)             # masjid mini
+M.kilap(R(154.0), R(157.0), .016)
+M.riser(R(157.06), 1.0, .04)
+M.bed(R(158.56), R(167.9), .85, denyut=True)
+M.bed(R(168.0), R(173.9), .95, okt=1, denyut=True)          # lari-larian
+M.bed(R(174.0), R(180.9), .8)
+M.dengung(R(181.06), R(193.9), 46.25, .02, .09)             # live: sosok joget pargoy sendirian
+M.kilap(R(186.6), R(193.9), .015)
+M.riser(R(193.98), .9, .035)
+M.lapis(R(195.96), DUR - .2, (50, 57, 62, 66), .07, .9, 1.2)  # siang, salat zuhur online: tenang
+for k, m in enumerate((62, 66, 69, 66)):
+    M.piano(R(196.2) + k * 1.1, m, .05, 2.6)
+P.suara(CUE, M.hasil(2.6, .42), senyap=[(R(99.4), R(100.95)), (R(157.0), R(158.25))])
+if sys.argv[1:] == ["audio"]:
+    P.ganti_audio(A / "renders/liveujinyali_FINAL.mp4")
+elif len(sys.argv) > 2:
+    P.video(sys.argv[1], sys.argv[2])

@@ -1,0 +1,20 @@
+{
+  "scope": "Generic lithium-ion charging, not proprietary iPhone electrode construction",
+  "sources": [
+    {
+      "url": "https://www.energy.gov/science/doe-explainsbatteries",
+      "inspected": true,
+      "claim": "Electrical input is stored as chemical potential; electrons use external circuit, ions move inside electrolyte."
+    },
+    {
+      "url": "https://ul.org/research-updates/what-are-lithium-ion-batteries/",
+      "inspected": true,
+      "claim": "During charging lithium ions are released by the cathode and received by the anode."
+    }
+  ],
+  "visual_metaphors": [
+    "Colored electrode plates",
+    "Li+ markers",
+    "Brightness indicates stored chemical energy qualitatively, without a fake numerical SOC"
+  ]
+}

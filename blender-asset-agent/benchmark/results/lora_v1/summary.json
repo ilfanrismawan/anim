@@ -1,0 +1,212 @@
+{
+ "tag": "lora_v1",
+ "prompts": 20,
+ "ran_first_try_%": 55.0,
+ "any_ran_%": 75.0,
+ "passed_%": 5.0,
+ "mean_iterations_to_pass": 3,
+ "mean_best_score": 2.17,
+ "total_minutes": 32.9,
+ "rows": [
+  {
+   "id": "furn_01",
+   "category": "furniture",
+   "iterations": 3,
+   "ran_first_try": false,
+   "any_ran": true,
+   "passed_at": 3,
+   "best_score": 7.6,
+   "minutes": 1.2
+  },
+  {
+   "id": "furn_02",
+   "category": "furniture",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 2.0,
+   "minutes": 2.1
+  },
+  {
+   "id": "furn_03",
+   "category": "furniture",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 6.9,
+   "minutes": 1.2
+  },
+  {
+   "id": "furn_04",
+   "category": "furniture",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 2.0,
+   "minutes": 1.6
+  },
+  {
+   "id": "kitch_01",
+   "category": "kitchenware",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 0.5,
+   "minutes": 1.6
+  },
+  {
+   "id": "kitch_02",
+   "category": "kitchenware",
+   "iterations": 3,
+   "ran_first_try": false,
+   "any_ran": false,
+   "passed_at": null,
+   "best_score": 0.0,
+   "minutes": 0.9
+  },
+  {
+   "id": "kitch_03",
+   "category": "kitchenware",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 2.0,
+   "minutes": 1.2
+  },
+  {
+   "id": "kitch_04",
+   "category": "kitchenware",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 6.1,
+   "minutes": 1.5
+  },
+  {
+   "id": "light_01",
+   "category": "lighting",
+   "iterations": 3,
+   "ran_first_try": false,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 2.0,
+   "minutes": 1.4
+  },
+  {
+   "id": "light_02",
+   "category": "lighting",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 1.5,
+   "minutes": 0.9
+  },
+  {
+   "id": "deco_01",
+   "category": "decor",
+   "iterations": 3,
+   "ran_first_try": false,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 1.0,
+   "minutes": 1.0
+  },
+  {
+   "id": "deco_02",
+   "category": "decor",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 2.3,
+   "minutes": 2.3
+  },
+  {
+   "id": "tech_01",
+   "category": "electronics",
+   "iterations": 3,
+   "ran_first_try": false,
+   "any_ran": false,
+   "passed_at": null,
+   "best_score": 0.0,
+   "minutes": 1.4
+  },
+  {
+   "id": "tech_02",
+   "category": "electronics",
+   "iterations": 3,
+   "ran_first_try": false,
+   "any_ran": false,
+   "passed_at": null,
+   "best_score": 0.0,
+   "minutes": 1.7
+  },
+  {
+   "id": "tool_01",
+   "category": "tools",
+   "iterations": 3,
+   "ran_first_try": false,
+   "any_ran": false,
+   "passed_at": null,
+   "best_score": 0.0,
+   "minutes": 1.2
+  },
+  {
+   "id": "tool_02",
+   "category": "tools",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 1.3,
+   "minutes": 1.7
+  },
+  {
+   "id": "arch_01",
+   "category": "architecture",
+   "iterations": 3,
+   "ran_first_try": false,
+   "any_ran": false,
+   "passed_at": null,
+   "best_score": 0.0,
+   "minutes": 1.1
+  },
+  {
+   "id": "arch_02",
+   "category": "architecture",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 4.5,
+   "minutes": 4.9
+  },
+  {
+   "id": "veh_01",
+   "category": "vehicles",
+   "iterations": 3,
+   "ran_first_try": true,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 1.5,
+   "minutes": 2.5
+  },
+  {
+   "id": "space_01",
+   "category": "space",
+   "iterations": 3,
+   "ran_first_try": false,
+   "any_ran": true,
+   "passed_at": null,
+   "best_score": 2.1,
+   "minutes": 1.5
+  }
+ ]
+}

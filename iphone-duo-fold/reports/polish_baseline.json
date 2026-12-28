@@ -1,0 +1,3321 @@
+{
+ "blender": "5.2.3 LTS",
+ "assets": {
+  "duo_exterior": {
+   "collections": [
+    "ASSET_Duo"
+   ],
+   "root": "DUO_Root",
+   "objects": [
+    {
+     "name": "ANCHOR_Hinge",
+     "type": "EMPTY",
+     "parent": "DUO_Root"
+    },
+    {
+     "name": "ANCHOR_ScreenCenter_L",
+     "type": "EMPTY",
+     "parent": "DUO_Pivot_L"
+    },
+    {
+     "name": "ANCHOR_ScreenCenter_R",
+     "type": "EMPTY",
+     "parent": "DUO_Pivot_R"
+    },
+    {
+     "name": "CAM_Target_Duo",
+     "type": "EMPTY",
+     "parent": "DUO_Root"
+    },
+    {
+     "name": "DUO_BackGlass",
+     "type": "MESH",
+     "parent": "DUO_Pivot_R",
+     "tris": 140,
+     "dims": [
+      0.075,
+      0.0003,
+      0.115
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "DUO_CameraBump",
+     "type": "MESH",
+     "parent": "DUO_Pivot_R",
+     "tris": 572,
+     "dims": [
+      0.03,
+      0.0014,
+      0.03
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "DUO_Half_L",
+     "type": "MESH",
+     "parent": "DUO_Pivot_L",
+     "tris": 572,
+     "dims": [
+      0.078,
+      0.0048,
+      0.118
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "DUO_Half_R",
+     "type": "MESH",
+     "parent": "DUO_Pivot_R",
+     "tris": 572,
+     "dims": [
+      0.078,
+      0.0048,
+      0.118
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "DUO_HingeCover",
+     "type": "MESH",
+     "parent": "DUO_Root",
+     "tris": 124,
+     "dims": [
+      0.0068,
+      0.112,
+      0.0068
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "DUO_InnerScreen_L",
+     "type": "MESH",
+     "parent": "DUO_Pivot_L",
+     "tris": 140,
+     "dims": [
+      0.074,
+      0.0003,
+      0.113
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "DUO_InnerScreen_R",
+     "type": "MESH",
+     "parent": "DUO_Pivot_R",
+     "tris": 140,
+     "dims": [
+      0.074,
+      0.0003,
+      0.113
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "DUO_Lens_1",
+     "type": "MESH",
+     "parent": "DUO_Pivot_R",
+     "tris": 124,
+     "dims": [
+      0.0104,
+      0.0104,
+      0.0016
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "DUO_Lens_2",
+     "type": "MESH",
+     "parent": "DUO_Pivot_R",
+     "tris": 124,
+     "dims": [
+      0.0104,
+      0.0104,
+      0.0016
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "DUO_OuterScreen",
+     "type": "MESH",
+     "parent": "DUO_Pivot_L",
+     "tris": 140,
+     "dims": [
+      0.073,
+      0.0003,
+      0.113
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "DUO_Pivot_L",
+     "type": "EMPTY",
+     "parent": "DUO_Root"
+    },
+    {
+     "name": "DUO_Pivot_R",
+     "type": "EMPTY",
+     "parent": "DUO_Root"
+    },
+    {
+     "name": "DUO_Root",
+     "type": "EMPTY",
+     "parent": null
+    }
+   ],
+   "controls": {
+    "fold": {
+     "value": 0.0,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    "inner_glow": {
+     "value": 1.2,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 1.2
+    },
+    "outer_glow": {
+     "value": 0.8,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 0.8
+    }
+   },
+   "anchors": [
+    "ANCHOR_Hinge",
+    "ANCHOR_ScreenCenter_L",
+    "ANCHOR_ScreenCenter_R",
+    "CAM_Target_Duo",
+    "DUO_Pivot_L",
+    "DUO_Pivot_R",
+    "DUO_Root"
+   ],
+   "drivers": [
+    {
+     "id": "DUO_Pivot_L",
+     "path": "rotation_euler",
+     "idx": 1,
+     "vars": [
+      [
+       "DUO_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        1.5708
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "DUO_Pivot_R",
+     "path": "rotation_euler",
+     "idx": 1,
+     "vars": [
+      [
+       "DUO_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        -1.5708
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "mat:DUO_Mat_InnerScreen",
+     "path": "nodes[\"Principled BSDF\"].inputs[31].default_value",
+     "idx": 0,
+     "vars": [
+      [
+       "DUO_Root",
+       "[\"inner_glow\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        1.0
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "mat:DUO_Mat_OuterScreen",
+     "path": "nodes[\"Principled BSDF\"].inputs[31].default_value",
+     "idx": 0,
+     "vars": [
+      [
+       "DUO_Root",
+       "[\"outer_glow\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        1.0
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "shape_keys": {},
+   "materials": [
+    "DUO_Mat_Back",
+    "DUO_Mat_Body",
+    "DUO_Mat_HingeCover",
+    "DUO_Mat_InnerScreen",
+    "DUO_Mat_Lens",
+    "DUO_Mat_OuterScreen"
+   ],
+   "tris_total": 2648,
+   "mesh_objects": 10,
+   "object_count": 17,
+   "bbox_world": {
+    "fold=0.0": {
+     "min": [
+      -0.0799,
+      -0.059,
+      -0.0052
+     ],
+     "max": [
+      0.0799,
+      0.059,
+      0.003
+     ]
+    },
+    "fold=1.0": {
+     "min": [
+      -0.0067,
+      -0.059,
+      -0.0038
+     ],
+     "max": [
+      0.0091,
+      0.059,
+      0.0808
+     ]
+    }
+   },
+   "anchor_world": {
+    "ANCHOR_Hinge": [
+     0.0,
+     0.0,
+     0.0024
+    ],
+    "ANCHOR_ScreenCenter_L": [
+     -0.0409,
+     0.0,
+     0.0024
+    ],
+    "ANCHOR_ScreenCenter_R": [
+     0.0409,
+     0.0,
+     0.0024
+    ],
+    "CAM_Target_Duo": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "DUO_Pivot_L": [
+     -0.0015,
+     0.0,
+     0.0024
+    ],
+    "DUO_Pivot_R": [
+     0.0015,
+     0.0,
+     0.0024
+    ],
+    "DUO_Root": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "fold_layers_concept": {
+   "collections": [
+    "ASSET_FoldLayers"
+   ],
+   "root": "FOLD_Root",
+   "objects": [
+    {
+     "name": "ANCHOR_FoldCentre",
+     "type": "EMPTY",
+     "parent": "FOLD_Root"
+    },
+    {
+     "name": "CAM_Target_FoldLayers",
+     "type": "EMPTY",
+     "parent": "FOLD_Root"
+    },
+    {
+     "name": "FOLD_Adhesive_1",
+     "type": "MESH",
+     "parent": "FOLD_Root",
+     "tris": 420,
+     "dims": [
+      2.8,
+      0.7,
+      0.014
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "FOLD_Adhesive_2",
+     "type": "MESH",
+     "parent": "FOLD_Root",
+     "tris": 420,
+     "dims": [
+      2.8,
+      0.7,
+      0.014
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "FOLD_Adhesive_3",
+     "type": "MESH",
+     "parent": "FOLD_Root",
+     "tris": 420,
+     "dims": [
+      2.8,
+      0.7,
+      0.014
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "FOLD_Clamp",
+     "type": "MESH",
+     "parent": "FOLD_Root",
+     "tris": 188,
+     "dims": [
+      0.06,
+      0.8,
+      0.34
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": true
+    },
+    {
+     "name": "FOLD_FoldingPanel",
+     "type": "MESH",
+     "parent": "FOLD_Root",
+     "tris": 420,
+     "dims": [
+      2.8,
+      0.7,
+      0.044
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "FOLD_GlassBottom",
+     "type": "MESH",
+     "parent": "FOLD_Root",
+     "tris": 420,
+     "dims": [
+      2.8,
+      0.7,
+      0.036
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "FOLD_GlassTop",
+     "type": "MESH",
+     "parent": "FOLD_Root",
+     "tris": 420,
+     "dims": [
+      2.8,
+      0.7,
+      0.036
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "FOLD_PolymerCover",
+     "type": "MESH",
+     "parent": "FOLD_Root",
+     "tris": 420,
+     "dims": [
+      2.8,
+      0.7,
+      0.026
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "FOLD_Root",
+     "type": "EMPTY",
+     "parent": null
+    },
+    {
+     "name": "FOLD_TitaniumPlate",
+     "type": "MESH",
+     "parent": "FOLD_Root",
+     "tris": 420,
+     "dims": [
+      2.8,
+      0.7,
+      0.036
+     ],
+     "modifiers": [],
+     "hide_render": false
+    }
+   ],
+   "controls": {
+    "fold": {
+     "value": 0.0,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    "adhesive_glow": {
+     "value": 0.6,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 0.6
+    },
+    "panel_glow": {
+     "value": 1.0,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 1.0
+    }
+   },
+   "anchors": [
+    "ANCHOR_FoldCentre",
+    "CAM_Target_FoldLayers",
+    "FOLD_Root"
+   ],
+   "drivers": [
+    {
+     "id": "FOLD_Adhesive_1:shape_keys",
+     "path": "key_blocks[\"Bend_1\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.25,
+       1.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_1:shape_keys",
+     "path": "key_blocks[\"Bend_2\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.25,
+       0.0
+      ],
+      [
+       0.5,
+       1.0
+      ],
+      [
+       0.75,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_1:shape_keys",
+     "path": "key_blocks[\"Bend_3\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.5,
+       0.0
+      ],
+      [
+       0.75,
+       1.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_1:shape_keys",
+     "path": "key_blocks[\"Bend_4\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.75,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_2:shape_keys",
+     "path": "key_blocks[\"Bend_1\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.25,
+       1.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_2:shape_keys",
+     "path": "key_blocks[\"Bend_2\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.25,
+       0.0
+      ],
+      [
+       0.5,
+       1.0
+      ],
+      [
+       0.75,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_2:shape_keys",
+     "path": "key_blocks[\"Bend_3\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.5,
+       0.0
+      ],
+      [
+       0.75,
+       1.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_2:shape_keys",
+     "path": "key_blocks[\"Bend_4\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.75,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_3:shape_keys",
+     "path": "key_blocks[\"Bend_1\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.25,
+       1.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_3:shape_keys",
+     "path": "key_blocks[\"Bend_2\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.25,
+       0.0
+      ],
+      [
+       0.5,
+       1.0
+      ],
+      [
+       0.75,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_3:shape_keys",
+     "path": "key_blocks[\"Bend_3\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.5,
+       0.0
+      ],
+      [
+       0.75,
+       1.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_Adhesive_3:shape_keys",
+     "path": "key_blocks[\"Bend_4\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.75,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_FoldingPanel:shape_keys",
+     "path": "key_blocks[\"Bend_1\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.25,
+       1.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_FoldingPanel:shape_keys",
+     "path": "key_blocks[\"Bend_2\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.25,
+       0.0
+      ],
+      [
+       0.5,
+       1.0
+      ],
+      [
+       0.75,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_FoldingPanel:shape_keys",
+     "path": "key_blocks[\"Bend_3\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.5,
+       0.0
+      ],
+      [
+       0.75,
+       1.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_FoldingPanel:shape_keys",
+     "path": "key_blocks[\"Bend_4\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.75,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_GlassBottom:shape_keys",
+     "path": "key_blocks[\"Bend_1\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.25,
+       1.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_GlassBottom:shape_keys",
+     "path": "key_blocks[\"Bend_2\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.25,
+       0.0
+      ],
+      [
+       0.5,
+       1.0
+      ],
+      [
+       0.75,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_GlassBottom:shape_keys",
+     "path": "key_blocks[\"Bend_3\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.5,
+       0.0
+      ],
+      [
+       0.75,
+       1.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_GlassBottom:shape_keys",
+     "path": "key_blocks[\"Bend_4\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.75,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_GlassTop:shape_keys",
+     "path": "key_blocks[\"Bend_1\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.25,
+       1.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_GlassTop:shape_keys",
+     "path": "key_blocks[\"Bend_2\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.25,
+       0.0
+      ],
+      [
+       0.5,
+       1.0
+      ],
+      [
+       0.75,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_GlassTop:shape_keys",
+     "path": "key_blocks[\"Bend_3\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.5,
+       0.0
+      ],
+      [
+       0.75,
+       1.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_GlassTop:shape_keys",
+     "path": "key_blocks[\"Bend_4\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.75,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_PolymerCover:shape_keys",
+     "path": "key_blocks[\"Bend_1\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.25,
+       1.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_PolymerCover:shape_keys",
+     "path": "key_blocks[\"Bend_2\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.25,
+       0.0
+      ],
+      [
+       0.5,
+       1.0
+      ],
+      [
+       0.75,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_PolymerCover:shape_keys",
+     "path": "key_blocks[\"Bend_3\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.5,
+       0.0
+      ],
+      [
+       0.75,
+       1.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_PolymerCover:shape_keys",
+     "path": "key_blocks[\"Bend_4\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.75,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_TitaniumPlate:shape_keys",
+     "path": "key_blocks[\"Bend_1\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.25,
+       1.0
+      ],
+      [
+       0.5,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_TitaniumPlate:shape_keys",
+     "path": "key_blocks[\"Bend_2\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.25,
+       0.0
+      ],
+      [
+       0.5,
+       1.0
+      ],
+      [
+       0.75,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_TitaniumPlate:shape_keys",
+     "path": "key_blocks[\"Bend_3\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.5,
+       0.0
+      ],
+      [
+       0.75,
+       1.0
+      ],
+      [
+       1.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "id": "FOLD_TitaniumPlate:shape_keys",
+     "path": "key_blocks[\"Bend_4\"].value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [],
+     "keys": [
+      [
+       0.75,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "mat:FOLD_Mat_Adhesive_1",
+     "path": "nodes[\"Principled BSDF\"].inputs[31].default_value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"adhesive_glow\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        1.0
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "mat:FOLD_Mat_Adhesive_2",
+     "path": "nodes[\"Principled BSDF\"].inputs[31].default_value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"adhesive_glow\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        1.0
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "mat:FOLD_Mat_Adhesive_3",
+     "path": "nodes[\"Principled BSDF\"].inputs[31].default_value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"adhesive_glow\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        1.0
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "mat:FOLD_Mat_FoldingPanel",
+     "path": "nodes[\"Principled BSDF\"].inputs[31].default_value",
+     "idx": 0,
+     "vars": [
+      [
+       "FOLD_Root",
+       "[\"panel_glow\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        1.0
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "shape_keys": {
+    "FOLD_Adhesive_1": [
+     "Basis",
+     "Bend_1",
+     "Bend_2",
+     "Bend_3",
+     "Bend_4"
+    ],
+    "FOLD_Adhesive_2": [
+     "Basis",
+     "Bend_1",
+     "Bend_2",
+     "Bend_3",
+     "Bend_4"
+    ],
+    "FOLD_Adhesive_3": [
+     "Basis",
+     "Bend_1",
+     "Bend_2",
+     "Bend_3",
+     "Bend_4"
+    ],
+    "FOLD_FoldingPanel": [
+     "Basis",
+     "Bend_1",
+     "Bend_2",
+     "Bend_3",
+     "Bend_4"
+    ],
+    "FOLD_GlassBottom": [
+     "Basis",
+     "Bend_1",
+     "Bend_2",
+     "Bend_3",
+     "Bend_4"
+    ],
+    "FOLD_GlassTop": [
+     "Basis",
+     "Bend_1",
+     "Bend_2",
+     "Bend_3",
+     "Bend_4"
+    ],
+    "FOLD_PolymerCover": [
+     "Basis",
+     "Bend_1",
+     "Bend_2",
+     "Bend_3",
+     "Bend_4"
+    ],
+    "FOLD_TitaniumPlate": [
+     "Basis",
+     "Bend_1",
+     "Bend_2",
+     "Bend_3",
+     "Bend_4"
+    ]
+   },
+   "materials": [
+    "FOLD_Mat_Adhesive_1",
+    "FOLD_Mat_Adhesive_2",
+    "FOLD_Mat_Adhesive_3",
+    "FOLD_Mat_Clamp",
+    "FOLD_Mat_FoldingPanel",
+    "FOLD_Mat_GlassBottom",
+    "FOLD_Mat_GlassTop",
+    "FOLD_Mat_PolymerCover",
+    "FOLD_Mat_TitaniumPlate"
+   ],
+   "tris_total": 3548,
+   "mesh_objects": 9,
+   "object_count": 12,
+   "bbox_world": {
+    "fold=0.0": {
+     "min": [
+      -1.4,
+      -0.35,
+      -0.13
+     ],
+     "max": [
+      1.4,
+      0.35,
+      0.104
+     ]
+    },
+    "fold=1.0": {
+     "min": [
+      -0.4483,
+      -0.35,
+      -0.13
+     ],
+     "max": [
+      0.4483,
+      0.35,
+      1.5042
+     ]
+    }
+   },
+   "anchor_world": {
+    "ANCHOR_FoldCentre": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "CAM_Target_FoldLayers": [
+     0.0,
+     0.0,
+     0.35
+    ],
+    "FOLD_Root": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "hinge_concept": {
+   "collections": [
+    "ASSET_Hinge"
+   ],
+   "root": "HINGE_Root",
+   "objects": [
+    {
+     "name": "ANCHOR_PlateEdge_L",
+     "type": "EMPTY",
+     "parent": "HINGE_Pivot_L"
+    },
+    {
+     "name": "ANCHOR_PlateEdge_R",
+     "type": "EMPTY",
+     "parent": "HINGE_Pivot_R"
+    },
+    {
+     "name": "CAM_Target_Hinge",
+     "type": "EMPTY",
+     "parent": "HINGE_Root"
+    },
+    {
+     "name": "HINGE_Arm_L1",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 12,
+     "dims": [
+      0.22,
+      0.1,
+      0.05
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Arm_L2",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 12,
+     "dims": [
+      0.22,
+      0.1,
+      0.05
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Arm_L3",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 12,
+     "dims": [
+      0.22,
+      0.1,
+      0.05
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Arm_R1",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 12,
+     "dims": [
+      0.22,
+      0.1,
+      0.05
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Arm_R2",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 12,
+     "dims": [
+      0.22,
+      0.1,
+      0.05
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Arm_R3",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 12,
+     "dims": [
+      0.22,
+      0.1,
+      0.05
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Axle_L",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 76,
+     "dims": [
+      0.07,
+      2.4,
+      0.07
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Axle_R",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 76,
+     "dims": [
+      0.07,
+      2.4,
+      0.07
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_CentreSupport",
+     "type": "MESH",
+     "parent": "HINGE_Root",
+     "tris": 188,
+     "dims": [
+      0.28,
+      2.3,
+      0.04
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Cover",
+     "type": "MESH",
+     "parent": "HINGE_Root",
+     "tris": 260,
+     "dims": [
+      0.88,
+      2.6,
+      0.44
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_CoverCap_N",
+     "type": "MESH",
+     "parent": "HINGE_Root",
+     "tris": 260,
+     "dims": [
+      0.88,
+      0.04,
+      0.44
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_CoverCap_S",
+     "type": "MESH",
+     "parent": "HINGE_Root",
+     "tris": 260,
+     "dims": [
+      0.88,
+      0.04,
+      0.44
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Gear_L1",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 108,
+     "dims": [
+      0.27,
+      0.16,
+      0.27
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Gear_L2",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 108,
+     "dims": [
+      0.27,
+      0.16,
+      0.27
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Gear_L3",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 108,
+     "dims": [
+      0.27,
+      0.16,
+      0.27
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Gear_R1",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 108,
+     "dims": [
+      0.27,
+      0.16,
+      0.27
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Gear_R2",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 108,
+     "dims": [
+      0.27,
+      0.16,
+      0.27
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Gear_R3",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 108,
+     "dims": [
+      0.27,
+      0.16,
+      0.27
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_L1",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_L2",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_L3",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_L4",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_L5",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_L6",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_L7",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_R1",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_R2",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_R3",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_R4",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_R5",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_R6",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Magnet_R7",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 188,
+     "dims": [
+      0.1,
+      0.22,
+      0.05
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Pivot_L",
+     "type": "EMPTY",
+     "parent": "HINGE_Root"
+    },
+    {
+     "name": "HINGE_Pivot_R",
+     "type": "EMPTY",
+     "parent": "HINGE_Root"
+    },
+    {
+     "name": "HINGE_Plate_L",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_L",
+     "tris": 188,
+     "dims": [
+      1.15,
+      2.4,
+      0.06
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Plate_R",
+     "type": "MESH",
+     "parent": "HINGE_Pivot_R",
+     "tris": 188,
+     "dims": [
+      1.15,
+      2.4,
+      0.06
+     ],
+     "modifiers": [
+      "BEVEL"
+     ],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Root",
+     "type": "EMPTY",
+     "parent": null
+    },
+    {
+     "name": "HINGE_Tooth_L1_01",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_02",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_03",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_04",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_05",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_06",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_07",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_08",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_09",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_10",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_11",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L1_12",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_01",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_02",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_03",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_04",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_05",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_06",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_07",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_08",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_09",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_10",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_11",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L2_12",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_01",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_02",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_03",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_04",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_05",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_06",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_07",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_08",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_09",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_10",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_11",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_L3_12",
+     "type": "MESH",
+     "parent": "HINGE_Gear_L3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_01",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_02",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_03",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_04",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_05",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_06",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_07",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_08",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_09",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_10",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_11",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R1_12",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R1",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_01",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_02",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_03",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_04",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_05",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_06",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_07",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_08",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_09",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_10",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_11",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R2_12",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R2",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_01",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_02",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_03",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_04",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_05",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_06",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_07",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_08",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_09",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_10",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_11",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    },
+    {
+     "name": "HINGE_Tooth_R3_12",
+     "type": "MESH",
+     "parent": "HINGE_Gear_R3",
+     "tris": 12,
+     "dims": [
+      0.05,
+      0.16,
+      0.035
+     ],
+     "modifiers": [],
+     "hide_render": false
+    }
+   ],
+   "controls": {
+    "fold": {
+     "value": 0.0,
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0
+    },
+    "magnet_glow": {
+     "value": 0.0,
+     "min": 0.0,
+     "max": 10.0,
+     "default": 0.0
+    }
+   },
+   "anchors": [
+    "ANCHOR_PlateEdge_L",
+    "ANCHOR_PlateEdge_R",
+    "CAM_Target_Hinge",
+    "HINGE_Pivot_L",
+    "HINGE_Pivot_R",
+    "HINGE_Root"
+   ],
+   "drivers": [
+    {
+     "id": "HINGE_CentreSupport",
+     "path": "location",
+     "idx": 2,
+     "vars": [
+      [
+       "HINGE_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.01,
+        -0.2
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "HINGE_Pivot_L",
+     "path": "rotation_euler",
+     "idx": 1,
+     "vars": [
+      [
+       "HINGE_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        1.5708
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "HINGE_Pivot_R",
+     "path": "rotation_euler",
+     "idx": 1,
+     "vars": [
+      [
+       "HINGE_Root",
+       "[\"fold\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        -1.5708
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "mat:HINGE_Mat_MagnetN",
+     "path": "nodes[\"Principled BSDF\"].inputs[31].default_value",
+     "idx": 0,
+     "vars": [
+      [
+       "HINGE_Root",
+       "[\"magnet_glow\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        1.0
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    },
+    {
+     "id": "mat:HINGE_Mat_MagnetS",
+     "path": "nodes[\"Principled BSDF\"].inputs[31].default_value",
+     "idx": 0,
+     "vars": [
+      [
+       "HINGE_Root",
+       "[\"magnet_glow\"]"
+      ]
+     ],
+     "mods": [
+      [
+       "GENERATOR",
+       [
+        0.0,
+        1.0
+       ]
+      ]
+     ],
+     "keys": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "shape_keys": {},
+   "materials": [
+    "HINGE_Mat_Axle",
+    "HINGE_Mat_Gear",
+    "HINGE_Mat_MagnetN",
+    "HINGE_Mat_MagnetS",
+    "HINGE_Mat_Plate",
+    "HINGE_Mat_Support",
+    "HINGE_Mat_TitaniumCover"
+   ],
+   "tris_total": 5712,
+   "mesh_objects": 106,
+   "object_count": 112,
+   "bbox_world": {
+    "fold=0.0": {
+     "min": [
+      -1.51,
+      -1.34,
+      -0.44
+     ],
+     "max": [
+      1.51,
+      1.34,
+      0.178
+     ]
+    },
+    "fold=1.0": {
+     "min": [
+      -0.44,
+      -1.34,
+      -0.44
+     ],
+     "max": [
+      0.44,
+      1.34,
+      1.34
+     ]
+    }
+   },
+   "anchor_world": {
+    "ANCHOR_PlateEdge_L": [
+     -1.47,
+     0.0,
+     0.0
+    ],
+    "ANCHOR_PlateEdge_R": [
+     1.47,
+     0.0,
+     0.0
+    ],
+    "CAM_Target_Hinge": [
+     0.0,
+     0.0,
+     0.1
+    ],
+    "HINGE_Pivot_L": [
+     -0.17,
+     0.0,
+     0.0
+    ],
+    "HINGE_Pivot_R": [
+     0.17,
+     0.0,
+     0.0
+    ],
+    "HINGE_Root": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "render_seconds": [
+  5.4,
+  0.9,
+  0.8,
+  0.6,
+  0.7,
+  0.6,
+  1.3,
+  0.7,
+  0.7,
+  0.7
+ ]
+}

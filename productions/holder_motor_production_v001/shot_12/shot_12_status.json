@@ -1,0 +1,21 @@
+{
+  "shot_id": "SHOT_12",
+  "status": "RENDERED_QA_PASSED_WAITING_FOR_CAPCUT",
+  "engine": "BLENDER_EEVEE",
+  "blender_version": "5.2.3 LTS",
+  "resolution": "1080x1920",
+  "fps": 60,
+  "frames": 222,
+  "source_frame_range": "2353-2574",
+  "duration_seconds": 3.7,
+  "samples": 32,
+  "codec": "H.264 / yuv420p",
+  "video_file": "S12_holder_motor_full_1080x1920_60fps.mp4",
+  "scene_file": "shot_12_full_60fps_1080.blend",
+  "build_script": "build_shot_12.py",
+  "narration": "Nah, getaran mesin motor bisa kuat dan terus berulang.",
+  "visual_qa": "Locked-off low-angle CU. Generic single-cylinder engine hangs from frame downtube by a bolted front lug with orange accent collars. Engine vibrates repeatedly (7.5 Hz illustrative, ~3 mm) with smaller lagging frame motion (~1 mm); relative motion readable at the joint. Mount focal point near y~1040 px, above caption zone. No clipping between lug and hanger plates across the cycle. No overlays or text.",
+  "scientific_caveat": "Generic engine/frame concept; vibration slowed and enlarged for education, not measured data or a specific motorcycle.",
+  "audio": "none; narration and engine SFX remain in CapCut",
+  "capcut_import_confirmed": false
+}

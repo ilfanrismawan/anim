@@ -1,0 +1,719 @@
+{
+ "source": "whisper",
+ "fps": 60,
+ "lines": [
+  {
+   "n": 1,
+   "shot": "S01",
+   "src": "U",
+   "a": 0.0,
+   "b": 4.42,
+   "end": 4.8,
+   "w": [
+    0.0,
+    0.2,
+    0.52,
+    1.1,
+    1.5,
+    1.86,
+    2.26,
+    2.82,
+    3.06,
+    3.56,
+    3.92
+   ],
+   "vo": "Di desa ini, terdapat satu pantangan mutlak yang tidak boleh dilangar:",
+   "sub": "Di desa ini, terdapat satu pantangan mutlak yang tidak boleh dilanggar:"
+  },
+  {
+   "n": 2,
+   "shot": "S01",
+   "src": "U",
+   "a": 4.8,
+   "b": 7.56,
+   "end": 8.04,
+   "w": [
+    4.8,
+    5.32,
+    5.7,
+    6.34,
+    6.74,
+    6.9,
+    7.16
+   ],
+   "vo": "Jangan pernah ngetincakin suku ke kepala desa.",
+   "sub": "Jangan pernah menginjakkan kaki ke kepala desa."
+  },
+  {
+   "n": 3,
+   "shot": "S02",
+   "src": "U",
+   "a": 8.04,
+   "b": 15.6,
+   "end": 15.98,
+   "w": [
+    8.04,
+    8.88,
+    9.2,
+    9.54,
+    9.7,
+    10.54,
+    10.98,
+    11.14,
+    11.36,
+    11.66,
+    12.12,
+    12.54,
+    12.76,
+    13.7,
+    14.08,
+    14.56,
+    15.24
+   ],
+   "vo": "Konon, siapa pun yang melangar, maneh teu akan pernah diizinin pulang sebagai manusia, tapi sebagai batu ginyal.",
+   "sub": "Konon, siapa pun yang melanggar, kamu nggak akan pernah diizinkan pulang sebagai manusia, tapi sebagai batu ginjal."
+  },
+  {
+   "n": 4,
+   "shot": "S03",
+   "src": "U",
+   "a": 15.98,
+   "b": 17.24,
+   "end": 17.86,
+   "w": [
+    15.98,
+    16.52
+   ],
+   "vo": "INNAMAA SYUDUDUU!!",
+   "sub": "INNAMAA SYUDUDUU!!"
+  },
+  {
+   "n": 5,
+   "shot": "S04",
+   "src": "U",
+   "a": 17.86,
+   "b": 22.8,
+   "end": 23.28,
+   "w": [
+    17.86,
+    18.38,
+    18.62,
+    19.1,
+    19.44,
+    20.28,
+    20.98,
+    21.16,
+    21.42,
+    21.88,
+    22.22,
+    22.5
+   ],
+   "vo": "Tragedi ini menimpa Deyan Bonteng (Mahasiswa yang pernah KKN di Desa Anu).",
+   "sub": "Tragedi ini menimpa Deyan Bonteng, mahasiswa yang pernah KKN di Desa Anu."
+  },
+  {
+   "n": 6,
+   "shot": "S05",
+   "src": "U",
+   "a": 23.28,
+   "b": 26.3,
+   "end": 26.3,
+   "w": [
+    23.28,
+    23.72,
+    23.88,
+    24.4,
+    24.56,
+    24.98,
+    25.44,
+    25.58,
+    25.88
+   ],
+   "vo": "Akibat ngga kehaja ngenincakkin kakinyah ke kepala desa,",
+   "sub": "Akibat nggak sengaja menginjakkan kakinya ke kepala desa,"
+  },
+  {
+   "n": 7,
+   "shot": "S06",
+   "src": "U",
+   "a": 26.3,
+   "b": 46.88,
+   "end": 47.5,
+   "w": [
+    26.3,
+    26.96,
+    27.38,
+    27.84,
+    28.22,
+    28.4,
+    29.2,
+    29.5,
+    30.56,
+    31.24,
+    31.98,
+    32.9,
+    33.68,
+    33.9,
+    34.68,
+    35.48,
+    36.34,
+    36.68,
+    36.82,
+    37.66,
+    38.4,
+    38.7,
+    39.46,
+    39.84,
+    40.74,
+    41.02,
+    41.74,
+    41.82,
+    42.02,
+    42.28,
+    43.04,
+    43.4,
+    43.76,
+    44.3,
+    45.06,
+    45.24,
+    45.92,
+    46.3
+   ],
+   "vo": "Deyan Bonteng merasakan hal yang teu wajar seperti susah, ripuh, miskin, kelaparan, homeless, busung lapar, panuan, penyakitan, penyakit orang miskin, gagal, meninggal besok, dimusuhi masyarakat, dibenci rezim, dijauhi babatemen, jomblo seumur hidup, melarat, asam lambung, diomongin tetangga.",
+   "sub": "Deyan Bonteng merasakan hal yang nggak wajar seperti susah, repot, miskin, kelaparan, homeless, busung lapar, panuan, penyakitan, penyakit orang miskin, gagal, meninggal besok, dimusuhi masyarakat, dibenci rezim, dijauhi teman-teman, jomblo seumur hidup, melarat, asam lambung, diomongin tetangga."
+  },
+  {
+   "n": 8,
+   "shot": "S07",
+   "src": "U",
+   "a": 47.5,
+   "b": 51.96,
+   "end": 51.96,
+   "w": [
+    47.5,
+    47.8,
+    48.18,
+    48.5,
+    48.92,
+    49.5,
+    50.26,
+    50.92,
+    51.2,
+    51.58
+   ],
+   "vo": "Kabar tragis itu sampai ke telinga Jule, Asep Stum, dan Abel Gehu.",
+   "sub": "Kabar tragis itu sampai ke telinga Jule, Asep Stum, dan Abel Gehu."
+  },
+  {
+   "n": 9,
+   "shot": "S08",
+   "src": "U",
+   "a": 51.96,
+   "b": 58.5,
+   "end": 58.92,
+   "w": [
+    51.96,
+    52.8,
+    53.06,
+    53.38,
+    53.8,
+    54.18,
+    54.52,
+    54.86,
+    55.42,
+    55.56,
+    55.84,
+    56.36,
+    56.78,
+    57.4,
+    57.84,
+    57.98,
+    58.22
+   ],
+   "vo": "Nyaho-nyahonyah si Jule beserta babatemennyah Asep Stum, dan Abel Gehu, mereka nekat berangkat ke Desa Anu.",
+   "sub": "Tahu-tahunya si Jule beserta teman-temannya Asep Stum dan Abel Gehu, mereka nekat berangkat ke Desa Anu."
+  },
+  {
+   "n": 10,
+   "shot": "S09",
+   "src": "U",
+   "a": 58.92,
+   "b": 62.32,
+   "end": 62.78,
+   "w": [
+    58.92,
+    59.68,
+    60.06,
+    60.48,
+    60.8,
+    61.06,
+    61.62
+   ],
+   "vo": "Hunaka qitthatun shaghiratun tal'abu fil hadiqah!",
+   "sub": "هُنَاكَ قِطَّةٌ صَغِيرَةٌ تَلْعَبُ فِي الْحَدِيقَةِ"
+  },
+  {
+   "n": 11,
+   "shot": "S10",
+   "src": "U",
+   "a": 62.78,
+   "b": 68.28,
+   "end": 68.28,
+   "w": [
+    62.78,
+    63.22,
+    63.64,
+    63.76,
+    64.04,
+    64.68,
+    65.0,
+    65.4,
+    65.76,
+    66.56,
+    67.08,
+    67.34,
+    67.94
+   ],
+   "vo": "Setelah sesampai di desa Anu, kabut tebal langsung menyergap, suasana menjadi gelap total",
+   "sub": "Sesampainya di Desa Anu, kabut tebal langsung menyergap, suasana menjadi gelap total."
+  },
+  {
+   "n": 12,
+   "shot": "S11",
+   "src": "U",
+   "a": 68.28,
+   "b": 78.1,
+   "end": 78.1,
+   "w": [
+    68.28,
+    68.78,
+    69.2,
+    69.38,
+    69.66,
+    70.04,
+    70.26,
+    70.82,
+    71.14,
+    72.04,
+    72.26,
+    72.7,
+    73.18,
+    73.64,
+    74.08,
+    74.36,
+    74.58,
+    75.08,
+    75.38,
+    75.9,
+    76.06,
+    76.58,
+    77.0,
+    77.18,
+    77.52
+   ],
+   "vo": "saat Jule dan babatemennyah mau menghurungkin Flashlight HP, tiba-tiba semua baterai HP nya lowbat seperti ada makhluk yang menyerap energi dari perangkat elektronik.",
+   "sub": "Saat Jule dan teman-temannya mau menyalakan flashlight HP, tiba-tiba semua baterai HP-nya lowbat, seperti ada makhluk yang menyerap energi dari perangkat elektronik."
+  },
+  {
+   "n": 13,
+   "shot": "S12",
+   "src": "U",
+   "a": 78.1,
+   "b": 82.76,
+   "end": 83.12,
+   "w": [
+    78.1,
+    79.46,
+    79.78,
+    79.94,
+    80.18,
+    80.6,
+    80.84,
+    81.12,
+    81.5,
+    81.8,
+    82.06,
+    82.38
+   ],
+   "vo": "Untungnya tadi di pagi hari Abel Gehu sarapan Power Bank terlebih dahulu.",
+   "sub": "Untungnya tadi pagi Abel Gehu sarapan power bank terlebih dahulu."
+  },
+  {
+   "n": 14,
+   "shot": "S13",
+   "src": "U",
+   "a": 83.12,
+   "b": 87.4,
+   "end": 87.92,
+   "w": [
+    83.12,
+    83.6,
+    84.1,
+    84.2,
+    84.46,
+    84.9,
+    85.4,
+    85.64,
+    85.94,
+    86.32,
+    86.54,
+    86.8,
+    87.04
+   ],
+   "vo": "Sehingga Jule, dan babatemennyah sekarang bisa ikut ngecas di puser Abel Gehu.",
+   "sub": "Sehingga Jule dan teman-temannya sekarang bisa ikut ngecas di pusar Abel Gehu."
+  },
+  {
+   "n": 15,
+   "shot": "S14",
+   "src": "U",
+   "a": 87.92,
+   "b": 95.1,
+   "end": 95.6,
+   "w": [
+    87.92,
+    88.38,
+    88.76,
+    89.06,
+    90.04,
+    90.5,
+    91.5,
+    91.94,
+    92.44,
+    93.06,
+    93.48,
+    93.74,
+    94.24,
+    94.38,
+    94.58,
+    94.8
+   ],
+   "vo": "Flashlight HP bisa menyala, tapi... wajah perempuan pucat langsung menempel satu jengkal di depan muka mereka.",
+   "sub": "Flashlight HP bisa menyala, tapi... wajah perempuan pucat langsung menempel satu jengkal di depan muka mereka."
+  },
+  {
+   "n": 16,
+   "shot": "S15",
+   "src": "U",
+   "a": 95.6,
+   "b": 100.54,
+   "end": 101.0,
+   "w": [
+    95.6,
+    96.06,
+    96.7,
+    97.52,
+    97.72,
+    98.14,
+    98.52,
+    99.14,
+    99.44,
+    99.84,
+    100.14
+   ],
+   "vo": "Matanya putih polos, lalu tawa serak pecah bersama bau amis darah.",
+   "sub": "Matanya putih polos, lalu tawa serak pecah bersama bau amis darah."
+  },
+  {
+   "n": 17,
+   "shot": "S16",
+   "src": "U",
+   "a": 101.0,
+   "b": 106.48,
+   "end": 106.8,
+   "w": [
+    101.0,
+    101.34,
+    102.04,
+    102.12,
+    102.3,
+    102.9,
+    103.12,
+    103.42,
+    104.4,
+    104.96,
+    105.68,
+    105.96
+   ],
+   "vo": "Sekedip mata, ia sudah menutup jalan keluar, punggungnya bolong hitam, penuh belatung.",
+   "sub": "Sekedip mata, ia sudah menutup jalan keluar, punggungnya bolong hitam, penuh belatung."
+  },
+  {
+   "n": 18,
+   "shot": "S17",
+   "src": "U",
+   "a": 106.8,
+   "b": 114.86,
+   "end": 115.66,
+   "w": [
+    106.8,
+    107.2,
+    107.76,
+    108.14,
+    108.76,
+    109.38,
+    109.64,
+    109.92,
+    110.1,
+    110.98,
+    111.44,
+    113.04,
+    113.34,
+    113.88,
+    114.3
+   ],
+   "vo": "Tangan dingin sekeras batu mencekik leher Abel dari belakang. \"Jangan pulang... beliin dulu nasi koneng.\"",
+   "sub": "Tangan dingin sekeras batu mencekik leher Abel dari belakang. \"Jangan pulang... beliin dulu nasi kuning.\""
+  },
+  {
+   "n": 19,
+   "shot": "S18",
+   "src": "U",
+   "a": 115.66,
+   "b": 118.8,
+   "end": 119.12,
+   "w": [
+    115.66,
+    116.16,
+    116.3,
+    116.82,
+    117.08,
+    117.62,
+    118.08,
+    118.46
+   ],
+   "vo": "Ketilu anak bantangor itu seketika lari terbirit-birit.",
+   "sub": "Ketiga anak bandel itu seketika lari terbirit-birit."
+  },
+  {
+   "n": 20,
+   "shot": "S19",
+   "src": "U",
+   "a": 119.12,
+   "b": 121.38,
+   "end": 121.38,
+   "w": [
+    119.12,
+    119.52,
+    120.06,
+    120.92
+   ],
+   "vo": "Tanpa memperdulikan sekitar, ternyata...",
+   "sub": "Tanpa memedulikan sekitar, ternyata..."
+  },
+  {
+   "n": 21,
+   "shot": "S20",
+   "src": "U",
+   "a": 121.38,
+   "b": 123.74,
+   "end": 124.08,
+   "w": [
+    121.38,
+    121.94,
+    122.22,
+    123.04,
+    123.18,
+    123.44
+   ],
+   "vo": "kaki mereka tertinggal di desa Anu.",
+   "sub": "kaki mereka tertinggal di Desa Anu."
+  },
+  {
+   "n": 22,
+   "shot": "S21",
+   "src": "U",
+   "a": 124.08,
+   "b": 125.96,
+   "end": 125.96,
+   "w": [
+    124.08,
+    124.42,
+    124.6,
+    124.98,
+    125.28,
+    125.44,
+    125.68
+   ],
+   "vo": "Mereka pun balik lagi ke desa Anu,",
+   "sub": "Mereka pun balik lagi ke Desa Anu,"
+  },
+  {
+   "n": 23,
+   "shot": "S22",
+   "src": "U",
+   "a": 125.96,
+   "b": 127.72,
+   "end": 128.22,
+   "w": [
+    125.96,
+    126.28,
+    126.74,
+    127.06,
+    127.2,
+    127.36
+   ],
+   "vo": "dan pulang kembali ke rumah mereka.",
+   "sub": "dan pulang kembali ke rumah mereka."
+  },
+  {
+   "n": 24,
+   "shot": "S23",
+   "src": "U",
+   "a": 128.22,
+   "b": 128.92,
+   "end": 129.46,
+   "w": [
+    128.22,
+    128.5
+   ],
+   "vo": "Hanya saja...",
+   "sub": "Hanya saja..."
+  },
+  {
+   "n": 25,
+   "shot": "S24",
+   "src": "U",
+   "a": 129.46,
+   "b": 131.28,
+   "end": 131.28,
+   "w": [
+    129.46,
+    129.68,
+    129.94,
+    130.28,
+    130.96
+   ],
+   "vo": "kali ini terasa berat sekali,",
+   "sub": "kali ini terasa berat sekali,"
+  },
+  {
+   "n": 26,
+   "shot": "S25",
+   "src": "U",
+   "a": 131.28,
+   "b": 137.3,
+   "end": 137.718,
+   "w": [
+    131.28,
+    131.96,
+    132.16,
+    132.28,
+    132.54,
+    132.8,
+    133.36,
+    133.62,
+    134.32,
+    135.06,
+    135.54,
+    135.98,
+    136.66,
+    136.98
+   ],
+   "vo": "karena yang dibawa mereka bukanlah kaki mereka, melainkan desa Anu-nya terbawa sampai rumah.",
+   "sub": "karena yang dibawa mereka bukanlah kaki mereka, melainkan Desa Anu-nya terbawa sampai rumah."
+  }
+ ],
+ "shots": {
+  "S01": [
+   0.0,
+   8.04
+  ],
+  "S02": [
+   8.04,
+   15.98
+  ],
+  "S03": [
+   15.98,
+   17.86
+  ],
+  "S04": [
+   17.86,
+   23.28
+  ],
+  "S05": [
+   23.28,
+   26.3
+  ],
+  "S06": [
+   26.3,
+   47.5
+  ],
+  "S07": [
+   47.5,
+   51.96
+  ],
+  "S08": [
+   51.96,
+   58.92
+  ],
+  "S09": [
+   58.92,
+   62.78
+  ],
+  "S10": [
+   62.78,
+   68.28
+  ],
+  "S11": [
+   68.28,
+   78.1
+  ],
+  "S12": [
+   78.1,
+   83.12
+  ],
+  "S13": [
+   83.12,
+   87.92
+  ],
+  "S14": [
+   87.92,
+   95.6
+  ],
+  "S15": [
+   95.6,
+   101.0
+  ],
+  "S16": [
+   101.0,
+   106.8
+  ],
+  "S17": [
+   106.8,
+   115.66
+  ],
+  "S18": [
+   115.66,
+   119.12
+  ],
+  "S19": [
+   119.12,
+   121.38
+  ],
+  "S20": [
+   121.38,
+   124.08
+  ],
+  "S21": [
+   124.08,
+   125.96
+  ],
+  "S22": [
+   125.96,
+   128.22
+  ],
+  "S23": [
+   128.22,
+   129.46
+  ],
+  "S24": [
+   129.46,
+   131.28
+  ],
+  "S25": [
+   131.28,
+   137.718
+  ]
+ }
+}

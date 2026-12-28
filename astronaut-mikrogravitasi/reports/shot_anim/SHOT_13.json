@@ -1,0 +1,9 @@
+{
+ "shot": "SHOT_13",
+ "notes": "Earth turns under station at true orbital rate (0.220 deg over shot).",
+ "animated_objects": [
+  "ORBIT_EarthTurn"
+ ],
+ "time_lapse": "x1",
+ "fps": 30
+}

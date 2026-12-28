@@ -87,5 +87,19 @@ if ($pubKeys) {
     Write-Host "  Copy your backed-up .ssh folder here, or run: ssh-keygen -t ed25519" -ForegroundColor DarkGray
 }
 
+# 5. Library aset: pasang sambungan path lama ke Assets/ dan media (audio, gambar) kalau bungkusannya ada
+if ($hasPython) {
+    Write-Host "`nMenyiapkan library aset (Assets/)..." -ForegroundColor Cyan
+    $lib = Join-Path $rootDir "tools\library\library.py"
+    $zip = @((Join-Path $rootDir "media_library.zip"), (Join-Path $rootDir "exports\media_library.zip")) | Where-Object { Test-Path $_ } | Select-Object -First 1
+    if ($zip) {
+        & python $lib buka $zip
+    } else {
+        & python $lib pasang
+        Write-Host "[INFO] media_library.zip tidak ditemukan. Audio dan sebagian gambar tidak ada di GitHub:" -ForegroundColor Yellow
+        Write-Host "  salin media_library.zip dari PC lama ke folder ini, lalu jalankan setup.ps1 lagi." -ForegroundColor DarkGray
+    }
+}
+
 Write-Host "`n=== Setup Check Complete ===" -ForegroundColor Cyan
 Write-Host "If all [OK], Claude/AI agents can read AGENTS.md / CLAUDE.md and run Vast.ai renders directly."

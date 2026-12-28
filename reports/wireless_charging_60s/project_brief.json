@@ -1,0 +1,24 @@
+{
+  "project": "Wireless Charging iPhone",
+  "mode": "research_and_plan_only",
+  "language": "id-ID",
+  "duration_seconds": 60,
+  "fps": 30,
+  "total_frames": 1800,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "style": "Stylized realistic educational 3D",
+  "platforms": [
+    "TikTok",
+    "Instagram Reels"
+  ],
+  "cta": false,
+  "final_editor": "CapCut Pro",
+  "narrative_question": "Bagaimana energi mencapai baterai ketika tidak ada kabel yang masuk ke iPhone?",
+  "model_policy": "Gunakan existing phone sebagai konteks visual. Internal konseptual; tidak mengunci SKU berdasarkan nama file.",
+  "scientific_scope": "Near-field magnetic induction; fungsi penyearahan, pengaturan pengisian, alignment dan rugi energi. Tidak mengajar detail protokol, RF charging jarak jauh, atau kimia sel secara mendalam.",
+  "timing_status": "Provisional until recorded VO is measured",
+  "narration_word_count": 133
+}

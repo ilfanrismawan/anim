@@ -1,0 +1,1241 @@
+{
+  "language": "id",
+  "duration": 81.4759375,
+  "method": "Local faster-whisper small int8; machine alignment, not authoritative transcript. User script remains authoritative.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.16,
+      "text": " Kamera iPhone bisa rusak. Gara-gara pasang iPhone pakai holder di motor.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.44,
+          "word": " Kamera",
+          "probability": 0.4508263170719147
+        },
+        {
+          "start": 0.44,
+          "end": 0.8,
+          "word": " iPhone",
+          "probability": 0.0107700414955616
+        },
+        {
+          "start": 0.8,
+          "end": 1.12,
+          "word": " bisa",
+          "probability": 0.9571653604507446
+        },
+        {
+          "start": 1.12,
+          "end": 1.72,
+          "word": " rusak.",
+          "probability": 0.985702395439148
+        },
+        {
+          "start": 2.02,
+          "end": 2.3,
+          "word": " Gara",
+          "probability": 0.7166820615530014
+        },
+        {
+          "start": 2.3,
+          "end": 2.48,
+          "word": "-gara",
+          "probability": 0.969200869401296
+        },
+        {
+          "start": 2.48,
+          "end": 2.82,
+          "word": " pasang",
+          "probability": 0.9904689192771912
+        },
+        {
+          "start": 2.82,
+          "end": 3.02,
+          "word": " iPhone",
+          "probability": 0.9632118344306946
+        },
+        {
+          "start": 3.02,
+          "end": 3.26,
+          "word": " pakai",
+          "probability": 0.4225368797779083
+        },
+        {
+          "start": 3.26,
+          "end": 3.64,
+          "word": " holder",
+          "probability": 0.9402875304222107
+        },
+        {
+          "start": 3.64,
+          "end": 3.86,
+          "word": " di",
+          "probability": 0.9151195287704468
+        },
+        {
+          "start": 3.86,
+          "end": 4.16,
+          "word": " motor.",
+          "probability": 0.9827097654342651
+        }
+      ]
+    },
+    {
+      "start": 4.76,
+      "end": 6.12,
+      "text": " Inama sududu.",
+      "words": [
+        {
+          "start": 4.76,
+          "end": 5.32,
+          "word": " Inama",
+          "probability": 0.22895963862538338
+        },
+        {
+          "start": 5.32,
+          "end": 6.12,
+          "word": " sududu.",
+          "probability": 0.639046311378479
+        }
+      ]
+    },
+    {
+      "start": 6.9,
+      "end": 10.02,
+      "text": " Kita sering memasang iPhone di setang eker melihat peta.",
+      "words": [
+        {
+          "start": 6.9,
+          "end": 7.24,
+          "word": " Kita",
+          "probability": 0.9917671084403992
+        },
+        {
+          "start": 7.24,
+          "end": 7.66,
+          "word": " sering",
+          "probability": 0.9964617490768433
+        },
+        {
+          "start": 7.66,
+          "end": 8.06,
+          "word": " memasang",
+          "probability": 0.9814156293869019
+        },
+        {
+          "start": 8.06,
+          "end": 8.38,
+          "word": " iPhone",
+          "probability": 0.9542834758758545
+        },
+        {
+          "start": 8.38,
+          "end": 8.58,
+          "word": " di",
+          "probability": 0.8694936633110046
+        },
+        {
+          "start": 8.58,
+          "end": 8.98,
+          "word": " setang",
+          "probability": 0.9856878817081451
+        },
+        {
+          "start": 8.98,
+          "end": 9.24,
+          "word": " eker",
+          "probability": 0.5572094619274139
+        },
+        {
+          "start": 9.24,
+          "end": 9.6,
+          "word": " melihat",
+          "probability": 0.9958389401435852
+        },
+        {
+          "start": 9.6,
+          "end": 10.02,
+          "word": " peta.",
+          "probability": 0.8920817673206329
+        }
+      ]
+    },
+    {
+      "start": 10.46,
+      "end": 12.0,
+      "text": " Ponsel na terjepit rapat.",
+      "words": [
+        {
+          "start": 10.46,
+          "end": 10.84,
+          "word": " Ponsel",
+          "probability": 0.7311322689056396
+        },
+        {
+          "start": 10.84,
+          "end": 11.1,
+          "word": " na",
+          "probability": 0.6463376879692078
+        },
+        {
+          "start": 11.1,
+          "end": 11.54,
+          "word": " terjepit",
+          "probability": 0.7422930002212524
+        },
+        {
+          "start": 11.54,
+          "end": 12.0,
+          "word": " rapat.",
+          "probability": 0.9905723035335541
+        }
+      ]
+    },
+    {
+      "start": 12.36,
+      "end": 15.08,
+      "text": " Tapi getaran mesin bisa ngilu sampai ke kamera.",
+      "words": [
+        {
+          "start": 12.36,
+          "end": 12.8,
+          "word": " Tapi",
+          "probability": 0.9901973009109497
+        },
+        {
+          "start": 12.8,
+          "end": 13.22,
+          "word": " getaran",
+          "probability": 0.812213271856308
+        },
+        {
+          "start": 13.22,
+          "end": 13.62,
+          "word": " mesin",
+          "probability": 0.981879323720932
+        },
+        {
+          "start": 13.62,
+          "end": 13.82,
+          "word": " bisa",
+          "probability": 0.9817504286766052
+        },
+        {
+          "start": 13.82,
+          "end": 14.38,
+          "word": " ngilu",
+          "probability": 0.7070208390553793
+        },
+        {
+          "start": 14.38,
+          "end": 14.62,
+          "word": " sampai",
+          "probability": 0.943946361541748
+        },
+        {
+          "start": 14.62,
+          "end": 14.78,
+          "word": " ke",
+          "probability": 0.9902344942092896
+        },
+        {
+          "start": 14.78,
+          "end": 15.08,
+          "word": " kamera.",
+          "probability": 0.9827377200126648
+        }
+      ]
+    },
+    {
+      "start": 15.64,
+      "end": 18.12,
+      "text": " Memangnya apa yang ada di dalamnya?",
+      "words": [
+        {
+          "start": 15.64,
+          "end": 16.34,
+          "word": " Memangnya",
+          "probability": 0.9926976561546326
+        },
+        {
+          "start": 16.34,
+          "end": 17.14,
+          "word": " apa",
+          "probability": 0.6082633137702942
+        },
+        {
+          "start": 17.14,
+          "end": 17.36,
+          "word": " yang",
+          "probability": 0.9932952523231506
+        },
+        {
+          "start": 17.36,
+          "end": 17.54,
+          "word": " ada",
+          "probability": 0.9693930745124817
+        },
+        {
+          "start": 17.54,
+          "end": 17.72,
+          "word": " di",
+          "probability": 0.8626987338066101
+        },
+        {
+          "start": 17.72,
+          "end": 18.12,
+          "word": " dalamnya?",
+          "probability": 0.9152587056159973
+        }
+      ]
+    },
+    {
+      "start": 18.66,
+      "end": 22.88,
+      "text": " Inama koli, inama kola, aistama, biayina ya.",
+      "words": [
+        {
+          "start": 18.66,
+          "end": 19.06,
+          "word": " Inama",
+          "probability": 0.8968584835529327
+        },
+        {
+          "start": 19.06,
+          "end": 19.54,
+          "word": " koli,",
+          "probability": 0.5317167863249779
+        },
+        {
+          "start": 20.02,
+          "end": 20.6,
+          "word": " inama",
+          "probability": 0.9596099853515625
+        },
+        {
+          "start": 20.6,
+          "end": 21.36,
+          "word": " kola,",
+          "probability": 0.7313791513442993
+        },
+        {
+          "start": 21.54,
+          "end": 22.02,
+          "word": " aistama,",
+          "probability": 0.5545986394087473
+        },
+        {
+          "start": 22.24,
+          "end": 22.64,
+          "word": " biayina",
+          "probability": 0.46838225920995075
+        },
+        {
+          "start": 22.64,
+          "end": 22.88,
+          "word": " ya.",
+          "probability": 0.6442958116531372
+        }
+      ]
+    },
+    {
+      "start": 23.26,
+      "end": 26.86,
+      "text": " Pada beberapa kamera iPhone ada bagian kecil yang bisa bergerak.",
+      "words": [
+        {
+          "start": 23.26,
+          "end": 23.5,
+          "word": " Pada",
+          "probability": 0.9394400119781494
+        },
+        {
+          "start": 23.5,
+          "end": 23.9,
+          "word": " beberapa",
+          "probability": 0.9963756501674652
+        },
+        {
+          "start": 23.9,
+          "end": 24.2,
+          "word": " kamera",
+          "probability": 0.9818283915519714
+        },
+        {
+          "start": 24.2,
+          "end": 24.66,
+          "word": " iPhone",
+          "probability": 0.9305114150047302
+        },
+        {
+          "start": 24.66,
+          "end": 25.18,
+          "word": " ada",
+          "probability": 0.7539458274841309
+        },
+        {
+          "start": 25.18,
+          "end": 25.56,
+          "word": " bagian",
+          "probability": 0.9969959259033203
+        },
+        {
+          "start": 25.56,
+          "end": 25.96,
+          "word": " kecil",
+          "probability": 0.9987446069717407
+        },
+        {
+          "start": 25.96,
+          "end": 26.08,
+          "word": " yang",
+          "probability": 0.9963914752006531
+        },
+        {
+          "start": 26.08,
+          "end": 26.42,
+          "word": " bisa",
+          "probability": 0.9967362284660339
+        },
+        {
+          "start": 26.42,
+          "end": 26.86,
+          "word": " bergerak.",
+          "probability": 0.9985312024752299
+        }
+      ]
+    },
+    {
+      "start": 26.86,
+      "end": 29.86,
+      "text": " Saat tangan sedikit bergoyang, kamera merasakannya.",
+      "words": [
+        {
+          "start": 26.86,
+          "end": 27.54,
+          "word": " Saat",
+          "probability": 0.8129171133041382
+        },
+        {
+          "start": 27.54,
+          "end": 27.74,
+          "word": " tangan",
+          "probability": 0.9931153953075409
+        },
+        {
+          "start": 27.74,
+          "end": 28.02,
+          "word": " sedikit",
+          "probability": 0.9983008205890656
+        },
+        {
+          "start": 28.02,
+          "end": 28.6,
+          "word": " bergoyang,",
+          "probability": 0.9694594591856003
+        },
+        {
+          "start": 28.86,
+          "end": 29.18,
+          "word": " kamera",
+          "probability": 0.993450403213501
+        },
+        {
+          "start": 29.18,
+          "end": 29.86,
+          "word": " merasakannya.",
+          "probability": 0.9828474223613739
+        }
+      ]
+    },
+    {
+      "start": 30.28,
+      "end": 33.84,
+      "text": " Lalu lensa bergeser untuk membantu gambar tetap stabil.",
+      "words": [
+        {
+          "start": 30.28,
+          "end": 30.68,
+          "word": " Lalu",
+          "probability": 0.9548711180686951
+        },
+        {
+          "start": 30.68,
+          "end": 31.3,
+          "word": " lensa",
+          "probability": 0.5911257937550545
+        },
+        {
+          "start": 31.3,
+          "end": 31.9,
+          "word": " bergeser",
+          "probability": 0.9738720456759135
+        },
+        {
+          "start": 31.9,
+          "end": 32.16,
+          "word": " untuk",
+          "probability": 0.9787771701812744
+        },
+        {
+          "start": 32.16,
+          "end": 32.6,
+          "word": " membantu",
+          "probability": 0.993720293045044
+        },
+        {
+          "start": 32.6,
+          "end": 33.04,
+          "word": " gambar",
+          "probability": 0.9974831342697144
+        },
+        {
+          "start": 33.04,
+          "end": 33.46,
+          "word": " tetap",
+          "probability": 0.985792338848114
+        },
+        {
+          "start": 33.46,
+          "end": 33.84,
+          "word": " stabil.",
+          "probability": 0.9733267426490784
+        }
+      ]
+    },
+    {
+      "start": 34.26,
+      "end": 38.98,
+      "text": " Bayangkan kamu ngegeser etan nampan supaya gelas di atasnya tidak banyak bergoyang.",
+      "words": [
+        {
+          "start": 34.26,
+          "end": 34.9,
+          "word": " Bayangkan",
+          "probability": 0.9763463934262594
+        },
+        {
+          "start": 34.9,
+          "end": 35.38,
+          "word": " kamu",
+          "probability": 0.6280949711799622
+        },
+        {
+          "start": 35.38,
+          "end": 35.82,
+          "word": " ngegeser",
+          "probability": 0.7914320230484009
+        },
+        {
+          "start": 35.82,
+          "end": 36.08,
+          "word": " etan",
+          "probability": 0.6749055683612823
+        },
+        {
+          "start": 36.08,
+          "end": 36.58,
+          "word": " nampan",
+          "probability": 0.644437866906325
+        },
+        {
+          "start": 36.58,
+          "end": 36.94,
+          "word": " supaya",
+          "probability": 0.9290023446083069
+        },
+        {
+          "start": 36.94,
+          "end": 37.34,
+          "word": " gelas",
+          "probability": 0.9375618100166321
+        },
+        {
+          "start": 37.34,
+          "end": 37.46,
+          "word": " di",
+          "probability": 0.985548198223114
+        },
+        {
+          "start": 37.46,
+          "end": 37.9,
+          "word": " atasnya",
+          "probability": 0.8909819920857748
+        },
+        {
+          "start": 37.9,
+          "end": 38.08,
+          "word": " tidak",
+          "probability": 0.9952380657196045
+        },
+        {
+          "start": 38.08,
+          "end": 38.34,
+          "word": " banyak",
+          "probability": 0.9679521322250366
+        },
+        {
+          "start": 38.34,
+          "end": 38.98,
+          "word": " bergoyang.",
+          "probability": 0.9977846741676331
+        }
+      ]
+    },
+    {
+      "start": 39.34,
+      "end": 42.64,
+      "text": " Nah, getaran mesin motor bisa kuat dan terus berulang.",
+      "words": [
+        {
+          "start": 39.34,
+          "end": 39.54,
+          "word": " Nah,",
+          "probability": 0.9706169962882996
+        },
+        {
+          "start": 40.0,
+          "end": 40.16,
+          "word": " getaran",
+          "probability": 0.8531058728694916
+        },
+        {
+          "start": 40.16,
+          "end": 40.48,
+          "word": " mesin",
+          "probability": 0.9619250595569611
+        },
+        {
+          "start": 40.48,
+          "end": 40.78,
+          "word": " motor",
+          "probability": 0.9891758561134338
+        },
+        {
+          "start": 40.78,
+          "end": 41.08,
+          "word": " bisa",
+          "probability": 0.9887210726737976
+        },
+        {
+          "start": 41.08,
+          "end": 41.52,
+          "word": " kuat",
+          "probability": 0.9951641857624054
+        },
+        {
+          "start": 41.52,
+          "end": 41.7,
+          "word": " dan",
+          "probability": 0.9878580570220947
+        },
+        {
+          "start": 41.7,
+          "end": 42.1,
+          "word": " terus",
+          "probability": 0.9906169772148132
+        },
+        {
+          "start": 42.1,
+          "end": 42.64,
+          "word": " berulang.",
+          "probability": 0.9942090312639872
+        }
+      ]
+    },
+    {
+      "start": 43.12,
+      "end": 47.66,
+      "text": " Getaran itu merambat lewat rangka, setang, lalu dudukan ponsel.",
+      "words": [
+        {
+          "start": 43.12,
+          "end": 43.88,
+          "word": " Getaran",
+          "probability": 0.9829410314559937
+        },
+        {
+          "start": 43.88,
+          "end": 44.2,
+          "word": " itu",
+          "probability": 0.9831423759460449
+        },
+        {
+          "start": 44.2,
+          "end": 44.8,
+          "word": " merambat",
+          "probability": 0.9771118958791097
+        },
+        {
+          "start": 44.8,
+          "end": 45.08,
+          "word": " lewat",
+          "probability": 0.9855893552303314
+        },
+        {
+          "start": 45.08,
+          "end": 45.58,
+          "word": " rangka,",
+          "probability": 0.7986073791980743
+        },
+        {
+          "start": 45.98,
+          "end": 46.38,
+          "word": " setang,",
+          "probability": 0.9801652431488037
+        },
+        {
+          "start": 46.64,
+          "end": 46.9,
+          "word": " lalu",
+          "probability": 0.9770834743976593
+        },
+        {
+          "start": 46.9,
+          "end": 47.2,
+          "word": " dudukan",
+          "probability": 0.8043395578861237
+        },
+        {
+          "start": 47.2,
+          "end": 47.66,
+          "word": " ponsel.",
+          "probability": 0.977805107831955
+        }
+      ]
+    },
+    {
+      "start": 48.04,
+      "end": 51.58,
+      "text": " Kalau getarannya kuat dengan pola tertentu dan berlangsung lama,",
+      "words": [
+        {
+          "start": 48.04,
+          "end": 48.3,
+          "word": " Kalau",
+          "probability": 0.9321780800819397
+        },
+        {
+          "start": 48.3,
+          "end": 48.76,
+          "word": " getarannya",
+          "probability": 0.9422138134638468
+        },
+        {
+          "start": 48.76,
+          "end": 49.2,
+          "word": " kuat",
+          "probability": 0.9967410862445831
+        },
+        {
+          "start": 49.2,
+          "end": 49.5,
+          "word": " dengan",
+          "probability": 0.7177261114120483
+        },
+        {
+          "start": 49.5,
+          "end": 49.84,
+          "word": " pola",
+          "probability": 0.9456064403057098
+        },
+        {
+          "start": 49.84,
+          "end": 50.44,
+          "word": " tertentu",
+          "probability": 0.9988433917363485
+        },
+        {
+          "start": 50.44,
+          "end": 50.74,
+          "word": " dan",
+          "probability": 0.941191554069519
+        },
+        {
+          "start": 50.74,
+          "end": 51.28,
+          "word": " berlangsung",
+          "probability": 0.9916087985038757
+        },
+        {
+          "start": 51.28,
+          "end": 51.58,
+          "word": " lama,",
+          "probability": 0.990251898765564
+        }
+      ]
+    },
+    {
+      "start": 51.98,
+      "end": 55.8,
+      "text": " sistem penstabil serta pengatur fokus kamera bisa terganggu hingga rusak.",
+      "words": [
+        {
+          "start": 51.98,
+          "end": 52.24,
+          "word": " sistem",
+          "probability": 0.9607993960380554
+        },
+        {
+          "start": 52.24,
+          "end": 52.82,
+          "word": " penstabil",
+          "probability": 0.8853607177734375
+        },
+        {
+          "start": 52.82,
+          "end": 53.2,
+          "word": " serta",
+          "probability": 0.9216754138469696
+        },
+        {
+          "start": 53.2,
+          "end": 53.5,
+          "word": " pengatur",
+          "probability": 0.9528578221797943
+        },
+        {
+          "start": 53.5,
+          "end": 53.82,
+          "word": " fokus",
+          "probability": 0.9173349440097809
+        },
+        {
+          "start": 53.82,
+          "end": 54.26,
+          "word": " kamera",
+          "probability": 0.9978294968605042
+        },
+        {
+          "start": 54.26,
+          "end": 54.54,
+          "word": " bisa",
+          "probability": 0.9819305539131165
+        },
+        {
+          "start": 54.54,
+          "end": 55.24,
+          "word": " terganggu",
+          "probability": 0.9893832604090372
+        },
+        {
+          "start": 55.24,
+          "end": 55.5,
+          "word": " hingga",
+          "probability": 0.987544983625412
+        },
+        {
+          "start": 55.5,
+          "end": 55.8,
+          "word": " rusak.",
+          "probability": 0.9440369307994843
+        }
+      ]
+    },
+    {
+      "start": 55.8,
+      "end": 59.68,
+      "text": " Akibatnya, hasil foto atau video bisa menjadi kurang jelas.",
+      "words": [
+        {
+          "start": 55.8,
+          "end": 56.74,
+          "word": " Akibatnya,",
+          "probability": 0.7945019602775574
+        },
+        {
+          "start": 57.04,
+          "end": 57.38,
+          "word": " hasil",
+          "probability": 0.9782732725143433
+        },
+        {
+          "start": 57.38,
+          "end": 57.66,
+          "word": " foto",
+          "probability": 0.9943980574607849
+        },
+        {
+          "start": 57.66,
+          "end": 57.9,
+          "word": " atau",
+          "probability": 0.9837950468063354
+        },
+        {
+          "start": 57.9,
+          "end": 58.34,
+          "word": " video",
+          "probability": 0.9960938096046448
+        },
+        {
+          "start": 58.34,
+          "end": 58.62,
+          "word": " bisa",
+          "probability": 0.9837966561317444
+        },
+        {
+          "start": 58.62,
+          "end": 58.94,
+          "word": " menjadi",
+          "probability": 0.9827451109886169
+        },
+        {
+          "start": 58.94,
+          "end": 59.2,
+          "word": " kurang",
+          "probability": 0.9991029798984528
+        },
+        {
+          "start": 59.2,
+          "end": 59.68,
+          "word": " jelas.",
+          "probability": 0.9955703616142273
+        }
+      ]
+    },
+    {
+      "start": 60.04,
+      "end": 66.16,
+      "text": " Bahkan Apple sudah memperingatkan risiko ini, terutama pada motor bermesin besar atau bertenaga tinggi.",
+      "words": [
+        {
+          "start": 60.04,
+          "end": 60.62,
+          "word": " Bahkan",
+          "probability": 0.9876389503479004
+        },
+        {
+          "start": 60.62,
+          "end": 61.06,
+          "word": " Apple",
+          "probability": 0.3724001944065094
+        },
+        {
+          "start": 61.06,
+          "end": 61.32,
+          "word": " sudah",
+          "probability": 0.976223349571228
+        },
+        {
+          "start": 61.32,
+          "end": 62.1,
+          "word": " memperingatkan",
+          "probability": 0.8395025432109833
+        },
+        {
+          "start": 62.1,
+          "end": 62.5,
+          "word": " risiko",
+          "probability": 0.98930624127388
+        },
+        {
+          "start": 62.5,
+          "end": 62.72,
+          "word": " ini,",
+          "probability": 0.9858458638191223
+        },
+        {
+          "start": 62.94,
+          "end": 63.4,
+          "word": " terutama",
+          "probability": 0.9928760329882304
+        },
+        {
+          "start": 63.4,
+          "end": 63.6,
+          "word": " pada",
+          "probability": 0.9761788249015808
+        },
+        {
+          "start": 63.6,
+          "end": 63.94,
+          "word": " motor",
+          "probability": 0.9904341697692871
+        },
+        {
+          "start": 63.94,
+          "end": 64.44,
+          "word": " bermesin",
+          "probability": 0.8183299899101257
+        },
+        {
+          "start": 64.44,
+          "end": 64.78,
+          "word": " besar",
+          "probability": 0.9981511235237122
+        },
+        {
+          "start": 64.78,
+          "end": 65.24,
+          "word": " atau",
+          "probability": 0.9415863752365112
+        },
+        {
+          "start": 65.24,
+          "end": 65.74,
+          "word": " bertenaga",
+          "probability": 0.8532727162043253
+        },
+        {
+          "start": 65.74,
+          "end": 66.16,
+          "word": " tinggi.",
+          "probability": 0.9946536421775818
+        }
+      ]
+    },
+    {
+      "start": 66.38,
+      "end": 69.34,
+      "text": " Tapi bukan berarti setiap motor pasti merusak kamera.",
+      "words": [
+        {
+          "start": 66.38,
+          "end": 66.72,
+          "word": " Tapi",
+          "probability": 0.9845250248908997
+        },
+        {
+          "start": 66.72,
+          "end": 67.04,
+          "word": " bukan",
+          "probability": 0.7105181813240051
+        },
+        {
+          "start": 67.04,
+          "end": 67.46,
+          "word": " berarti",
+          "probability": 0.9843281209468842
+        },
+        {
+          "start": 67.46,
+          "end": 67.84,
+          "word": " setiap",
+          "probability": 0.998153567314148
+        },
+        {
+          "start": 67.84,
+          "end": 68.14,
+          "word": " motor",
+          "probability": 0.9965343475341797
+        },
+        {
+          "start": 68.14,
+          "end": 68.6,
+          "word": " pasti",
+          "probability": 0.9662691950798035
+        },
+        {
+          "start": 68.6,
+          "end": 69.0,
+          "word": " merusak",
+          "probability": 0.860879103342692
+        },
+        {
+          "start": 69.0,
+          "end": 69.34,
+          "word": " kamera.",
+          "probability": 0.9901583790779114
+        }
+      ]
+    },
+    {
+      "start": 69.66,
+      "end": 72.66,
+      "text": " Risikonya bergantung pada getaran dan lamanya paparan.",
+      "words": [
+        {
+          "start": 69.66,
+          "end": 70.18,
+          "word": " Risikonya",
+          "probability": 0.9728630383809408
+        },
+        {
+          "start": 70.18,
+          "end": 70.74,
+          "word": " bergantung",
+          "probability": 0.9971990883350372
+        },
+        {
+          "start": 70.74,
+          "end": 70.96,
+          "word": " pada",
+          "probability": 0.9898938536643982
+        },
+        {
+          "start": 70.96,
+          "end": 71.42,
+          "word": " getaran",
+          "probability": 0.8857104480266571
+        },
+        {
+          "start": 71.42,
+          "end": 71.68,
+          "word": " dan",
+          "probability": 0.9787006974220276
+        },
+        {
+          "start": 71.68,
+          "end": 72.22,
+          "word": " lamanya",
+          "probability": 0.9019212424755096
+        },
+        {
+          "start": 72.22,
+          "end": 72.66,
+          "word": " paparan.",
+          "probability": 0.930362343788147
+        }
+      ]
+    },
+    {
+      "start": 72.92,
+      "end": 76.46,
+      "text": " Jadi meski ipon manis terpasang rapat dan tidak pernah jatuh,",
+      "words": [
+        {
+          "start": 72.92,
+          "end": 73.22,
+          "word": " Jadi",
+          "probability": 0.9892233610153198
+        },
+        {
+          "start": 73.22,
+          "end": 73.88,
+          "word": " meski",
+          "probability": 0.7622081935405731
+        },
+        {
+          "start": 73.88,
+          "end": 74.16,
+          "word": " ipon",
+          "probability": 0.9104718565940857
+        },
+        {
+          "start": 74.16,
+          "end": 74.42,
+          "word": " manis",
+          "probability": 0.6830941140651703
+        },
+        {
+          "start": 74.42,
+          "end": 74.86,
+          "word": " terpasang",
+          "probability": 0.9877325693766276
+        },
+        {
+          "start": 74.86,
+          "end": 75.3,
+          "word": " rapat",
+          "probability": 0.9942328035831451
+        },
+        {
+          "start": 75.3,
+          "end": 75.46,
+          "word": " dan",
+          "probability": 0.9864387512207031
+        },
+        {
+          "start": 75.46,
+          "end": 75.74,
+          "word": " tidak",
+          "probability": 0.988204836845398
+        },
+        {
+          "start": 75.74,
+          "end": 76.0,
+          "word": " pernah",
+          "probability": 0.9969918727874756
+        },
+        {
+          "start": 76.0,
+          "end": 76.46,
+          "word": " jatuh,",
+          "probability": 0.9852107365926107
+        }
+      ]
+    },
+    {
+      "start": 76.7,
+      "end": 79.82,
+      "text": " getaran tetap bisa mencapai bagian kecil di dalam kameranya.",
+      "words": [
+        {
+          "start": 76.7,
+          "end": 77.06,
+          "word": " getaran",
+          "probability": 0.9669803977012634
+        },
+        {
+          "start": 77.06,
+          "end": 77.44,
+          "word": " tetap",
+          "probability": 0.9913815855979919
+        },
+        {
+          "start": 77.44,
+          "end": 77.72,
+          "word": " bisa",
+          "probability": 0.9964248538017273
+        },
+        {
+          "start": 77.72,
+          "end": 78.2,
+          "word": " mencapai",
+          "probability": 0.989727516969045
+        },
+        {
+          "start": 78.2,
+          "end": 78.52,
+          "word": " bagian",
+          "probability": 0.9923174679279327
+        },
+        {
+          "start": 78.52,
+          "end": 78.96,
+          "word": " kecil",
+          "probability": 0.9990665316581726
+        },
+        {
+          "start": 78.96,
+          "end": 79.08,
+          "word": " di",
+          "probability": 0.7868600487709045
+        },
+        {
+          "start": 79.08,
+          "end": 79.26,
+          "word": " dalam",
+          "probability": 0.9869438409805298
+        },
+        {
+          "start": 79.26,
+          "end": 79.82,
+          "word": " kameranya.",
+          "probability": 0.9828639626502991
+        }
+      ]
+    },
+    {
+      "start": 80.06,
+      "end": 80.98,
+      "text": " Keprok, Atuh!",
+      "words": [
+        {
+          "start": 80.06,
+          "end": 80.66,
+          "word": " Keprok,",
+          "probability": 0.48775213956832886
+        },
+        {
+          "start": 80.72,
+          "end": 80.98,
+          "word": " Atuh!",
+          "probability": 0.7732722461223602
+        }
+      ]
+    }
+  ]
+}

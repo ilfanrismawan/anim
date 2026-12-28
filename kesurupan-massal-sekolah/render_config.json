@@ -1,0 +1,26 @@
+{
+  "project": "kesurupan-massal-sekolah",
+  "fps": 60,
+  "authoring_base_fps": 30,
+  "frame_scale_from_authoring": 2,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "aspect": "9:16",
+  "engine": "BLENDER_EEVEE",
+  "samples_preview": 16,
+  "samples_final": 32,
+  "note_60fps": "Final renders 60 fps (owner preference, see memory anim-render-60fps-staged). shot_plan.json frames are 30-fps units; build_shot_scenes.py authors in 30-fps units and scales every keyframe x2; frame-based driver expressions (frame/N) are rewritten to frame/(2N) inside each shot scene. Timing in seconds is unchanged.",
+  "output": {
+    "png_sequence": "renders/final/SXX/f####.png",
+    "mp4_per_shot": "renders/final/SXX.mp4",
+    "ffmpeg": "ffmpeg -framerate 60 -i f%04d.png -c:v libx264 -crf 16 -preset medium -pix_fmt yuv420p -r 60 SXX.mp4",
+    "never_concatenate": true
+  },
+  "capcut": {
+    "project_fps": 60,
+    "export": "1080x1920 H.264 60 fps + AAC, from CapCut only"
+  },
+  "preview_policy": "Contact sheets / motion tests: 50% (or lower) resolution, 16 samples or fewer. Final: 100% at 60 fps, one shot at a time with the CapCut gate."
+}

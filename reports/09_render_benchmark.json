@@ -1,0 +1,14 @@
+{
+  "frame": 1343,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "engine": "CPU Cycles",
+  "samples": 16,
+  "seconds": 114.65,
+  "single_frame_projection_hours_for_1800": 57.325,
+  "hardware": "AMD Ryzen 3 3200G; CPU-only Cycles device; Vega8 reported by host",
+  "concurrency_note": "Benchmark ran alongside low-resolution storyboard job; duration is an observed reference, not an exact full-render estimate.",
+  "decision": "Full 1800-frame final rendering deferred due CPU time; production file, representative final frame, validated low-resolution draft and resumable renderer supplied."
+}

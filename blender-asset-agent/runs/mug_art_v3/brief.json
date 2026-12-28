@@ -1,0 +1,66 @@
+{
+ "brief": {
+  "concept": "A warm, rustic ceramic coffee mug with a simple, functional handle",
+  "style": "warm stylized-realistic, soft 3 mm bevels, matte glazed ceramic",
+  "dimensions_cm": {
+   "width": 8,
+   "depth": 8,
+   "height": 10
+  },
+  "silhouette": "round mug with a slightly tapered body and a cylindrical handle",
+  "parts": [
+   {
+    "name": "Body",
+    "shape": "box",
+    "size_cm": "8x8x10",
+    "material": "glazed ceramic",
+    "color": "#F2D9B5"
+   },
+   {
+    "name": "Handle",
+    "shape": "half torus",
+    "size_cm": "r2.5 depth 4",
+    "material": "glazed ceramic",
+    "color": "#F2D9B5"
+   }
+  ],
+  "palette": [
+   {
+    "hex": "#F2D9B5",
+    "role": "dominant",
+    "use": "body and handle"
+   },
+   {
+    "hex": "#D9B98C",
+    "role": "secondary",
+    "use": "rim and base"
+   },
+   {
+    "hex": "#B5533C",
+    "role": "accent",
+    "use": "rim"
+   }
+  ],
+  "focal_detail": "rim with slight wear and tear, handle with a subtle curve",
+  "imperfections": [
+   "rim slightly chipped",
+   "handle with a slight imperfection"
+  ],
+  "educational_notes": [
+   "rim is a separate object for cutaway",
+   "scale is accurate"
+  ],
+  "avoid": [
+   "handle too thick or too thin",
+   "rim without depth"
+  ]
+ },
+ "raw": null,
+ "skill_sections": [
+  "asset-contract.md › Coordinates",
+  "asset-contract.md › Scientific honesty",
+  "science-and-story.md › Mechanical processes",
+  "SKILL.md › Phase selection"
+ ],
+ "seconds": 439.3
+}

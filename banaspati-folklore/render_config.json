@@ -1,0 +1,23 @@
+{
+  "project": "banaspati-folklore",
+  "fps": 60,
+  "authoring_base_fps": 30,
+  "frame_scale_from_authoring": 2,
+  "resolution": [1080, 1920],
+  "aspect": "9:16",
+  "engine": "BLENDER_EEVEE",
+  "samples_preview": 16,
+  "samples_final": 32,
+  "note_60fps": "User requested 60 fps for full render (2026-11-26). Assets and shot_plan.json use 30-fps authoring units (2175 frames = 72.50s) for readability and fast previews; when building shot scenes for full render, set scene fps=60, scale keyframes x2 (4350 frames), and keep time-based expressions normalized to seconds (frame / scene.render.fps). VO timing in seconds is unchanged.",
+  "output": {
+    "png_sequence": "renders/final/SHOT_XX/frame_####.png",
+    "mp4_per_shot": "renders/final/SHOT_XX.mp4",
+    "ffmpeg": "ffmpeg -framerate 60 -i frame_%04d.png -c:v libx264 -crf 16 -preset medium -pix_fmt yuv420p -r 60 SHOT_XX.mp4",
+    "never_concatenate": true
+  },
+  "capcut": {
+    "project_fps": 60,
+    "export": "1080x1920 H.264 60 fps + AAC, from CapCut Pro only"
+  },
+  "preview_policy": "Contact sheets / stills / motion tests use 540x960 at 16 Eevee samples; final per-shot renders use 1080x1920 at 60 fps and 32 Eevee samples."
+}

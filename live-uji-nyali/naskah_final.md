@@ -55,6 +55,24 @@
 
 Catatan urutan: di rekaman, baris "Jule ngakhawatirin babatemennyah" diucapkan **sebelum** "TikTok Asep Stum tiba-tiba live", tidak seperti teks yang ditempel. Subtitle mengikuti rekaman.
 
+## VO final (21 Des 2026): tambalan narator ElevenLabs
+
+File yang dipakai sekarang: `postproduction/capcut_handoff/voice_over_final.wav` (203,89 dtk). Urutan pembuatannya:
+1. `scripts/rapikan_vo.py`: suara karakter disamakan dengan narator (volume, EQ, desis) → `voice_over_rapi.wav`.
+2. `scripts/rapikan_elevenlabs.py`: 4 klip ElevenLabs (clone suara narator) disamakan dengan narator → `vo_patch/*.wav`.
+3. `scripts/sambung_vo.py`: tambalan disambung → `voice_over_final.wav`, peta waktu `postproduction/vo_alignment/timemap.json`, envelope lip-sync.
+
+| Waktu lama | Diganti dengan | Durasi lama → baru |
+|---|---|---|
+| 111,30–113,80 | "muncul akun **Pak Wowo** asli" (sebelumnya "Pak RT asli") | 2,50 → 2,22 dtk |
+| 181,06–183,44 | "Jule ngekhawatirin babatemennya" (tanpa "Awalnya") | 2,38 → 2,27 dtk |
+| 190,08–193,74 | "Jule yang sedang lagi mantau Asep Stum di HP, kemudian berteriak" | 3,66 → 4,09 dtk |
+| 198,78–203,28 | "langsung salat zuhur online … lewat video call" | 4,50 → 4,87 dtk |
+
+Waktu di naskah ini, storyboard, `build_shots.py`, dan `buat_sub.py` tetap ditulis di timeline **lama**; `scripts/timemap.py` memetakannya ke VO final (sudah dicek dengan korelasi silang audio: selisih 0 ms). Frame final per shot ada di `postproduction/capcut_handoff/shot_timing.json`.
+
+Catatan benang merah: baris sesudahnya (113,9 dtk, "Sep, aing teh di imah") masih suara/teks **Pak RT**, dan gambar UI `kom_pakrt_asli.png` masih bertuliskan Pak RT. Kalau komentar itu dari akun Pak Wowo asli, dua bagian itu perlu disesuaikan.
+
 ## QC terhadap aturan channel
 
 **Keputusan pemilik channel (21 Des 2026): makian dan INNAMAA kedua dibiarkan di audio.** Subtitle makian tetap "!!!".

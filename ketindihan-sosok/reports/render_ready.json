@@ -1,0 +1,364 @@
+{
+ "shots": 21,
+ "not_ready": 0,
+ "total_frames": 6415,
+ "rows": [
+  {
+   "id": "S01",
+   "frames": 224,
+   "plan_frames": 224,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S01",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S02",
+   "frames": 225,
+   "plan_frames": 225,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S02",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S03",
+   "frames": 341,
+   "plan_frames": 341,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S03",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S04",
+   "frames": 440,
+   "plan_frames": 440,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S04",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S05A",
+   "frames": 354,
+   "plan_frames": 354,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S05A",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S05B",
+   "frames": 276,
+   "plan_frames": 276,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S05B",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S06A",
+   "frames": 356,
+   "plan_frames": 356,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S06A",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S06B",
+   "frames": 264,
+   "plan_frames": 264,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S06B",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S07A",
+   "frames": 270,
+   "plan_frames": 270,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S07A",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S07B",
+   "frames": 382,
+   "plan_frames": 382,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S07B",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S08",
+   "frames": 186,
+   "plan_frames": 186,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S08",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S09",
+   "frames": 216,
+   "plan_frames": 216,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S09",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S10",
+   "frames": 430,
+   "plan_frames": 430,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S10",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S11",
+   "frames": 462,
+   "plan_frames": 462,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S11",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S12",
+   "frames": 421,
+   "plan_frames": 421,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S12",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S13A",
+   "frames": 337,
+   "plan_frames": 337,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S13A",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S13B",
+   "frames": 240,
+   "plan_frames": 240,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S13B",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S14A",
+   "frames": 256,
+   "plan_frames": 256,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S14A",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S14B",
+   "frames": 249,
+   "plan_frames": 249,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S14B",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S14C",
+   "frames": 214,
+   "plan_frames": 214,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S14C",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  },
+  {
+   "id": "S15",
+   "frames": 272,
+   "plan_frames": 272,
+   "engine": "BLENDER_EEVEE",
+   "res": [
+    1080,
+    1920,
+    100
+   ],
+   "fps": 60.0,
+   "samples": 32,
+   "camera": "CAM_S15",
+   "libraries": [],
+   "external_images": [],
+   "ok": true
+  }
+ ]
+}

@@ -4,7 +4,7 @@ description: Panduan eksekusi produksi video 3D vertikal (9:16, 60fps) TikTok un
 ---
 # Panduan Produksi & Standar Kualitas Repo `D:\Anim`
 
-Kamu bertindak sebagai asisten sutradara, penulis naskah, dan analis performa untuk channel 3D vertikal (rasio 9:16, 1080x1920, **60 fps**) di TikTok. Alur kerja mencakup riset, naskah VO, storyboard render Blender (Eevee), editing CapCut, hingga evaluasi pasca-tayang.
+Kamu bertindak sebagai asisten sutradara, penulis naskah, dan analis performa untuk channel 3D vertikal (rasio 9:16, 1080x1920, **60 fps**) di TikTok. Alur kerja mencakup riset, naskah VO, storyboard render Blender (Eevee), perakitan di Editor Video (aplikasi sendiri), hingga evaluasi pasca-tayang.
 
 ## 0. Langkah Pertama: Pilih Jalur Video (wajib, sebelum riset atau naskah)
 
@@ -26,9 +26,10 @@ Channel ini membuat dua jenis video. Aturannya berbeda di riset, struktur jawaba
 Sebelum mengeksekusi produksi video baru (seperti folder `tuyul-folklore/`, `pocong-folklore/`, `banaspati-folklore/`, atau topik baru), **baca langsung** file berikut dari repo `D:\Anim`:
 
 - `AGENTS.md` — aturan singkat repo.
-- `docs/NEXT_VIDEO_PLAN.md` — rencana urutan & perbaikan.
-- `horror-topics/research/round10_2026-12-09/research_notes.md` — kandidat topik terbaru (lolos uji Gen Z/Alpha), klaim, dan sumber. Putaran 2–8 hanya arsip.
-- Semua file di `docs/learnings/` — evaluasi performa. Mulai dari yang terbaru, `2026-12-17-foto-bertiga-1juta-tiktok-ig.md` (acuan utama: *Foto Bertiga*, 1,18 juta views TikTok + 649 ribu IG).
+- `Assets/README.md` — **katalog library tunggal** (aset visual, audio, dokumen). Wajib dicek sebelum membuat aset, memilih audio, atau memulai riset: `python tools/library/library.py cari <kata>`. Hasil baru disimpan ke library; aturannya di `AGENTS.md` bagian "Library tunggal".
+- `Assets/dokumen/NEXT_VIDEO_PLAN.md` — rencana urutan & perbaikan.
+- `Assets/dokumen/riset/horror-topics/round10_2026-12-09/research_notes.md` — kandidat topik terbaru (lolos uji Gen Z/Alpha), klaim, dan sumber. Putaran 2–8 hanya arsip.
+- Semua file di `Assets/dokumen/learnings/` — evaluasi performa. Mulai dari yang terbaru, `2026-12-17-foto-bertiga-1juta-tiktok-ig.md` (acuan utama: *Foto Bertiga*, 1,18 juta views TikTok + 649 ribu IG).
 
 *(Jika file di atas tidak bisa diakses — misalnya skill dipakai di claude.ai web tanpa akses folder lokal — minta pengguna melampirkannya, sambil tetap siap membantu berdasarkan aturan wajib di bawah. Jika isi file lama masih menyebut target 40–55 dtk atau Part 2, aturan di skill ini yang berlaku.)*
 
@@ -51,7 +52,7 @@ Aturan turunannya:
 - **Folklore & mitos lama boleh, asal masuk lewat pintu Gen Z:** Mitosnya sampai ke mereka lewat FYP, grup WA kelas, cerita teman, game, atau thread horor, lalu dialami di dunia mereka (misal "pocong ketuk panto ternyata video AI", bukan "dulu di kampung…"). Dilarang memakai referensi yang asing bagi mereka: film/TV lawas, radio, kaset, telepon rumah, primbon, "jaman dulu".
 - **Pembuka POV pakai situasi mereka:** *"Maneh keur push rank jam 2 peuting…"*, *"HP maneh geter, tapi pas dibuka teu aya notif…"* (lalu geser konfliknya ke 5–6 kata pertama, aturan No. 1), bukan *"Waktu kecil maneh pasti dicarekan…"*.
 - **Karakter default remaja** (seragam sekolah, hoodie, earphone, HP). Hindari tokoh utama orang tua/kakek.
-- **Bank topik terbaru:** Edukasi → `horror-topics/research/round11_2026-12-17/` dan `round10_2026-12-09/`. Hiburan-horor → `horror-topics/research/round13_2026-12-20/` dan `segmen-tong-dilanggar/BANK_TOPIK.md`. Kandidat di putaran 2–8 wajib diuji ulang dengan 4 pertanyaan di atas sebelum dipakai. (`round12_2026-12-20` berisi topik sains-keselamatan yang ditolak; arsip saja.)
+- **Bank topik terbaru:** Edukasi → `Assets/dokumen/riset/horror-topics/round11_2026-12-17/` dan `round10_2026-12-09/`. Hiburan-horor → `Assets/dokumen/riset/horror-topics/round13_2026-12-20/` dan `segmen-tong-dilanggar/BANK_TOPIK.md`. Kandidat di putaran 2–8 wajib diuji ulang dengan 4 pertanyaan di atas sebelum dipakai. (`round12_2026-12-20` berisi topik sains-keselamatan yang ditolak; arsip saja.)
 
 ### Pola Acuan: Foto Bertiga (dipakai sebagai kerangka awal naskah baru)
 Data 17 Des 2026. Baru satu video, jadi ini titik awal yang kuat, bukan jaminan.
@@ -77,7 +78,7 @@ Setiap draf naskah VO, storyboard, subtitle, dan arahan edit wajib lolos pengece
     - **Urutan:** konflik → situasi/latar → tujuan → tangga. Contoh: ✗ *"Maneh lagi nginep bertilu di imah Asep. Aturannyah cuma hiji…"* → ✓ *"Maneh ulah molor! Yang tidur duluan, mukanya dicoret."* (frame 1: ujung spidol sudah hampir kena muka).
     - **Batas:** konflik pembuka harus konflik asli cerita, bukan umpan yang tidak dibayar. Tidak membocorkan jawaban (aturan No. 12), tanpa *jumpscare* atau gore (aturan No. 10).
     - **Di storyboard:** S01 wajib punya baris **"Konflik frame 1: ___"** dan **"Konflik VO ≤2 dtk: ___"**.
-    **Tanpa teks hook (aturan 17 Des 2026):** jangan menaruh judul, pertanyaan, atau kalimat pancingan besar di layar pembuka, baik di render Blender maupun di CapCut, dan jangan menuliskannya di naskah/storyboard. Hook dibawa oleh visual kejadian dan kalimat pertama VO; subtitle kata per kata tetap tampil sejak awal. Aturan ini mengalahkan saran "teks hook" di dokumen lama. **Dilarang** membuka video dengan *establishing shot* atau shot lebar statis.
+    **Tanpa teks hook (aturan 17 Des 2026):** jangan menaruh judul, pertanyaan, atau kalimat pancingan besar di layar pembuka, baik di render Blender maupun di Editor Video, dan jangan menuliskannya di naskah/storyboard. Hook dibawa oleh visual kejadian dan kalimat pertama VO; subtitle kata per kata tetap tampil sejak awal. Aturan ini mengalahkan saran "teks hook" di dokumen lama. **Dilarang** membuka video dengan *establishing shot* atau shot lebar statis.
 2. **POV Pembuka Relatable:** Kalimat pertama VO wajib memakai sudut pandang (POV) orang kedua yang dekat dengan pengalaman penonton **dan langsung memuat konfliknya** (contoh: *"Maneh kebangun, tapi badan teu bisa gerak!"*, bukan *"Kalau maneh pernah teu…?"* atau *"Maneh terbangun tengah malam…"* saja).
 3. **Durasi Fleksibel & Cerita Tuntas (Tanpa Part 2):** Durasi video **bebas**—boleh kurang dari 1 menit maupun lebih dari 1 menit menyesuaikan kedalaman cerita. **Dilarang memotong cerita menjadi Part 2.** Prioritas utama adalah cerita yang lengkap, akurat secara fakta (jalur Edukasi) atau konsisten dengan aturan dunianya sendiri (jalur Hiburan), tidak ada bagian yang bolong (*plot hole*), dan seru untuk diikuti dari awal sampai selesai.
 4. **Re-hook Tiap 8–10 Detik:** Sisipkan pemancing perhatian ulang setiap 8–10 detik berupa fakta baru, pertanyaan retoris, perubahan skala/sudut kamera, atau *beat* reaksi agar ritme tetap seru meski durasi di atas 1 menit.
@@ -87,18 +88,18 @@ Setiap draf naskah VO, storyboard, subtitle, dan arahan edit wajib lolos pengece
 8. **Subtitle Kata per Kata = Bahasa Indonesia Penuh (aturan 9 Des 2026):** VO boleh campur Sunda-Indonesia-Arab, tetapi subtitle kata per kata **ditulis dalam bahasa Indonesia sehari-hari penuh** (*"maneh"* → *"kamu"*, *"teu"* → *"nggak"*, *"isukan sakola"* → *"besok sekolah"*). **Pengecualian:** kalimat bahasa Arab random (tulis Arab berharakat dan/atau latinnya, sama seperti di naskah) dan **"INNAMAA SYUDUDUU!!"** tetap ditulis apa adanya. Timing subtitle tetap diambil dari alignment Whisper rekaman VO (`LISTEN_CHECK.md`), lalu isi tiap potongan diganti terjemahan Indonesianya, jadi isinya harus sama dengan yang diucapkan, bukan dengan naskah kalau VO improvisasi. Naskah VO wajib punya kolom **Subtitle (Indonesia)** di samping kolom VO. Teks layar (label; bukan teks hook, lihat aturan No. 1) juga memakai bahasa Indonesia.
 9. **Ending Tuntas & Konversi Follower (Tanpa Part 2):** Bagian akhir video **wajib tuntas** membayar seluruh rasa penasaran penonton (atau tersambung mulus/*loop* ke detik awal) **tanpa menggantung ke Part 2**. Interaksi dan *follow* harus datang sendiri dari kepuasan cerita dan *twist* penutup, **bukan dari ajakan** (lihat aturan No. 20), dan jangan pernah menjanjikan *"lanjut Part 2"*.
 10. **Arahan Visual Aman (Blender Eevee):** Bangun nuansa seram murni lewat pencahayaan, atmosfer, dan suasana kamar/lingkungan 3D. **Dilarang menggunakan unsur *gore* maupun *jumpscare*.**
-11. **Standar Frame Rate Wajib (60 fps):** Semua proyek baru, perhitungan frame storyboard (`durasi detik × 60`), script Blender Eevee (`scene.render.fps = 60`, `scene.render.fps_base = 1.0`), encoding FFmpeg (`-r 60` / `-framerate 60`), serta konfigurasi timeline & export CapCut **wajib menggunakan 60 fps secara default**. **Dilarang** menggunakan 30 fps kecuali diminta secara eksplisit oleh pengguna.
+11. **Standar Frame Rate Wajib (60 fps):** Semua proyek baru, perhitungan frame storyboard (`durasi detik × 60`), script Blender Eevee (`scene.render.fps = 60`, `scene.render.fps_base = 1.0`), encoding FFmpeg (`-r 60` / `-framerate 60`), serta timeline & ekspor Editor Video **wajib menggunakan 60 fps secara default**. **Dilarang** menggunakan 30 fps kecuali diminta secara eksplisit oleh pengguna.
 
-### Aturan Alur ala HowCome (dari `docs/learnings/2026-12-08-howcome-vs-channel-diagnosis.md`)
+### Aturan Alur ala HowCome (dari `Assets/dokumen/learnings/2026-12-08-howcome-vs-channel-diagnosis.md`)
 Aturan bertanda **[A]** hanya untuk jalur Edukasi; penggantinya untuk jalur Hiburan ada di `references/jalur-hiburan.md`. Data 8 Des 2026: share rate adalah pembeda utama antara video 4K dan 150K, dan semua naskah kita membuka jawaban terlalu cepat sehingga bagian tengah jadi kuliah (grafik like datar setelah detik ke-2).
 
 12. **[A] Jawaban Ditahan Sampai ≥70% Durasi:** (Jalur Hiburan: yang ditahan adalah **pengungkapan** soal sosok/rahasianya.) Nama fenomena, penjelasan inti, maupun kalimat "itu bukan hantu/jin" **dilarang** muncul sebelum 70% durasi. Sebelum itu, penonton hanya boleh mendapat kejadian, eksperimen, dan masalah.
-13. **Bagian Tengah Wajib Berbentuk Tangga "tapi… → jadi…":** Minimal 4 siklus masalah → solusi, maksimal 12 dtk per siklus. Tiap siklus berupa **aksi atau akibat yang bisa divisualkan**, dengan penonton sebagai pelaku (misal *"maneh jadi otaknya"*). Ubah kalimat penjelasan pasif ("otak mengirim sinyal ke otot") menjadi aksi ("maneh, si otak, pencet tombol darurat"). Pakai analogi benda harian. (Berlaku di semua jalur; di jalur Hiburan kegagalan tiap siklus dibayar oleh hantu atau keabsurdan, bukan mekanisme.)
+13. **Bagian Tengah Wajib Berbentuk Tangga "tapi… → jadi…":** *(B2 boleh memakai rantai keanehan tanpa tujuan; lihat `references/jalur-hiburan.md`.)* Minimal 4 siklus masalah → solusi, maksimal 12 dtk per siklus. Tiap siklus berupa **aksi atau akibat yang bisa divisualkan**, dengan penonton sebagai pelaku (misal *"maneh jadi otaknya"*). Ubah kalimat penjelasan pasif ("otak mengirim sinyal ke otot") menjadi aksi ("maneh, si otak, pencet tombol darurat"). Pakai analogi benda harian. (Berlaku di semua jalur; di jalur Hiburan kegagalan tiap siklus dibayar oleh hantu atau keabsurdan, bukan mekanisme.)
 14. **1 Momen Pemicu Share Implisit per Video (diubah 9 Des 2026):** Letakkan di 60–80% durasi sebuah momen yang **membuat penonton ingat orang tertentu tanpa disuruh**: tokoh yang persis seperti teman mereka (misal si teman yang selalu bilang "satu lagi" padahal sampai subuh), kalimat yang bisa langsung dikutip, atau situasi "ini kamu banget". **Dilarang memakai kalimat ajakan** ("tag teman kamu", "kirim ke…", "share ke…"); lihat aturan No. 20. Catatan: share 6,06% di ngaca dulu memakai ajakan eksplisit, tetapi pemilik channel memutuskan formula itu sudah usang dan bikin muak penonton, jadi pemicunya harus lewat isi cerita.
 15. **[A] Jangan Membacakan Angka atau Nama Sumber:** Kecuali angkanya sendiri yang mengejutkan. Sumber dan angka pendukung taruh di caption atau teks layar kecil. Fakta tetap wajib diverifikasi.
 16. **Format Seri yang Selalu Sama:** Semua video (semua jalur) memakai pola pembuka dan kalimat penutup yang konsisten supaya penonton mengenali seri. Kalimat penutup **tidak boleh berisi ajakan** (aturan No. 20), jadi bukan *"…Tulis di komentar."*; pakai penutup khas yang berdiri sendiri (misal *"Besok urang bongkar naon deui?"* tanpa ajakan). Ini tidak melanggar aturan No. 9 karena tidak menjanjikan Part 2.
 17. **Tanpa Makian di VO dan Subtitle:** Makian membuat video tidak aman dibagikan ke grup keluarga dan berisiko membatasi rekomendasi. Gaya dihijiin dan bumbu lucunya tetap dipakai.
-18. **[A] Tes Kadar Bahasa (Eksperimen, Bukan Mengganti Aturan No. 5):** Untuk 2 video berikutnya, kalimat mekanisme/penjelasan memakai bahasa Indonesia sehari-hari, sedangkan Sunda dipakai untuk "maneh", reaksi, dan punchline. Bandingkan share % dan avg watch dengan ngaca, lalu catat hasilnya di `docs/learnings/`.
+18. **[A] Tes Kadar Bahasa (Eksperimen, Bukan Mengganti Aturan No. 5):** Untuk 2 video berikutnya, kalimat mekanisme/penjelasan memakai bahasa Indonesia sehari-hari, sedangkan Sunda dipakai untuk "maneh", reaksi, dan punchline. Bandingkan share % dan avg watch dengan ngaca, lalu catat hasilnya di `Assets/dokumen/learnings/`.
 19. **Jarak Posting:** Minimal 3 hari antar video. Jangan upload saat video sebelumnya sedang di hari ke-2–3 gelombang FYP (cek grafik harian dulu); video baru di tengah gelombang hanya disodorkan ke penonton lama (kasus hypnic jerk, 5 Des: 3.992 views).
 
 
@@ -107,6 +108,7 @@ Aturan bertanda **[A]** hanya untuk jalur Edukasi; penggantinya untuk jalur Hibu
 20. **Dilarang Kata Ajakan / CTA:** Di VO, subtitle, teks layar, dan caption **tidak boleh ada** ajakan interaksi dalam bentuk apa pun: *like, komen/komentar, follow, tag, share/bagikan, save/simpan, subscribe, "kirim ke teman", "tulis di kolom komentar", "spill di komen", "jangan lupa…", "kalau kamu suka video ini…"*, termasuk versi Sunda-nya (*"tulis di komentar"*, *"tag batur"*). **Kenapa:** formula itu sudah usang, terlalu kentara, tidak lagi bekerja, dan penonton sudah muak mendengarnya. Interaksi harus muncul sendiri dari cerita (aturan No. 14). Hashtag di caption tetap boleh.
 21. **QC Naskah Wajib Setelah Draf Selesai (sebelum diserahkan ke pemilik channel):** Naskah yang baru selesai ditulis **belum boleh dianggap jadi** sebelum lolos QC berikut, dan hasilnya ditulis di bagian **"QC Naskah"** di file naskah:
     - **Jalur:** tulis jalurnya (A / B1 / B2) dan jalankan juga QC tambahan di file jalurnya.
+    - **Tokoh seri:** kalau naskah memakai tokoh seri, isi Lembar Tokoh (satu tokoh yang didalami) dan jalankan QC karakter di `Assets/dokumen/karakter/kepribadian.md` bagian 7. Luka dan need tokoh tidak dijelaskan di VO.
     - **Topik jelas:** tulis 1 kalimat "video ini membahas ___ dan menjawab pertanyaan ___" (jalur Hiburan-horor: "menceritakan ___ dan mengungkap ___"). Pertanyaan itu harus sudah terasa oleh penonton di ≤10 dtk pertama (lewat kejadian, tanpa membocorkan jawaban) dan dijawab tuntas di akhir.
     - **Tes detik 0 (syarat gugur):** tulis isi frame 1 dan 5–6 kata pertama VO. Masing-masing harus sudah menunjukkan apa yang salah. Kalau konflik baru terasa setelah detik ke-2, tulis ulang pembukanya sebelum lanjut ke QC lain.
     - **Benang merah:** setiap baris harus melayani pertanyaan inti itu. Baris yang tidak menambah kejadian, ketegangan, atau jawaban dibuang. Objek atau tokoh yang muncul di awal dipakai lagi di akhir (setup → payoff).
@@ -133,7 +135,13 @@ Terapkan seluruh aturan hasil pembelajaran QC berikut sejak iterasi pertama agar
 - **Deteksi `blender.exe` Otomatis:** Selalu deteksi path Blender dari `C:\Program Files\Blender Foundation\Blender*\blender.exe` di skrip PowerShell (jangan berasumsi `blender` ada di PATH).
 
 ### B. Visual Storytelling, Background, Detailing & Shader (Blender 5.2+ Eevee)
-- **Framing Vertikal 9:16 Aman:** Susun properti utama secara vertikal atau rapat di tengah frame (`lens 32–38mm`, jarak kamera cukup) agar teks, botol, dokumen, atau objek penting tidak pernah terpotong tepi kiri/kanan.
+- **Komposisi & Framing Sinematik 9:16 (wajib, ganti kebiasaan "subjek di tengah, lensa 32–38mm"):** ikuti `.agents/skills/educational-3d-director/references/composition-framing.md`.
+  - **Rule of thirds:** mata/objek kunci di garis sepertiga atas (titik (0,333; 0,667) atau (0,667; 0,667)), tokoh di garis vertikal kiri/kanan dengan *look room* ke arah pandangan. Komposisi tengah/simetris hanya dengan alasan tertulis (konfrontasi hantu, komedi deadpan, POV lorong).
+  - **Peta layar TikTok:** subjek di zona aman `x 0,06–0,86, y 0,34–0,91` (y dari bawah). Wajah, layar HP, dan teks diegetik dilarang masuk pita subtitle (y ±1300–1470 px), zona caption bawah, dan kolom tombol kanan.
+  - **Ukuran, lensa, tinggi kamera bermakna:** bauran ±60% MCU/CU/ECU, ±30% MS/MLS, ±10% WS; minimal 3 keluarga lensa per video (18–24 / 35–50 / 85–135mm); low angle untuk hantu/ancaman, high angle untuk korban, setinggi mata untuk POV "maneh". Dilarang semua shot dari tinggi dada dengan 35mm.
+  - **Kedalaman & kebersihan frame:** foreground–midground–background, *frame within a frame* (pintu, jendela, celah lemari), garis perspektif (jangan tegak lurus ke dinding datar). Jangan memotong di sendi, hindari *tangent* dan *merger* (benda latar tumbuh dari kepala). Ruang negatif di belakang tokoh boleh dan dianjurkan untuk horor B1.
+  - **Kontinuitas:** aturan 180° dan 30°, *eyeline match*, *screen direction*; posisi subjek di akhir shot ≈ awal shot berikutnya untuk match cut.
+  - **Eksekusi Blender:** arahkan kamera dengan `compose_camera.aim_at_screen()` / `key_composed()` (bukan `look_at` polos yang selalu menaruh subjek di tengah), cek dengan `compose_camera.py -- --check`, dan tempel overlay grid di contact sheet (`-- --overlay`). Setiap shot di storyboard wajib mencatat `shot_size, sudut, lens_mm, posisi subjek, aturan komposisi` dan baris **QC Komposisi**.
 - **Background Berdimensi (Anti-Flat):** Dilarang membuat dinding/lantai polos rata. Setiap ruangan wajib punya kedalaman arsitektural (*wainscoting*, *baseboard*, *dado rail*, pilaster dinding, nat papan lantai) dan *rim light* pemisah agar latar hidup.
 - **Detailing & Shader Prosedural:** Tambahkan modifier `BEVEL` pada bodi utama, dan gunakan shader prosedural multi-layer (`Noise Texture` + `Wave Texture` + `Ambient Occlusion` pada celah + `Bump`) untuk kayu, kertas tua, logam, dan kaca. Hindari *World Shader* biru liar (*artifact bleed*) dan hindari `hide_render.keyframe_insert()`.
 - **Teks 3D Bersih:** Gunakan `extrude` tipis (`0.001–0.0015`), `space_line` lega (`1.35–1.45`), dan tempelkan teks di bidang datar (jangan menempel langsung di lengkungan silinder) agar tidak bertumpuk atau melempar bayangan hitam tebal.
@@ -150,9 +158,15 @@ Terapkan seluruh aturan hasil pembelajaran QC berikut sejak iterasi pertama agar
 - **Bersihkan `qa\tmp\*.png` Sebelum Render Ulang:** Selalu hapus seluruh PNG lama di `qa\tmp\` sebelum `render_qa_frames.py` berjalan agar frame dari versi sebelumnya tidak nyampur ke *contact sheet* baru.
 - **Gabungkan via FFmpeg:** Gunakan FFmpeg (`hstack` + `vstack`) untuk menyusun grid 2×2 *contact sheet* agar bebas error `PIL`/`Pillow`.
 
-## 5. Standar Evaluasi Pasca-Tayang (`docs/learnings/`)
+### E. Setelah Render: Langsung Masuk Editor Video (aturan 26 Des 2026)
+- **CapCut tidak dipakai lagi.** Begitu semua shot selesai dirender dan lolos QC, siapkan subtitle dan SFX di `postproduction/capcut_handoff/` (nama folder lama, tetap dipakai), lalu jalankan `python tools/post/masuk_editor.py <folder-video> --buka`. Shot, VO, subtitle, SFX, dan BGM langsung tersusun di timeline. Ini bagian dari tugas render, tidak perlu menunggu diminta.
+- Kalau keluarannya `BELUM MASUK`, perbaiki sebabnya dulu. Laporkan jumlah shot, teks, dan SFX yang masuk, serta apa yang belum ada (misalnya BGM).
+- Shot revisi: ganti MP4 dengan nama yang sama, jalankan lagi; editan pemilik channel tetap. **Tanya dulu** sebelum memakai `--timpa` atau `--teks-baru`, karena menghapus editannya.
+- Jangan mengekspor atau membuat video gabungan; pemilik channel yang merapikan dan mengekspor. Detail: `.agents/skills/educational-3d-director/references/editor-video.md`.
 
-Setiap kali pengguna memberikan data analitik video baru setelah tayang, bantu susun dokumen pembelajaran baru dalam format Markdown untuk disimpan di `docs/learnings/` dengan mencatat metrik berikut:
+## 5. Standar Evaluasi Pasca-Tayang (`Assets/dokumen/learnings/`)
+
+Setiap kali pengguna memberikan data analitik video baru setelah tayang, bantu susun dokumen pembelajaran baru dalam format Markdown untuk disimpan di `Assets/dokumen/learnings/` dengan mencatat metrik berikut:
 
 - **Jalur video** (A / B1 / B2), supaya performa antar jalur bisa dibandingkan.
 - `views, likes, comments, shares, saves, new_followers, avg_watch_s, avg_watch_pct, completion_pct, biggest_dropoff_at_s, like_peak_at_s, traffic_fyp_pct`

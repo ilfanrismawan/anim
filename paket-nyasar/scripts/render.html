@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf8><canvas id=k width=1080 height=1920></canvas>
+<script src=gambar.js></script><script src=adegan.js></script>
+<script>
+(async()=>{const P=new URLSearchParams(location.search),k=document.getElementById('k');
+try{await siapkan();await document.fonts.ready;
+const kirim=(u,b)=>fetch(u,{method:'POST',body:b});const blob=(q,ty)=>new Promise(r=>k.toBlob(r,ty,q));
+c=k.getContext('2d',{willReadFrequently:true});
+if(P.get('still')){for(const s of P.get('still').split(',')){gambarT(+s);await kirim('/still?t='+s,await blob(1,'image/png'))}}
+else for(const id of P.get('shots').split(',')){const s=SHOT.find(q=>q.id===id);const f0=Math.round(s.a*60),n=Math.round(s.z*60)-f0;await kirim('/mulai?id='+id+'&n='+n);
+ let antre=[];for(let i=0;i<n;i++){gambarS(s,i/60);const b=await blob(.96,'image/jpeg');antre.push(kirim('/f?id='+id+'&i='+i,b));if(antre.length>6)await antre.shift()}await Promise.all(antre);await kirim('/tutup?id='+id)}
+await kirim('/selesai')}catch(e){await fetch('/galat',{method:'POST',body:String(e.stack||e)})}})()
+</script>

@@ -1,0 +1,175 @@
+{
+  "canvas": [
+    1080,
+    1920
+  ],
+  "source_fps": 30,
+  "duration_ms": 67333,
+  "scenes": [
+    {
+      "id": "SC01",
+      "client_id": "media-1",
+      "start_ms": 0,
+      "duration_ms": 9833,
+      "source_start_ms": 0
+    },
+    {
+      "id": "SC02",
+      "client_id": "media-2",
+      "start_ms": 9833,
+      "duration_ms": 6367,
+      "source_start_ms": 0
+    },
+    {
+      "id": "SC03",
+      "client_id": "media-3",
+      "start_ms": 16200,
+      "duration_ms": 7400,
+      "source_start_ms": 0
+    },
+    {
+      "id": "SC04",
+      "client_id": "media-4",
+      "start_ms": 23600,
+      "duration_ms": 8233,
+      "source_start_ms": 0
+    },
+    {
+      "id": "SC05",
+      "client_id": "media-5",
+      "start_ms": 31833,
+      "duration_ms": 7567,
+      "source_start_ms": 0
+    },
+    {
+      "id": "SC06",
+      "client_id": "media-6",
+      "start_ms": 39400,
+      "duration_ms": 8267,
+      "source_start_ms": 0
+    },
+    {
+      "id": "SC07",
+      "client_id": "media-7",
+      "start_ms": 47667,
+      "duration_ms": 8200,
+      "source_start_ms": 0
+    },
+    {
+      "id": "SC08",
+      "client_id": "media-8",
+      "start_ms": 55867,
+      "duration_ms": 5700,
+      "source_start_ms": 0
+    },
+    {
+      "id": "SC09",
+      "client_id": "media-9",
+      "start_ms": 61567,
+      "duration_ms": 5766,
+      "source_start_ms": 0
+    }
+  ],
+  "voice_over": {
+    "client_id": "media-10",
+    "start_ms": 0,
+    "duration_ms": 67318,
+    "volume": 1
+  },
+  "caption_count": 141,
+  "caption_style": {
+    "font": "vimo://7314592902414340609",
+    "font_size": 8,
+    "alignment": 1,
+    "text_color": "#FFFFFFFF",
+    "border_color": "#000000FF",
+    "border_width": 0.08,
+    "border_alpha": 1
+  },
+  "caption_layout": {
+    "position_x": 0,
+    "position_y": -0.65,
+    "scale_x": 1,
+    "scale_y": 1,
+    "layer": 1
+  },
+  "transitions": [
+    {
+      "from": "SC02",
+      "to": "SC03",
+      "boundary_ms": 16200,
+      "duration_ms": 200,
+      "source": "vimo://7317281163750412801",
+      "title": "模糊横移 / blurred horizontal wipe"
+    },
+    {
+      "from": "SC04",
+      "to": "SC05",
+      "boundary_ms": 31833,
+      "duration_ms": 200,
+      "source": "vimo://7317281163750412801",
+      "title": "模糊横移 / blurred horizontal wipe"
+    },
+    {
+      "from": "SC06",
+      "to": "SC07",
+      "boundary_ms": 47667,
+      "duration_ms": 200,
+      "source": "vimo://7317281163750412801",
+      "title": "模糊横移 / blurred horizontal wipe"
+    },
+    {
+      "from": "SC08",
+      "to": "SC09",
+      "boundary_ms": 61567,
+      "duration_ms": 200,
+      "source": "vimo://7317281163750412801",
+      "title": "模糊横移 / blurred horizontal wipe"
+    }
+  ],
+  "sound_effects": [
+    {
+      "label": "soft placement click",
+      "source": "sid://6817658823637993473",
+      "start_ms": 2167,
+      "duration_ms": 1000,
+      "volume": 0.06
+    },
+    {
+      "label": "soft alignment click",
+      "source": "sid://6817658823637993473",
+      "start_ms": 51733,
+      "duration_ms": 1000,
+      "volume": 0.06
+    },
+    {
+      "label": "soft transition whoosh",
+      "source": "sid://6817674819585181698",
+      "start_ms": 15950,
+      "duration_ms": 1000,
+      "volume": 0.045
+    },
+    {
+      "label": "soft transition whoosh",
+      "source": "sid://6817674819585181698",
+      "start_ms": 31583,
+      "duration_ms": 1000,
+      "volume": 0.045
+    },
+    {
+      "label": "soft transition whoosh",
+      "source": "sid://6817674819585181698",
+      "start_ms": 47417,
+      "duration_ms": 1000,
+      "volume": 0.045
+    },
+    {
+      "label": "soft transition whoosh",
+      "source": "sid://6817674819585181698",
+      "start_ms": 61317,
+      "duration_ms": 1000,
+      "volume": 0.045
+    }
+  ],
+  "background_music": false
+}

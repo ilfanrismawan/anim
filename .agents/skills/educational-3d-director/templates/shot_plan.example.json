@@ -24,7 +24,16 @@
       "reveal_reason": "",
       "geometry_visibility_strategy": "",
       "scale_transition_strategy": "",
-      "orientation_anchor": "familiar object silhouette"
+      "orientation_anchor": "familiar object silhouette",
+      "shot_size": "MCU",
+      "angle": "eye level, 3/4 front",
+      "lens_mm": 50,
+      "subject_screen_pos": "eyes (0.667, 0.667) upper-right third",
+      "composition_rule": "thirds; look room to the left",
+      "foreground": "soft dark edge of table, lower-left third",
+      "negative_space": "left side, doorway in background",
+      "composition_start_end": "MS subject upper-right third -> MCU same point (dolly-in)",
+      "qc_komposisi": "thirds OK; subtitle band clear; no joint crop; 30deg from previous"
     }
   ]
 }

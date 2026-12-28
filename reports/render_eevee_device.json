@@ -1,0 +1,8 @@
+{
+  "renderer_get": "AMD 15D8:C9",
+  "vendor_get": "ATI Technologies Inc.",
+  "version_get": "4.6.0 Core Profile Context 25.8.1.250617",
+  "device_type_get": "AMD",
+  "backend_type_get": "OPENGL",
+  "preference_backend": "OPENGL"
+}

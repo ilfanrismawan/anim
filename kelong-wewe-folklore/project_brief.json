@@ -1,0 +1,27 @@
+{
+  "topic": "Kélong Wewe: kenapa dilarang main pas sareupna?",
+  "niche": "horror-folklore-sains",
+  "audience": "Remaja & dewasa muda Indonesia, banyak dari Jawa Barat (paham Sunda); bahasa tetap sederhana",
+  "language": "id-ID",
+  "narrative_question": "Kenapa cerita 'diculik kélong wewe' hampir selalu terjadi pas sareupna, dan kenapa anaknya ketemu di tempat aneh?",
+  "duration_seconds": 78.53,
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "stylized-realistic 3D kampung Sunda senja + pohon aren -> perjalanan ke dalam mata (retina) -> kembali ke gang; seram hanya lewat suasana",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": "voice over.mp3 (78.52 dtk, direkam pemilik channel 27 Nov 2026)",
+  "existing_assets_to_inspect": [
+    "(lihat asset_manifest.json)"
+  ],
+  "scientific_claims_to_verify": [
+    "research/claims.json"
+  ],
+  "production_status": "fase9_render_S01_selesai_menunggu_capcut",
+  "learnings_applied": "docs/learnings/2026-11-ketindihan-tiktok-performance.md",
+  "duration_decision": "1 video, perkiraan 85-95 dtk dengan tempo VO asli; melebihi target 40-55 dtk atas keputusan pemilik channel (cerita utuh). Mitigasi: teks pertanyaan inti sejak frame 1, label Petunjuk 1/2, jeda dirapatkan."
+}

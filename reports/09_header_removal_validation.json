@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "scene": "scenes/09_final_animation_clean.blend",
+  "overlay_enabled": false,
+  "objects": [
+    "TEXT09_title",
+    "TEXT09_subtitle",
+    "TEXT09_Backing"
+  ],
+  "tested_frames": [
+    1,
+    435,
+    688,
+    937,
+    1149,
+    1237,
+    1686
+  ],
+  "original_benchmark_archived": "renders/archive_with_header",
+  "original_source_assets_modified": false,
+  "first_native_final_frame": {
+    "path": "renders/final_frames/touchscreen_0001.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "visually_reviewed": true,
+    "permanent_header_visible": false
+  }
+}

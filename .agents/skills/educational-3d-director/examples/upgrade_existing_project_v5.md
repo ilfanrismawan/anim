@@ -1,3 +1,5 @@
+> Arsip. Langkah CapCut di bawah tidak berlaku lagi; perakitan memakai `references/editor-video.md`.
+
 # Upgrade existing 3D project to v5 camera system
 
 Codex: `$educational-3d-director` or Claude: `/educational-3d-director`

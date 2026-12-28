@@ -1,0 +1,30 @@
+{
+  "topic": "Bagaimana layar iPhone Duo bisa dilipat tanpa pecah?",
+  "niche": "electronics",
+  "audience": "Penonton TikTok/Reels Indonesia; bahasa setara anak 7 tahun",
+  "language": "id-ID",
+  "narrative_question": "Kenapa layar yang dilipat tidak pecah?",
+  "format": "mechanism reveal",
+  "duration_seconds": 75.067,
+  "duration_status": "provisional (no VO yet)",
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "stylized realistic educational 3D",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "assets": [
+    "assets/duo_exterior_v2.blend",
+    "assets/hinge_concept_v2.blend",
+    "assets/fold_layers_concept_v2.blend",
+    "assets/preview_lighting.blend",
+    "../Assets/02_human_hand.blend (user model)"
+  ],
+  "claims_register": "research/claims.json",
+  "voiceover_source": "belum ada; draf naskah di script/voiceover_id.md",
+  "production_status": "plan stage: script draft + shot plan; no shot cameras or renders yet",
+  "content_safety": "Tanpa CTA; tanpa klaim ketahanan lipat; mekanisme dalam ditandai konseptual"
+}

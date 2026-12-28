@@ -1,0 +1,942 @@
+{
+  "project": "ketindihan",
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "aspect": "9:16",
+  "total_frames": 4882,
+  "timing_status": "vo_aligned",
+  "render_engine": "BLENDER_EEVEE",
+  "vo_audio": "voice over ketindihan.mp3",
+  "render_handle_frames_recommended": 6,
+  "shots": [
+    {
+      "id": "S01",
+      "start_frame": 1,
+      "end_frame": 127,
+      "duration_s": 2.12,
+      "beat": "VO01",
+      "narration": "Kamu terbangun tengah malam. Matamu terbuka.",
+      "subject": "bed_kid",
+      "focal_target": "bed_kid",
+      "new_information": "Anak terbangun di kamar gelap bercahaya bulan",
+      "shot_size": "wide",
+      "angle_family": "top-down",
+      "camera_move": "locked-off",
+      "movement_family": "locked-off",
+      "camera_movement_reason": "Diam total membangun tegang; hanya kelopak mata yang bergerak",
+      "camera_angle_reason": "Dari atas tubuh kecil di kasur besar terasa rentan",
+      "movement_start": "kamar utuh, anak telentang di tengah",
+      "movement_end": "sama, mata terbuka",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut keras ke mata",
+      "orientation_anchor": "siluet kasur & jendela",
+      "assets": [
+        "SET_bedroom",
+        "CHR_kid"
+      ],
+      "claims": [
+        "c01"
+      ],
+      "camera": "CAM_S01",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Kamu terbangun tengah malam.",
+      "vo_speech_s": [
+        0.0,
+        2.12
+      ],
+      "vo_cut_s": [
+        0.0,
+        2.12
+      ]
+    },
+    {
+      "id": "S02",
+      "start_frame": 128,
+      "end_frame": 232,
+      "duration_s": 1.75,
+      "beat": "VO01",
+      "narration": "Kamu terbangun tengah malam. Matamu terbuka.",
+      "subject": "kid_eyes",
+      "focal_target": "kid_eyes",
+      "new_information": "Mata melirik kiri-kanan (mata tetap berfungsi)",
+      "shot_size": "extreme close-up",
+      "angle_family": "profile macro",
+      "camera_move": "locked-off",
+      "movement_family": "locked-off",
+      "camera_movement_reason": "Gerak mata harus terbaca jelas",
+      "camera_angle_reason": "Profil menunjukkan bola mata melirik",
+      "movement_start": "mata tertutup",
+      "movement_end": "mata melirik ke pojok kamar",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke tangan mengikuti usaha bergerak",
+      "orientation_anchor": "kelopak & bulu mata",
+      "assets": [
+        "CHR_kid"
+      ],
+      "claims": [
+        "c01",
+        "c05"
+      ],
+      "camera": "CAM_S02",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Matamu terbuka.",
+      "vo_speech_s": [
+        2.12,
+        3.74
+      ],
+      "vo_cut_s": [
+        2.12,
+        3.87
+      ]
+    },
+    {
+      "id": "S03",
+      "start_frame": 233,
+      "end_frame": 374,
+      "duration_s": 2.37,
+      "beat": "VO02",
+      "narration": "Tapi badanmu tidak bisa bergerak.",
+      "subject": "kid_hand",
+      "focal_target": "kid_hand",
+      "new_information": "Jari berusaha bergerak tapi hanya bergetar sangat kecil",
+      "shot_size": "close-up",
+      "angle_family": "high-angle over-table",
+      "camera_move": "slow dolly push",
+      "movement_family": "slow dolly push",
+      "camera_movement_reason": "Push-in menekankan usaha yang gagal",
+      "camera_angle_reason": "Tangan di atas selimut terbaca tanpa wajah",
+      "movement_start": "tangan + selimut",
+      "movement_end": "jari memenuhi frame",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke wajah",
+      "orientation_anchor": "pola selimut",
+      "assets": [
+        "CHR_kid",
+        "SET_bedroom"
+      ],
+      "claims": [
+        "c01"
+      ],
+      "camera": "CAM_S03",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Tapi badanmu tidak bisa bergerak.",
+      "vo_speech_s": [
+        4.0,
+        6.16
+      ],
+      "vo_cut_s": [
+        3.87,
+        6.23
+      ]
+    },
+    {
+      "id": "S04",
+      "start_frame": 375,
+      "end_frame": 670,
+      "duration_s": 4.93,
+      "beat": "VO03",
+      "narration": "Mau teriak, suaramu tidak keluar.",
+      "subject": "kid_mouth",
+      "focal_target": "kid_mouth",
+      "new_information": "Mulut terbuka sedikit tapi tak ada suara",
+      "shot_size": "medium close-up",
+      "angle_family": "front-on symmetry",
+      "camera_move": "locked-off",
+      "movement_family": "locked-off",
+      "camera_movement_reason": "Simetris & statis = rasa terjebak",
+      "camera_angle_reason": "Wajah menghadap kamera agar dekat dengan penonton",
+      "movement_start": "wajah tenang",
+      "movement_end": "mulut sedikit terbuka",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke POV",
+      "orientation_anchor": "bantal & wajah",
+      "assets": [
+        "CHR_kid"
+      ],
+      "claims": [
+        "c01"
+      ],
+      "camera": "CAM_S04",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Mau teriak, suaramu tidak keluar.",
+      "vo_speech_s": [
+        6.3,
+        10.84
+      ],
+      "vo_cut_s": [
+        6.23,
+        11.17
+      ]
+    },
+    {
+      "id": "S05",
+      "start_frame": 671,
+      "end_frame": 865,
+      "duration_s": 3.25,
+      "beat": "VO04",
+      "narration": "Rasanya ada sosok di pojok kamar. Dadamu terasa berat, seperti ditindih.",
+      "subject": "shadow_figure",
+      "focal_target": "shadow_figure",
+      "new_information": "Siluet buram muncul di pojok kamar (halusinasi)",
+      "shot_size": "medium",
+      "angle_family": "POV",
+      "camera_move": "slow dolly push",
+      "movement_family": "slow dolly push",
+      "camera_movement_reason": "Dorongan pelan meniru tatapan yang terpaku ke pojok",
+      "camera_angle_reason": "POV agar penonton ikut merasakan sensasinya",
+      "movement_start": "pojok gelap kosong",
+      "movement_end": "siluet buram terbentuk dari asap tipis",
+      "reveal_technique": "interior_pov",
+      "reveal_reason": "Penonton melihat dari dalam pengalaman anak",
+      "geometry_visibility_strategy": "Kamera di posisi mata; mesh kepala anak disembunyikan khusus shot ini (holdout/hide_render)",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke low-angle dada",
+      "orientation_anchor": "lemari & jendela",
+      "assets": [
+        "SET_bedroom",
+        "FX_shadow_figure"
+      ],
+      "claims": [
+        "c06"
+      ],
+      "camera": "CAM_S05",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Rasanya ada sosok di pojok kamar.",
+      "vo_speech_s": [
+        11.5,
+        14.3
+      ],
+      "vo_cut_s": [
+        11.17,
+        14.42
+      ]
+    },
+    {
+      "id": "S06",
+      "start_frame": 866,
+      "end_frame": 1100,
+      "duration_s": 3.92,
+      "beat": "VO04",
+      "narration": "Rasanya ada sosok di pojok kamar. Dadamu terasa berat, seperti ditindih.",
+      "subject": "chest_weight",
+      "focal_target": "chest_weight",
+      "new_information": "Bayangan gelap menekan dada; selimut sedikit tertekan",
+      "shot_size": "medium",
+      "angle_family": "low-angle hero",
+      "camera_move": "locked-off",
+      "movement_family": "locked-off",
+      "camera_movement_reason": "Diam setelah POV untuk orientasi",
+      "camera_angle_reason": "Dari kaki kasur, beban di dada terlihat besar",
+      "movement_start": "dada + selimut",
+      "movement_end": "asap gelap mengendap di dada",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke wide",
+      "orientation_anchor": "ujung kasur & kaki",
+      "assets": [
+        "CHR_kid",
+        "FX_shadow_figure"
+      ],
+      "claims": [
+        "c06"
+      ],
+      "camera": "CAM_S06",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Dadamu terasa berat, seperti ditindih.",
+      "vo_speech_s": [
+        14.54,
+        18.1
+      ],
+      "vo_cut_s": [
+        14.42,
+        18.34
+      ]
+    },
+    {
+      "id": "S07",
+      "start_frame": 1101,
+      "end_frame": 1427,
+      "duration_s": 5.45,
+      "beat": "VO05",
+      "narration": "Banyak orang menyebutnya ketindihan. Dulu, orang mengira itu makhluk gaib.",
+      "subject": "room_wide",
+      "focal_target": "room_wide",
+      "new_information": "Bayangan seperti makhluk menindih (gambaran kepercayaan lama), lalu memudar",
+      "shot_size": "wide",
+      "angle_family": "rear 3/4",
+      "camera_move": "crane/pedestal up",
+      "movement_family": "crane/pedestal up",
+      "camera_movement_reason": "Naik ke langit-langit memberi jarak dari 'cerita gaib'",
+      "camera_angle_reason": "Belakang-samping menampilkan anak, bayangan, kamar sekaligus",
+      "movement_start": "setinggi kasur",
+      "movement_end": "dari langit-langit, bayangan menipis",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "match-cut ke dahi",
+      "orientation_anchor": "kamar utuh",
+      "assets": [
+        "SET_bedroom",
+        "CHR_kid",
+        "FX_shadow_figure"
+      ],
+      "claims": [
+        "c10"
+      ],
+      "camera": "CAM_S07",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Banyak orang menyebutnya ketindihan. Dulu, orang mengira itu makhluk gaib.",
+      "vo_speech_s": [
+        18.58,
+        23.62
+      ],
+      "vo_cut_s": [
+        18.34,
+        23.78
+      ]
+    },
+    {
+      "id": "S08",
+      "start_frame": 1428,
+      "end_frame": 1642,
+      "duration_s": 3.58,
+      "beat": "VO06",
+      "narration": "Padahal, semua ini terjadi di dalam kepalamu sendiri.",
+      "subject": "kid_head",
+      "focal_target": "kid_head",
+      "new_information": "Kamera menembus kepala menuju otak (pindah skala)",
+      "shot_size": "close-up",
+      "angle_family": "diagonal reveal",
+      "camera_move": "push-through",
+      "movement_family": "push-through",
+      "camera_movement_reason": "Masuk ke tempat kejadian yang sebenarnya",
+      "camera_angle_reason": "Diagonal dari atas dahi menuju pusat kepala",
+      "movement_start": "dahi anak",
+      "movement_end": "otak stilisasi utuh di tengah",
+      "reveal_technique": "micro_flythrough",
+      "reveal_reason": "Inti pesan: kejadiannya di dalam kepala, bukan di kamar",
+      "geometry_visibility_strategy": "Cutaway kepala khusus shot; berpindah ke set otak berskala besar dengan pose kamera yang cocok",
+      "scale_transition_strategy": "Match di tengah shot: dahi ke permukaan otak, landmark sejajar di frame",
+      "transition_intent": "cut ke cross-section",
+      "orientation_anchor": "bentuk kepala/otak",
+      "assets": [
+        "CHR_kid",
+        "ASSET_neuro:NEURO_brain"
+      ],
+      "claims": [
+        "c03"
+      ],
+      "camera": "CAM_S08",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Padahal, semua ini terjadi di dalam kepalamu sendiri.",
+      "vo_speech_s": [
+        23.94,
+        27.36
+      ],
+      "vo_cut_s": [
+        23.78,
+        27.36
+      ]
+    },
+    {
+      "id": "S09",
+      "start_frame": 1643,
+      "end_frame": 1833,
+      "duration_s": 3.18,
+      "beat": "VO07",
+      "narration": "Waktu tidur nyenyak, kita bermimpi.",
+      "subject": "brain_dream",
+      "focal_target": "brain_dream",
+      "new_information": "Bagian otak menyala lembut = sedang bermimpi",
+      "shot_size": "medium",
+      "angle_family": "side-on cross-section",
+      "camera_move": "locked-off",
+      "movement_family": "locked-off",
+      "camera_movement_reason": "Diam setelah flythrough agar posisi dipahami",
+      "camera_angle_reason": "Potongan samping menampilkan otak & batang otak",
+      "movement_start": "otak redup",
+      "movement_end": "pola cahaya mimpi bergerak",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke kasur",
+      "orientation_anchor": "siluet otak + batang otak",
+      "assets": [
+        "ASSET_neuro:NEURO_brain"
+      ],
+      "claims": [
+        "c02"
+      ],
+      "camera": "CAM_S09",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Waktu tidur nyenyak, kita bermimpi.",
+      "vo_speech_s": [
+        27.36,
+        30.46
+      ],
+      "vo_cut_s": [
+        27.36,
+        30.55
+      ]
+    },
+    {
+      "id": "S10",
+      "start_frame": 1834,
+      "end_frame": 2140,
+      "duration_s": 5.12,
+      "beat": "VO08",
+      "narration": "Supaya badan tidak ikut lari saat bermimpi, otak membuat otot kita lemas sebentar.",
+      "subject": "dream_vs_body",
+      "focal_target": "dream_vs_body",
+      "new_information": "Anak dalam mimpi berlari (proyeksi transparan), tubuh asli tetap lemas",
+      "shot_size": "medium wide",
+      "angle_family": "eye-level three-quarter",
+      "camera_move": "lateral truck",
+      "movement_family": "lateral truck",
+      "camera_movement_reason": "Truck mengikuti lari proyeksi; tubuh asli diam sebagai kontras",
+      "camera_angle_reason": "Tiga perempat memisahkan dua lapis dengan jelas",
+      "movement_start": "tubuh tidur + proyeksi mulai lari",
+      "movement_end": "proyeksi berlari di udara, tubuh diam",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke batang otak",
+      "orientation_anchor": "kasur",
+      "assets": [
+        "CHR_kid",
+        "FX_dream_projection"
+      ],
+      "claims": [
+        "c02"
+      ],
+      "camera": "CAM_S10",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Supaya badan tidak ikut lari saat bermimpi, otak membuat otot kita lemas sebentar.",
+      "vo_speech_s": [
+        30.64,
+        35.54
+      ],
+      "vo_cut_s": [
+        30.55,
+        35.67
+      ]
+    },
+    {
+      "id": "S11",
+      "start_frame": 2141,
+      "end_frame": 2281,
+      "duration_s": 2.35,
+      "beat": "VO09",
+      "narration": "Dari batang otak, dikirim pesan penahan ke saraf penggerak otot: \"diam dulu, ya.\"",
+      "subject": "signal_path",
+      "focal_target": "signal_path",
+      "new_information": "Pesan penahan berjalan dari batang otak turun lewat sumsum tulang belakang ke saraf penggerak kaki; saraf ke otot paha tetap redup",
+      "shot_size": "medium",
+      "angle_family": "isometric exploded assembly",
+      "camera_move": "follow target",
+      "movement_family": "follow target",
+      "camera_movement_reason": "Mengikuti sinyal agar urutan sebab-akibat terlihat",
+      "camera_angle_reason": "Isometrik memuat otak, tulang belakang, kaki dalam satu ruang",
+      "movement_start": "batang otak",
+      "movement_end": "saraf penggerak di sumsum (pinggang) + saraf paha redup",
+      "reveal_technique": "signal_follow",
+      "reveal_reason": "Menunjukkan dari mana dan ke mana pesan penahan pergi (skema, bukan benda nyata)",
+      "geometry_visibility_strategy": "Tubuh anak versi x-ray khusus shot; hanya jalur saraf yang padat",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke makro saraf",
+      "orientation_anchor": "garis tulang belakang",
+      "assets": [
+        "ASSET_neuro:NEURO_path",
+        "ASSET_neuro:NEURO_brain",
+        "CHR_kid_xray"
+      ],
+      "claims": [
+        "c04"
+      ],
+      "camera": "CAM_S11",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Dari batang otak, dikirim pesan penahan",
+      "vo_speech_s": [
+        35.8,
+        38.02
+      ],
+      "vo_cut_s": [
+        35.67,
+        38.02
+      ]
+    },
+    {
+      "id": "S12",
+      "start_frame": 2282,
+      "end_frame": 2447,
+      "duration_s": 2.77,
+      "beat": "VO09",
+      "narration": "Dari batang otak, dikirim pesan penahan ke saraf penggerak otot: \"diam dulu, ya.\"",
+      "subject": "motor_neuron",
+      "focal_target": "motor_neuron",
+      "new_information": "Pesan penahan sampai di saraf penggerak; gerbang di pangkal sarafnya menutup, jadi tak ada sinyal ke otot dan serat otot tetap lemas",
+      "shot_size": "extreme close-up",
+      "angle_family": "profile macro",
+      "camera_move": "locked-off",
+      "movement_family": "locked-off",
+      "camera_movement_reason": "Detail kecil butuh bingkai tenang",
+      "camera_angle_reason": "Profil memperlihatkan saraf penggerak, gerbang, dan serat otot dalam satu bingkai",
+      "movement_start": "pesan penahan dilepas",
+      "movement_end": "gerbang tertutup, serat lemas",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke diagram pagi",
+      "orientation_anchor": "sambungan saraf",
+      "assets": [
+        "ASSET_neuro:NEURO_synapse"
+      ],
+      "claims": [
+        "c04"
+      ],
+      "camera": "CAM_S12",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "ke saraf penggerak otot: \"diam dulu, ya.\"",
+      "vo_speech_s": [
+        38.02,
+        40.5
+      ],
+      "vo_cut_s": [
+        38.02,
+        40.79
+      ]
+    },
+    {
+      "id": "S13",
+      "start_frame": 2448,
+      "end_frame": 2674,
+      "duration_s": 3.78,
+      "beat": "VO10",
+      "narration": "Biasanya, saat kita bangun, penahan itu langsung lepas.",
+      "subject": "wake_normal",
+      "focal_target": "wake_normal",
+      "new_information": "Bangun normal: pesan penahan berhenti, gerbang saraf penggerak terbuka bersamaan dengan mata membuka",
+      "shot_size": "medium",
+      "angle_family": "top-down orthographic",
+      "camera_move": "crane/pedestal down",
+      "movement_family": "crane/pedestal down",
+      "camera_movement_reason": "Turun pelan; suasana pagi menenangkan sebelum 'glitch'",
+      "camera_angle_reason": "Ortografis dari atas = skema bersih dua kejadian",
+      "movement_start": "ortho tinggi",
+      "movement_end": "lebih dekat, anak meregangkan tangan",
+      "reveal_technique": "perspective_morph",
+      "reveal_reason": "Pindah dari dunia nyata ke tampilan skema",
+      "geometry_visibility_strategy": "Shot terpisah dengan kamera ortho; ukuran tubuh di frame dicocokkan dengan shot sebelumnya",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke x-ray",
+      "orientation_anchor": "kasur + cahaya pagi",
+      "assets": [
+        "CHR_kid_xray",
+        "ASSET_neuro:NEURO_brain",
+        "ASSET_neuro:NEURO_path",
+        "SET_bedroom_morning"
+      ],
+      "claims": [
+        "c03"
+      ],
+      "camera": "CAM_S13",
+      "lens_mm_or_ortho": "ortho",
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Biasanya, saat kita bangun, penahan itu langsung lepas.",
+      "vo_speech_s": [
+        41.08,
+        44.38
+      ],
+      "vo_cut_s": [
+        40.79,
+        44.57
+      ]
+    },
+    {
+      "id": "S14",
+      "start_frame": 2675,
+      "end_frame": 2935,
+      "duration_s": 4.35,
+      "beat": "VO11",
+      "narration": "Tapi kadang, pikiran sudah bangun duluan, otot masih tertahan.",
+      "subject": "head_neck",
+      "focal_target": "head_neck",
+      "new_information": "Otak sudah 'bangun' (menyala hangat), tapi batang otak masih mengirim pesan penahan dan gerbang saraf penggerak di leher masih tertutup",
+      "shot_size": "close-up",
+      "angle_family": "eye-level three-quarter",
+      "camera_move": "small arc orbit",
+      "movement_family": "small arc orbit",
+      "camera_movement_reason": "Arc kecil memperlihatkan otak lalu leher",
+      "camera_angle_reason": "Tiga perempat menjaga otak & batang otak dalam satu frame",
+      "movement_start": "otak menyala",
+      "movement_end": "batang otak bercahaya + gerbang leher tertutup",
+      "reveal_technique": "xray_orbit",
+      "reveal_reason": "Inti glitch: bangun dan penahan tidak sinkron",
+      "geometry_visibility_strategy": "Material override kulit/kepala jadi transparan khusus shot; saraf tetap padat",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke dada",
+      "orientation_anchor": "profil kepala",
+      "assets": [
+        "CHR_kid_xray",
+        "ASSET_neuro:NEURO_brain"
+      ],
+      "claims": [
+        "c03"
+      ],
+      "camera": "CAM_S14",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Tapi kadang, pikiran sudah bangun duluan, otot masih tertahan.",
+      "vo_speech_s": [
+        44.76,
+        48.68
+      ],
+      "vo_cut_s": [
+        44.57,
+        48.91
+      ]
+    },
+    {
+      "id": "S15",
+      "start_frame": 2936,
+      "end_frame": 3163,
+      "duration_s": 3.8,
+      "beat": "VO12",
+      "narration": "Matamu tetap bisa melirik. Otot napasmu juga tetap bekerja.",
+      "subject": "chest_diaphragm",
+      "focal_target": "chest_diaphragm",
+      "new_information": "Dada naik-turun, diafragma tetap bergerak",
+      "shot_size": "medium close-up",
+      "angle_family": "side-on cross-section",
+      "camera_move": "locked-off",
+      "movement_family": "locked-off",
+      "camera_movement_reason": "Kamera diam agar napas jelas terbaca",
+      "camera_angle_reason": "Potongan samping menampilkan diafragma",
+      "movement_start": "dada mengembang",
+      "movement_end": "dada mengempis, ritme stabil",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke OTS",
+      "orientation_anchor": "dada & selimut",
+      "assets": [
+        "CHR_kid_xray",
+        "ASSET_diaphragm"
+      ],
+      "claims": [
+        "c05"
+      ],
+      "camera": "CAM_S15",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Matamu tetap bisa melirik. Otot napasmu juga tetap bekerja.",
+      "vo_speech_s": [
+        49.14,
+        52.72
+      ],
+      "vo_cut_s": [
+        48.91,
+        52.72
+      ]
+    },
+    {
+      "id": "S16",
+      "start_frame": 3164,
+      "end_frame": 3497,
+      "duration_s": 5.57,
+      "beat": "VO13",
+      "narration": "Otak yang masih setengah bermimpi membuat rasa berat dan bayangan yang terasa nyata.",
+      "subject": "shadow_origin",
+      "focal_target": "shadow_origin",
+      "new_information": "Sosok bayangan ternyata terbuat dari partikel yang mengalir dari kepala anak",
+      "shot_size": "medium",
+      "angle_family": "over-the-shoulder",
+      "camera_move": "reverse dolly reveal",
+      "movement_family": "reverse dolly reveal",
+      "camera_movement_reason": "Mundur dari sosok ke kepala anak untuk menyambung sumbernya",
+      "camera_angle_reason": "Dari balik bahu, sosok & kepala segaris",
+      "movement_start": "close sosok",
+      "movement_end": "kepala anak + aliran partikel ke sosok",
+      "reveal_technique": "reverse_causality",
+      "reveal_reason": "Menelusuri bayangan kembali ke sumbernya: otak yang setengah bermimpi (perumpamaan)",
+      "geometry_visibility_strategy": "Partikel FX dianimasikan dari kepala ke sosok",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke tangan",
+      "orientation_anchor": "pojok kamar & bahu",
+      "assets": [
+        "FX_shadow_figure",
+        "FX_dream_particles",
+        "CHR_kid"
+      ],
+      "claims": [
+        "c06"
+      ],
+      "camera": "CAM_S16",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Otak yang masih setengah bermimpi membuat rasa berat dan bayangan yang terasa nyata.",
+      "vo_speech_s": [
+        52.72,
+        57.92
+      ],
+      "vo_cut_s": [
+        52.72,
+        58.28
+      ]
+    },
+    {
+      "id": "S17",
+      "start_frame": 3498,
+      "end_frame": 3902,
+      "duration_s": 6.75,
+      "beat": "VO14",
+      "narration": "Kabar baiknya, ini tidak berbahaya. Biasanya hilang sendiri, dalam beberapa detik sampai beberapa menit.",
+      "subject": "kid_wakes",
+      "focal_target": "kid_wakes",
+      "new_information": "Gerbang terbuka, jari bergerak, anak duduk; bayangan hilang, cahaya menghangat",
+      "shot_size": "medium",
+      "angle_family": "low-angle hero",
+      "camera_move": "crane/pedestal up",
+      "movement_family": "crane/pedestal up",
+      "camera_movement_reason": "Naik bersama anak yang duduk = lega",
+      "camera_angle_reason": "Low-angle membuat anak terlihat kuat kembali",
+      "movement_start": "anak terbaring",
+      "movement_end": "anak duduk, lampu hangat",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke top-down",
+      "orientation_anchor": "kasur & lampu tidur",
+      "assets": [
+        "CHR_kid",
+        "SET_bedroom"
+      ],
+      "claims": [
+        "c07",
+        "c08"
+      ],
+      "camera": "CAM_S17",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Kabar baiknya, ini tidak berbahaya. Biasanya hilang sendiri, dalam beberapa detik sampai beberapa menit.",
+      "vo_speech_s": [
+        58.64,
+        64.96
+      ],
+      "vo_cut_s": [
+        58.28,
+        65.04
+      ]
+    },
+    {
+      "id": "S18",
+      "start_frame": 3903,
+      "end_frame": 4249,
+      "duration_s": 5.78,
+      "beat": "VO15",
+      "narration": "Ketindihan lebih sering datang kalau kita kurang tidur, jam tidur berantakan, atau tidur telentang.",
+      "subject": "risk_props",
+      "focal_target": "risk_props",
+      "new_information": "Jam larut, jadwal berantakan, tidur telentang lalu berganti miring",
+      "shot_size": "wide",
+      "angle_family": "top-down",
+      "camera_move": "locked-off",
+      "movement_family": "locked-off",
+      "camera_movement_reason": "Props berganti tanpa gerak kamera",
+      "camera_angle_reason": "Top-down mengulang S01 agar terasa sebagai pelajaran",
+      "movement_start": "jam 02.00 + anak telentang",
+      "movement_end": "anak tidur miring, kamar rapi",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke momen orang tua",
+      "orientation_anchor": "komposisi S01",
+      "assets": [
+        "SET_bedroom",
+        "CHR_kid",
+        "PROP_clock",
+        "PROP_gadget"
+      ],
+      "claims": [
+        "c09"
+      ],
+      "camera": "CAM_S18",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Ketindihan lebih sering datang kalau kita kurang tidur, jam tidur berantakan, atau tidur telentang.",
+      "vo_speech_s": [
+        65.12,
+        70.6
+      ],
+      "vo_cut_s": [
+        65.04,
+        70.81
+      ]
+    },
+    {
+      "id": "S19",
+      "start_frame": 4250,
+      "end_frame": 4537,
+      "duration_s": 4.8,
+      "beat": "VO16",
+      "narration": "Kalau sering terjadi dan bikin takut tidur, ceritakan ke orang tua atau dokter.",
+      "subject": "kid_parent",
+      "focal_target": "kid_parent",
+      "new_information": "Anak duduk di kasur bercerita kepada orang tua",
+      "shot_size": "medium wide",
+      "angle_family": "eye-level three-quarter",
+      "camera_move": "slow dolly push",
+      "movement_family": "slow dolly push",
+      "camera_movement_reason": "Dorongan pelan ke momen hangat",
+      "camera_angle_reason": "Setinggi mata anak = rasa aman",
+      "movement_start": "dua tokoh",
+      "movement_end": "wajah tenang anak",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "cut ke luar jendela",
+      "orientation_anchor": "lampu tidur",
+      "assets": [
+        "CHR_kid",
+        "CHR_parent",
+        "SET_bedroom"
+      ],
+      "claims": [
+        "c11"
+      ],
+      "camera": "CAM_S19",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Kalau sering terjadi dan bikin takut tidur, ceritakan ke orang tua atau dokter.",
+      "vo_speech_s": [
+        71.02,
+        75.48
+      ],
+      "vo_cut_s": [
+        70.81,
+        75.61
+      ]
+    },
+    {
+      "id": "S20",
+      "start_frame": 4538,
+      "end_frame": 4882,
+      "duration_s": 5.75,
+      "beat": "VO17",
+      "narration": "Jadi, yang menindihmu bukan hantu. Itu otakmu yang belum selesai bangun.",
+      "subject": "house_night",
+      "focal_target": "house_night",
+      "new_information": "Kamera mundur keluar jendela; rumah tenang di bawah bulan",
+      "shot_size": "wide",
+      "angle_family": "wide establishing",
+      "camera_move": "reverse dolly pullback",
+      "movement_family": "reverse dolly pullback",
+      "camera_movement_reason": "Mundur menutup cerita, skala kembali normal",
+      "camera_angle_reason": "Dari luar, kamar menjadi satu jendela kecil yang hangat",
+      "movement_start": "dalam kamar",
+      "movement_end": "rumah + bulan",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "transition_intent": "akhir; fade di CapCut",
+      "orientation_anchor": "jendela kamar",
+      "assets": [
+        "SET_bedroom",
+        "SET_house_exterior"
+      ],
+      "claims": [
+        "c03"
+      ],
+      "camera": "CAM_S20",
+      "lens_mm_or_ortho": null,
+      "fact_status": "verified/qualified - lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words; listen-check pending)",
+      "vo_text_spoken_here": "Jadi, yang menindihmu bukan hantu. Itu otakmu yang belum selesai bangun.",
+      "vo_speech_s": [
+        75.74,
+        80.54
+      ],
+      "vo_cut_s": [
+        75.61,
+        81.371
+      ]
+    }
+  ]
+}

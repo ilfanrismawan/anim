@@ -1,0 +1,1232 @@
+{
+ "method": "Local faster-whisper small int8 forced alignment of the shot-plan narration, per shot window +/-0.25 s.",
+ "vo": "D:\\Anim\\Voice Over Holder Motor Bisa Merusak Kamera iPhone.mp3",
+ "duration_s": 81.4759375,
+ "words": [
+  {
+   "shot": "SHOT_01",
+   "text": "Kamera",
+   "start": 0.0,
+   "end": 0.44,
+   "probability": 0.464
+  },
+  {
+   "shot": "SHOT_01",
+   "text": "ipon",
+   "start": 0.44,
+   "end": 0.88,
+   "probability": 0.7346
+  },
+  {
+   "shot": "SHOT_01",
+   "text": "bisa",
+   "start": 0.88,
+   "end": 1.08,
+   "probability": 0.9186
+  },
+  {
+   "shot": "SHOT_01",
+   "text": "rusak,",
+   "start": 1.08,
+   "end": 1.88,
+   "probability": 0.2392
+  },
+  {
+   "shot": "SHOT_01",
+   "text": "gara-gara",
+   "start": 1.88,
+   "end": 2.52,
+   "probability": 0.8426
+  },
+  {
+   "shot": "SHOT_01",
+   "text": "pasang",
+   "start": 2.52,
+   "end": 2.82,
+   "probability": 0.9941
+  },
+  {
+   "shot": "SHOT_01",
+   "text": "ipon",
+   "start": 2.82,
+   "end": 3.1,
+   "probability": 0.9954
+  },
+  {
+   "shot": "SHOT_01",
+   "text": "pake",
+   "start": 3.1,
+   "end": 3.34,
+   "probability": 0.7344
+  },
+  {
+   "shot": "SHOT_01",
+   "text": "holder",
+   "start": 3.34,
+   "end": 3.62,
+   "probability": 0.9774
+  },
+  {
+   "shot": "SHOT_01",
+   "text": "di",
+   "start": 3.62,
+   "end": 3.84,
+   "probability": 0.95
+  },
+  {
+   "shot": "SHOT_01",
+   "text": "motor?",
+   "start": 3.84,
+   "end": 4.25,
+   "probability": 0.2795
+  },
+  {
+   "shot": "SHOT_02",
+   "text": "INNAMMAA",
+   "start": 4.25,
+   "end": 5.51,
+   "probability": 0.3109
+  },
+  {
+   "shot": "SHOT_02",
+   "text": "SYUDUDUU!!",
+   "start": 5.51,
+   "end": 6.35,
+   "probability": 0.1294
+  },
+  {
+   "shot": "SHOT_03",
+   "text": "Kita",
+   "start": 6.35,
+   "end": 7.25,
+   "probability": 0.8394
+  },
+  {
+   "shot": "SHOT_03",
+   "text": "sering",
+   "start": 7.25,
+   "end": 7.67,
+   "probability": 0.9947
+  },
+  {
+   "shot": "SHOT_03",
+   "text": "memasang",
+   "start": 7.67,
+   "end": 8.09,
+   "probability": 0.9717
+  },
+  {
+   "shot": "SHOT_03",
+   "text": "iPhone",
+   "start": 8.09,
+   "end": 8.35,
+   "probability": 0.0139
+  },
+  {
+   "shot": "SHOT_03",
+   "text": "di",
+   "start": 8.35,
+   "end": 8.57,
+   "probability": 0.9249
+  },
+  {
+   "shot": "SHOT_03",
+   "text": "setang",
+   "start": 8.57,
+   "end": 9.01,
+   "probability": 0.9774
+  },
+  {
+   "shot": "SHOT_03",
+   "text": "eukeur",
+   "start": 9.01,
+   "end": 9.33,
+   "probability": 0.0532
+  },
+  {
+   "shot": "SHOT_03",
+   "text": "melihat",
+   "start": 9.33,
+   "end": 9.63,
+   "probability": 0.9889
+  },
+  {
+   "shot": "SHOT_03",
+   "text": "peta.",
+   "start": 9.63,
+   "end": 10.05,
+   "probability": 0.8468
+  },
+  {
+   "shot": "SHOT_04",
+   "text": "Ponselna",
+   "start": 10.05,
+   "end": 11.07,
+   "probability": 0.5347
+  },
+  {
+   "shot": "SHOT_04",
+   "text": "terjepit",
+   "start": 11.07,
+   "end": 11.59,
+   "probability": 0.4189
+  },
+  {
+   "shot": "SHOT_04",
+   "text": "rapat.",
+   "start": 11.59,
+   "end": 11.95,
+   "probability": 0.4035
+  },
+  {
+   "shot": "SHOT_05",
+   "text": "Tapi",
+   "start": 11.95,
+   "end": 12.77,
+   "probability": 0.34
+  },
+  {
+   "shot": "SHOT_05",
+   "text": "getaran",
+   "start": 12.77,
+   "end": 13.27,
+   "probability": 0.6864
+  },
+  {
+   "shot": "SHOT_05",
+   "text": "mesin",
+   "start": 13.27,
+   "end": 13.63,
+   "probability": 0.9479
+  },
+  {
+   "shot": "SHOT_05",
+   "text": "bisa",
+   "start": 13.63,
+   "end": 13.81,
+   "probability": 0.974
+  },
+  {
+   "shot": "SHOT_05",
+   "text": "ngilu",
+   "start": 13.81,
+   "end": 14.39,
+   "probability": 0.6063
+  },
+  {
+   "shot": "SHOT_05",
+   "text": "sampe",
+   "start": 14.39,
+   "end": 14.69,
+   "probability": 0.5198
+  },
+  {
+   "shot": "SHOT_05",
+   "text": "ke",
+   "start": 14.69,
+   "end": 14.77,
+   "probability": 0.9862
+  },
+  {
+   "shot": "SHOT_05",
+   "text": "kamera.",
+   "start": 14.77,
+   "end": 15.15,
+   "probability": 0.8445
+  },
+  {
+   "shot": "SHOT_06",
+   "text": "Memangnyah,",
+   "start": 15.15,
+   "end": 16.81,
+   "probability": 0.1659
+  },
+  {
+   "shot": "SHOT_06",
+   "text": "apa",
+   "start": 16.81,
+   "end": 17.19,
+   "probability": 0.8753
+  },
+  {
+   "shot": "SHOT_06",
+   "text": "yang",
+   "start": 17.19,
+   "end": 17.37,
+   "probability": 0.9593
+  },
+  {
+   "shot": "SHOT_06",
+   "text": "adah",
+   "start": 17.37,
+   "end": 17.63,
+   "probability": 0.2848
+  },
+  {
+   "shot": "SHOT_06",
+   "text": "di",
+   "start": 17.63,
+   "end": 17.69,
+   "probability": 0.4591
+  },
+  {
+   "shot": "SHOT_06",
+   "text": "dalamnyah?",
+   "start": 17.69,
+   "end": 18.25,
+   "probability": 0.5726
+  },
+  {
+   "shot": "SHOT_07",
+   "text": "Innamaqolli",
+   "start": 18.25,
+   "end": 19.79,
+   "probability": 0.2679
+  },
+  {
+   "shot": "SHOT_07",
+   "text": "Innammaaaqollaa",
+   "start": 19.79,
+   "end": 21.43,
+   "probability": 0.353
+  },
+  {
+   "shot": "SHOT_07",
+   "text": "aistamae",
+   "start": 21.43,
+   "end": 22.15,
+   "probability": 0.2508
+  },
+  {
+   "shot": "SHOT_07",
+   "text": "bieinaya",
+   "start": 22.15,
+   "end": 22.79,
+   "probability": 0.3925
+  },
+  {
+   "shot": "SHOT_08",
+   "text": "Pada",
+   "start": 22.85,
+   "end": 23.51,
+   "probability": 0.8725
+  },
+  {
+   "shot": "SHOT_08",
+   "text": "beberapa",
+   "start": 23.51,
+   "end": 23.95,
+   "probability": 0.9987
+  },
+  {
+   "shot": "SHOT_08",
+   "text": "kamera",
+   "start": 23.95,
+   "end": 24.23,
+   "probability": 0.9951
+  },
+  {
+   "shot": "SHOT_08",
+   "text": "iPhone,",
+   "start": 24.23,
+   "end": 25.01,
+   "probability": 0.0302
+  },
+  {
+   "shot": "SHOT_08",
+   "text": "ada",
+   "start": 25.01,
+   "end": 25.19,
+   "probability": 0.9786
+  },
+  {
+   "shot": "SHOT_08",
+   "text": "bagian",
+   "start": 25.19,
+   "end": 25.57,
+   "probability": 0.9971
+  },
+  {
+   "shot": "SHOT_08",
+   "text": "kecil",
+   "start": 25.57,
+   "end": 25.97,
+   "probability": 0.9959
+  },
+  {
+   "shot": "SHOT_08",
+   "text": "yang",
+   "start": 25.97,
+   "end": 26.07,
+   "probability": 0.9932
+  },
+  {
+   "shot": "SHOT_08",
+   "text": "bisa",
+   "start": 26.07,
+   "end": 26.39,
+   "probability": 0.9921
+  },
+  {
+   "shot": "SHOT_08",
+   "text": "bergerak.",
+   "start": 26.39,
+   "end": 26.65,
+   "probability": 0.9637
+  },
+  {
+   "shot": "SHOT_09",
+   "text": "Saat",
+   "start": 26.65,
+   "end": 27.55,
+   "probability": 0.7004
+  },
+  {
+   "shot": "SHOT_09",
+   "text": "tangan",
+   "start": 27.55,
+   "end": 27.69,
+   "probability": 0.3189
+  },
+  {
+   "shot": "SHOT_09",
+   "text": "sedikit",
+   "start": 27.69,
+   "end": 28.03,
+   "probability": 0.9963
+  },
+  {
+   "shot": "SHOT_09",
+   "text": "bergoyang,",
+   "start": 28.03,
+   "end": 28.81,
+   "probability": 0.6374
+  },
+  {
+   "shot": "SHOT_09",
+   "text": "kamera",
+   "start": 28.81,
+   "end": 29.13,
+   "probability": 0.9854
+  },
+  {
+   "shot": "SHOT_09",
+   "text": "merasakannya.",
+   "start": 29.13,
+   "end": 29.85,
+   "probability": 0.6709
+  },
+  {
+   "shot": "SHOT_10",
+   "text": "Lalu,",
+   "start": 29.85,
+   "end": 30.85,
+   "probability": 0.5108
+  },
+  {
+   "shot": "SHOT_10",
+   "text": "lensa",
+   "start": 30.85,
+   "end": 31.33,
+   "probability": 0.8587
+  },
+  {
+   "shot": "SHOT_10",
+   "text": "bergeser",
+   "start": 31.33,
+   "end": 31.93,
+   "probability": 0.9677
+  },
+  {
+   "shot": "SHOT_10",
+   "text": "untuk",
+   "start": 31.93,
+   "end": 32.15,
+   "probability": 0.9819
+  },
+  {
+   "shot": "SHOT_10",
+   "text": "membantu",
+   "start": 32.15,
+   "end": 32.61,
+   "probability": 0.9931
+  },
+  {
+   "shot": "SHOT_10",
+   "text": "gambar",
+   "start": 32.61,
+   "end": 33.07,
+   "probability": 0.9986
+  },
+  {
+   "shot": "SHOT_10",
+   "text": "tetap",
+   "start": 33.07,
+   "end": 33.47,
+   "probability": 0.49
+  },
+  {
+   "shot": "SHOT_10",
+   "text": "stabil.",
+   "start": 33.47,
+   "end": 33.85,
+   "probability": 0.929
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "Bayangkan",
+   "start": 33.85,
+   "end": 34.91,
+   "probability": 0.9193
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "kamu",
+   "start": 34.91,
+   "end": 35.37,
+   "probability": 0.4743
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "ngageser",
+   "start": 35.37,
+   "end": 35.85,
+   "probability": 0.6145
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "eta",
+   "start": 35.85,
+   "end": 36.01,
+   "probability": 0.0142
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "nampan",
+   "start": 36.01,
+   "end": 36.59,
+   "probability": 0.6859
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "supaya",
+   "start": 36.59,
+   "end": 36.95,
+   "probability": 0.9325
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "gelas",
+   "start": 36.95,
+   "end": 37.33,
+   "probability": 0.9235
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "di",
+   "start": 37.33,
+   "end": 37.47,
+   "probability": 0.979
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "atasnya",
+   "start": 37.47,
+   "end": 37.91,
+   "probability": 0.8783
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "tidak",
+   "start": 37.91,
+   "end": 38.17,
+   "probability": 0.495
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "banyak",
+   "start": 38.17,
+   "end": 38.33,
+   "probability": 0.9715
+  },
+  {
+   "shot": "SHOT_11",
+   "text": "bergoyang.",
+   "start": 38.33,
+   "end": 38.95,
+   "probability": 0.6101
+  },
+  {
+   "shot": "SHOT_12",
+   "text": "Nah,",
+   "start": 38.95,
+   "end": 39.81,
+   "probability": 0.7363
+  },
+  {
+   "shot": "SHOT_12",
+   "text": "getaran",
+   "start": 39.81,
+   "end": 40.19,
+   "probability": 0.7181
+  },
+  {
+   "shot": "SHOT_12",
+   "text": "mesin",
+   "start": 40.19,
+   "end": 40.49,
+   "probability": 0.8457
+  },
+  {
+   "shot": "SHOT_12",
+   "text": "motor",
+   "start": 40.49,
+   "end": 40.79,
+   "probability": 0.9826
+  },
+  {
+   "shot": "SHOT_12",
+   "text": "bisa",
+   "start": 40.79,
+   "end": 41.05,
+   "probability": 0.9522
+  },
+  {
+   "shot": "SHOT_12",
+   "text": "kuat",
+   "start": 41.05,
+   "end": 41.55,
+   "probability": 0.9946
+  },
+  {
+   "shot": "SHOT_12",
+   "text": "dan",
+   "start": 41.55,
+   "end": 41.69,
+   "probability": 0.9223
+  },
+  {
+   "shot": "SHOT_12",
+   "text": "terus",
+   "start": 41.69,
+   "end": 42.17,
+   "probability": 0.3325
+  },
+  {
+   "shot": "SHOT_12",
+   "text": "berulang.",
+   "start": 42.17,
+   "end": 42.65,
+   "probability": 0.7767
+  },
+  {
+   "shot": "SHOT_13",
+   "text": "Getaran",
+   "start": 42.65,
+   "end": 43.91,
+   "probability": 0.551
+  },
+  {
+   "shot": "SHOT_13",
+   "text": "itu",
+   "start": 43.91,
+   "end": 44.17,
+   "probability": 0.9485
+  },
+  {
+   "shot": "SHOT_13",
+   "text": "merambat",
+   "start": 44.17,
+   "end": 44.83,
+   "probability": 0.9711
+  },
+  {
+   "shot": "SHOT_13",
+   "text": "lewat",
+   "start": 44.83,
+   "end": 45.09,
+   "probability": 0.9806
+  },
+  {
+   "shot": "SHOT_13",
+   "text": "rangka,",
+   "start": 45.09,
+   "end": 45.91,
+   "probability": 0.8083
+  },
+  {
+   "shot": "SHOT_13",
+   "text": "setang,",
+   "start": 45.91,
+   "end": 46.65,
+   "probability": 0.7463
+  },
+  {
+   "shot": "SHOT_13",
+   "text": "lalu",
+   "start": 46.65,
+   "end": 46.89,
+   "probability": 0.9837
+  },
+  {
+   "shot": "SHOT_13",
+   "text": "dudukan",
+   "start": 46.89,
+   "end": 47.23,
+   "probability": 0.7281
+  },
+  {
+   "shot": "SHOT_13",
+   "text": "ponsel.",
+   "start": 47.23,
+   "end": 47.65,
+   "probability": 0.8521
+  },
+  {
+   "shot": "SHOT_14",
+   "text": "Kalau",
+   "start": 47.65,
+   "end": 48.29,
+   "probability": 0.3004
+  },
+  {
+   "shot": "SHOT_14",
+   "text": "getarannya",
+   "start": 48.29,
+   "end": 48.75,
+   "probability": 0.9011
+  },
+  {
+   "shot": "SHOT_14",
+   "text": "kuat,",
+   "start": 48.75,
+   "end": 49.37,
+   "probability": 0.0611
+  },
+  {
+   "shot": "SHOT_14",
+   "text": "dengan",
+   "start": 49.37,
+   "end": 49.51,
+   "probability": 0.9929
+  },
+  {
+   "shot": "SHOT_14",
+   "text": "pola",
+   "start": 49.51,
+   "end": 49.87,
+   "probability": 0.9741
+  },
+  {
+   "shot": "SHOT_14",
+   "text": "tertentu,",
+   "start": 49.87,
+   "end": 50.69,
+   "probability": 0.2834
+  },
+  {
+   "shot": "SHOT_14",
+   "text": "dan",
+   "start": 50.69,
+   "end": 50.75,
+   "probability": 0.9791
+  },
+  {
+   "shot": "SHOT_14",
+   "text": "berlangsung",
+   "start": 50.75,
+   "end": 51.29,
+   "probability": 0.9825
+  },
+  {
+   "shot": "SHOT_14",
+   "text": "lama,",
+   "start": 51.29,
+   "end": 51.55,
+   "probability": 0.7348
+  },
+  {
+   "shot": "SHOT_15",
+   "text": "sistem",
+   "start": 51.55,
+   "end": 52.19,
+   "probability": 0.374
+  },
+  {
+   "shot": "SHOT_15",
+   "text": "penstabil",
+   "start": 52.19,
+   "end": 52.85,
+   "probability": 0.8603
+  },
+  {
+   "shot": "SHOT_15",
+   "text": "serta",
+   "start": 52.85,
+   "end": 53.19,
+   "probability": 0.9207
+  },
+  {
+   "shot": "SHOT_15",
+   "text": "pengatur",
+   "start": 53.19,
+   "end": 53.51,
+   "probability": 0.949
+  },
+  {
+   "shot": "SHOT_15",
+   "text": "fokus",
+   "start": 53.51,
+   "end": 53.89,
+   "probability": 0.9391
+  },
+  {
+   "shot": "SHOT_15",
+   "text": "kamera",
+   "start": 53.89,
+   "end": 54.25,
+   "probability": 0.9958
+  },
+  {
+   "shot": "SHOT_15",
+   "text": "bisa",
+   "start": 54.25,
+   "end": 54.49,
+   "probability": 0.9833
+  },
+  {
+   "shot": "SHOT_15",
+   "text": "terganggu",
+   "start": 54.49,
+   "end": 55.25,
+   "probability": 0.503
+  },
+  {
+   "shot": "SHOT_15",
+   "text": "hingga",
+   "start": 55.25,
+   "end": 55.53,
+   "probability": 0.9732
+  },
+  {
+   "shot": "SHOT_15",
+   "text": "rusak.",
+   "start": 55.53,
+   "end": 55.57,
+   "probability": 0.9202
+  },
+  {
+   "shot": "SHOT_16",
+   "text": "Akibatnna,",
+   "start": 55.55,
+   "end": 57.09,
+   "probability": 0.4493
+  },
+  {
+   "shot": "SHOT_16",
+   "text": "hasil",
+   "start": 57.09,
+   "end": 57.37,
+   "probability": 0.9613
+  },
+  {
+   "shot": "SHOT_16",
+   "text": "foto",
+   "start": 57.37,
+   "end": 57.67,
+   "probability": 0.9918
+  },
+  {
+   "shot": "SHOT_16",
+   "text": "atau",
+   "start": 57.67,
+   "end": 57.91,
+   "probability": 0.9816
+  },
+  {
+   "shot": "SHOT_16",
+   "text": "video",
+   "start": 57.91,
+   "end": 58.35,
+   "probability": 0.9968
+  },
+  {
+   "shot": "SHOT_16",
+   "text": "bisa",
+   "start": 58.35,
+   "end": 58.61,
+   "probability": 0.9766
+  },
+  {
+   "shot": "SHOT_16",
+   "text": "menjadi",
+   "start": 58.61,
+   "end": 58.93,
+   "probability": 0.9804
+  },
+  {
+   "shot": "SHOT_16",
+   "text": "kurang",
+   "start": 58.93,
+   "end": 59.21,
+   "probability": 0.9986
+  },
+  {
+   "shot": "SHOT_16",
+   "text": "jelas.",
+   "start": 59.21,
+   "end": 59.65,
+   "probability": 0.5808
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "Bahkan,",
+   "start": 59.65,
+   "end": 60.81,
+   "probability": 0.6203
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "Apple",
+   "start": 60.81,
+   "end": 61.09,
+   "probability": 0.9416
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "sudah",
+   "start": 61.09,
+   "end": 61.33,
+   "probability": 0.971
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "memperingatkan",
+   "start": 61.33,
+   "end": 62.09,
+   "probability": 0.8384
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "risiko",
+   "start": 62.09,
+   "end": 62.51,
+   "probability": 0.9888
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "ini,",
+   "start": 62.51,
+   "end": 62.71,
+   "probability": 0.6279
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "terutama",
+   "start": 62.71,
+   "end": 63.41,
+   "probability": 0.4992
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "pada",
+   "start": 63.41,
+   "end": 63.61,
+   "probability": 0.9344
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "motor",
+   "start": 63.61,
+   "end": 63.95,
+   "probability": 0.99
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "bermesin",
+   "start": 63.95,
+   "end": 64.37,
+   "probability": 0.471
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "besar",
+   "start": 64.37,
+   "end": 64.77,
+   "probability": 0.9961
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "atau",
+   "start": 64.77,
+   "end": 65.23,
+   "probability": 0.9455
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "bertenaga",
+   "start": 65.23,
+   "end": 65.73,
+   "probability": 0.6696
+  },
+  {
+   "shot": "SHOT_17",
+   "text": "tinggi.",
+   "start": 65.73,
+   "end": 66.05,
+   "probability": 0.3442
+  },
+  {
+   "shot": "SHOT_18",
+   "text": "Tapi",
+   "start": 66.05,
+   "end": 66.71,
+   "probability": 0.6631
+  },
+  {
+   "shot": "SHOT_18",
+   "text": "bukan",
+   "start": 66.71,
+   "end": 67.03,
+   "probability": 0.7896
+  },
+  {
+   "shot": "SHOT_18",
+   "text": "berarti",
+   "start": 67.03,
+   "end": 67.45,
+   "probability": 0.9792
+  },
+  {
+   "shot": "SHOT_18",
+   "text": "setiap",
+   "start": 67.45,
+   "end": 67.85,
+   "probability": 0.9959
+  },
+  {
+   "shot": "SHOT_18",
+   "text": "motor",
+   "start": 67.85,
+   "end": 68.15,
+   "probability": 0.9848
+  },
+  {
+   "shot": "SHOT_18",
+   "text": "pasti",
+   "start": 68.15,
+   "end": 68.61,
+   "probability": 0.9555
+  },
+  {
+   "shot": "SHOT_18",
+   "text": "merusak",
+   "start": 68.61,
+   "end": 69.03,
+   "probability": 0.821
+  },
+  {
+   "shot": "SHOT_18",
+   "text": "kamera.",
+   "start": 69.03,
+   "end": 69.25,
+   "probability": 0.5378
+  },
+  {
+   "shot": "SHOT_19",
+   "text": "Risikonya",
+   "start": 69.25,
+   "end": 70.17,
+   "probability": 0.6294
+  },
+  {
+   "shot": "SHOT_19",
+   "text": "bergantung",
+   "start": 70.17,
+   "end": 70.75,
+   "probability": 0.9917
+  },
+  {
+   "shot": "SHOT_19",
+   "text": "pada",
+   "start": 70.75,
+   "end": 70.95,
+   "probability": 0.9867
+  },
+  {
+   "shot": "SHOT_19",
+   "text": "getaran",
+   "start": 70.95,
+   "end": 71.45,
+   "probability": 0.9037
+  },
+  {
+   "shot": "SHOT_19",
+   "text": "dan",
+   "start": 71.45,
+   "end": 71.67,
+   "probability": 0.9709
+  },
+  {
+   "shot": "SHOT_19",
+   "text": "lamanya",
+   "start": 71.67,
+   "end": 72.21,
+   "probability": 0.9329
+  },
+  {
+   "shot": "SHOT_19",
+   "text": "paparan.",
+   "start": 72.21,
+   "end": 72.55,
+   "probability": 0.8647
+  },
+  {
+   "shot": "SHOT_20",
+   "text": "Jadi,",
+   "start": 72.55,
+   "end": 73.59,
+   "probability": 0.236
+  },
+  {
+   "shot": "SHOT_20",
+   "text": "meski",
+   "start": 73.59,
+   "end": 73.89,
+   "probability": 0.9494
+  },
+  {
+   "shot": "SHOT_20",
+   "text": "ipon",
+   "start": 73.89,
+   "end": 74.15,
+   "probability": 0.9027
+  },
+  {
+   "shot": "SHOT_20",
+   "text": "maneh",
+   "start": 74.15,
+   "end": 74.47,
+   "probability": 0.4682
+  },
+  {
+   "shot": "SHOT_20",
+   "text": "terpasang",
+   "start": 74.47,
+   "end": 74.85,
+   "probability": 0.4712
+  },
+  {
+   "shot": "SHOT_20",
+   "text": "rapat",
+   "start": 74.85,
+   "end": 75.31,
+   "probability": 0.9917
+  },
+  {
+   "shot": "SHOT_20",
+   "text": "dan",
+   "start": 75.31,
+   "end": 75.43,
+   "probability": 0.9703
+  },
+  {
+   "shot": "SHOT_20",
+   "text": "tidak",
+   "start": 75.43,
+   "end": 75.85,
+   "probability": 0.4955
+  },
+  {
+   "shot": "SHOT_20",
+   "text": "pernah",
+   "start": 75.85,
+   "end": 75.99,
+   "probability": 0.9926
+  },
+  {
+   "shot": "SHOT_20",
+   "text": "jatuh,",
+   "start": 75.99,
+   "end": 76.35,
+   "probability": 0.779
+  },
+  {
+   "shot": "SHOT_21",
+   "text": "getaran",
+   "start": 76.35,
+   "end": 77.07,
+   "probability": 0.5117
+  },
+  {
+   "shot": "SHOT_21",
+   "text": "tetap",
+   "start": 77.07,
+   "end": 77.43,
+   "probability": 0.484
+  },
+  {
+   "shot": "SHOT_21",
+   "text": "bisa",
+   "start": 77.43,
+   "end": 77.71,
+   "probability": 0.9876
+  },
+  {
+   "shot": "SHOT_21",
+   "text": "mencapai",
+   "start": 77.71,
+   "end": 78.21,
+   "probability": 0.9834
+  },
+  {
+   "shot": "SHOT_21",
+   "text": "bagian",
+   "start": 78.21,
+   "end": 78.53,
+   "probability": 0.992
+  },
+  {
+   "shot": "SHOT_21",
+   "text": "kecil",
+   "start": 78.53,
+   "end": 78.95,
+   "probability": 0.9988
+  },
+  {
+   "shot": "SHOT_21",
+   "text": "di",
+   "start": 78.95,
+   "end": 79.09,
+   "probability": 0.6669
+  },
+  {
+   "shot": "SHOT_21",
+   "text": "dalam",
+   "start": 79.09,
+   "end": 79.25,
+   "probability": 0.9548
+  },
+  {
+   "shot": "SHOT_21",
+   "text": "kameranya.",
+   "start": 79.25,
+   "end": 79.717,
+   "probability": 0.6351
+  },
+  {
+   "shot": "SHOT_22",
+   "text": "KEPROK",
+   "start": 79.717,
+   "end": 80.657,
+   "probability": 0.6507
+  },
+  {
+   "shot": "SHOT_22",
+   "text": "ATUHH!!",
+   "start": 80.657,
+   "end": 81.257,
+   "probability": 0.3547
+  }
+ ]
+}

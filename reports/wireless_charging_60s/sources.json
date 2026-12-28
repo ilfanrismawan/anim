@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "publisher": "Wireless Power Consortium",
+      "title": "Principle of Inductive Power",
+      "url": "https://www.wirelesspowerconsortium.com/knowledge-base/magnetic-induction/principle-of-inductive-power/",
+      "publication_date": null,
+      "inspection": "Halaman penuh diperiksa; bagian prinsip induksi dan coupling.",
+      "accessed": "2026-11-10"
+    },
+    {
+      "id": "S2",
+      "publisher": "Apple",
+      "title": "How to wirelessly charge your iPhone",
+      "url": "https://support.apple.com/en-us/108377",
+      "publication_date": "2024-04-24",
+      "inspection": "Halaman penuh diperiksa; setup, induction, alignment, panas.",
+      "accessed": "2026-11-10"
+    },
+    {
+      "id": "S3",
+      "publisher": "Texas Instruments",
+      "title": "BQ51051B wireless power receiver and battery charger",
+      "url": "https://www.ti.com/product/BQ51051B",
+      "publication_date": null,
+      "inspection": "Halaman penuh diperiksa; AC-DC, charge control, dan komunikasi. Contoh IC umum, bukan identifikasi chip iPhone.",
+      "accessed": "2026-11-10"
+    },
+    {
+      "id": "S4",
+      "publisher": "Apple",
+      "title": "How to use your MagSafe Charger with iPhone",
+      "url": "https://support.apple.com/en-ca/105047",
+      "publication_date": "2026-09-18",
+      "inspection": "Halaman penuh diperiksa; penyelarasan magnet, kompatibilitas, daya bergantung kondisi.",
+      "accessed": "2026-11-10"
+    },
+    {
+      "id": "S5",
+      "publisher": "US Department of Energy",
+      "title": "DOE Explains Batteries",
+      "url": "https://www.energy.gov/science/doe-explainsbatteries",
+      "publication_date": null,
+      "inspection": "Halaman penuh diperiksa; penyimpanan energi kimia dan jalur ion/elektron.",
+      "accessed": "2026-11-10"
+    }
+  ]
+}

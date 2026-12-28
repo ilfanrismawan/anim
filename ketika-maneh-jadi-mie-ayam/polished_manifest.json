@@ -1,0 +1,16 @@
+{
+  "source": "assets/absurd_assets.blend",
+  "combined_output": "assets/polished/absurd_assets_polished.blend",
+  "preview": "qa/polished_assets_lineup.png",
+  "generator": "scripts/polish_assets.py",
+  "preserves_source_files": true,
+  "polish_changes": [
+    "Reduced procedural surface bump for a smoother clay finish",
+    "Connected Sundel shoulders and upper torso",
+    "Added radial wheel spokes, headlight, and turn signals to the scooter",
+    "Added Pak Wowo legs, shoes, and speaker cone rims",
+    "Added a complete stylized toilet set beside the angry bolster",
+    "Added ramen steam and airflow curves around the installment fan",
+    "Added readable eyebrow expressions and a bok choy garnish"
+  ]
+}

@@ -27,12 +27,12 @@ def main():
 - Reveal purpose: {g('reveal_reason')}
 - Geometry visibility: {g('geometry_visibility_strategy')}
 - Scale transition: {g('scale_transition_strategy')}
-- Transition to next (CapCut): {g('transition_intent')}
+- Transition to next (Editor Video): {g('transition_intent')}
 - Spatial anchor: {g('orientation_anchor')}
 - Technical QA: {g('technical_qa')}
 
 ## Agent instructions
-Reuse existing assets and actual attachment points. In Blender, animate only this shot, using Eevee. No editorial overlays, no final concatenation. For a fly-through, specify a non-destructive cross-section/visibility transition or matched separate scaled environment; never pass through an opaque mesh and assume it becomes transparent. Validate clipping and technical clarity in 9:16 with multiple frame samples, then encode a **single-shot** MP4 and hand it off to CapCut Pro. Do not claim CapCut editing occurred without evidence. Stop at the per-shot CapCut gate.
+Reuse existing assets and actual attachment points. In Blender, animate only this shot, using Eevee. No editorial overlays, no final concatenation. For a fly-through, specify a non-destructive cross-section/visibility transition or matched separate scaled environment; never pass through an opaque mesh and assume it becomes transparent. Validate clipping and technical clarity in 9:16 with multiple frame samples, then encode a **single-shot** MP4 and hand it off to Editor Video Pro. Do not claim Editor Video editing occurred without evidence. Stop at the per-shot Editor Video gate.
 '''
         (out/f'{ident}.md').write_text(text,encoding='utf-8')
     print(f'Created {len(plan["shots"])} camera briefs in {out}')

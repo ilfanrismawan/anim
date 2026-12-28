@@ -1,0 +1,47 @@
+{
+  "topic": "Jamur yang mengendalikan semut jadi zombie (Ophiocordyceps)",
+  "niche": "horror-nature",
+  "audience": "remaja & anak muda Jawa Barat (TikTok); bahasa naskah setara anak 7 tahun, gaya 'bahasa dihijiin'",
+  "language": "id",
+  "narrative_question": "Kalau semut ini dikendaliin jamur, jamurnya ngatur dari mana? (Twist: bukan dari otak)",
+  "duration_seconds": 60.92,
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "stylized realistic educational 3D",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": "voice over.mp3 (60.92 s, direkam 28 Nov 2026)",
+  "existing_assets_to_inspect": [
+    "kelong-wewe-folklore/assets/PROP_bush.blend (kandidat vegetasi latar)",
+    "kelong-wewe-folklore/assets/PROP_banana_tree.blend (kandidat daun besar latar)"
+  ],
+  "scientific_claims_to_verify": [
+    "c10 (baca Andersen 2009 langsung)",
+    "c13 (opsional: NPR)",
+    "c15, c16, c18 ditahan; tidak dipakai di naskah"
+  ],
+  "production_status": "Fase 1 terkunci ke VO; menunggu listen-check, lalu Fase 2 aset",
+  "script": "script_vo.md (draf r1, belum direkam)",
+  "new_assets_required": [
+    "CHR_ant_infected (+ varian cutaway berlapis & dead_stalk)",
+    "CHR_ant_healthy_crowd",
+    "SET_forest_floor",
+    "SET_rainforest_bg",
+    "PROP_sapling",
+    "PROP_leaf_vein_closeup",
+    "PROP_ruler",
+    "ASSET_muscle_fungus_network",
+    "ASSET_ant_brain",
+    "FX_spores",
+    "FX_signal_pulse",
+    "FX_daynight_cycle",
+    "CHR_hiker_feet"
+  ],
+  "channel_rule_flags": [
+    "Uji 'aku pernah!' gagal; NEXT_VIDEO_PLAN.md menandai topik ini 'jangan diproduksi dulu'. Diproduksi atas permintaan pemilik channel 28 Nov 2026."
+  ]
+}

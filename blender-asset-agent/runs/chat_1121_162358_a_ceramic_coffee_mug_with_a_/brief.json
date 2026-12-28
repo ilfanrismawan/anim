@@ -1,0 +1,68 @@
+{
+ "brief": {
+  "concept": "A simple, warm, and inviting ceramic coffee mug with a handle, perfect for a cozy educational video.",
+  "style": "warm stylized-realistic, soft bevels, matte finishes",
+  "dimensions_cm": {
+   "width": 10,
+   "depth": 10,
+   "height": 20
+  },
+  "silhouette": "The mug should be recognizable as a flat dark shape at thumbnail size, with a clear handle that distinguishes it from a regular mug.",
+  "parts": [
+   {
+    "name": "Body",
+    "shape": "cylinder",
+    "size_cm": "10x10x20",
+    "material": "glazed ceramic",
+    "color": "#FFFFFF"
+   },
+   {
+    "name": "Handle",
+    "shape": "cylinder",
+    "size_cm": "2x2x15",
+    "material": "glazed ceramic",
+    "color": "#FFFFFF"
+   },
+   {
+    "name": "Base",
+    "shape": "disc",
+    "size_cm": "10x10",
+    "material": "glazed ceramic",
+    "color": "#FFFFFF"
+   }
+  ],
+  "palette": [
+   {
+    "hex": "#FFFFFF",
+    "role": "dominant",
+    "use": "body, handle, base"
+   },
+   {
+    "hex": "#CCCCCC",
+    "role": "secondary",
+    "use": "shadows and highlights"
+   }
+  ],
+  "focal_detail": "The handle should have slight bevels and rounded edges to give it a more realistic appearance.",
+  "imperfections": [
+   "tiny asymmetry in the handle",
+   "rounded edges on the base"
+  ],
+  "educational_notes": [
+   "The handle and body are separate parts for cutaway or highlighting",
+   "Scale is accurate"
+  ],
+  "avoid": [
+   "perfectly sharp edges",
+   "intersecting solids"
+  ]
+ },
+ "raw": null,
+ "skill_sections": [
+  "asset-contract.md › Coordinates",
+  "asset-contract.md › Scientific honesty",
+  "science-and-story.md › Mechanical processes",
+  "SKILL.md › Phase selection"
+ ],
+ "seconds": 387.7
+}

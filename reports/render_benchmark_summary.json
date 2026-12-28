@@ -1,0 +1,59 @@
+{
+  "method": "One actual representative frame per shot; frame_set+render+PNG wall time, weighted by actual shot length. Cold-first-frame/driver cache and changing shared system load are included; estimates are not guarantees.",
+  "shot_frames": [
+    223,
+    291,
+    239,
+    252,
+    197,
+    176,
+    422
+  ],
+  "estimated_seconds": {
+    "A_original": 287909.0484285984,
+    "B_eevee32": 27166.85808988131,
+    "C_eevee16": 15545.302785400476,
+    "D_540": 52608.87805009098,
+    "E_simplified": 18403.501234109688,
+    "F_optimized": 38221.931496694684
+  },
+  "observed_weighted_speedup": 7.532561468106233,
+  "cases": {
+    "A_original": {
+      "min_render_seconds": 86.38932349998504,
+      "max_render_seconds": 232.52859120001085,
+      "weighted_seconds_per_frame": 159.9494713492213,
+      "mean_evaluation_seconds": 1.141205357146516
+    },
+    "B_eevee32": {
+      "min_render_seconds": 8.305292000004556,
+      "max_render_seconds": 20.956591799971648,
+      "weighted_seconds_per_frame": 15.092698938822949,
+      "mean_evaluation_seconds": 0.7997051571312893
+    },
+    "C_eevee16": {
+      "min_render_seconds": 5.409522200003266,
+      "max_render_seconds": 9.869195099978242,
+      "weighted_seconds_per_frame": 8.636279325222487,
+      "mean_evaluation_seconds": 0.6674994142958894
+    },
+    "D_540": {
+      "min_render_seconds": 17.730535099981353,
+      "max_render_seconds": 39.54984539997531,
+      "weighted_seconds_per_frame": 29.227154472272765,
+      "mean_evaluation_seconds": 0.7016932285706778
+    },
+    "E_simplified": {
+      "min_render_seconds": 6.239459100004751,
+      "max_render_seconds": 13.568742000032216,
+      "weighted_seconds_per_frame": 10.22416735228316,
+      "mean_evaluation_seconds": 0.8901137571415997
+    },
+    "F_optimized": {
+      "min_render_seconds": 13.240637200011406,
+      "max_render_seconds": 32.46767520002322,
+      "weighted_seconds_per_frame": 21.2344063870526,
+      "mean_evaluation_seconds": 1.6045452428516
+    }
+  }
+}

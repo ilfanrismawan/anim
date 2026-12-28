@@ -1,0 +1,374 @@
+{
+  "video_segments": 9,
+  "caption_words": 141,
+  "audio_segments": 7,
+  "transitions": 4,
+  "duration_ms": 67333,
+  "source_media_ids": {
+    "media-1": "v10b9eg5000cdbpgaenog65u40p3gd90",
+    "media-2": "v10b9eg5000cdbpgaenog65ndcc5jlqg",
+    "media-3": "v10b9eg5000cdbpgaf7og65poo0r8i80",
+    "media-4": "v10b9eg5000cdbpgaffog65ppb0kjnb0",
+    "media-5": "v10b9eg5000cdbpgag7og65l4ff1g1l0",
+    "media-6": "v10b9eg5000cdbpgagnog65ugo7a5m1g",
+    "media-7": "v10b9eg5000cdbpgagnog65i9ogc7mvg",
+    "media-8": "v10b9eg5000cdbpgahfog65jbaqhnog0",
+    "media-9": "v10b9eg5000cdbpgahnog65jgp826mcg",
+    "media-10": "v10b9eg5000cdbpgai7og65spm36e2j0"
+  },
+  "video_segment_ids": {
+    "SC01": "video:2eeea4d3a737444dba4d909a44853ae7",
+    "SC02": "video:903e98d4a9aa48f295f0caed2091f776",
+    "SC03": "video:9c2dfae04a04450d91954a3582a92f58",
+    "SC04": "video:c233d1b610cf43e8856aaf817f63e1e5",
+    "SC05": "video:f3ef22c6b5034394b17a7be7abd51f25",
+    "SC06": "video:1b1559e3a70f4b5f83d5b6294595f3ab",
+    "SC07": "video:c89bf740b2f249ca987bc610fb36ff50",
+    "SC08": "video:227e29f66e0749daa1f6b73cc3c91f11",
+    "SC09": "video:fbd47412fa5143ceb18fe0ea706b933d"
+  },
+  "voice_segment_id": "audio:583c855fa0a347c28a9702d912480225",
+  "audit": [
+    {
+      "operation": "add SC01",
+      "added": [
+        "video:2eeea4d3a737444dba4d909a44853ae7"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "add SC02",
+      "added": [
+        "video:903e98d4a9aa48f295f0caed2091f776"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "add SC03",
+      "added": [
+        "video:9c2dfae04a04450d91954a3582a92f58"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "add SC04",
+      "added": [
+        "video:c233d1b610cf43e8856aaf817f63e1e5"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "add SC05",
+      "added": [
+        "video:f3ef22c6b5034394b17a7be7abd51f25"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "add SC06",
+      "added": [
+        "video:1b1559e3a70f4b5f83d5b6294595f3ab"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "add SC07",
+      "added": [
+        "video:c89bf740b2f249ca987bc610fb36ff50"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "add SC08",
+      "added": [
+        "video:227e29f66e0749daa1f6b73cc3c91f11"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "add SC09",
+      "added": [
+        "video:fbd47412fa5143ceb18fe0ea706b933d"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested video range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "add original VO",
+      "added": [
+        "audio:583c855fa0a347c28a9702d912480225"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "apply 141 script words",
+      "added": [
+        "text:97783bf8c2fe4ee1906547ccff5d5188",
+        "text:0f18e47a65734e12a464740c8da5554e",
+        "text:d62645d52aa847b48bbc36df74136ed8",
+        "text:408ad52513f4488b87903dc93ac72371",
+        "text:f47b06dd874d4e2ba52733dfbcf7db02",
+        "text:1d46488f6814448f85e76e838f623c6a",
+        "text:6ad1697b7d514ddabcdf6db5058c9c7c",
+        "text:e549888859aa437185abc63a4e176775",
+        "text:43b95ecad4d3411992d69110f2da20fe",
+        "text:4529ac1eba1e4fa48eca6f2ada7b90ea",
+        "text:8d069703fa60471da12ecddebcb50a11",
+        "text:68f3570a692e47efbb1850fbbc5b4579",
+        "text:f3a68005b0714272b2bd64d2c097a3c3",
+        "text:feab45312f754ce38f0888692779b513",
+        "text:7cf23863bae64f70b5d2a1c6b2f661d4",
+        "text:6602fd435af84d70bf5b7dbf6392ef1b",
+        "text:2c0698cccc154131964a253efdf6c783",
+        "text:d3cc92a4dfd84ae387072d95b9b71be4",
+        "text:97ff389f90c04bf29614f3067e807552",
+        "text:e15e085a35ed4471868204f806a9a0c2",
+        "text:736706a8a605454d88f44699d22aa650",
+        "text:670be5a144344cb09d2c4502975ee90c",
+        "text:af0bab75be5647548fe6db2f4c4dd921",
+        "text:fc1397c3e2fe435585c87223ffe13917",
+        "text:bd5e391c76774ec7864b5e21ee1b957f",
+        "text:11805d0d8bf246c284d31267b3580c30",
+        "text:e229390dc0e049f980cf10c3227efc3a",
+        "text:19dea100ea644973bc55c23aa6d5e632",
+        "text:138d33657ada40749e7e2cd66f06e53e",
+        "text:06b04699d3e046e29ae66cec8dd60c79",
+        "text:540ff5ee8b604e218b83abad2a663457",
+        "text:352da92dc9d944d6998a7ef50fb1f00a",
+        "text:8b84787eba5447d4b67a9c144de74558",
+        "text:ffd1d466a55042fbb8506a0dedca9cec",
+        "text:e56814bc6f854067b37afd4fae4cc8b0",
+        "text:3ec6681ab51b42839360a4817c5b8e49",
+        "text:a2edcdd479114a1db28e4c10ed4204af",
+        "text:c376d825656745419b023576dcb6efbd",
+        "text:fc47f0b39cca4fbc993d06e044397be7",
+        "text:f7ad3d8cf2e04bedbfeebd12d9270972",
+        "text:cc491a04d21b4d639a3eda6b9fd05293",
+        "text:4c1c0c57d88d4534ba0fb1b4eb19816e",
+        "text:09d6ba8b0e6b43f092a8b07c44d2123b",
+        "text:c9a3cc8cdb5a46078f085badfa328f3f",
+        "text:4d144ee0213146c8b9d88942e4fa586f",
+        "text:37a76fa3ec83438a884bb1e3a8256936",
+        "text:120d6a3e9d5b4e3abe6a8c283dba96e0",
+        "text:01a07691d9bd419e8f4dffe036f740f3",
+        "text:5705335fcc624e9d90a458bd1c87cb7c",
+        "text:a674b5be0260482c978876015b6c13df",
+        "text:5cdd35497052437f90d6b541075d1bdf",
+        "text:f359cb308c8a40839c25187710ae604a",
+        "text:6e9dbfcf195044fab8bc3670f657a90f",
+        "text:c0f82acf85914267bbd80b4258f16a37",
+        "text:8537bfce70ea449db3868528196fb2c2",
+        "text:c40fbb20a5954ec7acdd19e48fdbf47e",
+        "text:9b85c42c025b425fa36f26dff3ad07e6",
+        "text:4ca70f396fe144fa8f6a2d02b78544fa",
+        "text:60024d98b79f4f0c89b98f92ee471a13",
+        "text:85853d2972e94daf8361673401a0853c",
+        "text:fc832d21536a4233badc217e0c878093",
+        "text:a7983e2b705a42f1bec1edaa105a2b83",
+        "text:7da8199437e24878a5b6f0222b26d73e",
+        "text:b0bd7137ad894beea5c05b01e881ceeb",
+        "text:01a2f03441894a2d9d4cee2c081617c3",
+        "text:6bb796de60bc459e9df3aea52c17ad2e",
+        "text:d2bbacf7d765419eaeca4838f0308f9c",
+        "text:1a06d22efc3a406d93cbd825f0ca7fb5",
+        "text:80dd919b40044c569deb5da1cbc62b26",
+        "text:9ded38ef29524c15ae6fca60e41348e2",
+        "text:26947174f5a445f59d5202fa6c670e29",
+        "text:0019730caaa744bf83b6fe3a273eba62",
+        "text:aec92c5e782f4ff8b62bd0ced1c3f32a",
+        "text:052386f0f83c487c94802683e81cbe3e",
+        "text:f72c4e7bec684735bc87711e6f84c8a3",
+        "text:b74a5422206f4d2e9ad98344853034f6",
+        "text:2d7c0124ed6d45a0af00ee41abb5503e",
+        "text:96948371a63b4976bbdf71bc863830ad",
+        "text:13ae19d33e9c4e77bab38d2a8073dd91",
+        "text:8a4cc6ef6b2e447e94681dc0a1ebb117",
+        "text:9a70312d91164ae9acde4599f92e40c5",
+        "text:1546a26fb78d462ca2dd2325a694cbd1",
+        "text:cd720b8762974609bee9a184e3f6023b",
+        "text:fd7154bd95844c85825670a4eeb0a8aa",
+        "text:36eb06a63adf4ac7bba5043ed874b4ea",
+        "text:e435493c560e4eb5acb9a0f9ebbba027",
+        "text:1acd770a9c334fbd918101cc0b0fc6bb",
+        "text:154f1df632144bf880a53cb065a45eaf",
+        "text:9b47c9b950e843d0b5aa8054d5628a96",
+        "text:f57f7141290742f6884935ae452f6bad",
+        "text:6f7cb86c235e4ab1b646748a029130c4",
+        "text:5c05454d05c64eff80c28893e43fe36d",
+        "text:4e1a6650da6d48a499f553de34035229",
+        "text:92b595e71a6e4e7b9cdff633ecade93b",
+        "text:b85951402fe64555ac882e7bcbfaf73d",
+        "text:17c2c4c2070e4636a590afa528923631",
+        "text:22d6b6ef3b994dcda246b1a9639d8390",
+        "text:610fac22d5a74565ae5c7687e6a98506",
+        "text:be492927f4384873862225e4fdc0bb67",
+        "text:d8a8886416254512a952679b6a4cc90a",
+        "text:050f24a967f24fa0814234d43531fb3d",
+        "text:0868861c2dca463aa04a09577af24cf2",
+        "text:d356350180284c70a9e9f65162b599a8",
+        "text:a0a05ada33f84e59ba277da2e4aac317",
+        "text:8ca485fb17d946f6ade2753924ddedfb",
+        "text:549fc0f0697743b6af10936f5264ea06",
+        "text:361371910977455fa264e12a11306754",
+        "text:6b5e39e5d292442f8fecd14aa0708dc5",
+        "text:d755b36e437044ccab0903431f1aff01",
+        "text:8785466ee0014ad6a939dc02ff732f38",
+        "text:22672cf88d12448c8d2fef234a38d8ac",
+        "text:93ee6793495b4a3dbdb1f6c76d8ef00c",
+        "text:a40f360cd4db4fbebea6af9f5d70b251",
+        "text:df57e3e0975e4767a17b1b578f48ca00",
+        "text:10f05ab574894f35a1a89610fe5db266",
+        "text:ae1ca77483da46cea2996bc9b1a289bc",
+        "text:6cae0a4a4066484d9d4ceb2757fdcb3e",
+        "text:c99b3c095c734bf19942e8e4335282a0",
+        "text:d7c33d46219f44728873daa88e93aa5b",
+        "text:e2039bc2de054af19e9a1c9bd34fedea",
+        "text:c325ab2b335d44e8b4fbb16594979656",
+        "text:91f899ebfccf4332a63d0c39bd19b2e0",
+        "text:362ade776a024ca49100a413870dbdc4",
+        "text:313079e24ff242e786f2602890a5bb06",
+        "text:a5ef54ff1816491caae5aa92f6abd8d1",
+        "text:c065be2286134d959a1b59b838834c7c",
+        "text:c4ec9d33e29c4d288b385f39669b76c7",
+        "text:e5c562e553e14fee9f27180f44fcd467",
+        "text:717dc252cc9d4ceea4da04da7a04829a",
+        "text:6cd7af0e12fc40998c1001dda2a48e5c",
+        "text:f052a35ccb424f2ea950061f45e54bd5",
+        "text:29a088e5d84e4feb80092236cc192943",
+        "text:92ba83ec99cf41ec967a37d4ac12b8ee",
+        "text:118ead02d10a4f7f8e84c499980fdc28",
+        "text:ea4aae5a23cf4167aaee0d164aa8f35b",
+        "text:9d51cefb861e4793b1e9f3cc50e448fc",
+        "text:af84ec0ae9b542b98adec89bfac061d3",
+        "text:1cd95b81f6f748cc84ff69670b5d6769",
+        "text:83e9a20dd4944f468eab8e56a95c575c",
+        "text:a347dbd7e88048299890fc469dec5317",
+        "text:82c642a093c946dab37364e44516426e"
+      ],
+      "updated": [],
+      "warnings": []
+    },
+    {
+      "operation": "SFX soft placement click",
+      "added": [
+        "audio:bce4423082e449dc9a8524df5ebaa7c2"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX soft alignment click",
+      "added": [
+        "audio:74ebf647afee4dd79d83ca16181254bf"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX soft transition whoosh",
+      "added": [
+        "audio:be3af4d09fe74f1a92e45cb8c7ea0a1b"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX soft transition whoosh",
+      "added": [
+        "audio:00ff4e276923454e95096376de9f7108"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX soft transition whoosh",
+      "added": [
+        "audio:bb6b6ca5fa8c44ef9f5d3d60d6859b4d"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "SFX soft transition whoosh",
+      "added": [
+        "audio:9d236bec661842a791e3bd1fe8a84122"
+      ],
+      "updated": [],
+      "warnings": [
+        "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+      ]
+    },
+    {
+      "operation": "transition SC02 to SC03",
+      "added": [],
+      "updated": [
+        "video:903e98d4a9aa48f295f0caed2091f776"
+      ],
+      "warnings": []
+    },
+    {
+      "operation": "transition SC04 to SC05",
+      "added": [],
+      "updated": [
+        "video:c233d1b610cf43e8856aaf817f63e1e5"
+      ],
+      "warnings": []
+    },
+    {
+      "operation": "transition SC06 to SC07",
+      "added": [],
+      "updated": [
+        "video:1b1559e3a70f4b5f83d5b6294595f3ab"
+      ],
+      "warnings": []
+    },
+    {
+      "operation": "transition SC08 to SC09",
+      "added": [],
+      "updated": [
+        "video:227e29f66e0749daa1f6b73cc3c91f11"
+      ],
+      "warnings": []
+    }
+  ],
+  "cloud_saved": false
+}

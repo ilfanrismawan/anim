@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-bongkar-3d",
+  "version": "0.1.0",
+  "description": "Workflow berbahasa Indonesia untuk video edukasi iPhone 3D vertikal dengan Blender, caption kata demi kata, dan perakitan CapCut atau FFmpeg.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Video Bongkar 3D",
+        "shortDescription": "Video edukasi iPhone 3D",
+        "longDescription": "Membantu inventaris proyek, shot list, scene Blender, caption, dan perakitan video 9:16 dari naskah dan voice over pengguna. Memerlukan lingkungan lokal dengan Python, Blender, FFmpeg, serta faster-whisper untuk transkripsi. Integrasi Blender dan CapCut digunakan bila tersedia; plugin ini tidak menyediakan server MCP baru.",
+        "category": "Creativity",
+        "capabilities": [],
+        "defaultPrompt": "Bantu saya membuat video edukasi iPhone 3D dari folder proyek, naskah, dan voice over saya."
+      }
+    }
+  }
+}

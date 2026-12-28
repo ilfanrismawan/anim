@@ -1,0 +1,14 @@
+{
+ "shot": "SHOT_06",
+ "notes": "Kid holds ball; at 'jatuh' the car free-falls (shaft streams up), ball stays beside the hand, body relaxes.",
+ "animated_objects": [
+  "ASTRO_Rig",
+  "CAM_SHOT_06",
+  "CAM_SHOT_06_Target",
+  "PLACE_ASTRO_Root",
+  "PLACE_BALL_Root",
+  "SHAFT_Mover"
+ ],
+ "time_lapse": "x1",
+ "fps": 30
+}

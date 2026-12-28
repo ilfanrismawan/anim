@@ -1,5 +1,7 @@
 # Daftar Asset Proyek
 
+> **Arsip.** Katalog terbaru dan lengkap ada di [Assets/README.md](Assets/README.md).
+
 Inventaris file di folder `Assets/`, dibuat 16 November 2026. Ukuran dalam MiB; file backup Blender `.blend1` dicantumkan apa adanya.
 
 **Total: 353 file**.
@@ -612,3 +614,7 @@ Isi folder `astronaut-mikrogravitasi/assets/`, dibuat 19 November 2026 (Fase 2, 
 - `astronaut-mikrogravitasi/assets/floating_objects.blend` — 0,13 MiB — pena, buku catatan, gumpalan air
 - `astronaut-mikrogravitasi/assets/orbital_station_generic.blend` — 0,25 MiB — stasiun antariksa generik (bukan replika ISS), sudut panel surya bisa diatur
 - `astronaut-mikrogravitasi/assets/station_cabin_interior.blend` — 0,26 MiB — interior modul 2×2×8 m, tiap dinding bisa disembunyikan untuk cutaway
+
+## Library kasus gelap (57 file)
+
+- `Assets/kasus-gelap/` — tokoh, properti, lokasi, dan kendaraan untuk 13 kasus; daftar lengkap di `Assets/kasus-gelap/README.md`

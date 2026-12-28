@@ -1,0 +1,560 @@
+{
+ "nama": "editor",
+ "vo": "vo.mp3",
+ "dur": 1.9,
+ "masuk": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S01.mp4",
+ "keluar": "renders/langkahi-dulu_FINAL.mp4",
+ "kerja": "postproduction/editor",
+ "shot": [
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S02.mp4",
+   "dur": 1.6
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S03.mp4",
+   "dur": 1.8833333333333333
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S04.mp4",
+   "dur": 2.0166666666666666
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S05.mp4",
+   "dur": 1.3833333333333333
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S06.mp4",
+   "dur": 2.433333333333333
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S07.mp4",
+   "dur": 1.45
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S08.mp4",
+   "dur": 1.3666666666666667
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S09.mp4",
+   "dur": 2.716666666666667
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S10.mp4",
+   "dur": 1.0833333333333333
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S11.mp4",
+   "dur": 2.0
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S12.mp4",
+   "dur": 0.85
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S13.mp4",
+   "dur": 1.4333333333333333
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S14.mp4",
+   "dur": 2.0166666666666666
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S15.mp4",
+   "dur": 2.2
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S16.mp4",
+   "dur": 3.05
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S17.mp4",
+   "dur": 1.4833333333333334
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S18.mp4",
+   "dur": 2.283333333333333
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S19.mp4",
+   "dur": 2.066666666666667
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S20.mp4",
+   "dur": 1.7833333333333334
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S21.mp4",
+   "dur": 1.4
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S22.mp4",
+   "dur": 0.9
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S23.mp4",
+   "dur": 1.3666666666666667
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S24.mp4",
+   "dur": 1.5666666666666667
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S25.mp4",
+   "dur": 1.8833333333333333
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S26.mp4",
+   "dur": 2.2
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S27.mp4",
+   "dur": 1.3166666666666667
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S28.mp4",
+   "dur": 1.6333333333333333
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S29.mp4",
+   "dur": 2.3333333333333335
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S30.mp4",
+   "dur": 3.1666666666666665
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S31.mp4",
+   "dur": 1.0666666666666667
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S32.mp4",
+   "dur": 0.9666666666666667
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S33.mp4",
+   "dur": 2.8
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S34.mp4",
+   "dur": 1.0166666666666666
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S35.mp4",
+   "dur": 0.95
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S36.mp4",
+   "dur": 1.7
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S37.mp4",
+   "dur": 2.183333333333333
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S38.mp4",
+   "dur": 1.4
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S39.mp4",
+   "dur": 1.3833333333333333
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S40.mp4",
+   "dur": 1.8
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S41.mp4",
+   "dur": 1.35
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S42.mp4",
+   "dur": 1.5333333333333334
+  },
+  {
+   "file": "D:\\Anim\\langkahi-dulu\\renders\\baru\\S43.mp4",
+   "dur": 1.0333333333333334
+  }
+ ],
+ "teks": {
+  "baris": [
+   [
+    "@0.000 Ibu @0.420 ngelarang",
+    0.82
+   ],
+   [
+    "@0.820 kamu @0.980 nikah,",
+    1.6800000000000002
+   ],
+   [
+    "@1.900 \"Langkahi @2.280 dulu",
+    2.5
+   ],
+   [
+    "@2.500 mayat @2.780 Ibu!\"",
+    3.23
+   ],
+   [
+    "@3.500 Ya @3.700 udah,",
+    4.12
+   ],
+   [
+    "@4.540 sekarang @4.840 kamu",
+    5.08
+   ],
+   [
+    "@5.080 tinggal @5.380 melangkah",
+    5.84
+   ],
+   [
+    "@5.840 ke @6.000 jenjang @6.280 lebih",
+    6.54
+   ],
+   [
+    "@6.540 serius.",
+    7.06
+   ],
+   [
+    "@7.390 Kakek @7.840 belum @8.040 mati,",
+    8.64
+   ],
+   [
+    "@8.780 tapi @9.040 warisannya",
+    9.56
+   ],
+   [
+    "@9.560 udah",
+    9.78
+   ],
+   [
+    "@9.780 kamu @10.020 pakai @10.240 DP",
+    10.52
+   ],
+   [
+    "@10.520 motor.",
+    10.96
+   ],
+   [
+    "@11.220 Begitu @11.580 motornya",
+    12.06
+   ],
+   [
+    "@12.060 datang,",
+    12.5
+   ],
+   [
+    "@12.660 kakeknya @13.020 kamu",
+    13.26
+   ],
+   [
+    "@13.260 tabrak.",
+    13.7
+   ],
+   [
+    "@14.030 Kata @14.280 dokter,",
+    14.78
+   ],
+   [
+    "@15.020 umur @15.220 Ayah @15.460 tinggal",
+    15.74
+   ],
+   [
+    "@15.740 seminggu @16.120 lagi.",
+    16.48
+   ],
+   [
+    "@16.750 Kamu @17.100 ngamuk,",
+    17.64
+   ],
+   [
+    "@17.840 soalnya @18.200 katering",
+    18.6
+   ],
+   [
+    "@18.600 tahlilannya",
+    19.1
+   ],
+   [
+    "@19.100 udah @19.300 kamu @19.520 pesan",
+    19.84
+   ],
+   [
+    "@19.840 buat @20.040 besok.",
+    20.36
+   ],
+   [
+    "@20.680 Istrimu @21.200 minta",
+    21.46
+   ],
+   [
+    "@21.460 cerai.",
+    21.92
+   ],
+   [
+    "@22.110 Kamu @22.400 malu @22.860 jadi",
+    23.1
+   ],
+   [
+    "@23.100 duda @23.380 cerai,",
+    23.98
+   ],
+   [
+    "@24.140 jadi @24.400 kamu @24.640 pilih",
+    24.96
+   ],
+   [
+    "@24.960 duda @25.280 ditinggal",
+    25.66
+   ],
+   [
+    "@25.660 mati.",
+    26.09
+   ],
+   [
+    "@26.330 Dokter @26.660 bilang,",
+    27.12
+   ],
+   [
+    "@27.370 \"Maaf,",
+    28.0
+   ],
+   [
+    "@28.000 istri @28.360 Bapak",
+    28.62
+   ],
+   [
+    "@28.620 meninggal.\"",
+    29.18
+   ],
+   [
+    "@29.390 Kamu @29.740 peluk",
+    30.08
+   ],
+   [
+    "@30.080 dokternya,",
+    30.64
+   ],
+   [
+    "@30.860 \"Makasih,",
+    31.3
+   ],
+   [
+    "@31.300 Dok.",
+    31.43
+   ],
+   [
+    "@31.730 Sisanya @32.160 saya",
+    32.38
+   ],
+   [
+    "@32.380 transfer.\"",
+    32.82
+   ],
+   [
+    "@33.150 Arwah @33.500 istrimu",
+    34.0
+   ],
+   [
+    "@34.000 datang @34.460 tiap",
+    34.74
+   ],
+   [
+    "@34.740 malam,",
+    35.06
+   ],
+   [
+    "@35.220 \"Kenapa @35.680 kamu",
+    35.92
+   ],
+   [
+    "@35.920 bunuh @36.240 aku?\"",
+    36.72
+   ],
+   [
+    "@36.990 Kamu @37.440 bunuh @37.880 lagi.",
+    38.27
+   ],
+   [
+    "@38.400 Berisik.",
+    38.98
+   ],
+   [
+    "@39.300 Di @39.480 pemakaman",
+    39.92
+   ],
+   [
+    "@39.920 mertua,",
+    40.44
+   ],
+   [
+    "@40.660 kamu @40.820 nangis",
+    41.38
+   ],
+   [
+    "@41.380 paling @41.620 kenceng.",
+    42.03
+   ],
+   [
+    "@42.230 Soalnya @42.720 yang @42.940 mati",
+    43.26
+   ],
+   [
+    "@43.260 baru @43.460 satu.",
+    43.9
+   ],
+   [
+    "@44.110 Pas @44.280 mau @44.460 dikubur,",
+    45.1
+   ],
+   [
+    "@45.280 mayatnya @45.640 bangun,",
+    46.12
+   ],
+   [
+    "@46.320 \"Saya @46.560 masih",
+    46.86
+   ],
+   [
+    "@46.860 hidup!\"",
+    47.44
+   ],
+   [
+    "@47.630 Kamu @48.060 pukul @48.420 pakai",
+    48.66
+   ],
+   [
+    "@48.660 sekop.",
+    48.96
+   ],
+   [
+    "@49.260 Enak @49.620 aja,",
+    49.96
+   ],
+   [
+    "@50.180 udah @50.360 capek @50.760 gali.",
+    51.24
+   ],
+   [
+    "@51.600 Seorang @52.040 kanibul",
+    52.5
+   ],
+   [
+    "@52.500 itu",
+    52.8
+   ],
+   [
+    "@52.800 paling @53.120 susah @53.700 lupa",
+    53.9
+   ],
+   [
+    "@53.900 sama @54.160 mantan.",
+    54.6
+   ],
+   [
+    "@54.770 Tiap @55.000 buka @55.240 kulkas,",
+    55.78
+   ],
+   [
+    "@55.840 ketemu @56.140 lagi.",
+    56.56
+   ],
+   [
+    "@56.800 Restoran @57.300 kanibul",
+    57.7
+   ],
+   [
+    "@57.700 ulasannya @58.280 bintang",
+    58.7
+   ],
+   [
+    "@58.700 lima @59.020 semua.",
+    59.42
+   ],
+   [
+    "@59.600 Yang @59.760 ngasih",
+    60.0
+   ],
+   [
+    "@60.000 bintang @60.300 satu",
+    60.62
+   ],
+   [
+    "@60.620 udah @60.820 dimasak.",
+    61.34
+   ],
+   [
+    "@61.570 Kamu @61.900 kabur @62.360 dari",
+    62.54
+   ],
+   [
+    "@62.540 kanibul.",
+    63.04
+   ],
+   [
+    "@63.260 Dia @63.420 ngejar @63.840 sambil",
+    64.14
+   ],
+   [
+    "@64.140 marah,",
+    64.5
+   ],
+   [
+    "@64.660 \"Jangan @64.900 lari!",
+    65.32
+   ],
+   [
+    "@65.460 Nanti @65.760 dagingnya",
+    66.28
+   ],
+   [
+    "@66.280 alot!\"",
+    66.6
+   ],
+   [
+    "@66.840 Pembunuh @67.380 nyuruh",
+    67.66
+   ],
+   [
+    "@67.660 milih,",
+    68.04
+   ],
+   [
+    "@68.240 kamu @68.760 atau @68.940 temanmu",
+    69.4
+   ],
+   [
+    "@69.400 yang @69.540 mati.",
+    69.86
+   ],
+   [
+    "@70.030 Dia @70.220 belum @70.460 selesai",
+    70.78
+   ],
+   [
+    "@70.780 ngomong,",
+    71.26
+   ],
+   [
+    "@71.380 temanmu @71.780 udah @71.940 kamu",
+    72.14
+   ],
+   [
+    "@72.140 dorong.",
+    72.6
+   ],
+   [
+    "@72.920 TEPUK @73.130 TANGAN",
+    73.26
+   ],
+   [
+    "@73.260 DONG!!!",
+    73.72
+   ]
+  ],
+  "kartu": [],
+  "hook": [],
+  "y": null
+ },
+ "sidik": {
+  "teks": "84605644a4c8184bd4711c4833eda51121d6efc0"
+ }
+}

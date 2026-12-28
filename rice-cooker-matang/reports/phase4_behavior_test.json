@@ -1,0 +1,302 @@
+{
+ "wired": [
+  "FOOD_Root.water_level",
+  "FOOD_Root.rice_swell",
+  "FOOD_Root.boil",
+  "STEAM_Root.steam",
+  "SENS_Root.attached",
+  "RC_Root.lever/lamps",
+  "TRACE_Root.flow",
+  "HEAT_Root.glow",
+  "MAT_CutFace_Heater",
+  "MAT_HEAT_Plate",
+  "MAT_SENS_Cap",
+  "MAT_SENS_SpecialMetal"
+ ],
+ "samples": {
+  "0.0": {
+   "got": {
+    "water_level": 1.0,
+    "rice_swell": 0.0,
+    "boil": 0.0,
+    "attached": 1.0,
+    "lever_down": 1.0,
+    "lamp_warm": 0.0,
+    "glow": 1.0,
+    "steam": 0.0,
+    "flow": 1.0,
+    "water_top_z": 0.1315,
+    "magnet_z": 0.0545
+   },
+   "expected": {
+    "water_level": 1,
+    "rice_swell": 0,
+    "boil": 0,
+    "temp": 0.2,
+    "attached": 1,
+    "steam": 0.0
+   }
+  },
+  "0.05": {
+   "got": {
+    "water_level": 1.0,
+    "rice_swell": 0.0,
+    "boil": 0.0,
+    "attached": 1.0,
+    "lever_down": 1.0,
+    "lamp_warm": 0.0,
+    "glow": 1.0,
+    "steam": 0.0,
+    "flow": 1.0,
+    "water_top_z": 0.1315,
+    "magnet_z": 0.0545
+   },
+   "expected": {
+    "water_level": 1,
+    "rice_swell": 0,
+    "boil": 0,
+    "temp": 0.3333,
+    "attached": 1,
+    "steam": 0.0
+   }
+  },
+  "0.12": {
+   "got": {
+    "water_level": 0.9692,
+    "rice_swell": 0.0333,
+    "boil": 0.7,
+    "attached": 1.0,
+    "lever_down": 1.0,
+    "lamp_warm": 0.0,
+    "glow": 1.0,
+    "steam": 0.7,
+    "flow": 1.0,
+    "water_top_z": 0.1313,
+    "magnet_z": 0.0545
+   },
+   "expected": {
+    "water_level": 0.9692,
+    "rice_swell": 0.0333,
+    "boil": 0.7,
+    "temp": 0.52,
+    "attached": 1,
+    "steam": 0.7
+   }
+  },
+  "0.3": {
+   "got": {
+    "water_level": 0.6923,
+    "rice_swell": 0.3333,
+    "boil": 1.0,
+    "attached": 1.0,
+    "lever_down": 1.0,
+    "lamp_warm": 0.0,
+    "glow": 1.0,
+    "steam": 1.0,
+    "flow": 1.0,
+    "water_top_z": 0.1293,
+    "magnet_z": 0.0545
+   },
+   "expected": {
+    "water_level": 0.6923,
+    "rice_swell": 0.3333,
+    "boil": 1,
+    "temp": 0.6,
+    "attached": 1,
+    "steam": 1
+   }
+  },
+  "0.45": {
+   "got": {
+    "water_level": 0.4615,
+    "rice_swell": 0.5833,
+    "boil": 1.0,
+    "attached": 1.0,
+    "lever_down": 1.0,
+    "lamp_warm": 0.0,
+    "glow": 1.0,
+    "steam": 1.0,
+    "flow": 1.0,
+    "water_top_z": 0.1277,
+    "magnet_z": 0.0545
+   },
+   "expected": {
+    "water_level": 0.4615,
+    "rice_swell": 0.5833,
+    "boil": 1,
+    "temp": 0.6,
+    "attached": 1,
+    "steam": 1
+   }
+  },
+  "0.6": {
+   "got": {
+    "water_level": 0.2308,
+    "rice_swell": 0.8333,
+    "boil": 0.9231,
+    "attached": 1.0,
+    "lever_down": 1.0,
+    "lamp_warm": 0.0,
+    "glow": 1.0,
+    "steam": 0.9231,
+    "flow": 1.0,
+    "water_top_z": 0.1261,
+    "magnet_z": 0.0545
+   },
+   "expected": {
+    "water_level": 0.2308,
+    "rice_swell": 0.8333,
+    "boil": 0.9231,
+    "temp": 0.6,
+    "attached": 1,
+    "steam": 0.9231
+   }
+  },
+  "0.75": {
+   "got": {
+    "water_level": 0.0,
+    "rice_swell": 1.0,
+    "boil": 0.0,
+    "attached": 1.0,
+    "lever_down": 1.0,
+    "lamp_warm": 0.0,
+    "glow": 1.0,
+    "steam": 0.0,
+    "flow": 1.0,
+    "water_top_z": 0.1261,
+    "magnet_z": 0.0545
+   },
+   "expected": {
+    "water_level": 0,
+    "rice_swell": 1,
+    "boil": 0,
+    "temp": 0.6,
+    "attached": 1,
+    "steam": 0.0
+   }
+  },
+  "0.8": {
+   "got": {
+    "water_level": 0.0,
+    "rice_swell": 1.0,
+    "boil": 0.0,
+    "attached": 1.0,
+    "lever_down": 1.0,
+    "lamp_warm": 0.0,
+    "glow": 1.0,
+    "steam": 0.0,
+    "flow": 1.0,
+    "water_top_z": 0.1261,
+    "magnet_z": 0.0545
+   },
+   "expected": {
+    "water_level": 0,
+    "rice_swell": 1,
+    "boil": 0,
+    "temp": 0.8,
+    "attached": 1,
+    "steam": 0.0
+   }
+  },
+  "0.84": {
+   "got": {
+    "water_level": 0.0,
+    "rice_swell": 1.0,
+    "boil": 0.0,
+    "attached": 1.0,
+    "lever_down": 1.0,
+    "lamp_warm": 0.0,
+    "glow": 1.0,
+    "steam": 0.0,
+    "flow": 1.0,
+    "water_top_z": 0.1261,
+    "magnet_z": 0.0545
+   },
+   "expected": {
+    "water_level": 0,
+    "rice_swell": 1,
+    "boil": 0,
+    "temp": 0.96,
+    "attached": 1,
+    "steam": 0.0
+   }
+  },
+  "0.86": {
+   "got": {
+    "water_level": 0.0,
+    "rice_swell": 1.0,
+    "boil": 0.0,
+    "attached": 0.0,
+    "lever_down": 0.0,
+    "lamp_warm": 1.0,
+    "glow": 0.0,
+    "steam": 0.0,
+    "flow": 0.0,
+    "water_top_z": 0.1261,
+    "magnet_z": 0.0455
+   },
+   "expected": {
+    "water_level": 0,
+    "rice_swell": 1,
+    "boil": 0,
+    "temp": 1.0,
+    "attached": 0.0,
+    "steam": 0.0
+   }
+  },
+  "0.9": {
+   "got": {
+    "water_level": 0.0,
+    "rice_swell": 1.0,
+    "boil": 0.0,
+    "attached": 0.0,
+    "lever_down": 0.0,
+    "lamp_warm": 1.0,
+    "glow": 0.0,
+    "steam": 0.0,
+    "flow": 0.0,
+    "water_top_z": 0.1261,
+    "magnet_z": 0.0455
+   },
+   "expected": {
+    "water_level": 0,
+    "rice_swell": 1,
+    "boil": 0,
+    "temp": 0.9423,
+    "attached": 0.0,
+    "steam": 0.0
+   }
+  },
+  "1.0": {
+   "got": {
+    "water_level": 0.0,
+    "rice_swell": 1.0,
+    "boil": 0.0,
+    "attached": 0.0,
+    "lever_down": 0.0,
+    "lamp_warm": 1.0,
+    "glow": 0.0,
+    "steam": 0.0,
+    "flow": 0.0,
+    "water_top_z": 0.1261,
+    "magnet_z": 0.0455
+   },
+   "expected": {
+    "water_level": 0,
+    "rice_swell": 1,
+    "boil": 0,
+    "temp": 0.75,
+    "attached": 0.0,
+    "steam": 0.0
+   }
+  }
+ },
+ "errors": [],
+ "causal": {
+  "t_water_gone": 0.75,
+  "t_trip": 0.855,
+  "temp_at_plateau_max": 0.6000000000000001,
+  "temp_at_trip": 1.0
+ },
+ "frame_deterministic": true
+}

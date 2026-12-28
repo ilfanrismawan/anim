@@ -1,0 +1,52 @@
+{
+  "project": "holder_motor_storyboard_v001",
+  "schema_version": "1.0",
+  "asset_id": "HOLDER_MOTOR_MOUNT_CONCEPT_V008",
+  "phase": "asset",
+  "status": "built_preview_rendered",
+  "path": "C:\\Users\\user\\.codex\\visualizations\\2026\\11\\16\\01a1e2f3-4247-7113-970a-b3355c34e826\\holder_motor_asset_v001\\holder_motor_mount_concept_v008.blend",
+  "reused_source": {
+    "path": "D:\\Anim\\Assets\\01_existing_iphone_prepared.blend",
+    "asset_id": "PHONE",
+    "source_sha256": "3693f9d25d5cc8e917ca65045866374dbce5a795e324b56ebd4cdde2e62834e7",
+    "source_modified": false
+  },
+  "geometry": "Generic handlebar cross-section, bar clamp, adjustable stem, phone cradle with elastomer contact pads, appended existing phone exterior.",
+  "coordinates": "meters for new mount geometry; appended phone model is scaled to 4 cm per source unit (conceptual composition scale). X is handlebar left/right, Y is phone top/bottom, Z is screen normal (screen faces -Z).",
+  "controls": {
+    "RIG_MountVibration.vibration_amplitude_m": "float meters; default 0.00055; parent mount motion on Z",
+    "RIG_MountVibration.vibration_frequency_hz": "float; default 2.5 Hz illustrative slow motion, not measured",
+    "RIG_MountVibration.vibration_enabled": "float 0/1; gates mount vibration"
+  },
+  "anchors": [
+    "ASSET_Root",
+    "RIG_HandlebarRoot",
+    "RIG_MountVibration",
+    "PHONE_Root",
+    "MOUNT_AdjustmentBall"
+  ],
+  "material_reference_sources": [
+    {
+      "publisher": "Quad Lock Support",
+      "url": "https://support.quadlockcase.com/hc/en-us/articles/6837071986447-Motorcycle",
+      "supported_detail": "standard glass-filled nylon, Pro anodized aluminium"
+    },
+    {
+      "publisher": "RAM Mounts",
+      "url": "https://rammount.com/products/rap-460z-un7u",
+      "supported_detail": "high-strength composite, stainless-steel hardware and rubber caps"
+    }
+  ],
+  "material_basis": "Reference-matched generic finish: black matte composite body, black rubber contact pads, blackened hardware with restrained edge highlights. Form remains a non-specific concept, not a product-exact reconstruction.",
+  "caveats": [
+    "Holder and motor hardware are generic explanatory concepts, not a particular product.",
+    "Phone model source has no confirmed SKU or real-world calibration; the scaled composition is illustrative.",
+    "Vibration motion is intentionally slowed and enlarged for readability; it is not measured waveform data.",
+    "Generic screen map graphics are diegetic illustrative content and contain no claim about Apple UI."
+  ],
+  "previews": [
+    "C:\\Users\\user\\.codex\\visualizations\\2026\\11\\16\\01a1e2f3-4247-7113-970a-b3355c34e826\\holder_motor_asset_v001\\preview_v008_hero.png",
+    "C:\\Users\\user\\.codex\\visualizations\\2026\\11\\16\\01a1e2f3-4247-7113-970a-b3355c34e826\\holder_motor_asset_v001\\preview_v008_side.png",
+    "C:\\Users\\user\\.codex\\visualizations\\2026\\11\\16\\01a1e2f3-4247-7113-970a-b3355c34e826\\holder_motor_asset_v001\\preview_v008_rear.png"
+  ]
+}

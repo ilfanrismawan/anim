@@ -1,0 +1,41 @@
+{
+  "baseline_file": "D:\\Anim\\reports\\11_final\\capcut_ready_draft.json",
+  "needs_explicit_restore_authorization": true,
+  "insert_segment_id": "video:c9c09100b3df4bcba725ec4b747090cb",
+  "validation": {
+    "valid": true,
+    "rules": {
+      "attachment": {
+        "valid": true,
+        "desc": "Check that Segment attachment is correct",
+        "errors": [],
+        "warnings": []
+      },
+      "layer_conflict": {
+        "valid": true,
+        "desc": "Check whether Segment layers conflict",
+        "errors": [],
+        "warnings": []
+      },
+      "orphan_attachment": {
+        "valid": true,
+        "desc": "Check that the Segment reaches the draft root along the attachment chain",
+        "errors": [],
+        "warnings": []
+      },
+      "schema": {
+        "valid": true,
+        "desc": "Check that Segment attributes satisfy the protocol field constraints",
+        "errors": [],
+        "warnings": []
+      },
+      "structure": {
+        "valid": true,
+        "desc": "Check that the Segment structure and types are valid",
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  "cloud_saved": false
+}

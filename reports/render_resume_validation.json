@@ -1,0 +1,5 @@
+{
+  "valid_png_accepted": true,
+  "wrong_dimensions_rejected": true,
+  "truncated_png_rejected": true
+}

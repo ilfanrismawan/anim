@@ -1,0 +1,565 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "engine": "CYCLES",
+  "cycles_device": "CPU",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "samples": 16,
+  "cycles": {
+    "max_bounces": 10,
+    "diffuse_bounces": 4,
+    "glossy_bounces": 4,
+    "transmission_bounces": 8,
+    "transparent_max_bounces": 8,
+    "use_denoising": true,
+    "use_adaptive_sampling": true,
+    "adaptive_threshold": 0.009999999776482582,
+    "use_animated_seed": false
+  },
+  "motion_blur": false,
+  "cameras": [
+    {
+      "name": "CAM09_SHOT_01",
+      "dof": false,
+      "fstop": 29.760000228881836
+    },
+    {
+      "name": "CAM09_SHOT_02",
+      "dof": false,
+      "fstop": 32.0
+    },
+    {
+      "name": "CAM09_SHOT_03",
+      "dof": false,
+      "fstop": 32.0
+    },
+    {
+      "name": "CAM09_SHOT_04",
+      "dof": false,
+      "fstop": 32.0
+    },
+    {
+      "name": "CAM09_SHOT_05",
+      "dof": false,
+      "fstop": 32.0
+    },
+    {
+      "name": "CAM09_SHOT_06",
+      "dof": false,
+      "fstop": 32.0
+    },
+    {
+      "name": "CAM09_SHOT_07",
+      "dof": false,
+      "fstop": 29.760000228881836
+    }
+  ],
+  "objects": {
+    "EMPTY": 392,
+    "ARMATURE": 1,
+    "MESH": 160,
+    "CURVE": 132,
+    "CAMERA": 7,
+    "LIGHT": 14,
+    "FONT": 132
+  },
+  "viewlayer_objects": 707,
+  "compositor": [
+    "CompositorNodeRLayers",
+    "NodeGroupOutput"
+  ],
+  "features": {
+    "modifiers": {
+      "BEVEL": 59,
+      "WEIGHTED_NORMAL": 21,
+      "SOLIDIFY": 43,
+      "ARMATURE": 6,
+      "NODES": 5,
+      "BOOLEAN": 6
+    },
+    "subdivision": [],
+    "geometry_nodes": [
+      {
+        "object": "Body",
+        "modifier": "Auto Smooth",
+        "group": "Auto Smooth",
+        "show_render": true
+      },
+      {
+        "object": "Body",
+        "modifier": "PREVIEW_ONLY_hide_original_wallpaper_face",
+        "group": "PREVIEW_Only_OriginalDisplayMask",
+        "show_render": true
+      },
+      {
+        "object": "Cam Bump",
+        "modifier": "Auto Smooth",
+        "group": "Auto Smooth",
+        "show_render": true
+      },
+      {
+        "object": "FIELD_AttenuatedCouplingArcs",
+        "modifier": "CINEMATIC_PREVIEW_ZeroRadiusFilter",
+        "group": "CINEMATIC_ZeroRadiusRenderAdapter",
+        "show_render": true
+      },
+      {
+        "object": "FIELD_BaselineArcs",
+        "modifier": "CINEMATIC_PREVIEW_ZeroRadiusFilter",
+        "group": "CINEMATIC_ZeroRadiusRenderAdapter",
+        "show_render": true
+      }
+    ],
+    "particles": [],
+    "transparent_materials": [
+      {
+        "name": "MAT_ControllerCeramic",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerContacts",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerCoordinate",
+        "method": "DITHERED",
+        "transmission": [],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerGraphite",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerMarking",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerPanel",
+        "method": "DITHERED",
+        "transmission": [],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerReference",
+        "method": "DITHERED",
+        "transmission": [],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerRX",
+        "method": "DITHERED",
+        "transmission": [],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerSoldermask",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerText",
+        "method": "DITHERED",
+        "transmission": [],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerTop",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_ControllerTX",
+        "method": "DITHERED",
+        "transmission": [],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_CoverGlass",
+        "method": "DITHERED",
+        "transmission": [
+          0.9800000190734863
+        ],
+        "nodes": 4
+      },
+      {
+        "name": "MAT_CoverGlass_Edge",
+        "method": "DITHERED",
+        "transmission": [
+          0.9300000071525574
+        ],
+        "nodes": 4
+      },
+      {
+        "name": "MAT_DisplayBacking",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 4
+      },
+      {
+        "name": "MAT_Electrode_Highlight",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 12
+      },
+      {
+        "name": "MAT_Electrode_Insulator",
+        "method": "DITHERED",
+        "transmission": [
+          0.6200000047683716
+        ],
+        "nodes": 4
+      },
+      {
+        "name": "MAT_Electrode_RX",
+        "method": "DITHERED",
+        "transmission": [
+          0.11999999731779099
+        ],
+        "nodes": 9
+      },
+      {
+        "name": "MAT_Electrode_TX",
+        "method": "DITHERED",
+        "transmission": [
+          0.11999999731779099
+        ],
+        "nodes": 9
+      },
+      {
+        "name": "MAT_FieldBaseline",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_FieldDebug",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_FieldDimmed",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_FieldInteraction",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 5
+      },
+      {
+        "name": "MAT_OLED",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 4
+      },
+      {
+        "name": "MAT_OLED_Substrate",
+        "method": "DITHERED",
+        "transmission": [
+          0.0
+        ],
+        "nodes": 4
+      },
+      {
+        "name": "MAT_OpticalBonding",
+        "method": "DITHERED",
+        "transmission": [
+          0.9800000190734863
+        ],
+        "nodes": 4
+      },
+      {
+        "name": "MAT_TouchSensor",
+        "method": "DITHERED",
+        "transmission": [
+          0.9399999976158142
+        ],
+        "nodes": 4
+      },
+      {
+        "name": "MAT_UI_Card",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GallerySky0",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GallerySky1",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GallerySky2",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GallerySky3",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GallerySky4",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GallerySky5",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GalleryTerrain0",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GalleryTerrain1",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GalleryTerrain2",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GalleryTerrain3",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GalleryTerrain4",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_GalleryTerrain5",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconBrowser",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconCalculator",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconCamera",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconClock",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconFiles",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconGallery",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconMaps",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconMessages",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconMusic",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconNotes",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconSettings",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_IconWeather",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_Ink",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_Muted",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_Paper",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      },
+      {
+        "name": "MAT_UI_Wallpaper",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 11
+      },
+      {
+        "name": "MAT_UI_WarmWhite",
+        "method": "BLENDED",
+        "transmission": [],
+        "nodes": 7
+      }
+    ],
+    "volume_materials": []
+  },
+  "frames": {
+    "163": {
+      "frame_set_seconds": 0.41865889995824546,
+      "active_objects": {
+        "MESH": 32,
+        "CURVE": 41,
+        "FONT": 18
+      }
+    },
+    "435": {
+      "frame_set_seconds": 0.5950139000196941,
+      "active_objects": {
+        "MESH": 12
+      }
+    },
+    "688": {
+      "frame_set_seconds": 0.5589583999826573,
+      "active_objects": {
+        "MESH": 36,
+        "CURVE": 1
+      }
+    },
+    "937": {
+      "frame_set_seconds": 0.7332306999596767,
+      "active_objects": {
+        "MESH": 40,
+        "CURVE": 2
+      }
+    },
+    "1149": {
+      "frame_set_seconds": 0.6597724000457674,
+      "active_objects": {
+        "MESH": 6,
+        "FONT": 16,
+        "CURVE": 4
+      }
+    },
+    "1269": {
+      "frame_set_seconds": 0.4485058000427671,
+      "active_objects": {
+        "MESH": 49,
+        "CURVE": 41,
+        "FONT": 24
+      }
+    },
+    "1686": {
+      "frame_set_seconds": 0.43079720000969246,
+      "active_objects": {
+        "MESH": 33,
+        "CURVE": 2,
+        "FONT": 6
+      }
+    }
+  },
+  "source_scene_sha256": "a172a1d03d699d80548ae083e0512b5d02fd73b498e88d77f179b362b639192e",
+  "devices": [
+    [
+      "AMD Ryzen 3 3200G",
+      "CPU"
+    ]
+  ]
+}

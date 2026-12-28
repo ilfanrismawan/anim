@@ -252,6 +252,17 @@ def place_phone(pos, normal, long_axis, glow=4.0):
     return ph
 
 
+_set_expression = BC.set_expression
+
+
+def _checked_expression(P, expr, f=None):
+    assert any(o.get("chr") == P and o.get("expr") == expr for o in bpy.data.objects), f"{P} has no expression '{expr}'"
+    _set_expression(P, expr, f)
+
+
+BC.set_expression = _checked_expression
+
+
 # ---------------------------------------------------------------- characters
 def add_cast(placement):
     """placement: {P: (x, y, z, rot_z_deg)}. Characters face -Y at rot 0."""
@@ -291,6 +302,9 @@ SIT_PHONE = dict(BC.POSES["sit"], **{
     "Shoulder_L": (R(-62), 0, R(-8)), "Elbow_L": (R(-58), 0, R(-4)),
     "Shoulder_R": (R(-62), 0, R(8)), "Elbow_R": (R(-58), 0, R(4)),
     "Head": (R(14), 0, 0), "Spine": (R(6), 0, 0)})
+# phone in the lap: from behind, the forearm points away from the camera instead of sticking straight up
+SIT_PHONE_LOW = dict(SIT_PHONE, **{"Shoulder_L": (R(-14), 0, R(-10)), "Elbow_L": (R(-62), 0, R(-6)),
+                                   "Shoulder_R": (R(-14), 0, R(10)), "Elbow_R": (R(-62), 0, R(6)), "Head": (R(18), 0, 0)})
 SIT_REST = dict(BC.POSES["sit"], **{"Head": (R(4), 0, 0), "Spine": (R(10), 0, 0),
                                     "Shoulder_L": (R(-28), 0, R(4)), "Elbow_L": (R(-40), 0, 0),
                                     "Shoulder_R": (R(-28), 0, R(-4)), "Elbow_R": (R(-40), 0, 0)})
@@ -322,17 +336,86 @@ def phone_in_hands(P, f, glow=4.0):
     return ph
 
 
-def thumb_taps(P, f0, f1, every=14, amp=4):
+def thumb_taps(P, f0, f1, every=14, amp=4, pose=SIT_PHONE):
     """Tiny alternating forearm bobs = thumbs tapping (phone stays put)."""
     k = 0
     for f in range(f0, f1, every):
         for sd, s in (("L", 1), ("R", -1)):
             ob = bpy.data.objects[f"{P}_Elbow_{sd}"]
-            base = SIT_PHONE[f"Elbow_{sd}"]
+            base = pose[f"Elbow_{sd}"]
             d = R(amp) * (1 if (k + (sd == "R")) % 2 else 0)
             ob.rotation_euler = (base[0] - d, base[1], base[2])
             ob.keyframe_insert("rotation_euler", frame=f)
         k += 1
+
+
+def closed_eyes(P, on, f=None):
+    """Sleepy lids: swap the open eyes for the closed arcs, keep the neutral mouth/brows."""
+    for sd in "LR":
+        vis(bpy.data.objects[f"{P}_Eye_{sd}"], not on, f)
+        vis(bpy.data.objects[f"{P}_EyeArc_Ketawa_{sd}"], on, f)
+
+
+def hide_head(P, f=None):
+    """POV shots: the camera sits where the head is."""
+    for ob in bpy.data.objects[f"{P}_Head"].children_recursive:
+        if ob.type != "EMPTY":
+            vis(ob, False, f)
+
+
+def reach(P, sd, target, hint):
+    """Two-joint IK in pure math: shoulder XYZ + elbow X so that Hand_<sd> lands on the world point `target`.
+    `hint` = (shoulder euler, elbow euler) to stay close to. Returns {Shoulder_x, Elbow_x} for a pose dict."""
+    from mathutils import Euler
+    bpy.context.view_layer.update()
+    sp = bpy.data.objects[f"{P}_Spine"].matrix_world.copy()
+    so = bpy.data.objects[f"{P}_Shoulder_{sd}"].location.copy()
+    eo = bpy.data.objects[f"{P}_Elbow_{sd}"].location.copy()
+    ho = bpy.data.objects[f"{P}_Hand_{sd}"].location.copy()
+    tgt = Vector(target)
+    h = [*hint[0], hint[1][0]]
+
+    def dist(v):
+        m = (sp @ Matrix.Translation(so) @ Euler(v[:3]).to_matrix().to_4x4() @ Matrix.Translation(eo)
+             @ Euler((v[3], 0, 0)).to_matrix().to_4x4())
+        return (m @ ho - tgt).length
+
+    def cost(v):
+        lim = max(0.0, v[3]) + max(0.0, -2.5 - v[3])
+        return dist(v) + 0.004 * sum((a - b) ** 2 for a, b in zip(v, h)) + lim
+    v, c, step = list(h), cost(h), 0.5
+    while step > 0.002:
+        better = False
+        for i in range(4):
+            for d in (step, -step):
+                w = list(v)
+                w[i] += d
+                cw = cost(w)
+                if cw < c - 1e-7:
+                    v, c, better = w, cw, True
+        if not better:
+            step *= 0.6
+    print(f"[reach] {P} {sd} miss {dist(v) * 100:.1f} cm", flush=True)
+    return {f"Shoulder_{sd}": tuple(v[:3]), f"Elbow_{sd}": (v[3], 0, 0)}
+
+
+BOARD_LINES = ("FISIKA - BAB 3", "Gaya = m x a", "Usaha = F x s", "Daya = W / t", "PR hal. 47")
+
+
+def board_text():
+    """Replace the anonymous marker strokes with readable handwriting, so 'tulisannya geser' is obvious."""
+    bpy.context.view_layer.update()
+    strokes = sorted([o for o in bpy.data.objects if o.name.startswith("SET_Board_Stroke")], key=lambda o: o.name)
+    top = strokes[0].matrix_world.translation.copy()
+    m = C.make_clay_mat("BOARD_Ink", (0.03, 0.05, 0.16), 0.6, 0.0, 0.0)
+    out = []
+    for i, (o, body) in enumerate(zip(strokes, BOARD_LINES)):
+        vis(o, False)
+        t = C.text_obj(f"BOARD_Text{i}", body, (top.x - 0.46, top.y - 0.004, top.z + 0.02 - i * 0.175), (R(90), 0, 0),
+                       0.17, m, bpy.context.scene.collection, extrude=0.0008, align="LEFT")
+        t.data.font = bpy.data.fonts.load(r"C:\Windows\Fonts\segoeprb.ttf", check_existing=True)
+        out.append(t)
+    return out, Vector((top.x + 0.24, top.y, top.z - 0.33))
 
 
 # ---------------------------------------------------------------- camera
@@ -352,10 +435,15 @@ def camera(name="CAM_Shot", lens=35):
 
 
 def cam_key(cam, f, loc, target, lens=None, roll=0.0):
+    prev = cam.rotation_euler.copy() if cam.animation_data else None
     cam.location = loc
     look_at(cam, target)
     if roll:
         cam.rotation_euler.rotate_axis("Z", R(roll))
+    if prev is not None:
+        e = cam.rotation_euler.copy()
+        e.make_compatible(prev)                 # shortest turn from the previous key (no euler wrap spin)
+        cam.rotation_euler = e
     cam.keyframe_insert("location", frame=f)
     cam.keyframe_insert("rotation_euler", frame=f)
     if lens is not None:
@@ -394,6 +482,7 @@ def handheld(cam, f0, f1, amp=0.004, rot=0.25, seed=1, step=12):
 
 def save(sh):
     p = SCENES / f"shot_{sh.sid}.blend"
+    bpy.ops.file.pack_all()          # textures + Windows fonts travel inside the .blend (Vast.ai = Linux)
     bpy.ops.wm.save_as_mainfile(filepath=str(p), compress=True)
     b1 = p.with_suffix(".blend1")
     if b1.exists():
@@ -402,14 +491,14 @@ def save(sh):
 
 
 # ---------------------------------------------------------------- common setups
-def maneh_bed_gaming(sh, phone_img="ui_game.png", glow=4.0, eyebag_lvl=1):
+def maneh_bed_gaming(sh, phone_img="ui_game.png", glow=4.0, eyebag_lvl=1, pose=SIT_PHONE):
     add_room("night")
     add_props()
     jacket_on_chair()
     clock(3, 0)
     add_cast({"MANEH": (*BED_SEAT, 90)})
     eyebag("MANEH", eyebag_lvl)
-    pose_at("MANEH", SIT_PHONE, sh.f0)
+    pose_at("MANEH", pose, sh.f0)
     BC.apply_pose  # noqa: B018 (API kept in sync with foto-bertiga)
     ph = phone_in_hands("MANEH", sh.f0, glow)
     phone_screen(phone_img, strength=1.6)
@@ -433,6 +522,8 @@ def build_jule_room(origin=(30.0, 0.0, 0.0), chair=True):
     m_chair = C.make_clay_mat("JR_Chair", (0.95, 0.95, 0.97), 0.5)
     C.box("JR_WallBack", (0, 0.9, 1.4), (3.0, 0.1, 2.8), m_wall, col, root, bevel=0)
     C.box("JR_WallSide", (-1.2, 0.0, 1.4), (0.1, 2.0, 2.8), m_wall, col, root, bevel=0)
+    C.box("JR_Floor", (0, -0.6, -0.04), (3.4, 3.2, 0.06), C.make_surface_mat("JR_FloorMat", (0.34, 0.24, 0.38), 0.8, "plaster"),
+          col, root, bevel=0)
     C.box("JR_LED_Top", (0, 0.84, 2.1), (2.8, 0.02, 0.025), m_led, col, root, bevel=0)
     C.box("JR_LED_Side", (-1.14, 0.0, 2.1), (0.02, 1.8, 0.025), m_led2, col, root, bevel=0)
     C.box("JR_Shelf", (0.45, 0.78, 1.45), (0.8, 0.2, 0.03), m_wood, col, root, bevel=0.004)
@@ -469,7 +560,8 @@ def S01(sh):
     """Hook: phone-lit close-up of Maneh at 03:00, jacket on the chair = dark out-of-focus shape at frame edge.
     Cut at 196 -> clock ECU 03:00 with ticking second hand."""
     new_scene(sh)
-    maneh_bed_gaming(sh, "ui_game.png", glow=3.5)
+    maneh_bed_gaming(sh, "ui_game.png", glow=14.0)
+    bpy.data.objects["LGT_NightFill"].data.energy = 60
     expr_f = sh.f0
     BC.set_expression("MANEH", "neutral", expr_f)
     thumb_taps("MANEH", sh.f0, sh.f1)
@@ -492,6 +584,7 @@ def S02(sh):
     new_scene(sh)
     ph = maneh_bed_gaming(sh, "ui_game_vc.png", glow=5.0)
     thumb_taps("MANEH", sh.f0, 420)
+    hide_head("MANEH")                       # POV: nose/cheek were covering the screen
     screen_pulse(sh.f0, 420)
     cut = 421
     bpy.context.view_layer.update()
@@ -535,15 +628,26 @@ def S03A(sh):
     jacket on the chair as a silhouette against the window."""
     new_scene(sh)
     ph = maneh_bed_gaming(sh, "ui_game_gas.png", glow=5.0)
-    thumb_taps("MANEH", sh.f0, sh.f1, every=10, amp=5)
     cut = 661
+    thumb_taps("MANEH", sh.f0, cut - 1, every=10, amp=5)
+    pose_at("MANEH", SIT_PHONE, cut - 1)
+    hide_head("MANEH", sh.f0)
+    for ob in bpy.data.objects["MANEH_Head"].children_recursive:      # back on for the over-the-shoulder cut
+        if ob.type != "EMPTY":
+            vis(ob, ob.get("expr", "neutral") == "neutral" and ob.get("fx") in (None, "headset", "eyebag1"), cut)
     bpy.context.view_layer.update()
     pc = ph.matrix_world.translation
     n = (ph.matrix_world.to_3x3() @ Vector((0, -1, 0))).normalized()
     camA = camera("CAM_S03A_Gas", 18)
-    cam_key(camA, sh.f0, pc + n * 0.17 + Vector((0, -0.03, 0)), pc + Vector((0, -0.03, 0)), 18)
-    cam_key(camA, cut - 1, pc + n * 0.13 + Vector((0, -0.035, 0)), pc + Vector((0, -0.04, 0)), 18)   # push toward GAS
+    cam_key(camA, sh.f0, pc + n * 0.17 + Vector((0, 0.0, 0)), pc, 18)
+    cam_key(camA, cut - 1, pc + n * 0.13 + Vector((0, -0.005, 0)), pc + Vector((0, -0.01, 0)), 18)   # push toward GAS
     head = head_c("MANEH")
+    for ob in ph.children_recursive:              # out of sight behind him in the second cut (its glow light stays)
+        if ob.type == "MESH":
+            vis(ob, True, sh.f0)
+            vis(ob, False, cut)
+    pose_at("MANEH", SIT_PHONE_LOW, cut)
+    thumb_taps("MANEH", cut, sh.f1, every=10, amp=5, pose=SIT_PHONE_LOW)
     camB = camera("CAM_S03A_Window", 30)
     win = bpy.data.objects["ANCHOR_Window"].matrix_world.translation
     cam_key(camB, cut, head + Vector((-0.75, 0.5, 0.42)), win + Vector((0, 0, -0.45)), 28)
@@ -564,9 +668,9 @@ def S03B(sh):
     add_room("night")
     add_props()
     jacket_on_chair()
-    clock(4, 35)
+    clock(5, 0)            # same as the alarm on the phone
     sky(DAWN_SKY, 3.2)
-    for nm, e in (("LGT_NightFill", 140), ("LGT_Moon", 20), ("LGT_MoonRim", 40), ("LGT_LED", 12)):
+    for nm, e in (("LGT_NightFill", 230), ("LGT_Moon", 20), ("LGT_MoonRim", 40), ("LGT_LED", 12)):
         bpy.data.objects[nm].data.energy = e
     add_cast({"MANEH": (*BED_SEAT, 90)})
     eyebag("MANEH", 1)
@@ -661,11 +765,16 @@ def S04(sh):
     carry = {"Spine": (R(-4), 0, 0), "Shoulder_R": (R(-95), 0, R(-35)), "Elbow_R": (R(-40), 0, 0), "Shoulder_L": (R(20), 0, 0)}
     pose_at("MANEH", carry, grab + 18)
     key(bag, "location", grab, bag_loc)
-    key(bag, "location", grab + 18, bag_loc + Vector((0.1, -0.2, 0.55)))
+    key(bag, "rotation_euler", c3 - 1, bag.rotation_euler.copy())
     key(root, "location", grab + 18, root_pos2)
     key(root, "rotation_euler", grab + 18, (0, 0, R(180)))
     key(root, "rotation_euler", c3 - 6, (0, 0, R(318)))
-    key(bag, "location", c3 - 6, bag_loc + Vector((0.1, -0.3, 0.55)))
+    sc = bpy.context.scene
+    for f in range(grab, c3, 3):                 # the bag hangs from the right hand (grab -> swing -> turn)
+        sc.frame_set(f)
+        h = bpy.data.objects["MANEH_Hand_R"].matrix_world.translation.copy()
+        t = min(1.0, (f - grab) / 10)
+        key(bag, "location", f, bag_loc.lerp(h + Vector((0, 0, -0.2)), t))
     camB = camera("CAM_S04_Bag", 30)
     cam_key(camB, c2, bag_loc + Vector((1.55, -0.45, 0.95)), bag_loc + Vector((0, -0.2, 0.45)), 28)
     cam_key(camB, grab + 18, bag_loc + Vector((1.5, -0.5, 1.0)), bag_loc + Vector((0, -0.25, 0.6)), 28)
@@ -691,7 +800,8 @@ def S04(sh):
         pose_at("MANEH", dict(carry, **{"Spine": (R(14), 0, 0), "Leg_L": (a, 0, 0), "Leg_R": (-a, 0, 0),
                                         "Shoulder_L": (-a, 0, 0)}), f)
         key(root, "location", f, p0.lerp(p1, (f - c3) / (sh.f1 - c3)) + Vector((0, 0, 0.03 if k % 2 else 0)))
-        key(bag, "location", f, root.location + Vector((0.07, 0.07, 0.62)))
+        key(bag, "location", f, root.location + Vector((0.15, 0.17, 1.02)))     # worn on the back
+        key(bag, "rotation_euler", f, (R(6), 0, R(-42)))
     camC = camera("CAM_S04_Door", 24)
     cam_key(camC, c3, (0.9, 0.6, 1.45), (-0.4, -0.2, 0.9), 24)
     cam_key(camC, sh.f1, (0.7, 0.3, 1.4), (-1.7, -1.3, 1.0), 24)
@@ -705,10 +815,7 @@ def S05(sh):
     bpy.context.view_layer.update()
     seat = bpy.data.objects.get("SEAT_r3_c2_R")
     eye = (seat.matrix_world.translation if seat else Vector((-0.5, 0.0, 0.445))) + Vector((0, 0.0, 0.72))
-    strokes = sorted([o for o in bpy.data.objects if o.name.startswith("SET_Board_Stroke")], key=lambda o: o.name)
-    board = Vector((0, 4.45, 1.75))
-    if strokes:
-        board = sum((o.matrix_world.translation for o in strokes), Vector()) / len(strokes)
+    strokes, board = board_text()
     cam = camera("CAM_S05_POV", 40)
     droop = sh.F(0.62)
     snap = sh.F(0.86)
@@ -726,7 +833,7 @@ def S05(sh):
             grow = min(1.0, t / 0.6) if f < snap else 0.15
             ph = f / 60.0 * 1.4 + i * 0.9
             o.location = b + Vector((math.sin(ph) * 0.09 * grow, 0, math.sin(ph * 1.7 + i) * 0.03 * grow))
-            o.rotation_euler = (0, R(math.sin(ph * 0.8 + i) * 4.0 * grow), 0)
+            o.rotation_euler = (R(90), R(math.sin(ph * 0.8 + i) * 5.0 * grow), 0)
             o.keyframe_insert("location", frame=f)
             o.keyframe_insert("rotation_euler", frame=f)
 
@@ -815,13 +922,19 @@ def S06(sh):
     new_scene(sh)
     seat = maneh_in_class()
     c2, c3 = T(29.05), T(29.95)
-    rub = dict(SIT_DESK, **{"Head": (R(8), 0, 0), "Spine": (R(6), 0, 0),
-                            "Shoulder_L": (R(-118), 0, R(-28)), "Elbow_L": (R(-95), 0, R(-10)),
-                            "Shoulder_R": (R(-118), 0, R(28)), "Elbow_R": (R(-95), 0, R(10))})
-    for k, f in enumerate(range(sh.f0, c2, 7)):
-        d = R(9) * (1 if k % 2 else -1)
-        pose_at("MANEH", dict(rub, **{"Shoulder_L": (R(-118) + d, 0, R(-28) + d), "Shoulder_R": (R(-118) - d, 0, R(28) - d),
-                                      "Head": (R(8), 0, d * 0.4)}), f)
+    rub = dict(SIT_DESK, **{"Head": (R(20), 0, 0), "Spine": (R(4), 0, 0)})
+    hint = {"L": ((R(-125), 0, R(-25)), (R(-60), 0, 0)), "R": ((R(-125), 0, R(25)), (R(-60), 0, 0))}
+    for k, f in enumerate(range(sh.f0, c2, 6)):              # knuckles circle on the closed eyes
+        base = dict(rub, **{"Head": (R(20), 0, R(3) * (1 if k % 2 else -1))})
+        pose_at("MANEH", base, f)
+        bpy.context.view_layer.update()
+        hm = bpy.data.objects["MANEH_Head"].matrix_world
+        arms = {}
+        for sd, sx in (("L", 1), ("R", -1)):
+            a = k * 1.9 + (0 if sx > 0 else 2.2)
+            tg = hm @ Vector((sx * 0.085 + 0.014 * math.cos(a), -0.262, 0.225 + 0.018 * math.sin(a)))
+            arms.update(reach("MANEH", sd, tg, hint[sd]))
+        pose_at("MANEH", dict(base, **arms), f)
     pose_at("MANEH", SIT_DESK, c2)
     pose_at("MANEH", SIT_DESK, c3)
     shrug = dict(SIT_DESK, **{"Head": (R(-4), 0, R(10)), "Spine": (R(-4), 0, 0),
@@ -830,15 +943,16 @@ def S06(sh):
     pose_at("MANEH", shrug, c3 + 25)
     pose_at("MANEH", shrug, sh.f1 - 20)
     pose_at("MANEH", dict(shrug, **{"Shoulder_L": (R(-25), 0, R(30)), "Shoulder_R": (R(-25), 0, R(-30))}), sh.f1)
-    BC.set_expression("MANEH", "cemberut", sh.f0)
+    BC.set_expression("MANEH", "neutral", sh.f0)
+    closed_eyes("MANEH", True, sh.f0)
     BC.set_expression("MANEH", "neutral", c3)
+    closed_eyes("MANEH", False, c3)
     BC.set_expression("MANEH", "ketawa", c3 + 30)
     hc = head_c("MANEH")
     camA = camera("CAM_S06_Rub", 45)
     cam_key(camA, sh.f0, hc + Vector((0.25, 1.35, 0.05)), hc + Vector((0, 0, -0.12)), 45)
     cam_key(camA, c2 - 1, hc + Vector((0.22, 1.2, 0.05)), hc + Vector((0, 0, -0.12)), 45)
-    strokes = [o for o in bpy.data.objects if o.name.startswith("SET_Board_Stroke")]
-    board = sum((o.matrix_world.translation for o in strokes), Vector()) / max(1, len(strokes))
+    _, board = board_text()
     camB = camera("CAM_S06_Board", 40)
     eye = hc + Vector((0, 0.32, 0.04))           # just in front of the face (he faces +Y)
     cam_key(camB, c2, eye, board, 40)
@@ -874,28 +988,45 @@ def S07(sh):
     ph.scale = (1.45, 1.45, 1.45)
     phone_screen("ui_chat_mabar.png", strength=1.6)
     night = T(35.84)
-    eyebag_key("MANEH", 1, sh.f0)
-    eyebag_key("MANEH", 2, night)
     lights("morning", sh.f0)
     lights("morning", night - 1)
     lights("night", night)
     bpy.data.objects["BED_Simut"].location.y -= 0.35            # blanket pushed down to the legs
+    ins = T(33.35)                                     # "Jule nge-chat": POV on the chat, then back to the top view
+    for ob in bpy.data.objects["MANEH_Head"].children_recursive:
+        if ob.type == "EMPTY":
+            continue
+        a = b = not ob.hide_render
+        if ob.get("fx", "").startswith("eyebag"):
+            a, b = ob["fx"][-1] == "1", ob["fx"][-1] == "2"          # bags lv1 in the afternoon, lv2 on night two
+        for f, v in ((sh.f0, a), (ins - 1, a), (ins, False), (night - 1, False), (night, b)):
+            vis(ob, v, f)
+    camI = camera("CAM_S07_Chat", 27)
+    bpy.context.view_layer.update()
+    pc = ph.matrix_world.translation.copy()
+    cam_key(camI, ins, pc + n * 0.33, pc, 30)
+    cam_key(camI, night - 1, pc + n * 0.27, pc, 30)
+    fill = bpy.data.objects["LGT_NightFill"].data
+    key_energy("LGT_NightFill", night - 1, fill.energy)
+    key_energy("LGT_NightFill", night, 60)
+    constant(fill)
     cam = camera("CAM_S07_Top", 30)
     top = hc + Vector((0, -0.45, 0))
     cam_key(cam, sh.f0, top + Vector((0, -0.25, 1.75)), top, 30, roll=0)
     cam_key(cam, sh.f1, top + Vector((0, -0.2, 1.55)), top, 30, roll=0)
+    cut_cams([(sh.f0, cam), (ins, camI), (night, cam)])
 
 
 def S08A(sh):
     """Jam dua: over-the-shoulder gaming, then he glances up at the corner (41.46 s); focus racks to the jacket."""
     new_scene(sh)
-    ph = maneh_bed_gaming(sh, "ui_game.png", glow=3.0, eyebag_lvl=2)
+    ph = maneh_bed_gaming(sh, "ui_game.png", glow=3.0, eyebag_lvl=2, pose=SIT_PHONE_LOW)
     clock(2, 0)
     glance = T(41.40)
-    thumb_taps("MANEH", sh.f0, glance)
-    pose_at("MANEH", SIT_PHONE, glance)
-    pose_at("MANEH", dict(SIT_PHONE, **{"Head": (R(-4), 0, R(-8))}), glance + 18)
-    pose_at("MANEH", dict(SIT_PHONE, **{"Head": (R(-4), 0, R(-8))}), sh.f1)
+    thumb_taps("MANEH", sh.f0, glance, pose=SIT_PHONE_LOW)
+    pose_at("MANEH", SIT_PHONE_LOW, glance)
+    pose_at("MANEH", dict(SIT_PHONE_LOW, **{"Head": (R(-4), 0, R(-8))}), glance + 18)
+    pose_at("MANEH", dict(SIT_PHONE_LOW, **{"Head": (R(-4), 0, R(-8))}), sh.f1)
     hc = head_c("MANEH")
     jk = jacket_world()
     cam = camera("CAM_S08A_OTS", 35)
@@ -975,10 +1106,20 @@ def S10(sh):
     pose_at("MANEH", droop, close0 + 20)
     pose_at("MANEH", droop, open_ - 1)
     pose_at("MANEH", SIT_PHONE, open_)        # eyes open = head back up (keeps the drooped head out of the POV)
+    bpy.context.scene.frame_set(sh.f0)
     hc = head_c("MANEH")
-    camA = camera("CAM_S10_Face", 70)
-    cam_key(camA, sh.f0, hc + Vector((1.2, -0.3, -0.02)), hc + Vector((0, 0, 0.0)), 70)
-    cam_key(camA, open_ - 1, hc + Vector((1.05, -0.26, -0.05)), hc + Vector((0, 0, -0.04)), 76)
+    bpy.context.scene.frame_set(close0 + 20)
+    hd = head_c("MANEH")                       # drooped head: the camera follows it down
+    bpy.context.scene.frame_set(sh.f0)
+    camA = camera("CAM_S10_Face", 60)
+    cam_key(camA, sh.f0, hc + Vector((1.2, -0.3, -0.02)), hc + Vector((0, 0, -0.03)), 60)
+    cam_key(camA, close0 - 25, hc + Vector((1.18, -0.3, -0.02)), hc + Vector((0, 0, -0.03)), 60)
+    cam_key(camA, close0 + 20, hd + Vector((1.1, -0.28, -0.1)), hd + Vector((0, 0, -0.03)), 62)
+    cam_key(camA, open_ - 1, hd + Vector((1.05, -0.26, -0.1)), hd + Vector((0, 0, -0.03)), 64)
+    closed_eyes("MANEH", False, sh.f0)
+    closed_eyes("MANEH", True, close0 - 45)      # heavy blink ...
+    closed_eyes("MANEH", False, close0 - 37)
+    closed_eyes("MANEH", True, close0 - 12)      # ... then shut
     # the jacket moves while the eyes are closed
     hood = bpy.data.objects["JAKET_Hood_Pivot"]
     slv = bpy.data.objects["JAKET_SleeveL_Pivot"]
@@ -1007,11 +1148,11 @@ def S10(sh):
 
 # ---------------------------------------------------------------- helpers for S11-S16
 LIE_ROOT = (-1.38, 0.22, 0.66)
-LIE = {"Shoulder_L": (R(-8), 0, R(6)), "Shoulder_R": (R(-8), 0, R(-6)), "Elbow_L": (R(-20), 0, 0),
-       "Elbow_R": (R(-20), 0, 0), "Leg_R": (R(-4), 0, 0)}
+LIE = {"Shoulder_L": (R(5), 0, 0), "Shoulder_R": (R(5), 0, 0), "Elbow_L": (R(-2), 0, 0),
+       "Elbow_R": (R(-2), 0, 0), "Leg_R": (R(-4), 0, 0)}
 
 
-def maneh_in_bed(sh, eyebag_lvl=2, cover=0.18):
+def maneh_in_bed(sh, eyebag_lvl=2, cover=0.18, cover_to=None, lump=None):
     """Night room, Maneh on his back under the simut (no headset on: it slipped off under the blanket)."""
     add_room("night")
     add_props()
@@ -1023,13 +1164,102 @@ def maneh_in_bed(sh, eyebag_lvl=2, cover=0.18):
     BC.set_fx("MANEH", "headset", False)
     eyebag("MANEH", eyebag_lvl)
     pose_at("MANEH", LIE, sh.f0)
-    simut_cover(cover, sh.f0)
+    simut_drape(cover, cover_to, lump)
     hs = bpy.data.objects["HEADSET_Root"]
-    hide_tree(hs, True)
     hs.scale = (2.4, 2.4, 2.4)                      # character-scale headset (chibi heads are big)
-    hs.location = (-0.86, 1.4, 0.58)
+    hs.location = (HS_SPOT[0], HS_SPOT[1], 0.6)          # hidden until the reveal (S13)
     hs.rotation_euler = (R(80), R(10), R(-70))      # lying on its side at the simut edge, half under it
     return r
+
+
+HS_SPOT = (-1.02, 1.17)          # where the headset lies under the blanket (S12) and is found (S13)
+
+
+def _drape_z(x, y, lump):
+    """Height of the blanket over the lying body (world x, y)."""
+    prof = ((0.02, 0.03), (0.16, 0.26), (0.28, 0.31), (0.45, 0.25), (0.85, 0.28), (1.1, 0.33), (1.4, 0.335), (1.55, 0.325),
+            (1.8, 0.325))
+    top = prof[-1][1]
+    for (y0, h0), (y1, h1) in zip(prof, prof[1:]):
+        if y <= y1:
+            t = max(0.0, (y - y0) / (y1 - y0))
+            t = t * t * (3 - 2 * t)
+            top = h0 + (h1 - h0) * t
+            break
+    dx = x + 1.38
+    z = 0.545 + top / (1 + (abs(dx) / 0.38) ** 5)
+    if lump:
+        z += 0.10 * math.exp(-((x - lump[0]) ** 2 + (y - lump[1]) ** 2) / 0.012)
+    z += 0.008 * math.sin(9 * y + 14 * dx) + 0.006 * math.sin(23 * dx - 7 * y)          # soft wrinkles
+    over = abs(dx) - 0.50
+    return z - (over * 2.6 if over > 0 else 0.0)                                       # hangs over the mattress side
+
+
+def simut_drape(cover, cover_to=None, lump=None):
+    """Draped blanket mesh (replaces the stiff BED_Simut slab in every shot where he lies under it).
+    cover = extra reach toward the head (0.12 chest .. 0.24 nose). cover_to adds a shape key 'PULL' for the pull-up."""
+    slab, sfold = bpy.data.objects["BED_Simut"], bpy.data.objects["BED_SimutFold"]
+    hide_tree(slab, False)
+    hide_tree(sfold, False)
+    org = Vector((-1.38, 0.74, 0.60))
+    nx, ny = 70, 90
+
+    def build(name, mat, strip, lift):
+        def co(cv):
+            y1 = 1.36 + cv
+            y0 = 0.04 if strip is None else y1 - strip
+            out = []
+            for j in range(ny):
+                y = y0 + (y1 - y0) * j / (ny - 1)
+                for i in range(nx):
+                    x = -1.38 - 0.56 + 1.12 * i / (nx - 1)
+                    out.append(tuple(Vector((x, y, _drape_z(x, y, lump) + lift)) - org))
+            return out
+        me = bpy.data.meshes.new(name)
+        me.from_pydata(co(cover), [], [(j * nx + i, j * nx + i + 1, (j + 1) * nx + i + 1, (j + 1) * nx + i)
+                                       for j in range(ny - 1) for i in range(nx - 1)])
+        me.polygons.foreach_set("use_smooth", [True] * len(me.polygons))
+        me.materials.append(mat)
+        o = bpy.data.objects.new(name, me)
+        o.location = org
+        bpy.context.scene.collection.objects.link(o)
+        if cover_to is not None:
+            o.shape_key_add(name="Basis")
+            k = o.shape_key_add(name="PULL")
+            for d, c in zip(k.data, co(cover_to)):
+                d.co = c
+        md = o.modifiers.new("Thick", "SOLIDIFY")
+        md.thickness = 0.022
+        md.offset = 1.0
+        return o
+    body = build("SIMUT_Drape", slab.data.materials[0], None, 0.0)
+    fold = build("SIMUT_DrapeFold", sfold.data.materials[0], 0.10, 0.024)
+    fold.parent = body
+    fold.matrix_parent_inverse = Matrix.Translation(-org)
+    return body, fold
+
+
+def simut_glow(center, radius=0.17, color=(0.6, 0.25, 1.0)):
+    """Light leaking through the cloth from a spot under the blanket. Returns the socket to keyframe."""
+    nt = bpy.data.objects["SIMUT_Drape"].data.materials[0].node_tree
+    geo = nt.nodes.new("ShaderNodeNewGeometry")
+    d = nt.nodes.new("ShaderNodeVectorMath")
+    d.operation = "DISTANCE"
+    d.inputs[1].default_value = center
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.interpolation_type = "SMOOTHERSTEP"
+    for nm, v in (("From Min", 0.0), ("From Max", radius), ("To Min", 1.0), ("To Max", 0.0)):
+        mr.inputs[nm].default_value = v
+    mul = nt.nodes.new("ShaderNodeMath")
+    mul.operation = "MULTIPLY"
+    nt.links.new(geo.outputs["Position"], d.inputs[0])
+    nt.links.new(d.outputs["Value"], mr.inputs["Value"])
+    nt.links.new(mr.outputs["Result"], mul.inputs[0])
+    bsdf = next(n for n in nt.nodes if n.type == "BSDF_PRINCIPLED")
+    bsdf.inputs["Emission Color"].default_value = (*color, 1)
+    nt.links.new(mul.outputs["Value"], bsdf.inputs["Emission Strength"])
+    mul.inputs[1].default_value = 0.0
+    return mul.inputs[1]
 
 
 def simut_cover(shift, f=None):
@@ -1067,12 +1297,12 @@ def S11(sh):
     """ECU cuts: jacket (blurred) thumping with the heartbeat -> clock second hand -> Maneh pulls the simut to his nose,
     eyes sliding toward the corner -> slow creep on the jacket ('makin dipikirin makin ngasieunin')."""
     new_scene(sh)
-    maneh_in_bed(sh)
+    maneh_in_bed(sh, cover=0.02, cover_to=0.17)
     c2, c3, c4 = T(57.0), T(58.06), T(60.36)
     jk = jacket_world()
     hc = head_c("MANEH")
     camA = camera("CAM_S11_Jacket", 45)
-    pov = hc + Vector((0.25, -0.15, 0.12))
+    pov = hc + Vector((0.55, -0.22, 0.42))          # past his cheek and the blanket edge
     cam_key(camA, sh.f0, pov, jk + Vector((0, 0, -0.2)), 45)
     cam_key(camA, c2 - 1, pov, jk + Vector((0, 0, -0.2)), 45)
     heartbeat_zoom(camA, sh.f0, c2 - 1, 45)
@@ -1083,8 +1313,10 @@ def S11(sh):
     cam_key(camB, c3 - 1, clk + Vector((0.09, -0.68, -0.13)), clk, 47)
     clock(2, 17, 40, c2, c3)
     # Maneh pulls the simut up to the nose, then glances (head turn) toward the corner
-    simut_cover(0.18, c3)
-    simut_cover(0.27, c3 + 50)                 # up to the nose: eyes stay visible
+    for nm in ("SIMUT_Drape", "SIMUT_DrapeFold"):        # up to the nose: eyes stay visible
+        kb = bpy.data.objects[nm].data.shape_keys.key_blocks["PULL"]
+        key(kb, "value", c3 + 8, 0.0)
+        key(kb, "value", c3 + 50, 1.0)
     BC.set_expression("MANEH", "kaget", c3)
     pose_at("MANEH", LIE, c3)
     pose_at("MANEH", dict(LIE, **{"Head": (0, 0, R(-14))}), c3 + 70)
@@ -1100,48 +1332,51 @@ def S11(sh):
 
 
 def S12(sh):
-    """Low angle on the mattress: the simut mound trembles; the slipped headset glows faintly at the simut edge and
-    pulses when 'someone' calls his name (65.94 s). Atmosphere only, no jumpscare."""
+    """From the foot side of the bed: he is frozen under the simut up to his nose; when 'someone' calls (65.94 s) a spot
+    under the cloth starts to glow and pulse. The headset itself stays hidden so the S14 twist is not given away."""
     new_scene(sh)
-    maneh_in_bed(sh)
-    simut_cover(0.34, sh.f0)
+    maneh_in_bed(sh, cover=0.17, lump=HS_SPOT)
+    bpy.data.objects["LGT_NightFill"].data.energy = 40
     BC.set_expression("MANEH", "kaget", sh.f0)
-    pose_at("MANEH", dict(LIE, **{"Head": (0, 0, R(-6))}), sh.f0)
-    call = T(65.90)
-    headset_glow(sh.f0, 0.0)
-    headset_glow(call - 1, 0.0)
-    for k, f in enumerate(range(call, sh.f1, 22)):   # voice-chat LED pulses with Jule's voice
-        headset_glow(f, 6.0 if k % 2 == 0 else 1.0)
-    glow_l = bpy.data.lights.new("FX_HeadsetSpill", "POINT")
-    glow_l.energy = 0.0
-    glow_l.color = (0.6, 0.25, 1.0)
-    gl = bpy.data.objects.new("FX_HeadsetSpill", glow_l)
-    gl.location = (-0.8, 1.4, 0.66)
-    bpy.context.scene.collection.objects.link(gl)
-    key(glow_l, "energy", call - 1, 0.0)
-    key(glow_l, "energy", call + 10, 3.0)
-    # mound trembling (he is shaking under the blanket)
-    s = bpy.data.objects["BED_Simut"]
+    call, under = T(65.90), T(67.74)
+    pose_at("MANEH", dict(LIE, **{"Head": (0, 0, R(-10))}), call + 12)
+    pose_at("MANEH", dict(LIE, **{"Head": (R(14), 0, R(16))}), call + 40)     # eyes turn to the lump
+    g = simut_glow((HS_SPOT[0] + 0.03, HS_SPOT[1], 0.74), 0.17)
+    spill = bpy.data.lights.new("FX_GlowSpill", "POINT")
+    spill.color = (0.6, 0.25, 1.0)
+    spill.shadow_soft_size = 0.1
+    so = bpy.data.objects.new("FX_GlowSpill", spill)
+    so.location = (HS_SPOT[0] + 0.12, HS_SPOT[1] - 0.02, 0.98)
+    bpy.context.scene.collection.objects.link(so)
+    key_input(g, sh.f0, 0.0)
+    key_input(g, call - 1, 0.0)
+    key(spill, "energy", call - 1, 0.0)
+    for k, f in enumerate(range(call + 4, sh.f1 + 1, 22)):      # pulses with the voice, stronger on 'dari bawah simut'
+        lv = (1.0 if k % 2 == 0 else 0.25) * (1.0 if f < under else 1.8)
+        key_input(g, f, 0.55 * lv)
+        key(spill, "energy", f, 1.5 * lv)
+    s = bpy.data.objects["SIMUT_Drape"]
     rng = random.Random(12)
     base = s.location.copy()
-    for f in range(sh.f0, sh.f1 + 1, 4):
-        a = 0.002 if f < call else 0.005
+    for f in range(sh.f0, sh.f1 + 1, 4):                        # he is shaking under the blanket
+        a = 0.0015 if f < call else 0.004
         s.location = base + Vector((rng.uniform(-a, a), 0, rng.uniform(-a, a)))
         s.keyframe_insert("location", frame=f)
-    cam = camera("CAM_S12_Low", 28)
-    c0 = Vector((-0.62, 0.75, 0.64))        # low, at the mattress edge near the foot, looking up the bed
-    tgt = Vector((-0.95, 1.5, 0.72))
-    cam_key(cam, sh.f0, c0, tgt, 28)
-    cam_key(cam, sh.f1, c0 + Vector((-0.08, -0.12, -0.01)), tgt + Vector((0.05, 0.1, 0)), 32)
-    dof(cam, dist=(c0 - Vector((-0.86, 1.4, 0.58))).length, fstop=2.4)
+    cam = camera("CAM_S12_Low", 34)
+    cam_key(cam, sh.f0, Vector((-0.42, 0.45, 1.82)), Vector((-1.27, 1.36, 0.78)), 32)
+    cam_key(cam, call, Vector((-0.47, 0.52, 1.76)), Vector((-1.25, 1.36, 0.78)), 33)
+    cam_key(cam, sh.f1, Vector((-0.55, 0.64, 1.66)), Vector((-1.20, 1.34, 0.78)), 35)
 
 
 def S13(sh):
     """INNAMAA SYUDUDUU!! Maneh launches out of bed, simut flies (slow start, then snap), lands standing in shock."""
     new_scene(sh)
-    r = maneh_in_bed(sh)
-    simut_cover(0.34, sh.f0)
-    bpy.data.objects["LGT_NightFill"].data.energy = 45
+    r = maneh_in_bed(sh, cover=0.17, lump=HS_SPOT)
+    hs = bpy.data.objects["HEADSET_Root"]
+    for ob in [hs, *hs.children_recursive]:                     # uncovered only once the blanket is off
+        vis(ob, False, sh.f0)
+        vis(ob, True, sh.f0 + 30)
+    bpy.data.objects["LGT_NightFill"].data.energy = 75
     slow_end, apex, land = sh.f0 + 20, sh.f0 + 42, sh.f0 + 62
     BC.set_expression("MANEH", "kaget", sh.f0)
     # root: lying -> airborne upright -> standing on the mattress
@@ -1159,23 +1394,25 @@ def S13(sh):
     pose_at("MANEH", dict(BC.POSES["shock"], **{"Leg_L": (R(-20), 0, 0), "Knee_L": (R(30), 0, 0)}), land)
     pose_at("MANEH", "shock", sh.f1)
     # simut thrown off toward the floor
-    for o, off, rot in ((bpy.data.objects["BED_Simut"], Vector((0.9, -0.5, 0.0)), (R(25), R(-60), R(15))),
-                        (bpy.data.objects["BED_SimutFold"], Vector((0.8, -0.3, 0.2)), (R(10), R(-40), R(30)))):
-        b = o.location.copy()
-        key(o, "location", slow_end, b + Vector((0, 0, 0.03)))
-        key(o, "rotation_euler", slow_end, (0, 0, 0))
-        key(o, "location", apex, b + off + Vector((0, 0, 0.55)))
-        key(o, "rotation_euler", apex, rot)
-        key(o, "location", land + 10, b + off + Vector((0.2, 0, -0.55)))
-        key(o, "rotation_euler", land + 10, (rot[0] * 1.5, rot[1] * 1.4, rot[2]))
+    o = bpy.data.objects["SIMUT_Drape"]                          # the fold is parented to it
+    b = o.location.copy()
+    for f, off, rot in ((slow_end, (0, 0, 0.02), (0, 0, 0)), (apex, (0.55, -0.55, 0.62), (R(35), R(50), R(20))),
+                        (land + 10, (1.0, -0.75, -0.42), (R(12), R(18), R(48)))):
+        key(o, "location", f, b + Vector(off))
+        key(o, "rotation_euler", f, rot)
     cam = camera("CAM_S13_Wide", 24)
     c0 = Vector((0.35, -0.6, 1.25))
     tgt = Vector((-1.3, 1.0, 0.95))
     cam_key(cam, sh.f0, c0, tgt, 26)
     cam_key(cam, slow_end, c0 + Vector((-0.05, 0.05, 0)), tgt, 26)
     cam_key(cam, apex, c0 + Vector((0.05, -0.08, 0.05)), tgt + Vector((0, 0, 0.15)), 24)
-    cam_key(cam, sh.f1, c0 + Vector((0.05, -0.08, 0.05)), tgt + Vector((0, 0, 0.12)), 24)
-    handheld(cam, slow_end, land + 20, amp=0.025, rot=1.2, seed=13, step=3)     # impact shake
+    bpy.context.scene.frame_set(land)
+    hc = head_c("MANEH")
+    cam_key(cam, land + 4, c0 + Vector((0.05, -0.08, 0.05)), tgt + Vector((0, 0, 0.12)), 24)
+    d = (hc - c0).normalized()
+    cam_key(cam, land + 16, hc - d * 1.25, hc + Vector((0, 0, -0.12)), 34)      # crash zoom on the shocked face
+    cam_key(cam, sh.f1, hc - d * 1.15, hc + Vector((0, 0, -0.10)), 35)
+    bpy.context.scene.frame_set(sh.f0)
 
 
 def S14(sh):
@@ -1193,16 +1430,18 @@ def S14(sh):
     hs = bpy.data.objects["HEADSET_Root"]
     hide_tree(hs, True)
     hs.scale = (2.4, 2.4, 2.4)
-    hs.location = (-1.05, 1.32, 0.6)
+    hs.location = (-0.98, 1.50, 0.6)
     hs.rotation_euler = (R(80), R(10), R(-70))
     for k, f in enumerate(range(sh.f0, c2, 18)):
         headset_glow(f, 6.0 if k % 2 == 0 else 1.5)
-    place_phone((-1.3, 1.05, 0.53), (0, 0, 1), (0.4, 1, 0), glow=2.0).scale = (1.45, 1.45, 1.45)
-    phone_screen("ui_kalah.png", strength=1.8)
+    place_phone((-1.30, 1.04, 0.555), (0.1, -0.08, 1), (-0.59, -0.8, 0), glow=2.0).scale = (2.3, 2.3, 2.3)
+    phone_screen("ui_kalah.png", strength=2.6)
     camA = camera("CAM_S14_Insert", 30)
-    mid = Vector((-1.18, 1.18, 0.55))
-    cam_key(camA, sh.f0, mid + Vector((0.75, -0.55, 0.7)), mid, 30)
-    cam_key(camA, c2 - 1, mid + Vector((0.65, -0.48, 0.6)), mid, 32)
+    mid = Vector((-1.17, 1.22, 0.57))
+    cam_key(camA, sh.f0, mid + Vector((0.66, -0.49, 0.80)), mid + Vector((0.02, 0.03, 0)), 30)
+    cam_key(camA, T(72.9), mid + Vector((0.60, -0.44, 0.72)), mid, 30)
+    ph_c = Vector((-1.30, 1.04, 0.555))
+    cam_key(camA, c2 - 1, ph_c + Vector((0.27, -0.20, 0.50)), ph_c + Vector((0.01, 0.03, 0)), 30)     # settle on KALAH
     # Maneh standing on the bed (after the jump), flat stare
     add_cast({"MANEH": (-1.38, 0.95, 0.52, 40)})
     mr = bpy.data.objects["MANEH_Root"]
@@ -1268,11 +1507,13 @@ def S15(sh):
     C.box("SPLIT_Line", (0.0, -1.2, 1.2), (0.008, 0.004, 3.0), C.make_emit_mat("SPLIT_White", (1, 1, 1), 2.0), col, None, bevel=0)
     m_pc = C.make_clay_mat("SPLIT_ChairPink", (0.95, 0.85, 0.92), 0.5)
     m_bc = C.make_clay_mat("SPLIT_ChairBlack", (0.06, 0.06, 0.07), 0.5)
-    for x, m in ((-0.45, m_pc), (0.45, m_bc)):
+    for x, m in ((-0.35, m_pc), (0.35, m_bc)):
         C.box(f"SPLIT_ChairBack{x}", (x, 0.35, 0.95), (0.5, 0.09, 0.75), m, col, None, bevel=0.05)
         C.box(f"SPLIT_ChairSeat{x}", (x, 0.05, 0.45), (0.5, 0.5, 0.09), m, col, None, bevel=0.04)
+    for nm in ("JR_WallBack", "JR_WallSide", "MR_Wall"):        # taller walls: no black strip at the top of 9:16
+        bpy.data.objects[nm].scale.z *= 1.5
     append(ASSETS / "characters_begadang.blend", ["CHR_maneh", "CHR_jule"])
-    for P, x in (("JULE", -0.45), ("MANEH", 0.45)):
+    for P, x in (("JULE", -0.35), ("MANEH", 0.35)):
         r = bpy.data.objects[f"{P}_Root"]
         r.location = (x, 0.08, 0.0)
         r.rotation_euler = (0, 0, 0)
@@ -1280,6 +1521,7 @@ def S15(sh):
         BC.set_expression(P, "neutral")
         pose_at(P, SIT_PHONE, sh.f0)
     li = area("MR_Key", (1.4, -1.2, 1.6), (0.45, 0.1, 1.1), 35, (0.6, 0.35, 1.0), 1.0)
+    area("SPLIT_Fill", (-0.2, -2.8, 1.5), (0.0, 0.0, 1.1), 30, (1.0, 0.9, 0.95), 1.5)
     phones = {}
     for P in ("JULE", "MANEH"):
         mid = hands_mid(P)
@@ -1298,7 +1540,8 @@ def S15(sh):
     BC.set_expression("JULE", "jule_pout", once)
     BC.set_expression("JULE", "ketawa", subuh)
     BC.set_expression("MANEH", "neutral", sh.f0)
-    BC.set_expression("MANEH", "cemberut", subuh)
+    closed_eyes("MANEH", False, sh.f0)
+    closed_eyes("MANEH", True, subuh)           # MANEH has no "cemberut" face set (it rendered without eyes)
     # dawn creeps in on both sides
     dawn = area("SPLIT_Dawn", (0.0, -2.2, 2.4), (0.0, 0.3, 1.0), 0.0, (0.85, 0.88, 1.0), 3.0)
     key(dawn.data, "energy", subuh - 1, 0.0)
@@ -1308,8 +1551,8 @@ def S15(sh):
     key_input(em.inputs["Color"], sh.f1, (*DAWN_SKY, 1))
     key_input(em.inputs["Strength"], sh.f1, 2.6)
     cam = camera("CAM_S15_Split", 35)
-    cam_key(cam, sh.f0, (0.0, -2.5, 1.05), (0.0, 0.3, 0.98), 35)
-    cam_key(cam, sh.f1, (0.0, -2.3, 1.05), (0.0, 0.3, 0.98), 35)
+    cam_key(cam, sh.f0, (0.0, -3.05, 1.05), (0.0, 0.3, 0.98), 35)
+    cam_key(cam, sh.f1, (0.0, -2.9, 1.05), (0.0, 0.3, 0.98), 35)
 
 
 def S16(sh):
@@ -1332,8 +1575,7 @@ def S16(sh):
             continue
         o.location += off
     bpy.context.view_layer.update()
-    strokes = sorted([o for o in bpy.data.objects if o.name.startswith("SET_Board_Stroke")], key=lambda o: o.name)
-    board = sum((o.matrix_world.translation for o in strokes), Vector()) / max(1, len(strokes))
+    strokes, board = board_text()
     for i, o in enumerate(strokes):
         b = o.location.copy()
         for f in range(sh.f0, c2 + 1, 6):
@@ -1455,7 +1697,7 @@ def build_head_room(eye_img="eye_jacket_dark.png", eye_img_b=None):
     # eye windows on the -Y wall, the brain looks at them; screens show what the eyes see
     eyem = eye_mat("HD_EyeScreen", eye_img, eye_img_b)
     for sd, x in (("L", -0.75), ("R", 0.75)):
-        disc(f"HD_EyeScreen_{sd}", (x, -1.9, 1.55), 0.62, eyem, col)
+        disc(f"HD_EyeScreen_{sd}", (x, -1.9, 1.55), 0.62, eyem, col, rot=(R(90), 0, R(180)))     # faces the brain, not mirrored
         C.torus(f"HD_EyeFrame_{sd}", (x, -1.88, 1.55), (R(90), 0, 0), 0.64, 0.06, m_frame, None, col)
     li = area("HD_EyeLight", (0, -1.7, 1.55), (0, 0.4, 1.1), 60, (0.7, 0.8, 1.0), 2.0)
     area("HD_Key", (1.8, 1.4, 2.6), (0, 0.4, 1.1), 120, (1.0, 0.82, 0.75), 1.5)
@@ -1570,7 +1812,7 @@ def S17(sh):
                                                                              (0.2, 0.2, 0.28), (0.45, 0.1, 0.12)))]
     rng = random.Random(17)
     for i in range(4):
-        p = C.box(f"HD_PuzzlePiece{i}", tuple(b0 + Vector((-0.45 + i * 0.3, -0.75, 0.15 + (i % 2) * 0.18))),
+        p = C.box(f"HD_PuzzlePiece{i}", tuple(b0 + Vector(((-0.62, -0.5, 0.12), (-0.40, -0.5, 0.52), (0.14, -0.5, 0.62), (0.60, -0.5, 0.42))[i])),
                   (0.18, 0.03, 0.18), m_p[i], bpy.data.collections["HEAD_Room"], None, bevel=0.02)
         C.sphere(f"HD_PuzzleKnob{i}", (0.09, 0, 0), (0.04, 0.02, 0.04), m_p[i], p, bpy.data.collections["HEAD_Room"], 1)
         for f in range(cut, sh.f1 + 1, 24):
@@ -1677,32 +1919,36 @@ def S19B(sh):
         alarm_at(H, f, 1.0 if k % 2 == 0 else 0.4)
     lids_at(H, sh.f0, -75)
     cam = camera("CAM_S19B", 30)
-    cam_key(cam, sh.f0, b0 + Vector((1.9, -0.6, 0.45)), b0 + Vector((0.75, -0.3, -0.2)), 30)
-    cam_key(cam, sh.F(0.5), b0 + Vector((1.75, -0.7, 0.45)), b0 + Vector((0.75, -0.3, -0.2)), 32)
+    cam_key(cam, sh.f0, b0 + Vector((1.9, -0.6, 0.45)), b0 + Vector((0.95, -0.25, -0.22)), 30)
+    cam_key(cam, sh.F(0.5), b0 + Vector((1.75, -0.7, 0.45)), b0 + Vector((0.95, -0.25, -0.22)), 32)
     cam_key(cam, sh.F(0.62), b0 + Vector((0.35, 1.4, 1.0)), Vector((0, -1.9, 1.35)), 24)   # whip to the screens
     cam_key(cam, sh.f1, b0 + Vector((0.3, 1.2, 0.92)), Vector((0, -1.9, 1.35)), 26)
 
 
 def build_cat(col, loc, rz=0.0):
-    m_f = C.make_clay_mat("CAT_Fur", (0.92, 0.52, 0.18), 0.85, 0.05, 0.1)
+    """Orange clay cat loafing, asleep. Local -Y = toward its face."""
+    m_f = C.make_clay_mat("CAT_Fur", (0.92, 0.52, 0.18), 0.85, 0.05, 0.06)
+    m_s = C.make_clay_mat("CAT_Stripe", (0.62, 0.27, 0.07), 0.85, 0.0, 0.06)
     m_w = C.make_clay_mat("CAT_White", (0.97, 0.95, 0.9), 0.85)
-    m_k = C.make_clay_mat("CAT_Dark", (0.08, 0.05, 0.04), 0.5)
+    m_k = C.make_clay_mat("CAT_Dark", (0.05, 0.03, 0.03), 0.5)
+    m_p = C.make_clay_mat("CAT_Pink", (0.9, 0.45, 0.45), 0.6)
     root = C.empty("CAT_Root", loc, None, col, size=0.1)
     root.rotation_euler = (0, 0, rz)
-    C.sphere("CAT_Body", (0, 0, 0.09), (0.17, 0.12, 0.09), m_f, root, col, subsurf=2)
-    C.sphere("CAT_Head", (-0.15, -0.02, 0.13), (0.085, 0.08, 0.075), m_f, root, col, subsurf=2)
-    C.sphere("CAT_Muzzle", (-0.2, -0.05, 0.11), (0.035, 0.03, 0.025), m_w, root, col, subsurf=1)
-    for sd, y in (("L", 0.04), ("R", -0.07)):
-        C.cone(f"CAT_Ear{sd}", (-0.15, y, 0.21), (0, R(-15), 0), 0.03, 0.002, 0.05, m_f, root, col)
-    for sd, y in (("L", 0.0), ("R", -0.06)):   # sleeping: closed-eye arcs
-        C.capsule(f"CAT_Eye{sd}", (-0.215, y, 0.145), (0, R(90), R(90)), 0.004, 0.025, m_k, root, col, subsurf=0)
-    tail = C.torus("CAT_Tail", (0.06, 0.05, 0.03), (0, 0, 0), 0.13, 0.025, m_f, root, col, maj_seg=32, min_seg=8)
-    import bmesh
-    bm = bmesh.new()
-    bm.from_mesh(tail.data)
-    bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.y < -0.02 or v.co.x < -0.08], context="VERTS")
-    bm.to_mesh(tail.data)
-    bm.free()
+    C.sphere("CAT_Body", (0, 0.07, 0.095), (0.125, 0.17, 0.095), m_f, root, col, subsurf=2)
+    C.sphere("CAT_Head", (0, -0.105, 0.135), (0.095, 0.08, 0.08), m_f, root, col, subsurf=2)
+    for k, y in enumerate((0.02, 0.09, 0.16)):
+        C.torus(f"CAT_Stripe{k}", (0, y, 0.095), (R(90), 0, 0), 0.118 - 0.012 * k, 0.008, m_s, root, col).scale = (1.0, 0.78, 1.0)
+    for sd, sx in (("L", 1), ("R", -1)):
+        C.cone(f"CAT_Ear{sd}", (sx * 0.055, -0.095, 0.222), (0, R(sx * 14), 0), 0.034, 0.004, 0.065, m_f, root, col)
+        C.cone(f"CAT_EarIn{sd}", (sx * 0.055, -0.108, 0.218), (0, R(sx * 14), 0), 0.022, 0.003, 0.045, m_p, root, col)
+        C.sphere(f"CAT_Muzzle{sd}", (sx * 0.02, -0.178, 0.112), (0.027, 0.02, 0.02), m_w, root, col, subsurf=1)
+        C.capsule(f"CAT_Eye{sd}", (sx * 0.045, -0.172, 0.148), (0, R(90 + sx * 12), 0), 0.0045, 0.03, m_k, root, col, subsurf=0)
+        C.sphere(f"CAT_Paw{sd}", (sx * 0.05, -0.155, 0.022), (0.032, 0.045, 0.022), m_w, root, col, subsurf=1)
+    C.sphere("CAT_Nose", (0, -0.195, 0.128), (0.01, 0.007, 0.007), m_p, root, col, subsurf=1)
+    for k in range(7):                                   # tail wrapped along the side
+        a = R(80 - k * 22)
+        C.sphere(f"CAT_Tail{k}", (0.15 * math.cos(a), 0.07 + 0.19 * math.sin(a), 0.03), (0.032, 0.032, 0.026),
+                 m_s if k == 6 else m_f, root, col, subsurf=1)
     return root
 
 
@@ -1715,8 +1961,10 @@ def S20(sh):
     jacket_on_chair()
     bpy.data.objects["LGT_NightFill"].data.energy = 60
     seat = bpy.data.objects["CHAIR_Seat"].matrix_world.translation
-    cat = build_cat(bpy.context.scene.collection, seat + Vector((0, 0.08, 0.05)), R(-25))
-    cat.scale = (1.5, 1.5, 1.5)
+    cat = build_cat(bpy.context.scene.collection, seat + Vector((-0.03, 0.02, 0.055)), R(-112))
+    cat.scale = (1.3, 1.3, 1.3)
+    area("FX_CatKey", (0.35, 1.7, 1.5), seat, 14, (1.0, 0.85, 0.75), 0.6)
+    vis(bpy.data.objects["CHAIR_Arm-1"], False)          # the near armrest crossed the cat
     on, off = T(115.40), T(115.40) + 30
     for o in [cat, *cat.children_recursive]:
         vis(o, False, sh.f0)
@@ -1741,8 +1989,11 @@ def S21A(sh):
     eyebag("MANEH", 1)
     sleep = dict(LIE, **{"Head": (0, 0, R(18)), "Shoulder_R": (R(-150), 0, R(-20)), "Elbow_R": (R(-60), 0, 0)})
     pose_at("MANEH", sleep, sh.f0)
-    BC.set_expression("MANEH", "ketawa", sh.f0)     # closed-eye arcs = blissful sleep
-    simut_cover(0.12, sh.f0)
+    BC.set_expression("MANEH", "neutral")
+    closed_eyes("MANEH", True)
+    vis(bpy.data.objects["MANEH_Mouth"], False)
+    vis(bpy.data.objects["MANEH_Mouth_Kaget"], True)        # mouth hanging open = molor
+    simut_drape(0.08)
     for k, f in enumerate(range(sh.f0, sh.f1 + 1, 50)):   # slow breathing
         key(r, "location", f, Vector(LIE_ROOT) + Vector((0, 0, 0.012 if k % 2 else 0)))
     hc = head_c("MANEH")
@@ -1770,14 +2021,29 @@ def S21B(sh):
     hold = {"Shoulder_L": (R(-75), 0, R(-12)), "Elbow_L": (R(-55), 0, R(-6)),
             "Shoulder_R": (R(-75), 0, R(12)), "Elbow_R": (R(-55), 0, R(6))}
     pose_at("MANEH", hold, sh.f0)
-    simut_cover(0.12, sh.f0)
+    simut_drape(0.08)
     bpy.context.scene.frame_set(sh.f0)
     hc = head_c("MANEH")
-    pp = hc + Vector((0, -0.14, 0.56))                # held up above the face
-    eye = hc + Vector((0, -0.06, 0.33))
+    pp = hc + Vector((0, -0.16, 0.42))                # held up above the face, hands on both edges
+    eye = hc + Vector((0, -0.06, 0.08))
     n = (eye - pp).normalized()
+    hide_head("MANEH")                                # POV
+    grip = {}
+    for sd, sx in (("L", 1), ("R", -1)):
+        grip.update(reach("MANEH", sd, pp + Vector((sx * 0.098, -0.07, 0.035)), (hold[f"Shoulder_{sd}"], hold[f"Elbow_{sd}"])))
+    hold = dict(hold, **grip)
+    for ob in [bpy.data.objects["MANEH_Thumb_L"], bpy.data.objects["MANEH_Thumb_R"], bpy.data.objects["CLOCK_Root"],
+               *bpy.data.objects["CLOCK_Root"].children_recursive]:
+        vis(ob, False)                                # upside-down clock in his POV read as the wrong time
+    pose_at("MANEH", hold, sh.f0)
     ph = place_phone(pp, n, Vector((0, 1, 0.3)), glow=2.0)
     ph.scale = (1.45, 1.45, 1.45)
+    skin = bpy.data.objects["MANEH_HeadMesh"].data.materials[0]
+    zax = ph.matrix_world.to_3x3().col[2].normalized()
+    for sd, sx in (("L", 1), ("R", -1)):                  # thumbs over the front edge = a readable grip
+        th = C.sphere(f"FX_Thumb_{sd}", (0, 0, 0), (0.017, 0.013, 0.034), skin, None, bpy.context.scene.collection, subsurf=2)
+        th.location = pp + Vector((sx * 0.066, 0, 0)) + n * 0.016 - zax * 0.075
+        th.rotation_euler = (ph.matrix_world.to_3x3().normalized() @ Matrix.Rotation(R(-sx * 28), 3, "Y")).to_euler()
     mid = pp
     phone_screen("ui_notif_pagi.png", strength=0.0)
     lit, off = T(122.64), T(125.20)
@@ -1786,16 +2052,13 @@ def S21B(sh):
     phone_screen("ui_notif_pagi.png", lit + 4, 1.8)
     phone_screen("ui_notif_pagi.png", off - 1, 1.8)
     phone_screen("ui_notif_pagi.png", off, 0.0)
-    BC.set_expression("MANEH", "neutral", sh.f0)
-    BC.set_expression("MANEH", "cemberut", lit + 30)
-    BC.set_expression("MANEH", "ketawa", off + 20)
     el = bpy.data.objects["MANEH_Elbow_R"]
     key(el, "rotation_euler", off - 10, hold["Elbow_R"])
-    key(el, "rotation_euler", off - 3, (R(-70), 0, R(6)))
+    key(el, "rotation_euler", off - 3, (hold["Elbow_R"][0] - R(9), 0, 0))
     key(el, "rotation_euler", off + 6, hold["Elbow_R"])
-    cam = camera("CAM_S21B", 22)                                          # his eye-POV up at the phone
-    cam_key(cam, sh.f0, eye, pp, 22)
-    cam_key(cam, sh.f1, eye + Vector((0, 0, 0.03)), pp, 24)
+    cam = camera("CAM_S21B", 24)                                          # his eye-POV up at the phone
+    cam_key(cam, sh.f0, eye, pp, 24)
+    cam_key(cam, sh.f1, eye + Vector((0, 0, 0.03)), pp, 25)
 
 
 def S21C(sh):
@@ -1810,8 +2073,10 @@ def S21C(sh):
     C.box("MR_Wall", (0.75, 0.82, 1.4), (1.5, 0.06, 2.8), m_mwall, col, None, bevel=0)
     C.box("MR_LED", (0.75, 0.78, 2.1), (1.5, 0.02, 0.025), C.make_emit_mat("MR_LED", (0.55, 0.15, 1.0), 6.0), col, None, bevel=0)
     C.box("SPLIT_Line", (0.0, -1.2, 1.2), (0.008, 0.004, 3.0), C.make_emit_mat("SPLIT_White", (1, 1, 1), 2.0), col, None, bevel=0)
+    for nm in ("JR_WallBack", "JR_WallSide", "MR_Wall"):        # taller walls: no black strip at the top of 9:16
+        bpy.data.objects[nm].scale.z *= 1.5
     append(ASSETS / "characters_begadang.blend", ["CHR_maneh", "CHR_jule"])
-    for P, x, rz in (("JULE", -0.38, -20), ("MANEH", 0.42, 25)):
+    for P, x, rz in (("JULE", -0.33, 38), ("MANEH", 0.36, -52)):
         r = bpy.data.objects[f"{P}_Root"]
         r.location = (x, 0.0, 0.0)
         r.rotation_euler = (0, 0, R(rz))
@@ -1819,30 +2084,35 @@ def S21C(sh):
         BC.set_expression(P, "neutral")
         pose_at(P, "idle", sh.f0)
     area("MR_Key", (1.4, -1.2, 1.6), (0.45, 0.1, 1.1), 35, (0.6, 0.35, 1.0), 1.0)
+    area("SPLIT_Fill", (-0.2, -2.6, 1.5), (0.0, 0.0, 1.1), 30, (1.0, 0.9, 0.95), 1.5)
     wind, hit, boom = T(126.76), T(127.40), T(128.15)
     punch_wind = {"Spine": (0, 0, R(-12)), "Shoulder_R": (R(-60), 0, R(-30)), "Elbow_R": (R(-110), 0, 0)}
-    punch = {"Spine": (R(6), 0, R(18)), "Shoulder_R": (R(-85), 0, R(-55)), "Elbow_R": (R(-5), 0, 0)}
+    punch = {"Spine": (R(6), 0, R(18)), "Shoulder_R": (R(-82), 0, R(-6)), "Elbow_R": (R(-4), 0, 0)}
     pose_at("MANEH", "idle", wind - 10)
     pose_at("MANEH", punch_wind, wind + 8)
     pose_at("MANEH", punch, hit)
     pose_at("MANEH", punch, boom + 20)
     BC.set_expression("MANEH", "marah", wind)
     BC.set_expression("MANEH", "ketawa", boom + 10)
+    mr = bpy.data.objects["MANEH_Root"]                      # he leans across the split line (cartoon rule-break)
+    key(mr, "location", wind + 8, (0.36, 0.0, 0.0))
+    key(mr, "location", hit, (0.17, -0.10, 0.0))
+    key(mr, "location", boom + 20, (0.17, -0.10, 0.0))
     pose_at("JULE", "idle", hit)
     pose_at("JULE", dict(BC.POSES["shock"], **{"Spine": (R(-14), 0, 0)}), hit + 6)
     pose_at("JULE", dict(BC.POSES["shock"], **{"Spine": (R(-10), 0, 0)}), sh.f1)
     BC.set_expression("JULE", "neutral", sh.f0)
     BC.set_expression("JULE", "kaget", hit)
     jr = bpy.data.objects["JULE_Root"]
-    key(jr, "location", hit, (-0.38, 0.0, 0.0))
-    key(jr, "location", hit + 6, (-0.5, 0.06, 0.0))
+    key(jr, "location", hit, (-0.33, 0.0, 0.0))
+    key(jr, "location", hit + 6, (-0.40, 0.06, 0.0))
     # red flash (generic boom, NOT any brand sound): red light + red card behind both
     flash = area("FX_RedFlash", (0.0, -1.6, 1.4), (0.0, 0.5, 1.0), 0.0, (1.0, 0.05, 0.03), 3.0)
     for f, e in ((boom - 1, 0.0), (boom, 900.0), (boom + 4, 200.0), (boom + 8, 700.0), (boom + 22, 0.0)):
         key(flash.data, "energy", f, e)
     cam = camera("CAM_S21C", 35)
-    cam_key(cam, sh.f0, (0.0, -2.5, 1.05), (0.0, 0.3, 0.98), 35)
-    cam_key(cam, boom, (0.0, -2.2, 1.05), (0.0, 0.3, 1.0), 35)
+    cam_key(cam, sh.f0, (0.0, -2.75, 1.05), (0.0, 0.3, 0.98), 35)
+    cam_key(cam, boom, (0.0, -2.55, 1.05), (0.0, 0.3, 1.0), 35)
     handheld(cam, boom, boom + 24, amp=0.02, rot=0.8, seed=21, step=3)
 
 
@@ -1853,7 +2123,7 @@ def S22(sh):
     add_props()
     jacket_on_chair()
     desk = Vector((0.9, 1.5, 0.762))      # desk top left of the keyboard
-    place_phone(desk + Vector((0, 0, 0.006)), (0, 0, 1), (-0.3, 1, 0), glow=0.0).scale = (1.45, 1.45, 1.45)
+    place_phone(desk + Vector((0, 0, 0.006)), (0, 0, 1), (0.42, 1, 0), glow=0.0).scale = (1.45, 1.45, 1.45)
     phone_screen("ui_notif_satu_lagi.png", strength=0.0)
     on = sh.f0 + 25
     phone_screen("ui_notif_satu_lagi.png", sh.f0, 0.0)
@@ -1864,7 +2134,7 @@ def S22(sh):
     key(g, "energy", on + 3, 4.0)
     cam = camera("CAM_S22", 35)
     cam_key(cam, sh.f0, desk + Vector((-0.55, -0.75, 0.55)), desk, 35)
-    cam_key(cam, sh.f1, desk + Vector((-0.42, -0.58, 0.44)), desk, 38)
+    cam_key(cam, sh.f1, desk + Vector((-0.24, -0.40, 0.42)), desk, 44)
 
 
 BUILDERS = {"S01": S01, "S02": S02, "S03A": S03A, "S03B": S03B, "S04": S04, "S05": S05,

@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "project": "iPhone Wireless Charging",
+  "assets": [
+    {
+      "id": "PAD",
+      "path": "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend",
+      "phase": "6 — first missing asset only",
+      "status": "validated_asset_and_previews",
+      "collection": "WC_Pad",
+      "dependencies": [],
+      "anchors": [
+        "ANCHOR_PadSurface",
+        "ANCHOR_TXCenter",
+        "ANCHOR_CableExit",
+        "ANCHOR_PadBottom",
+        "ANCHOR_ConnectorTip"
+      ],
+      "source_sha256": "bcd282a0054cbfcdf7ad4ebbae91273aebd740cc6e82104383a843a52e88c605"
+    },
+    {
+      "id": "TX",
+      "path": "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend",
+      "phase": "6 — second new asset only",
+      "status": "validated_asset_and_previews",
+      "collection": "WC_TX",
+      "dependencies": [
+        "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend"
+      ],
+      "anchors": [
+        "ANCHOR_TXCenter",
+        "ANCHOR_TXFace",
+        "ANCHOR_TXTerminalA",
+        "ANCHOR_TXTerminalB",
+        "ANCHOR_TXDriverInput"
+      ],
+      "source_sha256": "369b104c4928f5a8d0ce9862bf9b106c3d533fcd2197c97ccb1091c1a3340202"
+    },
+    {
+      "id": "RX",
+      "path": "D:\\Anim\\Assets\\WirelessChargingRX\\wireless_charging_rx_v001.blend",
+      "phase": "6 — third new asset only",
+      "status": "validated_asset_and_previews",
+      "collection": "WC_RX",
+      "dependencies": [
+        "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend",
+        "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend",
+        "D:\\Anim\\Assets\\01_existing_iphone_prepared.blend"
+      ],
+      "anchors": [
+        "ANCHOR_RXCenter",
+        "ANCHOR_RXActiveFace",
+        "ANCHOR_RXPhoneSide",
+        "ANCHOR_RX_AC_A",
+        "ANCHOR_RX_AC_B",
+        "ANCHOR_RXPowerInput"
+      ],
+      "source_sha256": "266c0fce111454e5cf8a59b1de49b29f19c05bbe7b89e113bb9ef01bc9bba80c"
+    },
+    {
+      "id": "POWER",
+      "path": "D:\\Anim\\Assets\\WirelessChargingPower\\wireless_charging_power_v001.blend",
+      "phase": "6 — fourth new asset only",
+      "status": "validated_asset_and_previews",
+      "collection": "WC_POWER",
+      "dependencies": [
+        "D:\\Anim\\Assets\\WirelessChargingRX\\wireless_charging_rx_v001.blend",
+        "D:\\Anim\\Assets\\iphone14-battery\\iphone14-battery.blend"
+      ],
+      "anchors": [
+        "ANCHOR_POWER_AC_A",
+        "ANCHOR_POWER_AC_B",
+        "ANCHOR_POWER_Rectified",
+        "ANCHOR_POWER_Filtered",
+        "ANCHOR_POWER_BAT_Pos",
+        "ANCHOR_POWER_BAT_Neg",
+        "ANCHOR_POWER_Center"
+      ],
+      "source_sha256": "084b425a37dba4a46440c232d02a71a86ea312feac4a2c06aa0dbc57d5f6fd2a"
+    },
+    {
+      "id": "MAGNET",
+      "path": "D:\\Anim\\Assets\\WirelessChargingMagnet\\wireless_charging_magnet_v001.blend",
+      "phase": "6 — fifth new asset only",
+      "status": "validated_asset_and_previews",
+      "collection": "WC_MAGNET",
+      "dependencies": [
+        "D:\\Anim\\Assets\\WirelessChargingPad\\wireless_charging_pad_v001.blend",
+        "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend"
+      ],
+      "anchors": [
+        "ANCHOR_MAGNET_Center",
+        "ANCHOR_MAGNET_Front",
+        "ANCHOR_MAGNET_Back",
+        "ANCHOR_MAGNET_AxisX",
+        "ANCHOR_MAGNET_AxisY"
+      ],
+      "source_sha256": "6a96d0a5aefbbfea7f2ddf52de66be70521314f8693793def556d03ca55dbfd3"
+    },
+    {
+      "id": "FX",
+      "path": "D:\\Anim\\Assets\\WirelessChargingFX\\wireless_charging_fx_v001.blend",
+      "phase": "6 — sixth asset group; FX rig and motion test",
+      "status": "validated_asset_and_motion_preview",
+      "collection": "WC_FX",
+      "dependencies": [
+        "D:\\Anim\\Assets\\WirelessChargingTX\\wireless_charging_tx_v001.blend",
+        "D:\\Anim\\Assets\\WirelessChargingRX\\wireless_charging_rx_v001.blend",
+        "D:\\Anim\\Assets\\WirelessChargingPower\\wireless_charging_power_v001.blend"
+      ],
+      "anchors": [
+        "ANCHOR_FX_TX",
+        "ANCHOR_FX_RX",
+        "ANCHOR_FX_POWER",
+        "ANCHOR_FX_DC_Pos",
+        "ANCHOR_FX_DC_Neg"
+      ],
+      "controls": [
+        "powered",
+        "phase",
+        "receiver_visual_gain",
+        "heat_level",
+        "show_field",
+        "show_ac",
+        "show_dc",
+        "show_heat"
+      ],
+      "source_sha256": "092a61897cf9f6d192b8b6da97bf2d2785895995ea045db3a612644b94c6a66d"
+    },
+    {
+      "id": "UI_CHARGE",
+      "path": "D:\\Anim\\Assets\\WirelessChargingUI\\wireless_charging_ui_v001.blend",
+      "phase": "6 — seventh asset group, UI only",
+      "status": "validated_asset_and_RGBA_exports",
+      "collection": "UI_CHARGE",
+      "dependencies": [],
+      "anchors": [
+        "ANCHOR_UI_LabelOrigin",
+        "ANCHOR_UI_Icon",
+        "ANCHOR_UI_Status"
+      ],
+      "controls": [
+        "show_icon",
+        "show_status",
+        "show_label",
+        "charging_active",
+        "scene_index"
+      ],
+      "source_sha256": "c612f1f43ebd2582e143aab718af9d93a49ba0536ca46f505833209786d53a9c"
+    }
+  ]
+}

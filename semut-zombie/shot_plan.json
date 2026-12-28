@@ -1,0 +1,723 @@
+{
+  "fps": 30,
+  "total_frames": 1828,
+  "duration_s": 60.93,
+  "status": "Fase 1 terkunci ke VO asli; menunggu listen-check, lalu Fase 2 aset",
+  "voiceover": {
+    "file": "voice over.mp3",
+    "duration_s": 60.918
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "segment": "Hook",
+      "beat": "S01",
+      "start_frame": 1,
+      "end_frame": 154,
+      "duration_s": 5.133,
+      "narration": "Bayangin, awak dirimu leumpang sendiri, tapi bukan maneh yang ngatur.",
+      "focal_target": "kaki semut melangkah zig-zag",
+      "new_information": "Frame pertama: semut berjalan kaku/acak, sesuatu jelas tidak beres",
+      "shot_size": "extreme close-up",
+      "angle_family": "ground-level macro",
+      "camera_move": "tracking",
+      "camera_angle_reason": "Setinggi mata semut supaya penonton 'jadi' semutnya",
+      "camera_movement_reason": "Kamera ikut langkah acak, terasa bukan kendali sendiri",
+      "movement_start": "kaki depan semut memenuhi frame",
+      "movement_end": "kepala semut menoleh ke kamera, mata kosong",
+      "reveal_technique": "extreme_macro_track",
+      "reveal_reason": "Hook POV: tubuh bergerak tanpa kendali",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "lantai hutan basah",
+      "transition_intent": "hard cut ke wide untuk orientasi",
+      "assets": [
+        "CHR_ant_infected",
+        "SET_forest_floor"
+      ],
+      "claims": [
+        "c02"
+      ],
+      "camera": "CAM_S01",
+      "fact_status": "klaim: c02",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Bayangin, awak dirimu leumpang sendiri, tapi bukan maneh yang ngatur.",
+      "vo_speech_s": [
+        0.0,
+        4.92
+      ],
+      "vo_cut_s": [
+        0.0,
+        5.12
+      ]
+    },
+    {
+      "id": "S02",
+      "segment": "Hook",
+      "beat": "S02",
+      "start_frame": 155,
+      "end_frame": 280,
+      "duration_s": 4.2,
+      "narration": "Ini kejadian kisah nyata, di hutan tropis, ke semut.",
+      "focal_target": "hutan tropis dari ketinggian semut",
+      "new_information": "Lokasi: hutan tropis lembap, dunia raksasa di mata semut",
+      "shot_size": "wide",
+      "angle_family": "low-angle",
+      "camera_move": "crane-up",
+      "camera_angle_reason": "Low angle membuat tanaman kecil terlihat seperti pohon raksasa",
+      "camera_movement_reason": "Naik pelan memperlihatkan skala hutan",
+      "movement_start": "semut kecil di lantai hutan",
+      "movement_end": "kanopi berkabut",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "semut di sepertiga bawah frame",
+      "transition_intent": "match ke spora melayang",
+      "assets": [
+        "SET_forest_floor",
+        "SET_rainforest_bg"
+      ],
+      "claims": [
+        "c01"
+      ],
+      "camera": "CAM_S02",
+      "fact_status": "klaim: c01",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Ini kejadian kisah nyata, di hutan tropis, ke semut.",
+      "vo_speech_s": [
+        5.32,
+        9.28
+      ],
+      "vo_cut_s": [
+        5.12,
+        9.35
+      ]
+    },
+    {
+      "id": "S03",
+      "segment": "Pelaku",
+      "beat": "S03",
+      "start_frame": 281,
+      "end_frame": 396,
+      "duration_s": 3.867,
+      "narration": "Pelakunya jamur kecil. Jamurnya masuk ke badan semut.",
+      "focal_target": "spora jamur",
+      "new_information": "Pelaku diperkenalkan: spora mikroskopis mendarat di semut (konseptual)",
+      "shot_size": "macro",
+      "angle_family": "top-down",
+      "camera_move": "push-in",
+      "camera_angle_reason": "Top-down memperlihatkan spora jatuh ke punggung semut",
+      "camera_movement_reason": "Dorong masuk menandai 'masuk ke dalam' tanpa menggambarkan rute pasti",
+      "movement_start": "spora melayang di udara",
+      "movement_end": "spora menyentuh tubuh semut, cahaya berpendar lalu cut",
+      "reveal_technique": "multiscale_pullback",
+      "reveal_reason": "Lompatan skala dari spora ke semut menegaskan betapa kecil pelakunya",
+      "geometry_visibility_strategy": "Spora diperbesar sebagai bola stilisasi; tidak menampilkan penetrasi kulit (c18 unverified)",
+      "scale_transition_strategy": "Mulai skala mikroskopis, tarik ke skala semut lewat depth-of-field",
+      "orientation_anchor": "spora bercahaya hangat sebagai penanda",
+      "transition_intent": "cut ke semut keluar sarang",
+      "assets": [
+        "FX_spores",
+        "CHR_ant_infected"
+      ],
+      "claims": [
+        "c01",
+        "c18"
+      ],
+      "camera": "CAM_S03",
+      "fact_status": "klaim: c01, c18",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Pelakunya jamur kecil. Jamurnya masuk ke badan semut.",
+      "vo_speech_s": [
+        9.42,
+        13.12
+      ],
+      "vo_cut_s": [
+        9.35,
+        13.2
+      ]
+    },
+    {
+      "id": "S04",
+      "segment": "Gejala",
+      "beat": "S04",
+      "start_frame": 397,
+      "end_frame": 542,
+      "duration_s": 4.867,
+      "narration": "Semutnya ninggalin sarang. Jalan sendirian, sempoyongan, terus jatuh.",
+      "focal_target": "semut terinfeksi menjauh dari barisan",
+      "new_information": "Semut keluar dari barisan koloni lalu berjalan acak dan jatuh",
+      "shot_size": "medium",
+      "angle_family": "high-angle",
+      "camera_move": "locked",
+      "camera_angle_reason": "High angle memperlihatkan kontras barisan rapi dengan semut yang menyimpang",
+      "camera_movement_reason": "Kamera diam supaya penyimpangannya terlihat jelas",
+      "movement_start": "barisan semut rapi",
+      "movement_end": "satu semut terpisah jatuh dari ranting",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "barisan semut sehat sebagai garis panduan",
+      "transition_intent": "jatuh ke bawah frame, cut ke bawah",
+      "assets": [
+        "CHR_ant_healthy_crowd",
+        "CHR_ant_infected",
+        "SET_forest_floor"
+      ],
+      "claims": [
+        "c02"
+      ],
+      "camera": "CAM_S04",
+      "fact_status": "klaim: c02",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Semutnya ninggalin sarang. Jalan sendirian, sempoyongan, terus jatuh.",
+      "vo_speech_s": [
+        13.28,
+        18.02
+      ],
+      "vo_cut_s": [
+        13.2,
+        18.08
+      ]
+    },
+    {
+      "id": "S05",
+      "segment": "Gejala",
+      "beat": "S05",
+      "start_frame": 543,
+      "end_frame": 643,
+      "duration_s": 3.367,
+      "narration": "Tapi dia bangun lagi, dan manjat tanaman kecil.",
+      "focal_target": "semut memanjat batang semai",
+      "new_information": "Setelah jatuh, semut selalu memanjat tanaman kecil",
+      "shot_size": "medium close-up",
+      "angle_family": "dutch tilt",
+      "camera_move": "tilt-up",
+      "camera_angle_reason": "Miring sedikit memberi rasa 'ada yang salah'",
+      "camera_movement_reason": "Tilt mengikuti arah panjat ke atas",
+      "movement_start": "semut bangun dari daun kering",
+      "movement_end": "semut di tengah batang semai",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "batang semai vertikal",
+      "transition_intent": "match arah naik ke shot ukuran",
+      "assets": [
+        "CHR_ant_infected",
+        "PROP_sapling"
+      ],
+      "claims": [
+        "c02"
+      ],
+      "camera": "CAM_S05",
+      "fact_status": "klaim: c02",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Tapi dia bangun lagi, dan manjat tanaman kecil.",
+      "vo_speech_s": [
+        18.14,
+        21.34
+      ],
+      "vo_cut_s": [
+        18.08,
+        21.43
+      ]
+    },
+    {
+      "id": "S06",
+      "segment": "Gejala",
+      "beat": "S06",
+      "start_frame": 644,
+      "end_frame": 734,
+      "duration_s": 3.033,
+      "narration": "Tingginya kira-kira sepanjang penggaris dari tanah.",
+      "focal_target": "semai dengan penggaris diegetik di sampingnya",
+      "new_information": "Ketinggian kematian ~25 cm, ditunjukkan dengan penggaris kayu nyata di set",
+      "shot_size": "wide",
+      "angle_family": "side profile",
+      "camera_move": "locked",
+      "camera_angle_reason": "Profil samping membuat tinggi dari tanah terbaca jelas",
+      "camera_movement_reason": "Diam supaya ukuran terbaca",
+      "movement_start": "tanah sampai daun",
+      "movement_end": "semut di bawah daun setinggi ~25 cm",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "penggaris kayu 30 cm sebagai prop diegetik (bukan overlay)",
+      "transition_intent": "push ke bawah daun",
+      "assets": [
+        "PROP_sapling",
+        "PROP_ruler",
+        "CHR_ant_infected"
+      ],
+      "claims": [
+        "c03"
+      ],
+      "camera": "CAM_S06",
+      "fact_status": "klaim: c03",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Tingginya kira-kira sepanjang penggaris dari tanah.",
+      "vo_speech_s": [
+        21.52,
+        24.42
+      ],
+      "vo_cut_s": [
+        21.43,
+        24.47
+      ]
+    },
+    {
+      "id": "S07",
+      "segment": "Death grip",
+      "beat": "S07",
+      "start_frame": 735,
+      "end_frame": 835,
+      "duration_s": 3.367,
+      "narration": "Pas tengah hari, dia gigit tulang daun di bawah daun.",
+      "focal_target": "rahang semut di urat bawah daun",
+      "new_information": "Gigitan terjadi di urat bawah daun saat tengah hari (cahaya matahari tegak dari atas)",
+      "shot_size": "close-up",
+      "angle_family": "worm's-eye",
+      "camera_move": "push-in",
+      "camera_angle_reason": "Dari bawah daun: tempat yang tidak pernah kita lihat",
+      "camera_movement_reason": "Mendekat ke momen gigitan",
+      "movement_start": "daun dari bawah, cahaya tengah hari tembus daun",
+      "movement_end": "rahang menancap ke urat daun",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "urat daun utama sebagai garis",
+      "transition_intent": "cut ke dalam kepala",
+      "assets": [
+        "PROP_leaf_vein_closeup",
+        "CHR_ant_infected"
+      ],
+      "claims": [
+        "c03",
+        "c04"
+      ],
+      "camera": "CAM_S07",
+      "fact_status": "klaim: c03, c04",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Pas tengah hari, dia gigit tulang daun di bawah daun.",
+      "vo_speech_s": [
+        24.52,
+        27.84
+      ],
+      "vo_cut_s": [
+        24.47,
+        27.84
+      ]
+    },
+    {
+      "id": "S08",
+      "segment": "Death grip",
+      "beat": "S08",
+      "start_frame": 836,
+      "end_frame": 917,
+      "duration_s": 2.733,
+      "narration": "Rahangnya kekunci, gak bisa lepas lagi.",
+      "focal_target": "otot rahang di dalam kepala",
+      "new_information": "Cutaway kepala: otot rahang mengecil sehingga rahang terkunci",
+      "shot_size": "extreme close-up",
+      "angle_family": "front",
+      "camera_move": "xray_orbit",
+      "camera_angle_reason": "Frontal ke rahang supaya kedua capit terlihat",
+      "camera_movement_reason": "Orbit setengah lingkaran sambil kulit kepala memudar",
+      "movement_start": "rahang menggigit urat",
+      "movement_end": "otot rahang menyusut, rahang terkunci",
+      "reveal_technique": "xray_orbit",
+      "reveal_reason": "Hanya cutaway yang bisa memperlihatkan otot rahang yang rusak",
+      "geometry_visibility_strategy": "Material kulit kepala diberi kontrol transparansi khusus shot (driver alpha), tanpa mengedit aset sumber",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "urat daun tetap terlihat di bawah rahang",
+      "transition_intent": "pullback keluar ke seluruh badan",
+      "assets": [
+        "CHR_ant_infected_cutaway",
+        "PROP_leaf_vein_closeup"
+      ],
+      "claims": [
+        "c05"
+      ],
+      "camera": "CAM_S08",
+      "fact_status": "klaim: c05",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Rahangnya kekunci, gak bisa lepas lagi.",
+      "vo_speech_s": [
+        27.84,
+        30.44
+      ],
+      "vo_cut_s": [
+        27.84,
+        30.57
+      ]
+    },
+    {
+      "id": "S09",
+      "segment": "Twist",
+      "beat": "S09",
+      "start_frame": 918,
+      "end_frame": 990,
+      "duration_s": 2.433,
+      "narration": "Ilmuwan ngintip ke dalam badan semutnya.",
+      "focal_target": "badan semut menjadi tembus pandang",
+      "new_information": "Masuk ke dalam: badan semut dibuka berlapis (gaya scan 3D)",
+      "shot_size": "medium close-up",
+      "angle_family": "three-quarter",
+      "camera_move": "dolly",
+      "camera_angle_reason": "Tiga perempat memperlihatkan kepala, dada, kaki sekaligus",
+      "camera_movement_reason": "Dolly samping sambil lapisan tubuh terkelupas",
+      "movement_start": "semut utuh di daun",
+      "movement_end": "badan semi transparan, otot terlihat",
+      "reveal_technique": "exploded_flight",
+      "reveal_reason": "Meniru cara peneliti merekonstruksi 3D tubuh semut (s02)",
+      "geometry_visibility_strategy": "Lapisan kutikula dipisah sebagai mesh terpisah di set skala besar; aset sumber tidak diubah",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "siluet semut tetap terbaca",
+      "transition_intent": "menembus ke serat otot",
+      "assets": [
+        "CHR_ant_infected_cutaway"
+      ],
+      "claims": [
+        "c06"
+      ],
+      "camera": "CAM_S09",
+      "fact_status": "klaim: c06",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Ilmuwan ngintip ke dalam badan semutnya.",
+      "vo_speech_s": [
+        30.7,
+        32.8
+      ],
+      "vo_cut_s": [
+        30.57,
+        32.99
+      ]
+    },
+    {
+      "id": "S10",
+      "segment": "Twist",
+      "beat": "S10",
+      "start_frame": 991,
+      "end_frame": 1098,
+      "duration_s": 3.6,
+      "narration": "Jamurnya nyebar di otot, kayak jaring yang meluk ototnya.",
+      "focal_target": "serat otot dililit jaringan sel jamur",
+      "new_information": "Sel jamur tersambung membentuk jaring yang melilit serat otot",
+      "shot_size": "macro",
+      "angle_family": "interior",
+      "camera_move": "micro_flythrough",
+      "camera_angle_reason": "Dari dalam tubuh, di antara serat otot",
+      "camera_movement_reason": "Terbang di sepanjang serat otot mengikuti jaringan jamur",
+      "movement_start": "satu serat otot merah",
+      "movement_end": "jaringan jamur kuning-pucat menyelimuti beberapa serat",
+      "reveal_technique": "micro_flythrough",
+      "reveal_reason": "Satu-satunya cara melihat skala sel",
+      "geometry_visibility_strategy": "Set terpisah berskala besar (ASSET_muscle_fungus_network)",
+      "scale_transition_strategy": "Match warna serat otot dari S09 ke set mikro",
+      "orientation_anchor": "serat otot sebagai rel kamera",
+      "transition_intent": "berbelok naik ke kepala",
+      "assets": [
+        "ASSET_muscle_fungus_network"
+      ],
+      "claims": [
+        "c06"
+      ],
+      "camera": "CAM_S10",
+      "fact_status": "klaim: c06",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Jamurnya nyebar di otot, kayak jaring yang meluk ototnya.",
+      "vo_speech_s": [
+        33.18,
+        36.48
+      ],
+      "vo_cut_s": [
+        32.99,
+        36.59
+      ]
+    },
+    {
+      "id": "S11",
+      "segment": "Twist",
+      "beat": "S11",
+      "start_frame": 1099,
+      "end_frame": 1228,
+      "duration_s": 4.333,
+      "narration": "Tapi di otaknya… jamurnya gak ada! INNAMMAA SYUDUDUU!!",
+      "focal_target": "otak semut bersih, jamur menumpuk di luarnya",
+      "new_information": "PAYOFF: otak tidak dimasuki jamur; sel jamur menumpuk di luar otak",
+      "shot_size": "close-up",
+      "angle_family": "overhead",
+      "camera_move": "pull-back",
+      "camera_angle_reason": "Dari atas otak, sehingga batas bersih otak vs jamur di sekeliling terbaca",
+      "camera_movement_reason": "Tarik mundur pelan: ruang kosong di otak makin jelas",
+      "movement_start": "otak bersih berpendar biru dingin",
+      "movement_end": "otak di tengah, cincin jamur di sekelilingnya",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "Kepala cutaway dari S08 dipakai ulang dengan kamera berbeda",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "otak di pusat frame",
+      "transition_intent": "hold untuk beat reaksi, lalu cut",
+      "assets": [
+        "CHR_ant_infected_cutaway",
+        "ASSET_ant_brain"
+      ],
+      "claims": [
+        "c06",
+        "c17"
+      ],
+      "camera": "CAM_S11",
+      "fact_status": "klaim: c06, c17",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Tapi di otaknya… jamurnya gak ada! INNAMMAA SYUDUDUU!!",
+      "vo_speech_s": [
+        36.7,
+        40.94
+      ],
+      "vo_cut_s": [
+        36.59,
+        40.94
+      ]
+    },
+    {
+      "id": "S12",
+      "segment": "Twist",
+      "beat": "S12",
+      "start_frame": 1229,
+      "end_frame": 1382,
+      "duration_s": 5.133,
+      "narration": "Jadi jamurnya kayaknya ngatur dari otot. Caranya? Ilmuwan masih nyari tau.",
+      "focal_target": "denyut dari jaringan jamur ke otot kaki",
+      "new_information": "Konsep kendali dari pinggir: denyut cahaya mengalir di jaringan jamur ke otot kaki (ilustratif)",
+      "shot_size": "full",
+      "angle_family": "side profile",
+      "camera_move": "signal_follow",
+      "camera_angle_reason": "Profil samping memperlihatkan jalur dari badan ke kaki",
+      "camera_movement_reason": "Kamera mengikuti denyut cahaya; di akhir denyut 'berkedip ragu' = belum diketahui",
+      "movement_start": "denyut di dada semut",
+      "movement_end": "kaki bergerak, denyut memudar menjadi tanda tanya visual (kabut)",
+      "reveal_technique": "signal_follow",
+      "reveal_reason": "Memvisualkan tafsiran c07 sambil menandai ketidakpastian",
+      "geometry_visibility_strategy": "Badan semi transparan dari S09",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "siluet semut utuh",
+      "transition_intent": "cut keluar ke daun (time-lapse)",
+      "assets": [
+        "CHR_ant_infected_cutaway",
+        "FX_signal_pulse"
+      ],
+      "claims": [
+        "c07"
+      ],
+      "camera": "CAM_S12",
+      "fact_status": "klaim: c07",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Jadi jamurnya kayaknya ngatur dari otot. Caranya? Ilmuwan masih nyari tau.",
+      "vo_speech_s": [
+        40.94,
+        45.92
+      ],
+      "vo_cut_s": [
+        40.94,
+        46.08
+      ]
+    },
+    {
+      "id": "S13",
+      "segment": "Akhir",
+      "beat": "S13",
+      "start_frame": 1383,
+      "end_frame": 1545,
+      "duration_s": 5.433,
+      "narration": "Beberapa jam kemudian, semutnya mati. Dari belakang kepalanya, tumbuh tangkai jamur.",
+      "focal_target": "tangkai jamur tumbuh dari belakang kepala",
+      "new_information": "Time-lapse: cahaya siang-malam berganti, tangkai tumbuh dari belakang kepala (stilisasi, tanpa gore)",
+      "shot_size": "medium close-up",
+      "angle_family": "rear three-quarter",
+      "camera_move": "locked",
+      "camera_angle_reason": "Dari belakang supaya titik tumbuh di belakang kepala jelas",
+      "camera_movement_reason": "Kamera diam; waktu yang bergerak (time-lapse cahaya)",
+      "movement_start": "semut menggantung di bawah daun",
+      "movement_end": "tangkai jamur menjulur ke bawah",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "daun dan urat tetap sebagai jangkar",
+      "transition_intent": "pan ke bawah mengikuti spora",
+      "assets": [
+        "CHR_ant_dead_stalk",
+        "PROP_sapling",
+        "FX_daynight_cycle"
+      ],
+      "claims": [
+        "c05",
+        "c08"
+      ],
+      "camera": "CAM_S13",
+      "fact_status": "klaim: c05, c08",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Beberapa jam kemudian, semutnya mati. Dari belakang kepalanya, tumbuh tangkai jamur.",
+      "vo_speech_s": [
+        46.24,
+        51.34
+      ],
+      "vo_cut_s": [
+        46.08,
+        51.49
+      ]
+    },
+    {
+      "id": "S14",
+      "segment": "Akhir",
+      "beat": "S14",
+      "start_frame": 1546,
+      "end_frame": 1646,
+      "duration_s": 3.367,
+      "narration": "Spora jatuh ke tanah… pas di jalan semut-semut lain.",
+      "focal_target": "spora jatuh ke jalur semut",
+      "new_information": "Spora ditembakkan ke bawah bangkai, tepat ke jalur semut",
+      "shot_size": "wide",
+      "angle_family": "high-angle",
+      "camera_move": "crane-down",
+      "camera_angle_reason": "Dari atas daun ke tanah: memperlihatkan hubungan bangkai dengan jalur",
+      "camera_movement_reason": "Turun mengikuti spora",
+      "movement_start": "tangkai di atas",
+      "movement_end": "jalur semut sehat di bawah",
+      "reveal_technique": "infinite_crane",
+      "reveal_reason": "Satu gerakan menyambungkan bangkai dan korban berikutnya",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "bangkai di atas frame, jalur di bawah",
+      "transition_intent": "match ke semut sehat",
+      "assets": [
+        "FX_spores",
+        "CHR_ant_healthy_crowd",
+        "SET_forest_floor"
+      ],
+      "claims": [
+        "c09",
+        "c12"
+      ],
+      "camera": "CAM_S14",
+      "fact_status": "klaim: c09, c12",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Spora jatuh ke tanah… pas di jalan semut-semut lain.",
+      "vo_speech_s": [
+        51.64,
+        54.88
+      ],
+      "vo_cut_s": [
+        51.49,
+        54.88
+      ]
+    },
+    {
+      "id": "S15",
+      "segment": "Penutup",
+      "beat": "S15",
+      "start_frame": 1647,
+      "end_frame": 1745,
+      "duration_s": 3.3,
+      "narration": "Tenang, jamurnya ngan cocok sama sireum.",
+      "focal_target": "tangan anak/manusia di samping semut (skala)",
+      "new_information": "Penenang: dunia manusia aman; perbedaan skala manusia dan semut",
+      "shot_size": "wide",
+      "angle_family": "eye-level",
+      "camera_move": "locked",
+      "camera_angle_reason": "Eye-level manusia sebagai kembali ke 'dunia kita'",
+      "camera_movement_reason": "Diam dan tenang, kontras dengan shot sebelumnya",
+      "movement_start": "sepatu/tangan manusia di jalan setapak hutan",
+      "movement_end": "semut lewat jauh di bawah",
+      "reveal_technique": "none",
+      "reveal_reason": "",
+      "geometry_visibility_strategy": "",
+      "scale_transition_strategy": "",
+      "orientation_anchor": "jalan setapak manusia",
+      "transition_intent": "push ke satu semut",
+      "assets": [
+        "SET_forest_floor",
+        "CHR_hiker_feet"
+      ],
+      "claims": [
+        "c13"
+      ],
+      "camera": "CAM_S15",
+      "fact_status": "klaim: c13",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Tenang, jamurnya ngan cocok sama sireum.",
+      "vo_speech_s": [
+        54.88,
+        58.06
+      ],
+      "vo_cut_s": [
+        54.88,
+        58.16
+      ]
+    },
+    {
+      "id": "S16",
+      "segment": "Penutup + loop",
+      "beat": "S16",
+      "start_frame": 1746,
+      "end_frame": 1828,
+      "duration_s": 2.767,
+      "narration": "Tapi semut di bawah sana… baru mulai jalan.",
+      "focal_target": "satu semut mulai melangkah aneh",
+      "new_information": "LOOP: semut baru mulai berjalan kaku, komposisi sama dengan S01",
+      "shot_size": "extreme close-up",
+      "angle_family": "ground-level macro",
+      "camera_move": "push-in",
+      "camera_angle_reason": "Sama dengan S01 supaya video terasa berputar",
+      "camera_movement_reason": "Push-in pelan ke kaki yang mulai goyah",
+      "movement_start": "semut di jalur",
+      "movement_end": "kaki depan memenuhi frame (match S01)",
+      "reveal_technique": "portal_matchcut",
+      "reveal_reason": "Match-cut ke frame pertama untuk loop",
+      "geometry_visibility_strategy": "Pakai ulang SET_forest_floor dan komposisi S01",
+      "scale_transition_strategy": "Match ukuran kaki semut dengan S01",
+      "orientation_anchor": "jalur semut",
+      "transition_intent": "loop ke S01",
+      "assets": [
+        "CHR_ant_infected",
+        "SET_forest_floor"
+      ],
+      "claims": [
+        "c12"
+      ],
+      "camera": "CAM_S16",
+      "fact_status": "klaim: c12",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; tanpa gore; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + teks verbatim VO; listen-check pending)",
+      "vo_text_spoken_here": "Tapi semut di bawah sana… baru mulai jalan.",
+      "vo_speech_s": [
+        58.26,
+        60.74
+      ],
+      "vo_cut_s": [
+        58.16,
+        60.918
+      ]
+    }
+  ]
+}

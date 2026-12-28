@@ -1,3 +1,5 @@
+> **Composition:** angle/movement variety is not enough; every frame must also pass `composition-framing.md` (thirds, safe zones, lens/height meaning, 180°/30° rules).
+
 > **v5 update:** Read `virtual-cinematography.md` for advanced non-physical movement, required cross-section/scale strategies and per-shot camera briefs.
 
 # Dynamic shot planning and cinematic camera language (v4)
@@ -32,4 +34,4 @@ Do not use this list verbatim for every video. Niche-specific camera design and 
 
 ## QA
 
-Build shot-table and *contact sheet* with representative still per shot. Look for duplicate compositions, overly long static sections, insufficient focal variation, abrupt cuts, lost causal continuity, and vertical cropping. Render motion tests for cuts where source and destination camera axes are very different. No false technical labels or composited instructional overlays from Blender.
+Build shot-table and *contact sheet* with representative still per shot. Overlay thirds and TikTok/subtitle zones with `scripts/compose_camera.py -- --overlay`. Look for centered-by-default subjects, faces in the subtitle band, tangents, joint crops, duplicate compositions, overly long static sections, insufficient focal variation, abrupt cuts, lost causal continuity, and vertical cropping. Render motion tests for cuts where source and destination camera axes are very different. No false technical labels or composited instructional overlays from Blender.

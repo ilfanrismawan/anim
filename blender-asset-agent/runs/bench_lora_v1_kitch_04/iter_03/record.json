@@ -1,0 +1,26 @@
+{
+ "time": "2026-11-23T21:06:55",
+ "run": "bench_lora_v1_kitch_04",
+ "iter": 3,
+ "prompt": "a wooden cutting board with a juice groove and a hanging hole",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\n\nroot = am3d.new_asset(\"WoodenCuttingBoard\")\n\n# Dimensions\nW, D, H, T = 0.80, 0.605, 0.1125, 0.025  # Width, Depth, Height, Thickness\nJUICE_GROOVE_WIDTH = 0.04\nJUICE_GROOVE_DEPTH = 0.01\nHANGING_HOLE_RADIUS = 0.02\nHANGING_HOLE_HEIGHT = 0.03\n\n# Materials\nboard_mat = am3d.mat_wood(\"BoardWood\", grain_axis=\"X\")\ngroove_mat = am3d.mat_plastic(\"GroovePlastic\", color=\"#FFFFFF\")\n\n# Cutting board top\nam3d.box(\"Top\", (W, D, T), loc=(0, 0, H / 2), mat=board_mat, bevel=0.004)\n\n# Juice groove\ngroove_depth = JUICE_GROOVE_DEPTH\ngroove_width = JUICE_GROOVE_WIDTH\nam3d.box(\"JuiceGroove\", (W - 2 * groove_width, groove_depth, T), loc=(0, 0, H / 2 + groove_depth / 2), mat=groove_mat, bevel=0.004)\n\n# Hanging hole\nhole_radius = HANGING_HOLE_RADIUS\nhole_height = HANGING_HOLE_HEIGHT\nam3d.arc(\"HangingHole\", (W / 2 - groove_width / 2, D / 2 - groove_width / 2, H + hole_height), radius=hole_radius, thickness=T, start_deg=-90, end_deg=90, plane='XZ', mat=groove_mat)\n\n# Adjust lowest point to z=0\nam3d.box(\"Ground\", (W, D, T), loc=(0, 0, -T / 2), mat=board_mat, bevel=0.004)\n\n# Connect parts\nam3d.attach(root.children[\"Top\"], root)\nam3d.attach(root.children[\"JuiceGroove\"], root)\nam3d.attach(root.children[\"HangingHole\"], root)\n\n# Anchor points\nam3d.anchor(\"ANCHOR_TopSurface\", (0, 0, H))\nam3d.finish()",
+ "guard_problems": [],
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_kitch_04\\iter_03\\asset.py\", line 33, in <module>\n    am3d.attach(root.children[\"Top\"], root)\n                ~~~~~~~~~~~~~^^^^^^^\nTypeError: tuple indices must be integers or slices, not str\n",
+ "checks": {},
+ "critique": {
+  "issues": [],
+  "fixes": [],
+  "source": "none (did not run)"
+ },
+ "score": 0.0,
+ "renders": [],
+ "review_sheet": null,
+ "feedback": "The script failed in Blender:\nTraceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_kitch_04\\iter_03\\asset.py\", line 33, in <module>\n    am3d.attach(root.children[\"Top\"], root)\n                ~~~~~~~~~~~~~^^^^^^^\nTypeError: tuple indices must be integers or slices, not str\n\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 23.2
+}

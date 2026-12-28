@@ -1,0 +1,812 @@
+{
+  "fps": 30,
+  "total_frames": 2099,
+  "duration_s": 69.97,
+  "status": "Fase 1 terkunci ke VO asli; Fase 2-4 aset/mekanisme/FX selesai 28 Nov; berikutnya Fase 7 scene per shot; listen-check pending",
+  "shots": [
+    {
+      "id": "S01",
+      "segment": "1 Hook",
+      "start_frame": 1,
+      "end_frame": 50,
+      "duration_s": 1.667,
+      "narration": "Maneh, pernah nggak ngalamin?",
+      "focal_target": "tangan siswi mencengkeram meja",
+      "new_information": "Frame 1 langsung kejadian: tangan mencengkeram tepi meja, pensil menggelinding jatuh; kamera mundur memperlihatkan siswi tersentak tegak di bangkunya",
+      "shot_size": "extreme close-up",
+      "angle_family": "low-angle desk level",
+      "camera_move": "quick dolly pull",
+      "camera_angle_reason": "Sejajar permukaan meja supaya tangan & pensil jatuh terasa dekat",
+      "camera_movement_reason": "Mundur cepat = reveal dari detail ke orang, energi sejak frame pertama",
+      "movement_start": "tangan & pensil memenuhi frame",
+      "movement_end": "siswi tersentak, kepala menengadah",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke reaksi kelas",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_student_index",
+        "PROP_classroom_props"
+      ],
+      "claims": [],
+      "orientation_anchor": "tepi meja",
+      "camera": "CAM_S01",
+      "lens_mm_or_ortho": null,
+      "fact_status": "tanpa klaim faktual",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Maneh, pernah nggak ngalamin?",
+      "vo_speech_s": [
+        0.0,
+        1.46
+      ],
+      "vo_cut_s": [
+        0.0,
+        1.67
+      ]
+    },
+    {
+      "id": "S02",
+      "segment": "1 Hook",
+      "start_frame": 51,
+      "end_frame": 148,
+      "duration_s": 3.267,
+      "narration": "Lagi belajar, tiba-tiba ada yang ngejerit di kelas.",
+      "focal_target": "seluruh kelas menoleh",
+      "new_information": "Dari pojok belakang kelas: semua kepala menoleh serentak ke satu bangku; papan tulis & guru di depan",
+      "shot_size": "wide",
+      "angle_family": "high-angle rear corner",
+      "camera_move": "locked",
+      "camera_angle_reason": "Sudut CCTV pojok belakang memberi orientasi ruang kelas penuh",
+      "camera_movement_reason": "Diam supaya gerakan menoleh serentak yang terbaca",
+      "movement_start": "kelas tenang menulis",
+      "movement_end": "semua kepala menghadap bangku siswi",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke barisan",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_students",
+        "CHR_teacher",
+        "CHR_student_index"
+      ],
+      "claims": [],
+      "orientation_anchor": "papan tulis",
+      "camera": "CAM_S02",
+      "lens_mm_or_ortho": null,
+      "fact_status": "tanpa klaim faktual",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Lagi belajar, tiba-tiba ada yang ngejerit di kelas.",
+      "vo_speech_s": [
+        1.88,
+        4.84
+      ],
+      "vo_cut_s": [
+        1.67,
+        4.95
+      ]
+    },
+    {
+      "id": "S03",
+      "segment": "1 Hook",
+      "start_frame": 149,
+      "end_frame": 306,
+      "duration_s": 5.267,
+      "narration": "Terus, hiji, dua, tilu… sakelas ikut nangis sama ngejerit.",
+      "focal_target": "barisan siswa bereaksi berurutan",
+      "new_information": "Efek domino: siswa 1, 2, 3 di satu baris bereaksi berurutan (menutup wajah, menangis), ritme mengikuti hitungan",
+      "shot_size": "medium",
+      "angle_family": "eye-level side profile row",
+      "camera_move": "lateral truck",
+      "camera_angle_reason": "Profil samping menjajarkan wajah dalam satu garis seperti domino",
+      "camera_movement_reason": "Truck menyusuri baris mengikuti urutan penularan",
+      "movement_start": "siswa 1 bereaksi",
+      "movement_end": "siswa 3 bereaksi, baris belakang mulai menoleh",
+      "reveal_technique": "none",
+      "transition_intent": "freeze ke beat reaksi",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_students"
+      ],
+      "claims": [
+        "k04"
+      ],
+      "orientation_anchor": "baris bangku",
+      "camera": "CAM_S03",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Terus, hiji, dua, tilu… sakelas ikut nangis sama ngejerit.",
+      "vo_speech_s": [
+        5.06,
+        10.16
+      ],
+      "vo_cut_s": [
+        4.95,
+        10.19
+      ]
+    },
+    {
+      "id": "S04",
+      "segment": "1 Hook",
+      "start_frame": 307,
+      "end_frame": 373,
+      "duration_s": 2.233,
+      "narration": "INNAMMAA SYUDUDUU!!",
+      "focal_target": "momen beku",
+      "new_information": "Beat reaksi: waktu membeku, kertas & pensil melayang, gorden tertahan di udara, siswa beku di tengah reaksi",
+      "shot_size": "medium wide",
+      "angle_family": "eye-level three-quarter",
+      "camera_move": "orbit",
+      "camera_angle_reason": "Tiga perempat memperlihatkan banyak wajah beku sekaligus",
+      "camera_movement_reason": "Orbit di waktu beku = jeda dramatis tanpa jumpscare",
+      "movement_start": "kertas melayang di depan lensa",
+      "movement_end": "gorden & jendela di belakang",
+      "reveal_technique": "bullet_time_orbit",
+      "transition_intent": "cut keluar ke skala sekolah",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_students",
+        "PROP_classroom_props"
+      ],
+      "claims": [],
+      "orientation_anchor": "jendela kelas",
+      "camera": "CAM_S04",
+      "lens_mm_or_ortho": null,
+      "fact_status": "tanpa klaim faktual",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "reveal_reason": "Membekukan kepanikan supaya penonton sempat melihat banyak reaksi sekaligus; beat khas channel (maks 1x)",
+      "vo_text_spoken_here": "INNAMMAA SYUDUDUU!!",
+      "vo_speech_s": [
+        10.22,
+        12.2
+      ],
+      "vo_cut_s": [
+        10.19,
+        12.44
+      ]
+    },
+    {
+      "id": "S05",
+      "segment": "2 Fakta",
+      "start_frame": 374,
+      "end_frame": 568,
+      "duration_s": 6.5,
+      "narration": "Kesurupan massal kayak gini sering kejadian di sekolah. Di berita, paling sering pas lagi belajar di kelas.",
+      "focal_target": "gedung sekolah dari atas",
+      "new_information": "Kamera naik menembus atap kelas (cutaway) ke maket sekolah utuh: banyak ruang kelas, lapangan upacara, tiang bendera",
+      "shot_size": "wide",
+      "angle_family": "top-down aerial",
+      "camera_move": "crane up",
+      "camera_angle_reason": "Dari atas supaya terlihat ini 'tempat sekolah', bukan satu kelas saja",
+      "camera_movement_reason": "Naik = memperluas skala dari satu kejadian ke pola umum",
+      "movement_start": "atap kelas dari dalam",
+      "movement_end": "kampus sekolah utuh; kelas tadi masih tampak lewat atap terbuka",
+      "reveal_technique": "multiscale_pullback",
+      "transition_intent": "cut ke wajah bertanya",
+      "assets": [
+        "SET_classroom_smp",
+        "SET_school_campus_mini"
+      ],
+      "claims": [
+        "k01",
+        "k02"
+      ],
+      "orientation_anchor": "atap kelas yang terbuka",
+      "camera": "CAM_S05",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "reveal_reason": "Mengubah kejadian tunggal jadi pola: sekolah adalah lokasi tersering",
+      "geometry_visibility_strategy": "Atap SET_classroom_smp disembunyikan khusus shot ini (collection per-shot); maket kampus memakai cutaway atap kelas yang sama",
+      "scale_transition_strategy": "Matched scaled set: kelas skala 1:1 disilangkan ke kelas versi mini di SET_school_campus_mini pada frame atap",
+      "vo_text_spoken_here": "Kesurupan massal kayak gini sering kejadian di sekolah. Di berita, paling sering pas lagi belajar di kelas.",
+      "vo_speech_s": [
+        12.68,
+        18.76
+      ],
+      "vo_cut_s": [
+        12.44,
+        18.95
+      ]
+    },
+    {
+      "id": "S06",
+      "segment": "3 Pertanyaan",
+      "start_frame": 569,
+      "end_frame": 717,
+      "duration_s": 4.967,
+      "narration": "Kenapah bisa nular sakelas, secepet itu? Min aina li an a'rif?",
+      "focal_target": "siswa laki-laki tenang di bangku belakang",
+      "new_information": "Satu siswa yang belum terdampak menatap kamera, bingung dan cemas: pertanyaan inti video",
+      "shot_size": "close-up",
+      "angle_family": "front-on symmetry",
+      "camera_move": "locked",
+      "camera_angle_reason": "Simetris frontal = menatap penonton, pertanyaan terasa ditujukan langsung",
+      "camera_movement_reason": "Diam supaya wajah dan pertanyaan yang bicara",
+      "movement_start": "wajah cemas",
+      "movement_end": "mata melirik ke samping (ke arah siswi)",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke kelas melambat",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_students"
+      ],
+      "claims": [],
+      "orientation_anchor": "mata siswa",
+      "camera": "CAM_S06",
+      "lens_mm_or_ortho": null,
+      "fact_status": "tanpa klaim faktual",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Kenapah bisa nular sakelas, secepet itu? Min aina li an a'rif?",
+      "vo_speech_s": [
+        19.14,
+        23.78
+      ],
+      "vo_cut_s": [
+        18.95,
+        23.9
+      ]
+    },
+    {
+      "id": "S07",
+      "segment": "4 Hormat",
+      "start_frame": 718,
+      "end_frame": 812,
+      "duration_s": 3.167,
+      "narration": "Soal goib, itu urusan kepercayaan masing-masing.",
+      "focal_target": "sinar jendela kelas",
+      "new_information": "Kelas melambat dan warna meredup; sinar matahari lewat jendela nako, debu melayang, siswa diam. Nada hormat, tanpa simbol agama",
+      "shot_size": "medium wide",
+      "angle_family": "eye-level",
+      "camera_move": "slow dolly push",
+      "camera_angle_reason": "Setinggi mata, tenang, memberi nada hormat",
+      "camera_movement_reason": "Dorong pelan = jeda tenang sebelum masuk penjelasan",
+      "movement_start": "kelas redup dengan debu di sinar jendela",
+      "movement_end": "siswi pertama di tengah frame, tenang",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke cahaya di dada",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_student_index",
+        "CHR_students"
+      ],
+      "claims": [],
+      "orientation_anchor": "jendela kelas",
+      "camera": "CAM_S07",
+      "lens_mm_or_ortho": null,
+      "fact_status": "tanpa klaim faktual",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Soal goib, itu urusan kepercayaan masing-masing.",
+      "vo_speech_s": [
+        24.02,
+        26.86
+      ],
+      "vo_cut_s": [
+        23.9,
+        27.06
+      ]
+    },
+    {
+      "id": "S08",
+      "segment": "4 Hormat",
+      "start_frame": 813,
+      "end_frame": 949,
+      "duration_s": 4.567,
+      "narration": "Tapi ilmuwan nemu satu hal: rasa takut juga bisa nular.",
+      "focal_target": "cahaya hangat di dada siswi",
+      "new_information": "Satu cahaya kecil kuning-jingga (metafora 'rasa takut') menyala di dada siswi pertama, lalu berdenyut keluar",
+      "shot_size": "close-up",
+      "angle_family": "high-angle three-quarter",
+      "camera_move": "crane down",
+      "camera_angle_reason": "Sedikit dari atas supaya cahaya di dada & tangan di meja terbaca bersamaan",
+      "camera_movement_reason": "Turun mendekat = penonton 'masuk' ke penjelasan sains",
+      "movement_start": "bahu & meja siswi",
+      "movement_end": "cahaya berdenyut memenuhi tengah frame",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke denah",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_student_index",
+        "FX_fear_threads"
+      ],
+      "claims": [
+        "k05"
+      ],
+      "orientation_anchor": "siswi pertama",
+      "camera": "CAM_S08",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Tapi ilmuwan nemu satu hal: rasa takut juga bisa nular.",
+      "vo_speech_s": [
+        27.26,
+        31.5
+      ],
+      "vo_cut_s": [
+        27.06,
+        31.62
+      ]
+    },
+    {
+      "id": "S09",
+      "segment": "5 Mekanisme",
+      "start_frame": 950,
+      "end_frame": 1022,
+      "duration_s": 2.433,
+      "narration": "Biasanya mulai dari satu murid dulu.",
+      "focal_target": "satu bangku menyala",
+      "new_information": "Denah kelas dari atas: semua bangku abu-abu, satu bangku menyala jingga (siswa pencetus)",
+      "shot_size": "wide",
+      "angle_family": "top-down orthographic",
+      "camera_move": "locked",
+      "camera_angle_reason": "Orthografis atas = peta yang mudah dibaca untuk pola penyebaran",
+      "camera_movement_reason": "Diam supaya satu titik yang menyala langsung terbaca",
+      "movement_start": "denah abu-abu",
+      "movement_end": "satu bangku jingga berdenyut",
+      "reveal_technique": "none",
+      "transition_intent": "match ke benang cahaya",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_students",
+        "FX_fear_threads"
+      ],
+      "claims": [
+        "k03"
+      ],
+      "orientation_anchor": "bangku menyala",
+      "camera": "CAM_S09",
+      "lens_mm_or_ortho": "ortho",
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Biasanya mulai dari satu murid dulu.",
+      "vo_speech_s": [
+        31.74,
+        33.94
+      ],
+      "vo_cut_s": [
+        31.62,
+        34.08
+      ]
+    },
+    {
+      "id": "S10",
+      "segment": "5 Mekanisme",
+      "start_frame": 1023,
+      "end_frame": 1105,
+      "duration_s": 2.767,
+      "narration": "Temen-temennya ngeliat, sama ngedenger jeritannya.",
+      "focal_target": "benang cahaya & riak suara",
+      "new_information": "Kamera menumpang benang cahaya dari wajah siswi ke mata teman, bersamaan riak suara melingkar masuk ke telinga",
+      "shot_size": "medium",
+      "angle_family": "eye-level following signal",
+      "camera_move": "signal follow",
+      "camera_angle_reason": "Setinggi wajah siswa agar jalur mata-ke-mata jelas",
+      "camera_movement_reason": "Mengikuti sinyal = penonton melihat jalur penularan, bukan cuma hasilnya",
+      "movement_start": "wajah siswi pertama",
+      "movement_end": "mata & telinga teman sebangku",
+      "reveal_technique": "signal_follow",
+      "transition_intent": "masuk ke kepala teman",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_students",
+        "CHR_student_index",
+        "FX_fear_threads",
+        "FX_sound_ripples"
+      ],
+      "claims": [
+        "k04"
+      ],
+      "orientation_anchor": "benang cahaya",
+      "camera": "CAM_S10",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "reveal_reason": "Memperlihatkan dua jalur nyata penularan (lihat & dengar) yang tak kasatmata",
+      "vo_text_spoken_here": "Temen-temennya ngeliat, sama ngedenger jeritannya.",
+      "vo_speech_s": [
+        34.22,
+        36.66
+      ],
+      "vo_cut_s": [
+        34.08,
+        36.83
+      ]
+    },
+    {
+      "id": "S11",
+      "segment": "5 Mekanisme",
+      "start_frame": 1106,
+      "end_frame": 1242,
+      "duration_s": 4.567,
+      "narration": "Otak urang téh otomatis niru ekspresi orang di sekitar, tanpa sadar.",
+      "focal_target": "otak teman sebangku",
+      "new_information": "X-ray kepala teman: otak menyala dengan warna yang sama; wajahnya pelan-pelan menyamai ekspresi siswi pertama",
+      "shot_size": "close-up",
+      "angle_family": "eye-level three-quarter",
+      "camera_move": "xray orbit",
+      "camera_angle_reason": "Tiga perempat agar wajah dan otak terlihat bersamaan",
+      "camera_movement_reason": "Orbit pendek mengungkap lapisan kepala tanpa memotong",
+      "movement_start": "wajah normal",
+      "movement_end": "otak menyala + ekspresi meniru",
+      "reveal_technique": "xray_orbit",
+      "transition_intent": "cut ke dua wajah",
+      "assets": [
+        "CHR_students",
+        "ASSET_xray_head",
+        "FX_fear_threads"
+      ],
+      "claims": [
+        "k05"
+      ],
+      "orientation_anchor": "wajah siswa",
+      "camera": "CAM_S11",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "reveal_reason": "Menunjukkan peniruan terjadi otomatis di dalam, bukan disengaja",
+      "geometry_visibility_strategy": "Material x-ray khusus shot (adaptasi ketindihan ASSET_xray + ASSET_neuro di file baru); kulit jadi transparan via driver per-shot, aset karakter asli tidak diubah",
+      "vo_text_spoken_here": "Otak urang téh otomatis niru ekspresi orang di sekitar, tanpa sadar.",
+      "vo_speech_s": [
+        37.0,
+        41.3
+      ],
+      "vo_cut_s": [
+        36.83,
+        41.4
+      ]
+    },
+    {
+      "id": "S12",
+      "segment": "5 Mekanisme",
+      "start_frame": 1243,
+      "end_frame": 1346,
+      "duration_s": 3.467,
+      "narration": "Jadi rasa takutnya pindah, dari satu orang ke orang lain,",
+      "focal_target": "dua wajah berhadapan",
+      "new_information": "Dua wajah profil berhadapan; cahaya takut berpindah dari satu dada ke dada lain lewat garis pandang",
+      "shot_size": "close-up",
+      "angle_family": "profile two-shot",
+      "camera_move": "locked",
+      "camera_angle_reason": "Profil dua orang membuat garis pandang horizontal yang jelas",
+      "camera_movement_reason": "Diam; yang bergerak hanya cahaya yang berpindah",
+      "movement_start": "cahaya di dada kiri",
+      "movement_end": "cahaya di dada kanan, kiri meredup sedikit",
+      "reveal_technique": "none",
+      "transition_intent": "naik ke seluruh kelas",
+      "assets": [
+        "CHR_students",
+        "CHR_student_index",
+        "FX_fear_threads"
+      ],
+      "claims": [
+        "k04",
+        "k05"
+      ],
+      "orientation_anchor": "garis pandang",
+      "camera": "CAM_S12",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Jadi rasa takutnya pindah, dari satu orang ke orang lain,",
+      "vo_speech_s": [
+        41.5,
+        44.88
+      ],
+      "vo_cut_s": [
+        41.4,
+        44.88
+      ]
+    },
+    {
+      "id": "S13",
+      "segment": "5 Mekanisme",
+      "start_frame": 1347,
+      "end_frame": 1402,
+      "duration_s": 1.867,
+      "narration": "lewat mata sama ceuli.",
+      "focal_target": "jaring benang cahaya",
+      "new_information": "Dari atas miring: benang cahaya menjalar bangku ke bangku membentuk jaring di seluruh kelas",
+      "shot_size": "wide",
+      "angle_family": "high-angle diagonal",
+      "camera_move": "crane up",
+      "camera_angle_reason": "Diagonal tinggi berbeda dari denah S08, memberi kedalaman jaring",
+      "camera_movement_reason": "Naik saat jaring meluas = skala penyebaran bertambah",
+      "movement_start": "tiga bangku terhubung",
+      "movement_end": "hampir seluruh kelas terhubung jaring",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke penolong",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_students",
+        "FX_fear_threads",
+        "FX_sound_ripples"
+      ],
+      "claims": [
+        "k04"
+      ],
+      "orientation_anchor": "bangku pencetus",
+      "camera": "CAM_S13",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "lewat mata sama ceuli.",
+      "vo_speech_s": [
+        44.88,
+        46.66
+      ],
+      "vo_cut_s": [
+        44.88,
+        46.73
+      ]
+    },
+    {
+      "id": "S14",
+      "segment": "5 Mekanisme",
+      "start_frame": 1403,
+      "end_frame": 1484,
+      "duration_s": 2.733,
+      "narration": "Malah yang lagi nolongin juga kadang ikut kebawa.",
+      "focal_target": "tangan penolong",
+      "new_information": "Siswa yang berlutut menenangkan teman: cahaya merambat dari teman ke tangan dan matanya",
+      "shot_size": "medium",
+      "angle_family": "over-the-shoulder from helper",
+      "camera_move": "slow dolly push",
+      "camera_angle_reason": "Dari bahu penolong supaya penonton berada di posisinya",
+      "camera_movement_reason": "Dorong pelan mengikuti cahaya merambat ke penolong",
+      "movement_start": "punggung penolong & teman",
+      "movement_end": "wajah penolong mulai cemas",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke POV",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_students",
+        "FX_fear_threads"
+      ],
+      "claims": [
+        "k06"
+      ],
+      "orientation_anchor": "tangan di bahu",
+      "camera": "CAM_S14",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Malah yang lagi nolongin juga kadang ikut kebawa.",
+      "vo_speech_s": [
+        46.8,
+        49.3
+      ],
+      "vo_cut_s": [
+        46.73,
+        49.45
+      ]
+    },
+    {
+      "id": "S15",
+      "segment": "5 Mekanisme",
+      "start_frame": 1485,
+      "end_frame": 1640,
+      "duration_s": 5.2,
+      "narration": "Dan rasanya beneran: pusing, sesek, sampai pingsan. Bukan pura-pura.",
+      "focal_target": "lampu langit-langit",
+      "new_information": "POV siswa: pandangan bergoyang pelan, fokus kabur, lampu langit-langit miring, lalu duduk pelan di lantai dan ditopang teman",
+      "shot_size": "medium",
+      "angle_family": "POV low",
+      "camera_move": "handheld sway",
+      "camera_angle_reason": "POV agar penonton merasakan gejala nyata, bukan menonton dari luar",
+      "camera_movement_reason": "Goyangan halus kamera fisik (bukan efek overlay) meniru pusing",
+      "movement_start": "meja & papan tulis",
+      "movement_end": "langit-langit, wajah teman menopang",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke guru",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_students"
+      ],
+      "claims": [
+        "k07"
+      ],
+      "orientation_anchor": "lampu langit-langit",
+      "camera": "CAM_S15",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Dan rasanya beneran: pusing, sesek, sampai pingsan. Bukan pura-pura.",
+      "vo_speech_s": [
+        49.6,
+        54.66
+      ],
+      "vo_cut_s": [
+        49.45,
+        54.66
+      ]
+    },
+    {
+      "id": "S16",
+      "segment": "6 Solusi",
+      "start_frame": 1641,
+      "end_frame": 1745,
+      "duration_s": 3.5,
+      "narration": "Kata dokter, yang paling ngebantu: pisahin dulu,",
+      "focal_target": "guru membimbing keluar",
+      "new_information": "Guru membimbing siswa yang bergejala keluar kelas; benang cahaya menipis dan putus saat jarak bertambah",
+      "shot_size": "wide",
+      "angle_family": "eye-level doorway",
+      "camera_move": "lateral truck",
+      "camera_angle_reason": "Dari arah pintu memperlihatkan jarak yang bertambah",
+      "camera_movement_reason": "Truck mengikuti siswa keluar = pemisahan terbaca sebagai gerakan",
+      "movement_start": "kelas penuh benang",
+      "movement_end": "benang putus di ambang pintu",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke ruang tenang",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_teacher",
+        "CHR_students",
+        "FX_fear_threads"
+      ],
+      "claims": [
+        "k08"
+      ],
+      "orientation_anchor": "pintu kelas",
+      "camera": "CAM_S16",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Kata dokter, yang paling ngebantu: pisahin dulu,",
+      "vo_speech_s": [
+        54.66,
+        58.1
+      ],
+      "vo_cut_s": [
+        54.66,
+        58.18
+      ]
+    },
+    {
+      "id": "S17",
+      "segment": "6 Solusi",
+      "start_frame": 1746,
+      "end_frame": 1826,
+      "duration_s": 2.7,
+      "narration": "bawa ke tempat yang tenang, terus tenangin.",
+      "focal_target": "segelas air",
+      "new_information": "Ruang UKS terang: guru memberi air, tangan di bahu; cahaya jingga di dada memudar jadi biru tenang",
+      "shot_size": "medium",
+      "angle_family": "eye-level two-shot",
+      "camera_move": "locked",
+      "camera_angle_reason": "Setinggi mata, sejajar = suasana aman",
+      "camera_movement_reason": "Diam; perubahan warna cahaya yang jadi cerita",
+      "movement_start": "siswa tegang memegang gelas",
+      "movement_end": "siswa bernapas pelan, cahaya biru",
+      "reveal_technique": "none",
+      "transition_intent": "cut ke ponsel",
+      "assets": [
+        "SET_uks_room",
+        "CHR_teacher",
+        "CHR_student_index",
+        "FX_fear_threads"
+      ],
+      "claims": [
+        "k08"
+      ],
+      "orientation_anchor": "gelas air",
+      "camera": "CAM_S17",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "bawa ke tempat yang tenang, terus tenangin.",
+      "vo_speech_s": [
+        58.26,
+        60.7
+      ],
+      "vo_cut_s": [
+        58.18,
+        60.85
+      ]
+    },
+    {
+      "id": "S18",
+      "segment": "7 Penutup",
+      "start_frame": 1827,
+      "end_frame": 1967,
+      "duration_s": 4.7,
+      "narration": "Jadi, kalau ada temen maneh kesurupan, jangan direkam, jangan ditonton.",
+      "focal_target": "ponsel yang merekam",
+      "new_information": "Tangan siswa menurunkan ponsel yang sedang merekam (UI kamera diegetik); fokus pindah ke kelas yang mulai tenang",
+      "shot_size": "close-up",
+      "angle_family": "low-angle over phone",
+      "camera_move": "rack focus",
+      "camera_angle_reason": "Rendah di balik ponsel = sudut 'penonton' yang kita minta berhenti",
+      "camera_movement_reason": "Rack focus dari layar ke manusia = pesan berpindah dari rekaman ke teman",
+      "movement_start": "layar ponsel merekam",
+      "movement_end": "ponsel turun, kelas tajam",
+      "reveal_technique": "none",
+      "transition_intent": "match ke tangan di meja (loop)",
+      "assets": [
+        "SET_classroom_smp",
+        "PROP_phone_generic",
+        "CHR_students"
+      ],
+      "claims": [
+        "k09"
+      ],
+      "orientation_anchor": "layar ponsel",
+      "camera": "CAM_S18",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Jadi, kalau ada temen maneh kesurupan, jangan direkam, jangan ditonton.",
+      "vo_speech_s": [
+        61.0,
+        65.26
+      ],
+      "vo_cut_s": [
+        60.85,
+        65.57
+      ]
+    },
+    {
+      "id": "S19",
+      "segment": "7 Penutup",
+      "start_frame": 1968,
+      "end_frame": 2099,
+      "duration_s": 4.4,
+      "narration": "Tenangin, terus panggil guru. Mun bisa mah, béré duit saratus.",
+      "focal_target": "tangan di meja",
+      "new_information": "Loop ke S01: kelas terang & tenang, guru datang, teman menepuk tangan siswi pencetus; kamera mendorong masuk ke ECU tangan santai di tepi meja (= frame 1 S01)",
+      "shot_size": "extreme close-up",
+      "angle_family": "low-angle desk level",
+      "camera_move": "slow dolly push",
+      "camera_angle_reason": "Frame akhir = komposisi frame 1 S01 (loop)",
+      "camera_movement_reason": "Dorong masuk dari kelas tenang ke tangan di meja = payoff + loop mulus ke S01",
+      "movement_start": "kelas terang & tenang, teman menepuk tangan",
+      "movement_end": "ECU tangan santai di tepi meja = frame 1 S01",
+      "reveal_technique": "none",
+      "transition_intent": "loop ke S01 / teks Part 2",
+      "assets": [
+        "SET_classroom_smp",
+        "CHR_student_index",
+        "CHR_students",
+        "CHR_teacher"
+      ],
+      "claims": [
+        "k08"
+      ],
+      "orientation_anchor": "tepi meja",
+      "camera": "CAM_S19",
+      "lens_mm_or_ortho": null,
+      "fact_status": "lihat research/claims.json",
+      "technical_qa": "Eevee; 9:16 safe area; tanpa overlay/teks; 1 shot = 1 MP4",
+      "timing_status": "vo_aligned (faster-whisper words + naskah verbatim rekaman; listen-check pending)",
+      "vo_text_spoken_here": "Tenangin, terus panggil guru. Mun bisa mah, béré duit saratus.",
+      "vo_speech_s": [
+        65.88,
+        69.44
+      ],
+      "vo_cut_s": [
+        65.57,
+        69.956
+      ]
+    }
+  ],
+  "voiceover": {
+    "file": "voice over.mp3",
+    "duration_s": 69.956
+  }
+}

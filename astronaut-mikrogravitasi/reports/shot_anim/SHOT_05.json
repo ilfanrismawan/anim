@@ -1,0 +1,14 @@
+{
+ "shot": "SHOT_05",
+ "notes": "Astronaut and props drift/tumble slowly relative to the cabin (shared free fall); water blob wobbles.",
+ "animated_objects": [
+  "ASTRO_Rig",
+  "PLACE_ASTRO_Root",
+  "PLACE_PROP_Notebook_Root",
+  "PLACE_PROP_Pen_Root",
+  "PLACE_PROP_WaterBlob_Root",
+  "PROP_WaterBlob_Root"
+ ],
+ "time_lapse": "x1",
+ "fps": 30
+}

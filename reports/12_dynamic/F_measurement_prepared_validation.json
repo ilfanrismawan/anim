@@ -1,0 +1,41 @@
+{
+  "baseline_file": "reports\\12_dynamic\\ABCDE_ACTUALLY_PUSHED.json",
+  "needs_explicit_restore_authorization": true,
+  "insert_segment_id": "video:89f50c4b3b304719988561072a2525de",
+  "validation": {
+    "valid": true,
+    "rules": {
+      "attachment": {
+        "valid": true,
+        "desc": "Check that Segment attachment is correct",
+        "errors": [],
+        "warnings": []
+      },
+      "layer_conflict": {
+        "valid": true,
+        "desc": "Check whether Segment layers conflict",
+        "errors": [],
+        "warnings": []
+      },
+      "orphan_attachment": {
+        "valid": true,
+        "desc": "Check that the Segment reaches the draft root along the attachment chain",
+        "errors": [],
+        "warnings": []
+      },
+      "schema": {
+        "valid": true,
+        "desc": "Check that Segment attributes satisfy the protocol field constraints",
+        "errors": [],
+        "warnings": []
+      },
+      "structure": {
+        "valid": true,
+        "desc": "Check that the Segment structure and types are valid",
+        "errors": [],
+        "warnings": []
+      }
+    }
+  },
+  "cloud_saved": false
+}

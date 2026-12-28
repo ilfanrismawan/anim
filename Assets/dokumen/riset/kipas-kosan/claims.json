@@ -1,0 +1,75 @@
+[
+ {
+  "id": "c01",
+  "baris": "3-6",
+  "klaim": "Sumpelan pasif menahan nada tinggi lebih baik daripada nada rendah",
+  "status": "verified",
+  "sumber": [
+   "s1",
+   "s2"
+  ],
+  "catatan": "s1: peredaman nada rendah sangat buruk; keunggulan di nada tinggi disebut s2. Kapas lebih buruk dari busa = pengetahuan umum, belum ada sumber dibuka"
+ },
+ {
+  "id": "c02",
+  "baris": "7,10,11",
+  "klaim": "Salinan suara dengan fase berlawanan membatalkan suara asli",
+  "status": "verified",
+  "sumber": [
+   "s1",
+   "s2"
+  ],
+  "catatan": "Pintu dua sisi = penyederhanaan"
+ },
+ {
+  "id": "c03",
+  "baris": "8-9",
+  "klaim": "Dua gelombang sefase saling menguatkan",
+  "status": "qualified",
+  "sumber": [],
+  "catatan": "Fisika dasar (superposisi); halaman yang dibuka tidak menyebutnya. Rekaman yang diputar sembarang belum tentu sefase, jadi ini penyederhanaan"
+ },
+ {
+  "id": "c04",
+  "baris": "12,14,15",
+  "klaim": "Suara balikan harus tiba tepat waktu; terlambat berarti gagal membatalkan",
+  "status": "verified",
+  "sumber": [
+   "s2",
+   "s3"
+  ],
+  "catatan": "s3 hanya dibaca dari ringkasan pencarian"
+ },
+ {
+  "id": "c05",
+  "baris": "13,16,17",
+  "klaim": "Mikrofon luar menangkap bising lebih dulu, mikrofon dalam mengecek sisa suara di dekat telinga (hybrid)",
+  "status": "verified",
+  "sumber": [
+   "s1",
+   "s2"
+  ],
+  "catatan": ""
+ },
+ {
+  "id": "c06",
+  "baris": "18-20",
+  "klaim": "ANC paling efektif untuk dengung rendah yang konstan, lemah untuk teriakan/ucapan",
+  "status": "verified",
+  "sumber": [
+   "s1",
+   "s2"
+  ],
+  "catatan": "Suara kipas juga punya desis nada tinggi; VO hanya menyebut dengungnya"
+ },
+ {
+  "id": "c07",
+  "baris": "21",
+  "klaim": "Amar Bose mendapat konsepnya di pesawat Zurich-Boston, 19 April 1978, karena kecewa pada headphone-nya",
+  "status": "verified",
+  "sumber": [
+   "s4"
+  ],
+  "catatan": "Sumber dari perusahaannya sendiri. Bukan penemu pertama: gagasannya sudah ada sejak 1930-an (s1)"
+ }
+]

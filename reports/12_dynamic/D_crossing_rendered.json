@@ -1,0 +1,26 @@
+{
+  "shot": {
+    "id": "D_crossing",
+    "first": 622,
+    "last": 666,
+    "source_first": 622,
+    "mode": "grid",
+    "direction": [
+      -0.3,
+      -0.4,
+      1.8
+    ],
+    "end_direction": [
+      0.15,
+      -0.3,
+      1.8
+    ],
+    "purpose": "Electrode network: visible TX/RX crossings"
+  },
+  "file": "D:\\Anim\\exports\\12_dynamic\\D_crossing.mp4",
+  "bytes": 17136220,
+  "sha256": "1f620625ee599d4ddc9f8c68e5941e821d7379913f289f51caff5bf30008d70b",
+  "frames": 45,
+  "source_sha256": "dba82bdaff7c1ef0a7f18944f6412849dd57640d504361ab3cc5ae1565774d8c",
+  "next_action": "Upload this clip and save it into the existing CapCut draft before the next render."
+}

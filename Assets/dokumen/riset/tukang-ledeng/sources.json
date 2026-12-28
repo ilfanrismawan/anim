@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "id": "s01",
+      "url": "https://www.nickdavies.net/1983/10/25/nilsens-murders-in-his-own-words-to-police/",
+      "publisher": "The Guardian, 25 Okt 1983 (Nick Davies), laporan pembukaan jaksa di Old Bailey",
+      "read": "artikel dibaca; sumber terkuat karena sezaman dan dari sidang",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "s02",
+      "url": "https://en.wikipedia.org/wiki/Dennis_Nilsen",
+      "publisher": "Wikipedia, banyak merujuk buku Brian Masters 'Killing for Company' (1985)",
+      "read": "bagian penemuan, penangkapan, sidang, dan korban dibaca; bukunya sendiri belum dibaca",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "s03",
+      "url": "https://www.crimeandinvestigation.co.uk/crime-files/dennis-nilsen",
+      "publisher": "Crime+Investigation UK",
+      "read": "bagian penemuan dan sidang dibaca",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "s04",
+      "url": "https://www.biography.com/crime/dennis-nilsen",
+      "publisher": "Biography.com",
+      "read": "teksnya hampir sama dengan s03, jadi bukan sumber terpisah",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "s05",
+      "url": "https://www.inkl.com/news/dennis-nilsen-plumber-pulled-lumps-of-flesh-the-size-of-his-fist-out-of-drain",
+      "publisher": "Daily Mirror (17 Sep 2020), mengutip Mirror 11 Feb 1983",
+      "read": "hanya bagian awal; sisanya berbayar",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "s06",
+      "url": "https://www.shyscyberchamber.com/nilsen_dennis.html",
+      "publisher": "Situs penggemar true crime",
+      "read": "hanya kutipan; mutu rendah",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "s07",
+      "url": "https://murderpedia.org/male.N/n/nilsen-dennis.htm",
+      "publisher": "Murderpedia (kumpulan teks sekunder)",
+      "read": "hanya kutipan; mutu rendah",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "s08",
+      "url": "https://www.newsweek.com/memories-murder-dennis-nilsen-tapes-cause-death-murder-netflix-1620049",
+      "publisher": "Newsweek (2021)",
+      "read": "bagian vonis dan kematian dibaca",
+      "accessed": "2026-12-27"
+    },
+    {
+      "id": "s09",
+      "url": "https://www.shadyoldlady.com/location/754",
+      "publisher": "Shady Old Lady (panduan lokasi London)",
+      "read": "dibaca; mutu rendah",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

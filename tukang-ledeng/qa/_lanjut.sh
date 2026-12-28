@@ -1,0 +1,1 @@
+bash qa/klip.sh S01 S37 S03 S33 S19 S20 S21 S23 S25 S27 S28 S06 S09 S15 S16; bash qa/klip.sh -s S07 S10 S22 S24 S26 S29 S30; bash qa/klip.sh S31 S14 S34 S05 S08

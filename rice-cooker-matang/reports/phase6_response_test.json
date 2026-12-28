@@ -1,0 +1,66 @@
+{
+ "errors": [],
+ "samples": {
+  "warm_hand_away": {
+   "cook_t": 1.0,
+   "approach": 0.0,
+   "press": 0.0,
+   "ctrl_press": 0.0,
+   "attached": 0.0,
+   "lever_down": 0.0,
+   "lamp_cook": 0.0,
+   "lamp_warm": 1.0,
+   "water_level": 0.0,
+   "rice_swell": 1.0,
+   "pad_to_lever_mm": 134.16,
+   "magnet_disc_dz_mm": 13.9,
+   "lamp_light_cook_W": 0.0
+  },
+  "hand_touching": {
+   "cook_t": 1.0,
+   "approach": 1.0,
+   "press": 0.0,
+   "ctrl_press": 0.0,
+   "attached": 0.0,
+   "lever_down": 0.0,
+   "lamp_cook": 0.0,
+   "lamp_warm": 1.0,
+   "water_level": 0.0,
+   "rice_swell": 1.0,
+   "pad_to_lever_mm": 0.0,
+   "magnet_disc_dz_mm": 13.9,
+   "lamp_light_cook_W": 0.0
+  },
+  "hand_pressed": {
+   "cook_t": 1.0,
+   "approach": 1.0,
+   "press": 1.0,
+   "ctrl_press": 1.0,
+   "attached": 1.0,
+   "lever_down": 1.0,
+   "lamp_cook": 1.0,
+   "lamp_warm": 0.0,
+   "water_level": 0.0,
+   "rice_swell": 1.0,
+   "pad_to_lever_mm": 1.3,
+   "magnet_disc_dz_mm": 4.9,
+   "lamp_light_cook_W": 0.06
+  },
+  "lid_open": {
+   "steam": 1.0,
+   "vent_emitter": [
+    0.0,
+    0.2738,
+    1.2734
+   ]
+  }
+ },
+ "expected_press_formula": {
+  "water_level": 0,
+  "rice_swell": 1,
+  "boil": 0,
+  "temp": 0.75,
+  "attached": 1.0,
+  "steam": 0.0
+ }
+}

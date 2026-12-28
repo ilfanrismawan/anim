@@ -1,0 +1,100 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "gltf_path": "D:\\Anim\\Assets\\low_poly_living_room\\scene.gltf",
+  "object_count": 5,
+  "mesh_count": 1,
+  "bbox": {
+    "min": [
+      -200.0,
+      -200.0,
+      -0.0001
+    ],
+    "max": [
+      200.0,
+      200.0001,
+      244.6105
+    ],
+    "dimensions": [
+      400.0,
+      400.0001,
+      244.6106
+    ]
+  },
+  "objects": [
+    {
+      "name": "Sketchfab_model",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": null
+    },
+    {
+      "name": "f0acc36787ab465c970b87d977ea7bc9.fbx",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "Sketchfab_model"
+    },
+    {
+      "name": "RootNode",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "f0acc36787ab465c970b87d977ea7bc9.fbx"
+    },
+    {
+      "name": "Plane",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "RootNode"
+    },
+    {
+      "name": "Plane_Material_0",
+      "type": "MESH",
+      "dimensions": [
+        400.0,
+        244.6104,
+        400.0001
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "parent": "Plane"
+    }
+  ]
+}

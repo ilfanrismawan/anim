@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "project": "pocong-folklore",
+  "units": "meters, Z up, front -Y",
+  "render_engine": "BLENDER_EEVEE (Blender 5.2.3 LTS)",
+  "assets": [
+    {
+      "id": "CHR_observer_kid",
+      "path": "../ketindihan/assets/CHR_kid.blend",
+      "phase": "02-master-assets",
+      "status": "reused_readonly",
+      "collection": "CHR_kid",
+      "dependencies": [],
+      "anchors": {
+        "root": "KID_Root",
+        "rig": "KID_Rig",
+        "list": ["ANCHOR_HeadCenter", "ANCHOR_Chest", "ANCHOR_HandL", "ANCHOR_HandR"]
+      },
+      "controls": {
+        "KID_Root.eyes_open": {"default": 1.0, "min": 0.0, "max": 1.0},
+        "KID_Root.eye_look_x": {"default": 0.0, "min": -1.0, "max": 1.0},
+        "KID_Root.eye_look_y": {"default": 0.0, "min": -1.0, "max": 1.0},
+        "KID_Root.mouth_open": {"default": 0.0, "min": 0.0, "max": 1.0},
+        "KID_Root.brow_worry": {"default": 0.0, "min": 0.0, "max": 1.0}
+      },
+      "source_sha256": "36F4B1B2CC0D447597CFCA6BFE1C2117233833A676DA02A7D96886FC21E3029E",
+      "notes": "Read-only reused asset from ketindihan; audited via inspect_blend.py (91 objects). Used for SHOT_02, SHOT_03, SHOT_05, SHOT_17, SHOT_19."
+    },
+    {
+      "id": "CHR_pocong_silhouette",
+      "path": "assets/ASSET_pocong_figures.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "CHR_pocong_silhouette",
+      "dependencies": [],
+      "anchors": {
+        "root": "POC_Root",
+        "list": ["EMPTY_pocong_center", "EMPTY_pocong_ties", "ANCHOR_PocongFeet"]
+      },
+      "controls": {
+        "POC_Root.hop_crouch": {"default": 0.0, "min": 0.0, "max": 1.0},
+        "POC_Root.sway": {"default": 0.0, "min": -1.0, "max": 1.0}
+      },
+      "source_sha256": "5ADFA96C4EE750825F5D0B9352F2DE5D690F7F478E10CFE2E7577F19413322FA",
+      "build_script": "scripts/build_pocong_figures.py",
+      "qa_previews": ["previews/assets/01_figures_lineup.png", "previews/assets/07_village_night.png"],
+      "shots": ["SHOT_01", "SHOT_02", "SHOT_04"]
+    },
+    {
+      "id": "CHR_wedon_folklore",
+      "path": "assets/ASSET_pocong_figures.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "CHR_wedon_folklore",
+      "dependencies": [],
+      "anchors": {
+        "root": "WED_Root",
+        "list": ["EMPTY_wedon_body", "EMPTY_wedon_hem"]
+      },
+      "controls": {
+        "WED_Root.float_height": {"default": 0.22, "min": 0.0, "max": 0.5},
+        "WED_Root.glide_sway": {"default": 0.0, "min": -1.0, "max": 1.0}
+      },
+      "source_sha256": "5ADFA96C4EE750825F5D0B9352F2DE5D690F7F478E10CFE2E7577F19413322FA",
+      "build_script": "scripts/build_pocong_figures.py",
+      "qa_previews": ["previews/assets/01_figures_lineup.png", "previews/assets/08_wedon_stage.png"],
+      "shots": ["SHOT_10", "SHOT_11", "SHOT_12"]
+    },
+    {
+      "id": "CHR_actor_pocong",
+      "path": "assets/ASSET_pocong_figures.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "CHR_actor_pocong",
+      "dependencies": [],
+      "anchors": {
+        "root": "ACT_Root",
+        "rig": "ACT_Rig",
+        "list": ["EMPTY_actor_ankles", "EMPTY_actor_hips"]
+      },
+      "controls": {
+        "ACT_Root.xray_alpha": {"default": 1.0, "min": 0.05, "max": 1.0},
+        "ACT_Root.step_try": {"default": 0.0, "min": 0.0, "max": 1.0},
+        "ACT_Root.hop_crouch": {"default": 0.0, "min": 0.0, "max": 1.0}
+      },
+      "source_sha256": "5ADFA96C4EE750825F5D0B9352F2DE5D690F7F478E10CFE2E7577F19413322FA",
+      "build_script": "scripts/build_pocong_figures.py",
+      "qa_previews": ["previews/assets/01_figures_lineup.png", "previews/assets/02_actor_xray_ankles.png", "previews/assets/09_film_studio.png"],
+      "shots": ["SHOT_12", "SHOT_13", "SHOT_14", "SHOT_15", "SHOT_16"]
+    },
+    {
+      "id": "ASSET_mannequin_cloth_rig",
+      "path": "assets/ASSET_mannequin_cloth_rig.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "ASSET_mannequin_cloth_rig",
+      "dependencies": [],
+      "anchors": {
+        "root": "MAN_Root",
+        "list": ["EMPTY_mannequin_chest", "EMPTY_mannequin_ties", "EMPTY_knot_untie", "EMPTY_comparison_mid"]
+      },
+      "controls": {
+        "MAN_Root.explode": {"default": 0.0, "min": 0.0, "max": 1.0},
+        "MAN_Root.wrap_open": {"default": 0.0, "min": 0.0, "max": 1.0},
+        "MAN_Root.untie": {"default": 0.0, "min": 0.0, "max": 1.0}
+      },
+      "source_sha256": "6ABF697E5506E7621EE7ACDD649339105153FD00A0DC4639A39560A756FEB8B6",
+      "build_script": "scripts/build_mannequin_cloth.py",
+      "qa_previews": [
+        "previews/assets/03_mannequin_open.png",
+        "previews/assets/04_mannequin_exploded.png",
+        "previews/assets/05_mannequin_untied.png",
+        "previews/assets/06_folded_stool.png"
+      ],
+      "shots": ["SHOT_06", "SHOT_07", "SHOT_08", "SHOT_09", "SHOT_18"]
+    },
+    {
+      "id": "SET_indonesia_village_night",
+      "path": "assets/SET_indonesia_village_night.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "SET_indonesia_village_night",
+      "dependencies": [],
+      "anchors": {
+        "root": "VIL_Root",
+        "list": ["EMPTY_village_road_end", "ANCHOR_ObserverSpot", "ANCHOR_PocongSpot"]
+      },
+      "controls": {
+        "VIL_Root.moon_strength": {"default": 1.0, "min": 0.0, "max": 3.0},
+        "VIL_Root.porch_warmth": {"default": 1.0, "min": 0.0, "max": 2.5},
+        "VIL_Root.peaceful_bright": {"default": 0.0, "min": 0.0, "max": 1.0}
+      },
+      "source_sha256": "13B02A9DDDC267F9894C4B2F5E9941A63623DFC9528E1F0F19CB4F39152249DB",
+      "build_script": "scripts/build_village_night.py",
+      "qa_previews": ["previews/assets/07_village_night.png"],
+      "shots": ["SHOT_01", "SHOT_02", "SHOT_03", "SHOT_04", "SHOT_05", "SHOT_19"]
+    },
+    {
+      "id": "SET_folklore_wedon_stage",
+      "path": "assets/SET_folklore_wedon_stage.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "SET_folklore_wedon_stage",
+      "dependencies": [],
+      "anchors": {
+        "root": "WEDSET_Root",
+        "list": ["ANCHOR_WedonStart", "ANCHOR_WedonEnd"]
+      },
+      "controls": {
+        "WEDSET_Root.amber_warmth": {"default": 1.0, "min": 0.2, "max": 2.5}
+      },
+      "source_sha256": "D05D4B2DDEE82D887023A43FF2881F67213A5376D49CB2B674B270AA77EC7EDE",
+      "build_script": "scripts/build_wedon_stage.py",
+      "qa_previews": ["previews/assets/08_wedon_stage.png"],
+      "shots": ["SHOT_10", "SHOT_11"]
+    },
+    {
+      "id": "SET_film_studio_cinema",
+      "path": "assets/SET_film_studio_cinema.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "SET_film_studio_cinema",
+      "dependencies": [],
+      "anchors": {
+        "root": "STU_Root",
+        "list": ["EMPTY_studio_stage_center", "EMPTY_camera_lens_portal", "ANCHOR_ActorSpot", "ANCHOR_StoolSpot"]
+      },
+      "controls": {
+        "STU_Root.spot_power": {"default": 1.0, "min": 0.0, "max": 2.0},
+        "STU_Root.room_warm": {"default": 0.0, "min": 0.0, "max": 1.0}
+      },
+      "source_sha256": "D1F06DD107CD5D6BB77397CE278D19FB59CE009A3FA4A9C54A184416C010CCFD",
+      "build_script": "scripts/build_studio_cinema.py",
+      "qa_previews": ["previews/assets/09_film_studio.png", "previews/assets/10_cinema_theater.png"],
+      "shots": ["SHOT_13", "SHOT_14", "SHOT_15", "SHOT_16", "SHOT_18"]
+    },
+    {
+      "id": "SET_cinema_theater",
+      "path": "assets/SET_film_studio_cinema.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "SET_cinema_theater",
+      "dependencies": [],
+      "anchors": {
+        "root": "THE_Root",
+        "list": ["EMPTY_cinema_screen_center", "EMPTY_audience_row", "ANCHOR_AudienceKid"]
+      },
+      "controls": {
+        "THE_Root.hop_phase": {"default": 0.0, "min": 0.0, "max": 1.0}
+      },
+      "source_sha256": "D1F06DD107CD5D6BB77397CE278D19FB59CE009A3FA4A9C54A184416C010CCFD",
+      "build_script": "scripts/build_studio_cinema.py",
+      "qa_previews": ["previews/assets/10_cinema_theater.png"],
+      "shots": ["SHOT_16", "SHOT_17"]
+    }
+  ],
+  "audited_not_used": [
+    {
+      "path": "../Assets/indonesia_street/05_indonesia_street.blend",
+      "source_sha256": "8746C6744F6466AA3B7746E5FEE816420BD6DD45303F5B9495215291CF31F110",
+      "audit_report": "reports/asset_audits/05_indonesia_street.json",
+      "reason": "3988 objects (daytime urban street with FONT sign objects); replaced with lightweight rural moonlit village lane SET_indonesia_village_night.blend for cleaner Eevee speed and zero text overlays."
+    },
+    {
+      "path": "../ketindihan/assets/SET_house_exterior.blend",
+      "source_sha256": "186C191454706E7F1AD2E3FE141574EF0B18C681194BCA18D47001C160730FFD",
+      "audit_report": "reports/asset_audits/SET_house_exterior.json",
+      "reason": "Bedroom-aligned single suburban house facade; rural kamboja/fence lane in SET_indonesia_village_night.blend better fits village folklore."
+    }
+  ],
+  "notes": "All hashes verified with SHA256; source assets kept read-only."
+}

@@ -1,0 +1,56 @@
+{
+  "cutaway": {
+    "verified_frames": [
+      427,
+      499
+    ],
+    "pixel_identical": true,
+    "reused_native_draft_frames": [
+      433,
+      439,
+      445,
+      451,
+      457,
+      463,
+      469,
+      475,
+      481,
+      487,
+      493,
+      505,
+      511
+    ],
+    "policy": "Reuse only after explode is fully settled; frame421 was still fractionally moving, correctly rejected."
+  },
+  "closing": {
+    "verified_frames": [
+      1657,
+      1795
+    ],
+    "pixel_identical": true,
+    "reused_native_draft_frames": [
+      1663,
+      1669,
+      1675,
+      1681,
+      1687,
+      1693,
+      1699,
+      1705,
+      1711,
+      1717,
+      1723,
+      1729,
+      1735,
+      1741,
+      1747,
+      1753,
+      1759,
+      1765,
+      1771,
+      1777,
+      1783,
+      1789
+    ]
+  }
+}

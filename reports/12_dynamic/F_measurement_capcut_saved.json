@@ -1,0 +1,14 @@
+{
+  "vid": "v10b9eg5000cdbq22lnog65i6f3h2uu0",
+  "subtitle_visible": true,
+  "restore_authorized_by_user": true,
+  "session_id": "21c7b9b2-af72-4654-a2e4-d180ebb9462c",
+  "end_ms": 37900,
+  "shot": "F_measurement",
+  "browser_verified_at": "00:36:27",
+  "start_ms": 36400,
+  "exact_request": "reports/12_dynamic/ABCDEF_ACTUALLY_PUSHED.json",
+  "cloud_saved": true,
+  "server_package_id": "7706826593338917382",
+  "insert_visible": true
+}

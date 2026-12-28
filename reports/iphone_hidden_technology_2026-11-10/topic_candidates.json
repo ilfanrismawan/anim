@@ -1,0 +1,1084 @@
+{
+  "date": "2026-11-10",
+  "score_scale": [
+    1,
+    10
+  ],
+  "weights": {
+    "curiosity_gap": 0.125,
+    "surprise_factor": 0.125,
+    "everyday_relevance": 0.125,
+    "educational_value": 0.125,
+    "visualization_3d": 0.125,
+    "accessibility": 0.125,
+    "production_feasibility": 0.125,
+    "asset_reusability": 0.125
+  },
+  "warning": "Penilaian editorial; bukan data performa platform.",
+  "topics": [
+    {
+      "id": "T01",
+      "title": "Kenapa layar tahu posisi jarimu, tetapi sendok plastik biasanya tidak?",
+      "category": "A",
+      "scores": {
+        "curiosity_gap": 10,
+        "surprise_factor": 9,
+        "everyday_relevance": 10,
+        "educational_value": 10,
+        "visualization_3d": 10,
+        "accessibility": 10,
+        "production_feasibility": 10,
+        "asset_reusability": 10
+      },
+      "total": 79,
+      "mean": 9.875,
+      "source_ids": [
+        "S01"
+      ],
+      "confidence": "Tinggi—prinsip umum; qualified untuk iPhone",
+      "difficulty": 1,
+      "explanation": "Jari mengubah kopling medan dan kapasitansi elektroda; controller mengubah pola pengukuran menjadi posisi sentuhan.",
+      "misconception": "Mitos: layar membaca panas atau sekadar tekanan.",
+      "limitations": "Pola elektroda dan algoritme iPhone tidak dipastikan; benda konduktif dan stylus yang sesuai juga dapat bekerja.",
+      "model_variation": "Semua iPhone memakai sentuh kapasitif; susunan lapisan dan controller bergantung model.",
+      "visualization": "Grid, tangan, lapisan, controller, UI; medan berwarna adalah ilustrasi, bukan listrik terlihat.",
+      "asset_group": "touch",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 1
+    },
+    {
+      "id": "T02",
+      "title": "Bagaimana Face ID mengenalimu saat kamar gelap?",
+      "category": "A",
+      "scores": {
+        "curiosity_gap": 10,
+        "surprise_factor": 10,
+        "everyday_relevance": 10,
+        "educational_value": 10,
+        "visualization_3d": 10,
+        "accessibility": 9,
+        "production_feasibility": 8,
+        "asset_reusability": 9
+      },
+      "total": 76,
+      "mean": 9.5,
+      "source_ids": [
+        "S02"
+      ],
+      "confidence": "Tinggi—fungsi TrueDepth terdokumentasi",
+      "difficulty": 3,
+      "explanation": "TrueDepth memakai pola titik inframerah dan citra inframerah untuk memperoleh informasi wajah; representasi matematis dibandingkan dengan data terdaftar.",
+      "misconception": "Mitos: sekadar mencocokkan foto kamera selfie.",
+      "limitations": "Jangan menjanjikan selalu berhasil; penutup wajah, perhatian, posisi, dan aksesibilitas memengaruhi operasi.",
+      "model_variation": "Hanya model dengan Face ID; generasi TrueDepth dan dukungan masker berbeda.",
+      "visualization": "Ponsel dan karakter; perlu modul TrueDepth konseptual dan depth map. Titik IR diberi warna agar terlihat.",
+      "asset_group": "face",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 2
+    },
+    {
+      "id": "T03",
+      "title": "Wireless charging: energi menyeberang tanpa kabel?",
+      "category": "A",
+      "scores": {
+        "curiosity_gap": 10,
+        "surprise_factor": 9,
+        "everyday_relevance": 10,
+        "educational_value": 10,
+        "visualization_3d": 10,
+        "accessibility": 9,
+        "production_feasibility": 9,
+        "asset_reusability": 9
+      },
+      "total": 76,
+      "mean": 9.5,
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "confidence": "Tinggi—induksi; layout internal qualified",
+      "difficulty": 3,
+      "explanation": "Arus bolak-balik di kumparan pemancar menimbulkan medan magnet berubah yang menginduksi tegangan pada penerima. Magnet MagSafe membantu penyelarasan.",
+      "misconception": "Mitos: magnet permanen sendiri menghasilkan daya pengisian.",
+      "limitations": "Ada rugi energi; posisi dan jarak memengaruhi coupling. Jangan menyebut efisiensi atau watt universal.",
+      "model_variation": "iPhone 8 dan model Qi yang kompatibel; MagSafe hanya model pendukung, bukan setiap iPhone setelah 12.",
+      "visualization": "Ponsel/baterai; perlu dua kumparan, charger, dan rectifier konseptual; garis medan ilustratif.",
+      "asset_group": "power",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 3
+    },
+    {
+      "id": "T04",
+      "title": "Hitam di OLED: bagian layar yang tidak memancarkan cahaya?",
+      "category": "E",
+      "scores": {
+        "curiosity_gap": 9,
+        "surprise_factor": 9,
+        "everyday_relevance": 10,
+        "educational_value": 9,
+        "visualization_3d": 10,
+        "accessibility": 10,
+        "production_feasibility": 9,
+        "asset_reusability": 9
+      },
+      "total": 75,
+      "mean": 9.375,
+      "source_ids": [
+        "S05",
+        "S28"
+      ],
+      "confidence": "Tinggi—prinsip OLED; besaran hemat qualified",
+      "difficulty": 2,
+      "explanation": "OLED memancarkan cahaya pada pikselnya sendiri; area hitam dapat tidak memancarkan cahaya, berbeda dari LCD dengan backlight.",
+      "misconception": "Mitos: gambar hitam membuat seluruh ponsel tidak memakai daya.",
+      "limitations": "Elektronik panel dan sistem tetap memakai energi; penghematan tergantung konten dan kecerahan.",
+      "model_variation": "Hanya iPhone OLED; iPhone 11 biasa dan sejumlah model lama memakai LCD.",
+      "visualization": "Lapisan layar dan UI; perlu subpiksel emissive konseptual, bukan pola subpiksel persis panel Apple.",
+      "asset_group": "screen",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 4
+    },
+    {
+      "id": "T06",
+      "title": "Kenapa layar basah kadang salah membaca sentuhan?",
+      "category": "D",
+      "scores": {
+        "curiosity_gap": 9,
+        "surprise_factor": 9,
+        "everyday_relevance": 9,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 10,
+        "production_feasibility": 10,
+        "asset_reusability": 10
+      },
+      "total": 75,
+      "mean": 9.375,
+      "source_ids": [
+        "S07",
+        "S01"
+      ],
+      "confidence": "Tinggi—mekanisme umum; qualified untuk gejala",
+      "difficulty": 2,
+      "explanation": "Air dapat mengubah jalur kopling kapasitif sehingga pengukuran menyerupai atau mengganggu sentuhan.",
+      "misconception": "Mitos: semua ghost touch pasti karena air.",
+      "limitations": "Ghost touch juga bisa punya sebab lain; efek bergantung bentuk air, grounding, firmware, dan kerusakan.",
+      "model_variation": "Respons air dan penolakan sentuhan berbeda antar panel/model.",
+      "visualization": "Reuse grid, tangan, lapisan, FX; tetesan dan jalur kopling konseptual.",
+      "asset_group": "touch",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 5
+    },
+    {
+      "id": "T05",
+      "title": "Kenapa 20% terakhir terasa paling lama saat ngecas?",
+      "category": "D",
+      "scores": {
+        "curiosity_gap": 9,
+        "surprise_factor": 8,
+        "everyday_relevance": 10,
+        "educational_value": 10,
+        "visualization_3d": 9,
+        "accessibility": 10,
+        "production_feasibility": 9,
+        "asset_reusability": 9
+      },
+      "total": 74,
+      "mean": 9.25,
+      "source_ids": [
+        "S06",
+        "S15"
+      ],
+      "confidence": "Tinggi—arus menurun; kurva tiap model qualified",
+      "difficulty": 2,
+      "explanation": "iPhone mengurangi arus pengisian ketika mendekati penuh untuk membatasi panas dan beban baterai.",
+      "misconception": "Mitos: charger pasti rusak jika pengisian akhir melambat.",
+      "limitations": "Jangan menggambar baterai sebagai tangki penuh elektron; 80% bukan ambang fisik tetap untuk semua kondisi.",
+      "model_variation": "Kurva dipengaruhi model, adaptor, suhu, pemakaian, dan pengaturan.",
+      "visualization": "Baterai/ponsel; grafik arus terhadap waktu konseptual tanpa angka pengukuran palsu.",
+      "asset_group": "battery",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 6
+    },
+    {
+      "id": "T07",
+      "title": "Battery Health turun: apa yang berubah di dalam baterai?",
+      "category": "D",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 10,
+        "educational_value": 10,
+        "visualization_3d": 9,
+        "accessibility": 9,
+        "production_feasibility": 8,
+        "asset_reusability": 9
+      },
+      "total": 71,
+      "mean": 8.875,
+      "source_ids": [
+        "S08"
+      ],
+      "confidence": "Tinggi—penuaan umum; jalur kimia spesifik qualified",
+      "difficulty": 3,
+      "explanation": "Penuaan kimia mengurangi kapasitas maksimum; kemampuan memasok daya puncak juga dapat menurun saat impedansi meningkat.",
+      "misconception": "Mitos: angka kesehatan sama dengan sisa charge hari ini.",
+      "limitations": "Angka adalah estimasi, bukan hitungan pasti kerusakan molekul. Jangan mengarang laju degradasi harian.",
+      "model_variation": "Semua baterai iPhone menua; pelaporan, kalibrasi, dan target siklus berbeda model.",
+      "visualization": "Baterai dan UI; penampang penuaan harus konseptual, tanpa resep elektrolit Apple.",
+      "asset_group": "battery",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 7
+    },
+    {
+      "id": "T09",
+      "title": "Mengapa iPhone sengaja berhenti di 80% saat malam?",
+      "category": "D",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 10,
+        "educational_value": 9,
+        "visualization_3d": 8,
+        "accessibility": 10,
+        "production_feasibility": 9,
+        "asset_reusability": 9
+      },
+      "total": 71,
+      "mean": 8.875,
+      "source_ids": [
+        "S10"
+      ],
+      "confidence": "Tinggi—fitur software terdokumentasi",
+      "difficulty": 2,
+      "explanation": "Optimized Battery Charging mempelajari rutinitas lalu menunda pengisian melewati 80% pada situasi tertentu agar waktu dalam keadaan penuh berkurang.",
+      "misconception": "Mitos: berhenti 80% selalu berarti overheat atau baterai rusak.",
+      "limitations": "Bedakan jeda optimasi, Charge Limit, dan pembatasan suhu; rutinitas yang tidak konsisten bisa tidak memicu fitur.",
+      "model_variation": "Charge Limit dan lokasi menu berbeda model/iOS; jangan menyamakan kedua fitur.",
+      "visualization": "Baterai, jam, UI dan ponsel; timeline adalah penjelasan kebijakan software.",
+      "asset_group": "battery",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 8
+    },
+    {
+      "id": "T13",
+      "title": "Dua kali colok charger belum tentu dua charge cycle?",
+      "category": "E",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 10,
+        "educational_value": 9,
+        "visualization_3d": 8,
+        "accessibility": 10,
+        "production_feasibility": 9,
+        "asset_reusability": 9
+      },
+      "total": 71,
+      "mean": 8.875,
+      "source_ids": [
+        "S15"
+      ],
+      "confidence": "Tinggi—definisi Apple",
+      "difficulty": 1,
+      "explanation": "Satu siklus terkumpul setelah total penggunaan setara 100% kapasitas, yang dapat terbagi dalam beberapa hari.",
+      "misconception": "Mitos: satu sesi ngecas sama dengan satu siklus.",
+      "limitations": "Contoh 75% lalu 25% adalah ilustrasi akumulasi, bukan prediksi umur baterai.",
+      "model_variation": "Definisi umum sama; target ketahanan siklus berbeda model.",
+      "visualization": "Baterai dan UI; meter akumulasi ilustratif.",
+      "asset_group": "battery",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 9
+    },
+    {
+      "id": "T08",
+      "title": "Kenapa gaming bisa membuat iPhone panas dan melambat?",
+      "category": "D",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 10,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 9,
+        "production_feasibility": 8,
+        "asset_reusability": 9
+      },
+      "total": 70,
+      "mean": 8.75,
+      "source_ids": [
+        "S09",
+        "S34"
+      ],
+      "confidence": "Sedang-tinggi—perilaku thermal; jalur panas konseptual",
+      "difficulty": 3,
+      "explanation": "Beban kerja memakai energi dan menghasilkan panas; pengelolaan termal dapat membatasi kerja perangkat ketika suhu tidak sesuai.",
+      "misconception": "Mitos: setiap rasa hangat berarti perangkat rusak.",
+      "limitations": "Suhu permukaan bukan suhu junction; jangan menambahkan vapor chamber pada model yang belum diverifikasi.",
+      "model_variation": "Jalur pendinginan dan ambang kendali berbeda; versi OS juga berpengaruh.",
+      "visualization": "Ponsel/baterai; chip sederhana dan heat map ilustratif, bukan hasil simulasi termal.",
+      "asset_group": "power",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 10
+    },
+    {
+      "id": "T11",
+      "title": "Getaran terasa seperti klik: apa isi Taptic Engine?",
+      "category": "B",
+      "scores": {
+        "curiosity_gap": 9,
+        "surprise_factor": 9,
+        "everyday_relevance": 9,
+        "educational_value": 9,
+        "visualization_3d": 10,
+        "accessibility": 9,
+        "production_feasibility": 6,
+        "asset_reusability": 8
+      },
+      "total": 69,
+      "mean": 8.625,
+      "source_ids": [
+        "S12"
+      ],
+      "confidence": "Sedang—prinsip LRA; konstruksi Taptic qualified",
+      "difficulty": 4,
+      "explanation": "Aktuator resonan linear memakai massa yang berosilasi pada sistem pegas; pola kendali menghasilkan sensasi getaran berbeda.",
+      "misconception": "Mitos: setiap getaran berasal dari motor dengan pemberat berputar.",
+      "limitations": "Sumber TI mendukung kelas LRA, bukan dimensi atau geometri persis Taptic Engine Apple; cek modul model sebelum close-up literal.",
+      "model_variation": "Modul dan respons haptic berbeda generasi.",
+      "visualization": "Ponsel/tangan; perlu LRA konseptual. Arah dan amplitudo gerak diperbesar.",
+      "asset_group": "mechanical",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 11
+    },
+    {
+      "id": "T25",
+      "title": "Bagaimana titik merah, hijau, biru membuat jutaan warna?",
+      "category": "B",
+      "scores": {
+        "curiosity_gap": 7,
+        "surprise_factor": 7,
+        "everyday_relevance": 10,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 10,
+        "production_feasibility": 8,
+        "asset_reusability": 9
+      },
+      "total": 69,
+      "mean": 8.625,
+      "source_ids": [
+        "S28"
+      ],
+      "confidence": "Tinggi—prinsip RGB; layout iPhone qualified",
+      "difficulty": 2,
+      "explanation": "Subpiksel emisi RGB dikendalikan dengan intensitas berbeda sehingga dilihat sebagai beragam warna pada skala tampilan.",
+      "misconception": "Mitos: satu piksel harus berupa tiga kotak identik dalam urutan tetap.",
+      "limitations": "Susunan dan ukuran subpiksel tidak selalu sama; jangan mengklaim pola panel persis tanpa data.",
+      "model_variation": "OLED dan LCD memiliki struktur berbeda; gunakan contoh OLED konseptual.",
+      "visualization": "Lapisan layar; subpiksel dapat digunakan ulang dari episode hitam OLED.",
+      "asset_group": "screen",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 12
+    },
+    {
+      "id": "T10",
+      "title": "Kamera bergoyang, tetapi foto tetap tajam: apa yang bergerak?",
+      "category": "B",
+      "scores": {
+        "curiosity_gap": 9,
+        "surprise_factor": 9,
+        "everyday_relevance": 9,
+        "educational_value": 9,
+        "visualization_3d": 10,
+        "accessibility": 8,
+        "production_feasibility": 6,
+        "asset_reusability": 8
+      },
+      "total": 68,
+      "mean": 8.5,
+      "source_ids": [
+        "S11",
+        "S17"
+      ],
+      "confidence": "Tinggi—sensor-shift pada model contoh",
+      "difficulty": 4,
+      "explanation": "Pada kamera yang memakai sensor-shift OIS, sensor digerakkan untuk mengompensasi sebagian gerakan kamera selama pengambilan gambar.",
+      "misconception": "Mitos: OIS membekukan semua objek bergerak.",
+      "limitations": "Kompensasi terbatas; gerakan subjek berbeda dari goyangan tangan; jangan mencampur OIS dan stabilisasi digital.",
+      "model_variation": "Tipe stabilisasi berbeda menurut model dan lensa; pilih contoh sensor-shift yang terverifikasi.",
+      "visualization": "Cangkang kamera sebagai konteks; perlu sensor, suspensi, dan aktuator konseptual.",
+      "asset_group": "camera",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 13
+    },
+    {
+      "id": "T12",
+      "title": "Night mode: mengapa kamera melihat lebih terang daripada mata?",
+      "category": "D",
+      "scores": {
+        "curiosity_gap": 9,
+        "surprise_factor": 8,
+        "everyday_relevance": 10,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 8,
+        "production_feasibility": 7,
+        "asset_reusability": 8
+      },
+      "total": 68,
+      "mean": 8.5,
+      "source_ids": [
+        "S14",
+        "S13"
+      ],
+      "confidence": "Tinggi untuk capture time; pemrosesan detail qualified",
+      "difficulty": 3,
+      "explanation": "Night mode dapat memakai waktu capture lebih lama dan pemrosesan untuk memperoleh foto rendah cahaya yang lebih jelas.",
+      "misconception": "Mitos: kamera menciptakan foton atau bisa melihat tanpa cahaya sama sekali.",
+      "limitations": "Gerakan membuat hasil sulit; waktu capture bukan bukti satu exposure tunggal. Jangan mengarang jumlah frame fusion.",
+      "model_variation": "Dukungan Night mode berbeda model, lensa, dan mode kamera.",
+      "visualization": "Ponsel/set; perlu sensor dan akumulasi cahaya konseptual tanpa jadwal exposure palsu.",
+      "asset_group": "camera",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 14
+    },
+    {
+      "id": "T14",
+      "title": "Baterai menyimpan listrik di mana sebenarnya?",
+      "category": "B",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 10,
+        "educational_value": 10,
+        "visualization_3d": 10,
+        "accessibility": 8,
+        "production_feasibility": 6,
+        "asset_reusability": 8
+      },
+      "total": 68,
+      "mean": 8.5,
+      "source_ids": [
+        "S16"
+      ],
+      "confidence": "Tinggi—prinsip baterai; kimia Apple qualified",
+      "difficulty": 4,
+      "explanation": "Baterai menyimpan energi secara kimia; elektron mengalir melalui rangkaian luar sementara ion bergerak dalam elektrolit.",
+      "misconception": "Mitos: ion lithium dan elektron melewati jalur yang sama di dalam sel.",
+      "limitations": "Penampang adalah penyederhanaan; komposisi elektroda/elektrolit iPhone tertentu tidak diasumsikan.",
+      "model_variation": "Bentuk sel dan formulasi berbeda; prinsip energi kimia berlaku umum.",
+      "visualization": "Model baterai sebagai casing; perlu elektroda, separator, dan jalur berbeda ion/elektron.",
+      "asset_group": "battery",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 15
+    },
+    {
+      "id": "T15",
+      "title": "Kenapa baterai terasa lebih lemah saat udara dingin?",
+      "category": "D",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 8,
+        "educational_value": 9,
+        "visualization_3d": 8,
+        "accessibility": 9,
+        "production_feasibility": 8,
+        "asset_reusability": 9
+      },
+      "total": 67,
+      "mean": 8.375,
+      "source_ids": [
+        "S08",
+        "S06"
+      ],
+      "confidence": "Tinggi—perilaku suhu dingin",
+      "difficulty": 2,
+      "explanation": "Dingin dapat meningkatkan impedansi dan mengurangi kemampuan baterai memasok daya; sebagian penurunan performa bersifat sementara.",
+      "misconception": "Mitos: kapasitas yang terasa hilang selalu hilang permanen.",
+      "limitations": "Jangan menyimpulkan semua shutdown disebabkan dingin atau menjanjikan pemulihan sel yang sudah rusak.",
+      "model_variation": "Efek bergantung umur baterai, charge, model, dan suhu.",
+      "visualization": "Reuse baterai, UI, grafik tegangan konseptual.",
+      "asset_group": "battery",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 16
+    },
+    {
+      "id": "T17",
+      "title": "Bagaimana iPhone tahu sedang dimiringkan?",
+      "category": "A",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 9,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 9,
+        "production_feasibility": 7,
+        "asset_reusability": 8
+      },
+      "total": 67,
+      "mean": 8.375,
+      "source_ids": [
+        "S18",
+        "S19"
+      ],
+      "confidence": "Tinggi—sensor umum; part iPhone qualified",
+      "difficulty": 3,
+      "explanation": "Accelerometer mendeteksi percepatan termasuk kontribusi gravitasi; pada MEMS kapasitif, massa kecil bergerak relatif terhadap elektroda.",
+      "misconception": "Mitos: accelerometer langsung membaca lokasi di peta.",
+      "limitations": "Gerak dinamis bisa mengganggu perkiraan kemiringan; bentuk MEMS bukan replika part Apple.",
+      "model_variation": "Pemrosesan dan sensor berbeda model; orientasi dapat menggabungkan beberapa sensor.",
+      "visualization": "Ponsel/grid sebagai gaya grafis; perlu proof mass dan pegas MEMS.",
+      "asset_group": "sensor",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 17
+    },
+    {
+      "id": "T19",
+      "title": "Kompas iPhone punya jarum magnet tersembunyi?",
+      "category": "A",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 9,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 9,
+        "production_feasibility": 7,
+        "asset_reusability": 8
+      },
+      "total": 67,
+      "mean": 8.375,
+      "source_ids": [
+        "S21",
+        "S19"
+      ],
+      "confidence": "Tinggi—data magnetometer",
+      "difficulty": 3,
+      "explanation": "Magnetometer mengukur medan magnet; medan sekitar dan bias perangkat ikut masuk ke pembacaan.",
+      "misconception": "Mitos: semua kesalahan arah berarti GPS rusak.",
+      "limitations": "Logam/magnet lokal mengganggu; heading butuh kalibrasi dan konteks orientasi.",
+      "model_variation": "Sensor dan algoritme berbeda; jangan mengklaim lokasi komponen tanpa referensi.",
+      "visualization": "Ponsel dan UI; vektor medan ilustratif, bukan jarum mekanis.",
+      "asset_group": "sensor",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 18
+    },
+    {
+      "id": "T22",
+      "title": "Stiker NFC tanpa baterai bisa dibaca iPhone—dapat energi dari mana?",
+      "category": "A",
+      "scores": {
+        "curiosity_gap": 9,
+        "surprise_factor": 9,
+        "everyday_relevance": 8,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 9,
+        "production_feasibility": 6,
+        "asset_reusability": 8
+      },
+      "total": 67,
+      "mean": 8.375,
+      "source_ids": [
+        "S25",
+        "S26"
+      ],
+      "confidence": "Tinggi—tag pasif; detail coupling qualified",
+      "difficulty": 3,
+      "explanation": "Tag NFC pasif dapat diberi daya oleh reader; iPhone pendukung membaca data tag untuk membuka informasi atau aksi aplikasi.",
+      "misconception": "Mitos: semua kartu NFC bisa otomatis disalin oleh iPhone.",
+      "limitations": "Jenis tag, proteksi, dan API membatasi akses; bedakan data tag dari pembayaran. Tidak mengasumsikan Apple Pay tersedia lokal.",
+      "model_variation": "Background tag reading didokumentasikan mulai XS; dukungan protokol dan OS berbeda.",
+      "visualization": "Ponsel; perlu antena/tag konseptual; medan diberi label ilustrasi.",
+      "asset_group": "radio",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 19
+    },
+    {
+      "id": "T24",
+      "title": "Bayangan ikon tertinggal di OLED: apa itu burn-in?",
+      "category": "D",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 9,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 9,
+        "production_feasibility": 7,
+        "asset_reusability": 8
+      },
+      "total": 67,
+      "mean": 8.375,
+      "source_ids": [
+        "S05"
+      ],
+      "confidence": "Tinggi—risiko OLED; kasus individu qualified",
+      "difficulty": 3,
+      "explanation": "OLED dapat mengalami image persistence dan burn-in dalam kondisi tertentu; Apple memakai pengelolaan untuk mengurangi dampaknya.",
+      "misconception": "Mitos: semua bayangan sementara pasti burn-in permanen.",
+      "limitations": "Jangan mendiagnosis layar dari cerita saja atau memberi waktu pasti munculnya burn-in.",
+      "model_variation": "Hanya OLED untuk penjelasan ini; panel dan mitigasi berbeda model.",
+      "visualization": "Subpiksel dari topik OLED, pola UI; degradasi visual konseptual.",
+      "asset_group": "screen",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 20
+    },
+    {
+      "id": "T23",
+      "title": "GPS tahu posisimu tanpa mengirim pesan ke satelit?",
+      "category": "E",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 10,
+        "educational_value": 10,
+        "visualization_3d": 9,
+        "accessibility": 8,
+        "production_feasibility": 5,
+        "asset_reusability": 7
+      },
+      "total": 65,
+      "mean": 8.125,
+      "source_ids": [
+        "S27"
+      ],
+      "confidence": "Tinggi—prinsip GPS; iPhone fusion qualified",
+      "difficulty": 4,
+      "explanation": "Receiver memakai sinyal waktu dan posisi satelit untuk memperkirakan jarak dan posisi; penentuan posisi standar juga harus menangani kesalahan jam receiver.",
+      "misconception": "Mitos: satelit harus melihat kamera atau menerima permintaan lokasi dari ponsel.",
+      "limitations": "Ilustrasi bola jarak disederhanakan; lokasi ponsel juga dapat memakai sumber lain. Jangan menyebut tiga satelit cukup untuk solusi 3D biasa tanpa jam diketahui.",
+      "model_variation": "Konstelasi, band GNSS, dan metode bantuan berbeda model.",
+      "visualization": "Ponsel; perlu bumi, satelit, dan bola jarak konseptual.",
+      "asset_group": "radio",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 21
+    },
+    {
+      "id": "T28",
+      "title": "Ceramic Shield itu kaca atau keramik?",
+      "category": "C",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 9,
+        "everyday_relevance": 9,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 8,
+        "production_feasibility": 6,
+        "asset_reusability": 7
+      },
+      "total": 65,
+      "mean": 8.125,
+      "source_ids": [
+        "S30"
+      ],
+      "confidence": "Tinggi untuk iPhone 12; generasi lain qualified",
+      "difficulty": 4,
+      "explanation": "Apple menjelaskan Ceramic Shield iPhone 12 dengan kristal nano-keramik dalam matriks kaca melalui tahap kristalisasi suhu tinggi.",
+      "misconception": "Mitos: tahan jatuh berarti mustahil retak atau kebal gores.",
+      "limitations": "Jangan menyamakan ketahanan gores dan jatuh; resep, ukuran, dan distribusi kristal tidak dipublikasikan di sumber ini.",
+      "model_variation": "Gunakan iPhone 12 sebagai contoh historis; jangan menyalin klaim ke semua generasi.",
+      "visualization": "Reuse kaca; perlu matriks/kristal konseptual dan retak ilustratif.",
+      "asset_group": "material",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 22
+    },
+    {
+      "id": "T16",
+      "title": "LiDAR: bagaimana iPhone memetakan kedalaman ruangan?",
+      "category": "A",
+      "scores": {
+        "curiosity_gap": 9,
+        "surprise_factor": 9,
+        "everyday_relevance": 7,
+        "educational_value": 9,
+        "visualization_3d": 10,
+        "accessibility": 8,
+        "production_feasibility": 5,
+        "asset_reusability": 7
+      },
+      "total": 64,
+      "mean": 8,
+      "source_ids": [
+        "S17"
+      ],
+      "confidence": "Sedang-tinggi—fungsi terverifikasi; timing detail belum dikunci",
+      "difficulty": 4,
+      "explanation": "LiDAR Scanner pada model pendukung membantu memperoleh informasi kedalaman untuk AR dan fungsi kamera tertentu.",
+      "misconception": "Mitos: semua iPhone punya LiDAR; LiDAR sama dengan kamera warna.",
+      "limitations": "Peta kedalaman tidak selalu sempurna; geometri sensor dan pengukuran waktu spesifik belum diverifikasi dalam riset awal.",
+      "model_variation": "Contoh pasti iPhone 12 Pro/Pro Max; cek setiap model berikutnya.",
+      "visualization": "Ponsel/set; perlu depth map dan pemancar konseptual; jangan memalsukan resolusi sensor.",
+      "asset_group": "depth",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 23
+    },
+    {
+      "id": "T18",
+      "title": "Gyroscope: bagaimana game tahu iPhone sedang berputar?",
+      "category": "A",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 8,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 8,
+        "production_feasibility": 6,
+        "asset_reusability": 8
+      },
+      "total": 64,
+      "mean": 8,
+      "source_ids": [
+        "S19",
+        "S20"
+      ],
+      "confidence": "Tinggi—prinsip MEMS; implementasi qualified",
+      "difficulty": 4,
+      "explanation": "Gyroscope melaporkan laju rotasi; contoh MEMS memakai massa bergetar yang merespons rotasi melalui efek Coriolis.",
+      "misconception": "Mitos: ada roda giroskop besar berputar di dalam ponsel.",
+      "limitations": "Integrasi laju bisa drift; datasheet ST adalah contoh kelas sensor, bukan bukti vendor iPhone.",
+      "model_variation": "Jumlah sumbu, noise, dan fusion bergantung perangkat.",
+      "visualization": "Ponsel; perlu struktur MEMS berbeda dari accelerometer, gerak diperbesar.",
+      "asset_group": "sensor",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 24
+    },
+    {
+      "id": "T21",
+      "title": "Bagaimana iPhone tahu arah benda dekat, bukan sekadar dekat?",
+      "category": "A",
+      "scores": {
+        "curiosity_gap": 9,
+        "surprise_factor": 9,
+        "everyday_relevance": 7,
+        "educational_value": 9,
+        "visualization_3d": 10,
+        "accessibility": 8,
+        "production_feasibility": 5,
+        "asset_reusability": 7
+      },
+      "total": 64,
+      "mean": 8,
+      "source_ids": [
+        "S23",
+        "S24"
+      ],
+      "confidence": "Tinggi—UWB umum; perilaku aksesori qualified",
+      "difficulty": 4,
+      "explanation": "UWB dapat dipakai untuk ranging berbasis waktu tempuh; Nearby Interaction menyediakan jarak dan arah pada perangkat pendukung.",
+      "misconception": "Mitos: panah pencarian presisi datang dari GPS saja.",
+      "limitations": "Jangan menganggap GPS, Bluetooth, dan UWB saling menggantikan; halangan memengaruhi hasil.",
+      "model_variation": "Chip UWB, aksesori, region, dan fitur aplikasi harus kompatibel.",
+      "visualization": "Ponsel; perlu tag dan visual timestamp konseptual tanpa angka ketelitian universal.",
+      "asset_group": "radio",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 25
+    },
+    {
+      "id": "T27",
+      "title": "Mengapa OLED perlu pelindung dari uap air dan oksigen?",
+      "category": "C",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 9,
+        "everyday_relevance": 7,
+        "educational_value": 9,
+        "visualization_3d": 10,
+        "accessibility": 8,
+        "production_feasibility": 5,
+        "asset_reusability": 8
+      },
+      "total": 64,
+      "mean": 8,
+      "source_ids": [
+        "S29"
+      ],
+      "confidence": "Tinggi—encapsulation umum",
+      "difficulty": 4,
+      "explanation": "Encapsulation menghambat oksigen dan kelembapan mencapai lapisan organik sensitif; TFE dapat menumpuk lapisan organik dan anorganik.",
+      "misconception": "Mitos: lapisan penutup panel membuat seluruh ponsel tahan air.",
+      "limitations": "Bedakan proteksi panel dari seal perangkat; jumlah dan ketebalan lapisan iPhone tidak diketahui.",
+      "model_variation": "Teknik rigid/flexible dan struktur panel berbeda.",
+      "visualization": "Reuse lapisan; molekul dan rute hambatan ilustratif, bukan simulasi difusi terkalibrasi.",
+      "asset_group": "factory",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 26
+    },
+    {
+      "id": "T20",
+      "title": "Bagaimana iPhone bisa mendeteksi perubahan ketinggian?",
+      "category": "A",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 8,
+        "everyday_relevance": 7,
+        "educational_value": 9,
+        "visualization_3d": 9,
+        "accessibility": 8,
+        "production_feasibility": 6,
+        "asset_reusability": 8
+      },
+      "total": 63,
+      "mean": 7.875,
+      "source_ids": [
+        "S19",
+        "S22"
+      ],
+      "confidence": "Tinggi—API barometrik; penerapan qualified",
+      "difficulty": 3,
+      "explanation": "Core Motion menyediakan informasi ketinggian berbasis sensor barometrik pada perangkat yang mendukungnya.",
+      "misconception": "Mitos: tekanan udara selalu menentukan tinggi secara mutlak tanpa koreksi.",
+      "limitations": "Cuaca juga mengubah tekanan; beda relatif dan absolut, serta cek ketersediaan data.",
+      "model_variation": "Tidak semua perangkat mendukung API/kemampuan altitude yang sama.",
+      "visualization": "Ponsel/set bertingkat; perlu membran sensor konseptual dan grafik tekanan.",
+      "asset_group": "sensor",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 27
+    },
+    {
+      "id": "T29",
+      "title": "Bagaimana pertukaran ion memperkuat kaca ponsel?",
+      "category": "C",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 9,
+        "everyday_relevance": 7,
+        "educational_value": 10,
+        "visualization_3d": 10,
+        "accessibility": 7,
+        "production_feasibility": 5,
+        "asset_reusability": 7
+      },
+      "total": 63,
+      "mean": 7.875,
+      "source_ids": [
+        "S31"
+      ],
+      "confidence": "Tinggi—proses Corning; resep Apple qualified",
+      "difficulty": 4,
+      "explanation": "Pada contoh Gorilla Glass, ion natrium digantikan ion kalium lebih besar sehingga membentuk tegangan kompresi permukaan.",
+      "misconception": "Mitos: kaca kuat hanya karena dibuat makin tebal.",
+      "limitations": "Ini prinsip kimia penguatan kaca; bukan bukti resep identik untuk Ceramic Shield atau semua cover iPhone.",
+      "model_variation": "Komposisi dan proses berbeda produk/generasi; perlu sumber model sebelum klaim literal.",
+      "visualization": "Reuse lapisan kaca; ion dan kompresi diperbesar dan diberi label konsep.",
+      "asset_group": "material",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 28
+    },
+    {
+      "id": "T30",
+      "title": "Bagaimana pola chip sekecil itu dibuat dengan cahaya?",
+      "category": "C",
+      "scores": {
+        "curiosity_gap": 9,
+        "surprise_factor": 9,
+        "everyday_relevance": 8,
+        "educational_value": 10,
+        "visualization_3d": 10,
+        "accessibility": 7,
+        "production_feasibility": 3,
+        "asset_reusability": 7
+      },
+      "total": 63,
+      "mean": 7.875,
+      "source_ids": [
+        "S32"
+      ],
+      "confidence": "Tinggi—litografi umum; proses A-series qualified",
+      "difficulty": 5,
+      "explanation": "Litografi memindahkan pola ke photoresist; pengembangan, etching, dan proses lain diulang untuk membangun lapisan chip.",
+      "misconception": "Mitos: satu kilatan langsung mencetak seluruh chip jadi.",
+      "limitations": "Litografi hanya satu bagian proses; angka node bukan ukuran semua transistor. Jangan mengklaim mask/layout Apple asli.",
+      "model_variation": "Node, arsitektur, dan langkah fab berbeda generasi chip.",
+      "visualization": "Ponsel sebagai konteks; wafer, resist, mask, dan mesin perlu dibuat sebagai aset konseptual.",
+      "asset_group": "factory",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 29
+    },
+    {
+      "id": "T26",
+      "title": "Bagaimana bahan bercahaya ditempatkan di piksel OLED yang kecil?",
+      "category": "C",
+      "scores": {
+        "curiosity_gap": 8,
+        "surprise_factor": 9,
+        "everyday_relevance": 6,
+        "educational_value": 10,
+        "visualization_3d": 10,
+        "accessibility": 7,
+        "production_feasibility": 4,
+        "asset_reusability": 7
+      },
+      "total": 61,
+      "mean": 7.625,
+      "source_ids": [
+        "S28"
+      ],
+      "confidence": "Tinggi—proses umum; lini pemasok iPhone qualified",
+      "difficulty": 5,
+      "explanation": "Salah satu proses OLED menguapkan bahan di ruang vakum dan mendepositkannya melalui fine metal mask pada area yang dituju.",
+      "misconception": "Mitos: layar OLED hanya dicetak seperti poster berwarna.",
+      "limitations": "Tidak semua teknologi OLED memakai proses identik; dokumentasi Samsung bukan rekaman lini produksi panel iPhone tertentu.",
+      "model_variation": "Pemasok, backplane, mask, dan generasi panel berbeda.",
+      "visualization": "Reuse hasil panel/subpiksel; perlu chamber, sumber bahan, dan mask konseptual.",
+      "asset_group": "factory",
+      "research_status": "qualified",
+      "visualization_type": "conceptual",
+      "target_duration_seconds": [
+        45,
+        75
+      ],
+      "rank": 30
+    }
+  ]
+}

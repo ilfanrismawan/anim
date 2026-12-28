@@ -1,0 +1,86 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.020,buka,tutup_besi_digeser,sfx_01_tutup_besi_digeser.mp3,-10,0.56307
+2,0.950,mampet,air_menggenang,sfx_02_air_menggenang.mp3,-11,0.48046
+3,2.100,daging,gema_sumur,sfx_03_gema_sumur.mp3,-13,0.41182
+4,3.120,Salah satu,pintu_berderit,sfx_04_pintu_berderit.mp3,-14,0.80831
+5,4.680,santai,kain_bahu,sfx_05_kain_bahu.mp3,-18,0.26687
+6,5.760,Paling,tuas_kloset,sfx_06_tuas_kloset.mp3,-12,0.80831
+7,6.220,ayam,jatuh_ke_air,sfx_07_jatuh_ke_air.mp3,-9,0.64157
+8,8.550,ini,kain_menoleh,sfx_08_kain_menoleh.mp3,-18,0.22711
+9,10.200,siapa,angin_malam,sfx_09_angin_malam.mp3,-24,0.19373
+10,10.450,siapa yang buang,lampu_jendela,sfx_10_lampu_jendela.mp3,-13,0.80831
+11,10.750,siapa yang buang,lampu_jendela,sfx_11_lampu_jendela.mp3,-13,0.80831
+12,11.050,siapa yang buang,lampu_jendela,sfx_12_lampu_jendela.mp3,-13,0.80831
+13,11.350,siapa yang buang,lampu_jendela,sfx_13_lampu_jendela.mp3,-13,0.80831
+14,11.650,siapa yang buang,lampu_jendela,sfx_14_lampu_jendela.mp3,-13,0.80831
+15,11.950,siapa yang buang,lampu_jendela,sfx_15_lampu_jendela.mp3,-13,0.80831
+16,12.950,kasus nyata,mesin_van,sfx_16_mesin_van.mp3,-17,0.30433
+17,14.600,"London, 1983",telepon_berdering,sfx_17_telepon_berdering.mp3,-17,0.19058
+18,16.150,"London, 1983",telepon_berdering,sfx_18_telepon_berdering.mp3,-19,0.15139
+19,17.888,tukang ledeng,langkah_kaki,sfx_19_langkah_kaki.mp3,-15.0,0.77503
+20,17.918,dipanggil,kotak_alat_goyang,sfx_20_kotak_alat_goyang.mp3,-21,0.80831
+21,18.443,tukang ledeng,langkah_kaki,sfx_21_langkah_kaki.mp3,-15.0,0.80831
+22,18.999,tukang ledeng,langkah_kaki,sfx_22_langkah_kaki.mp3,-15.0,0.77503
+23,19.029,dipanggil,kotak_alat_goyang,sfx_23_kotak_alat_goyang.mp3,-21,0.80831
+24,19.554,tukang ledeng,langkah_kaki,sfx_24_langkah_kaki.mp3,-15.0,0.80831
+25,20.110,tukang ledeng,langkah_kaki,sfx_25_langkah_kaki.mp3,-15.0,0.77503
+26,20.140,dipanggil,kotak_alat_goyang,sfx_26_kotak_alat_goyang.mp3,-21,0.80831
+27,20.680,pengen cepat,ketuk_pintu,sfx_27_ketuk_pintu.mp3,-15,0.80831
+28,21.000,pengen cepat,ketuk_pintu,sfx_28_ketuk_pintu.mp3,-15,0.80831
+29,21.320,pengen cepat,ketuk_pintu,sfx_29_ketuk_pintu.mp3,-15,0.80831
+30,21.960,pengen cepat,ketuk_pintu,sfx_30_ketuk_pintu.mp3,-15,0.80831
+31,22.280,pengen cepat,ketuk_pintu,sfx_31_ketuk_pintu.mp3,-15,0.80831
+32,22.420,menulis surat,pena_di_kertas,sfx_32_pena_di_kertas.mp3,-15,0.33374
+33,24.980,protes,pena_diangkat,sfx_33_pena_diangkat.mp3,-18,0.70278
+34,26.250,gelap,lampu_dinding,sfx_34_lampu_dinding.mp3,-11,0.80831
+35,26.500,Jadi,tutup_besi_mendarat,sfx_35_tutup_besi_mendarat.mp3,-9,0.80831
+36,26.950,diperiksanya,kotak_alat_diangkat,sfx_36_kotak_alat_diangkat.mp3,-17,0.80831
+37,27.513,besoknya,langkah_kaki,sfx_37_langkah_kaki.mp3,-15.0,0.77503
+38,28.039,besoknya,langkah_kaki,sfx_38_langkah_kaki.mp3,-17.5,0.63283
+39,28.566,besoknya,langkah_kaki,sfx_39_langkah_kaki.mp3,-20.0,0.43583
+40,29.130,الدلو (ember),tetes_ke_ember,sfx_40_tetes_ke_ember.mp3,-12,0.52307
+41,29.600,الدلو (ember),tetes_ke_ember,sfx_41_tetes_ke_ember.mp3,-12,0.59058
+42,29.830,malam,langkah_kaki,sfx_42_langkah_kaki.mp3,-19,0.48901
+43,30.070,الدلو (ember),tetes_ke_ember,sfx_43_tetes_ke_ember.mp3,-12,0.78251
+44,30.540,الدلو (ember),tetes_ke_ember,sfx_44_tetes_ke_ember.mp3,-12,0.80831
+45,30.780,malam,langkah_kaki,sfx_45_langkah_kaki.mp3,-19,0.53246
+46,31.010,الدلو (ember),tetes_ke_ember,sfx_46_tetes_ke_ember.mp3,-12,0.52307
+47,32.860,buka lagi,tutup_besi_digeser,sfx_47_tutup_besi_digeser.mp3,-9,0.62372
+48,36.720,hilang,air_jernih,sfx_48_air_jernih.mp3,-11,0.53831
+49,38.320,membersihkan,gembok_goyang,sfx_49_gembok_goyang.mp3,-7,0.80831
+50,40.000,semalam,angin_malam,sfx_50_angin_malam.mp3,-21,0.25760
+51,41.300,diam-diam,air_diaduk,sfx_51_air_diaduk.mp3,-15,0.31000
+52,42.780,diam-diam,air_diaduk,sfx_52_air_diaduk.mp3,-15,0.31307
+53,43.700,masih ada,senter_nyala,sfx_53_senter_nyala.mp3,-11,0.80831
+54,44.620,satu pipa,tetes_bergema,sfx_54_tetes_bergema.mp3,-14,0.29953
+55,45.400,satu pipa,tetes_bergema,sfx_55_tetes_bergema.mp3,-14,0.29586
+56,46.350,nyambungnya,pipa_dirambat,sfx_56_pipa_dirambat.mp3,-18,0.21219
+57,49.930,atas,lampu_loteng,sfx_57_lampu_loteng.mp3,-7,0.80831
+58,50.860,telepon,gagang_diangkat,sfx_58_gagang_diangkat.mp3,-10,0.80831
+59,51.800,polisi,kabel_gagang,sfx_59_kabel_gagang.mp3,-20,0.21728
+60,52.620,Sisanya,kertas_formulir,sfx_60_kertas_formulir.mp3,-13,0.80831
+61,54.620,bukan ayam,pena_mencoret,sfx_61_pena_mencoret.mp3,-6,0.80831
+62,57.400,di atas,lantai_kayu,sfx_62_lantai_kayu.mp3,-17,0.66490
+63,59.600,nggak terlalu,kain_bahu,sfx_63_kain_bahu.mp3,-17,0.46282
+64,60.640,menunggu dia pulang,langkah_tangga,sfx_64_langkah_tangga.mp3,-17,0.72008
+65,61.221,menunggu dia pulang,langkah_tangga,sfx_65_langkah_tangga.mp3,-14,0.80831
+66,61.802,menunggu dia pulang,langkah_tangga,sfx_66_langkah_tangga.mp3,-11,0.80831
+67,62.347,menunggu dia pulang,langkah_tangga,sfx_67_langkah_tangga.mp3,-9,0.80831
+68,63.120,tanya,kursi_kayu,sfx_68_kursi_kayu.mp3,-17,0.68099
+69,65.460,Dia jawab,pena_di_kertas,sfx_69_pena_di_kertas.mp3,-11,0.51096
+70,68.700,halaman,angin_rumah_kosong,sfx_70_angin_rumah_kosong.mp3,-20,0.23039
+71,69.750,punya,pintu_kosong,sfx_71_pintu_kosong.mp3,-18,0.48892
+72,72.600,lewat saluran,pipa_ke_bawah,sfx_72_pipa_ke_bawah.mp3,-15,0.26289
+73,74.100,saluran,tetes_bergema,sfx_73_tetes_bergema.mp3,-12,0.48146
+74,74.892,ketemu,langkah_kaki,sfx_74_langkah_kaki.mp3,-15.0,0.77503
+75,75.750,orangnya,kain_menoleh,sfx_75_kain_menoleh.mp3,-18,0.22884
+76,79.420,Surat protes,kertas_surat,sfx_76_kertas_surat.mp3,-12,0.80831
+77,81.360,menulis,pena_diletakkan,sfx_77_pena_diletakkan.mp3,-9,0.80831
+78,82.140,Namanya,map_arsip,sfx_78_map_arsip.mp3,-11,0.80831
+79,84.180,dihukum,pintu_besi_berayun,sfx_79_pintu_besi_berayun.mp3,-13,0.80831
+80,84.720,seumur hidup,pintu_sel_menutup,sfx_80_pintu_sel_menutup.mp3,-9,0.79541
+81,87.180,mati,lampu_padam,sfx_81_lampu_padam.mp3,-9,0.80831
+82,88.350,ketahuannya,surat_jatuh,sfx_82_surat_jatuh.mp3,-13,0.80831
+83,89.180,gara-gara,surat_mendarat,sfx_83_surat_mendarat.mp3,-12,0.80831
+84,90.320,protes,surat_terseret,sfx_84_surat_terseret.mp3,-17,0.80831
+85,90.580,sendiri,tutup_besi_digeser,sfx_85_tutup_besi_digeser.mp3,-17,0.25125

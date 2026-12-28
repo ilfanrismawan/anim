@@ -1,0 +1,16 @@
+{
+  "shot": "H_recap_field",
+  "timeline_start_seconds": 46.5,
+  "duration_seconds": 1.5,
+  "filename": "H_recap_field.mp4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "samples": 32,
+  "rendered_frames": 45,
+  "sha256": "367722edd9e9066fdd2b07399c2c4cf89ede9736233e7c060684fa519fd9197f",
+  "preview_visible_in_editor": true,
+  "timeline_duration_unchanged": "01:01:12",
+  "source_blend_sha256": "dba82bdaff7c1ef0a7f18944f6412849dd57640d504361ab3cc5ae1565774d8c",
+  "cloud_autosave_backend_verified": false,
+  "note": "Inserted as a separate overlay in the active CapCut web editor. At 47.11 s the preview shows the matrix/finger field insert; at 48.02 s the preview returns to the base scene. API session check remains unavailable (draft session not found)."
+}

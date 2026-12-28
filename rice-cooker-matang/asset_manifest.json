@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.0",
+  "project": "bagaimana-rice-cooker-tahu-nasinya-sudah-matang",
+  "assets": [
+    {
+      "id": "rice_cooker_body",
+      "path": "assets/rice_cooker_body.blend",
+      "phase": "02_master-assets",
+      "status": "complete",
+      "collection": "ASSET_RiceCookerBody",
+      "root": "RC_Root",
+      "units": "metres, Z up, front=-Y, origin=floor centre",
+      "controls": [
+        "RC_Root.lid_open",
+        "RC_Root.lever_down",
+        "RC_Root.lamp_cook",
+        "RC_Root.lamp_warm",
+        "RC_Root.cutaway",
+        "RC_Root.shell_alpha",
+        "RC_Root.handle_fold"
+      ],
+      "anchors": [
+        "ANCHOR_CavityFloor",
+        "ANCHOR_Floor",
+        "ANCHOR_LampCook",
+        "ANCHOR_LampWarm",
+        "ANCHOR_LeverInner",
+        "ANCHOR_LeverPress",
+        "ANCHOR_PanelFront",
+        "ANCHOR_PotSeat",
+        "ANCHOR_SteamVent"
+      ],
+      "used_in": [
+        "SHOT_01",
+        "SHOT_02",
+        "SHOT_03",
+        "SHOT_04",
+        "SHOT_05",
+        "SHOT_09",
+        "SHOT_10",
+        "SHOT_17",
+        "SHOT_18",
+        "SHOT_19",
+        "SHOT_20"
+      ],
+      "source_sha256": "3ebe45883e78bfd73f16b064365e7b333e276844386adc9752079da33713bb1f",
+      "version": "v3 hollow base + polish_v1"
+    },
+    {
+      "id": "inner_pot",
+      "path": "assets/inner_pot.blend",
+      "phase": "02_master-assets",
+      "status": "complete",
+      "collection": "ASSET_InnerPot",
+      "root": "POT_Root",
+      "units": "metres; root at pot bottom (z=0.063 in cooker space)",
+      "controls": [
+        "POT_Root.cutaway"
+      ],
+      "anchors": [
+        "ANCHOR_PotBottomInner",
+        "ANCHOR_PotBottomOuter",
+        "ANCHOR_PotRim",
+        "ANCHOR_RiceTop",
+        "ANCHOR_WaterStart"
+      ],
+      "source_sha256": "fecaf69c9f6a833198824c85017ab84aa21b1a45c6b99d794c0e05baeac3a6bc",
+      "version": "v2 design + polish_v1"
+    },
+    {
+      "id": "heater_plate",
+      "path": "assets/heater_plate.blend",
+      "phase": "02_master-assets",
+      "status": "complete",
+      "collection": "ASSET_HeaterPlate",
+      "root": "HEAT_Root",
+      "units": "metres; root at cavity floor (z=0.050 in cooker space)",
+      "controls": [
+        "HEAT_Root.glow",
+        "HEAT_Root.cutaway",
+        "HEAT_Root.hole_cut"
+      ],
+      "anchors": [
+        "ANCHOR_PlateTop",
+        "ANCHOR_SensorSeat"
+      ],
+      "note": "Sensor (Phase 3) seats at ANCHOR_SensorSeat in the central hole r=0.019",
+      "source_sha256": "e712d8ebc6f266562a7bb1ca032b964d78692940d74adf88044d6a2bc0455cb6",
+      "version": "v2 design + polish_v1"
+    },
+    {
+      "id": "kitchen_set",
+      "path": "assets/kitchen_set.blend",
+      "phase": "02_master-assets",
+      "status": "complete",
+      "collection": "ASSET_KitchenSet",
+      "root": "KIT_Root",
+      "units": "metres; counter top z=0.88",
+      "anchors": [
+        "ANCHOR_CookerSpot"
+      ],
+      "license": "original procedural, built for this project",
+      "source_sha256": "dc978e58a33d0866d08a57ed9aeeb5f710a1801cd1e88c50cbe52724512a40aa",
+      "controls": [],
+      "version": "v2 design + polish_v1"
+    },
+    {
+      "id": "human_hand",
+      "path": "../Assets/02_human_hand.blend",
+      "phase": "reuse",
+      "status": "integrated_via_append",
+      "note": "Rigged hand (HAND_Rig, Index_IK_FK). Dims ~4.3 units long: needs uniform scale ~0.045 to a ~19 cm real hand at integration. Do not modify source.",
+      "inspect_report": "reports/inspect_human_hand.json",
+      "source_sha256": "4cef51e6eb1d11556048cd925dc239ebcf1db27a401b20e74d4765ab610911b9",
+      "integration": "scripts/rc_response.py add_hand(): appended copy, scale 0.045, wrist lift 30 deg, fingers curled, HAND_Mount approach/press/show"
+    },
+    {
+      "id": "thermo_sensor",
+      "path": "assets/thermo_sensor.blend",
+      "phase": "03_mechanism-assets",
+      "status": "complete",
+      "collection": "ASSET_ThermoSensor",
+      "root": "SENS_Root",
+      "units": "metres, cooker space (same origin as RC_Root)",
+      "controls": [
+        "SENS_Root.attached",
+        "SENS_Root.explode",
+        "SENS_Root.cutaway",
+        "SENS_Root.arm_angle_rad"
+      ],
+      "anchors": [
+        "ANCHOR_ContactGap",
+        "ANCHOR_MagnetContact",
+        "ANCHOR_PushRodTop",
+        "ANCHOR_SensorCenter",
+        "ANCHOR_SensorTop"
+      ],
+      "source_sha256": "495cbaf9509838a535b2daeb55264dbdcc520379d908d3d522e3c1e86939c4f7",
+      "includes": [
+        "cap",
+        "special metal disc",
+        "permanent magnet (stylised red/blue)",
+        "rod",
+        "return spring",
+        "cap spring",
+        "housing",
+        "link arm",
+        "push rod",
+        "switch contacts",
+        "schematic wires"
+      ],
+      "integration": "Drive RC_Root.lever_down from SENS_Root.attached in shot scenes",
+      "evidence": [
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "state_test": "reports/phase3_state_test.json",
+      "used_in": [
+        "SHOT_05",
+        "SHOT_10",
+        "SHOT_11",
+        "SHOT_12",
+        "SHOT_13",
+        "SHOT_14",
+        "SHOT_15",
+        "SHOT_16",
+        "SHOT_18",
+        "SHOT_20"
+      ],
+      "version": "v2 bridge contact + layout wires (Phase 5)"
+    },
+    {
+      "id": "water_rice",
+      "path": "assets/water_rice.blend",
+      "phase": "04_behavior",
+      "status": "complete",
+      "collection": "ASSET_WaterRice",
+      "root": "FOOD_Root",
+      "controls": [
+        "FOOD_Root.water_level",
+        "FOOD_Root.rice_swell",
+        "FOOD_Root.boil",
+        "FOOD_Root.cutaway"
+      ],
+      "anchors": [
+        "ANCHOR_PotInnerBottom",
+        "ANCHOR_RiceTopRaw",
+        "ANCHOR_WaterTopFull"
+      ],
+      "source_sha256": "ce31454e44f5bc7f14f9a2a1d743959e9203d4fe879dbbd14b471c89263f9b89",
+      "used_in": [
+        "SHOT_04",
+        "SHOT_05",
+        "SHOT_07",
+        "SHOT_09",
+        "SHOT_10",
+        "SHOT_18"
+      ],
+      "evidence": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "steam_fx",
+      "path": "assets/steam_fx.blend",
+      "phase": "04_behavior",
+      "status": "complete",
+      "collection": "ASSET_SteamFX",
+      "root": "STEAM_Root",
+      "controls": [
+        "STEAM_Root.steam",
+        "STEAM_Root.inner"
+      ],
+      "anchors": [],
+      "source_sha256": "5945c2027704e0e95516bef0bc52ba32422b6b3ce240434391291dd726669e5e",
+      "used_in": [
+        "SHOT_01",
+        "SHOT_03",
+        "SHOT_04",
+        "SHOT_09"
+      ],
+      "evidence": [
+        "C2"
+      ]
+    },
+    {
+      "id": "micro_water_set",
+      "path": "assets/micro_water_set.blend",
+      "phase": "04_behavior",
+      "status": "complete",
+      "collection": "ASSET_MicroWater",
+      "root": "MICRO_Root",
+      "controls": [
+        "MICRO_Root.boil",
+        "MICRO_Root.heat"
+      ],
+      "anchors": [
+        "ANCHOR_MicroFocus"
+      ],
+      "source_sha256": "34da8a7d74b19551cf50ceefd0908ba384d2d4f4f46e7116fcf3189b2e42a812",
+      "used_in": [
+        "SHOT_06"
+      ],
+      "evidence": [
+        "C1"
+      ]
+    },
+    {
+      "id": "rice_grain_macro_set",
+      "path": "assets/rice_grain_macro_set.blend",
+      "phase": "04_behavior",
+      "status": "complete",
+      "collection": "ASSET_GrainMacro",
+      "root": "GRAIN_Root",
+      "controls": [
+        "GRAIN_Root.swell",
+        "GRAIN_Root.water_level"
+      ],
+      "anchors": [
+        "ANCHOR_GrainFocus"
+      ],
+      "source_sha256": "ae9723f3b47a41b2d9db418959c2a603bfdae12d31e44221d4792563c51ec0b6",
+      "used_in": [
+        "SHOT_08"
+      ],
+      "evidence": [
+        "C2"
+      ]
+    },
+    {
+      "id": "circuit_tracer",
+      "path": "assets/circuit_tracer.blend",
+      "phase": "05_processing",
+      "status": "complete",
+      "collection": "ASSET_CircuitTracer",
+      "root": "TRACE_Root",
+      "controls": [
+        "TRACE_Root.flow",
+        "TRACE_Root.speed",
+        "TRACE_Root.cutaway",
+        "TRACE_Root.path_length_m",
+        "TRACE_Root.dash_count"
+      ],
+      "anchors": [
+        "ANCHOR_TraceContact",
+        "ANCHOR_TraceElement"
+      ],
+      "source_sha256": "b0a4142e429ab1cd907d8806619ef6e4605cee1a7b614c6f6c72b69be21bbc2a",
+      "used_in": [
+        "SHOT_16"
+      ],
+      "evidence": [
+        "C4"
+      ],
+      "note": "Schematic dashed current sleeve (not electrons); path shared with wires via scripts/rc_layout.py; flow driven by SENS attached"
+    }
+  ],
+  "notes": "Record actual paths and original hashes; do not invent completed assets.",
+  "planned_phase3": [],
+  "planned_phase4": [],
+  "rejected_reuse": [
+    {
+      "path": "../Assets/low_poly_living_room",
+      "reason": "living room, not kitchen; Sketchfab Standard license"
+    },
+    {
+      "path": "../Assets/loft_13_living_room_interior",
+      "reason": "living room, not kitchen"
+    }
+  ],
+  "build_pipeline": [
+    "scripts/build_master_assets.py",
+    "scripts/polish_assets.py",
+    "scripts/build_mechanism.py",
+    "scripts/build_effects.py",
+    "scripts/build_circuit.py",
+    "scripts/match_vo.py",
+    "scripts/build_shots.py (run_build_shots.sh, one process per shot)"
+  ],
+  "pipeline_note": "Re-run both in order; polish refuses to run twice on the same file (scene flag polish_v1).",
+  "behavior_controller": {
+    "module": "scripts/rc_behavior.py",
+    "object": "CTRL_Cook (created per shot scene)",
+    "input": "cook_t",
+    "derived": [
+      "water_level",
+      "rice_swell",
+      "boil",
+      "temp",
+      "attached",
+      "steam"
+    ],
+    "test": "reports/phase4_behavior_test.json",
+    "inputs": [
+      "cook_t",
+      "press",
+      "steam_boost"
+    ]
+  },
+  "response_modules": {
+    "scripts/rc_response.py": "place_cooker, add_lamp_lights, vent_steam_follows_lid, lid_open_steam, add_hand",
+    "scripts/scene_phase6.py": "full scene template (kitchen + cooker + controller + hand)",
+    "test": "reports/phase6_response_test.json"
+  },
+  "shot_scenes": [
+    {
+      "id": "SHOT_01",
+      "path": "scenes/shots/SHOT_01.blend",
+      "sha256": "c7c71b917a3727dd5da8e4f55c0c353af4540a143c2e8fd85eafad18c07df6c2"
+    },
+    {
+      "id": "SHOT_02",
+      "path": "scenes/shots/SHOT_02.blend",
+      "sha256": "9281841e01eecedac9e5312effc66932c4d0525ee801c581c808bde0d47639fc"
+    },
+    {
+      "id": "SHOT_03",
+      "path": "scenes/shots/SHOT_03.blend",
+      "sha256": "773c78e9a401509fc07d17657b2ebbd262807ee20a8ca3a8272036f46524761a"
+    },
+    {
+      "id": "SHOT_04",
+      "path": "scenes/shots/SHOT_04.blend",
+      "sha256": "d71f0699f17289347d4fb65839a11c18505560796b039626a2b4971c4fb63d0c"
+    },
+    {
+      "id": "SHOT_05",
+      "path": "scenes/shots/SHOT_05.blend",
+      "sha256": "25086d5e16df30224d6f3657fc9b2264b9ede12d98eff2a0d7c1066fb43064ba"
+    },
+    {
+      "id": "SHOT_06",
+      "path": "scenes/shots/SHOT_06.blend",
+      "sha256": "800e52f4b4e8ed95285c9a07c7447b1d8a0928b7aaf0c87bc55096e645d4f988"
+    },
+    {
+      "id": "SHOT_07",
+      "path": "scenes/shots/SHOT_07.blend",
+      "sha256": "867102e9dd0ef0e4415f92ea458a1d4974db4864ae7e98fe9f7a8c6586945d4d"
+    },
+    {
+      "id": "SHOT_08",
+      "path": "scenes/shots/SHOT_08.blend",
+      "sha256": "a2d0f47d6a9f08477b0999cc69e6f3211e313b92a48a46c5d3fad135c80993bc"
+    },
+    {
+      "id": "SHOT_09",
+      "path": "scenes/shots/SHOT_09.blend",
+      "sha256": "9e4166c1e3ece77f7fd9a3ea921e4229c71bec4c1247003e194693be20fb9e6c"
+    },
+    {
+      "id": "SHOT_10",
+      "path": "scenes/shots/SHOT_10.blend",
+      "sha256": "0b76092d060b2c3cdc7ccf30c27b62034e52fa45cf4cd8407edf7bff46ed8bca"
+    },
+    {
+      "id": "SHOT_11",
+      "path": "scenes/shots/SHOT_11.blend",
+      "sha256": "26d0cfcfd52126f469690e6fbd479d3892422636a7d7eb4ceb56a0a76ba2ea68"
+    },
+    {
+      "id": "SHOT_12",
+      "path": "scenes/shots/SHOT_12.blend",
+      "sha256": "6ecce8e69329f4d1f58705cc8b5ff3ebdc2dda9995867110423bdb4e0160f733"
+    },
+    {
+      "id": "SHOT_13",
+      "path": "scenes/shots/SHOT_13.blend",
+      "sha256": "568d750750ec3c30adb4f716fc450f6dd04f976c9e03ba95ad6456da14a4603f"
+    },
+    {
+      "id": "SHOT_14",
+      "path": "scenes/shots/SHOT_14.blend",
+      "sha256": "f05249751124daa9f0ff69692f85baf2a187c624b4ff97ef36e7b39cfcb46267"
+    },
+    {
+      "id": "SHOT_15",
+      "path": "scenes/shots/SHOT_15.blend",
+      "sha256": "e0f0cc67bd057ac4a1c422d9f295b347c72f05a0528672c83d55974a10ea18de"
+    },
+    {
+      "id": "SHOT_16",
+      "path": "scenes/shots/SHOT_16.blend",
+      "sha256": "a3b651ce2f0508cbc7f466d0723da29f066c3f8c1a445616f2989489f5aa30ea"
+    },
+    {
+      "id": "SHOT_17",
+      "path": "scenes/shots/SHOT_17.blend",
+      "sha256": "aa42a5ec6e03e89bc0a08ef9491726f931d95f6907f4a3c188ab4d316943822c"
+    },
+    {
+      "id": "SHOT_18",
+      "path": "scenes/shots/SHOT_18.blend",
+      "sha256": "f736c120f763ea1945fd24c00eaeb1f5ccfc0b91b716cb9615fddad6bbddc72e"
+    },
+    {
+      "id": "SHOT_19",
+      "path": "scenes/shots/SHOT_19.blend",
+      "sha256": "ea2a9b559c18cf6cabd11cbef872b262842cee0a79d9dc35c83e24be59204719"
+    },
+    {
+      "id": "SHOT_20",
+      "path": "scenes/shots/SHOT_20.blend",
+      "sha256": "ba65d28f893bcf0907daee44cfdc0d882fd110d8819620f9ffb2acab12faf65a"
+    },
+    {
+      "id": "SHOT_21",
+      "path": "scenes/shots/SHOT_21.blend",
+      "sha256": "b80f307e141e7474a1be81cda79ee3982cd18d795776ceb685ae26ebc48c74a1"
+    }
+  ]
+}

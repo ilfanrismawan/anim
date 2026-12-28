@@ -1,0 +1,26 @@
+{
+ "time": "2026-11-23T20:51:08",
+ "run": "armchair_colab_v1",
+ "iter": 1,
+ "prompt": "a mid-century wooden armchair with fabric cushions",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\n\nroot = am3d.new_asset(\"MidCenturyArmchair\")\n\n# Dimensions\nseat_w = 0.75\nseat_d = 0.45\nseat_h = 0.25\nback_h = 0.60\nleg_h = 0.80\nback_thickness = 0.03\nleg_radius = 0.015\n\n# Materials\nwood_mat = am3d.mat_wood(\"Wood\", grain_axis=\"Z\")\nfabric_mat = am3d.mat_fabric(\"Fabric\")\n\n# Seat frame\nseat_frame = am3d.box(\"SeatFrame\", (seat_w, seat_d, back_thickness), loc=(0, 0, back_h / 2 + back_thickness / 2), mat=wood_mat)\nam3d.bevel(seat_frame, 0.01)\n\n# Seat cushion\ncushion = am3d.box(\"Cushion\", (seat_w - 0.04, seat_d - 0.04, seat_h), loc=(0, 0, back_h / 2 + back_thickness / 2 + seat_h / 2), mat=fabric_mat)\nam3d.bevel(cushion, 0.01)\n\n# Backrest\nbackrest = am3d.box(\"Backrest\", (seat_w, back_h, back_thickness), loc=(0, 0, back_h / 2), mat=wood_mat)\nam3d.bevel(backrest, 0.01)\n\n# Legs\nleg_loc = [(seat_w / 2 - leg_radius, seat_d / 2 - leg_radius, 0),\n           (seat_w / 2 - leg_radius, -seat_d / 2 + leg_radius, 0),\n           (-seat_w / 2 + leg_radius, seat_d / 2 - leg_radius, 0),\n           (-seat_w / 2 + leg_radius, -seat_d / 2 + leg_radius, 0)]\nfor loc in leg_loc:\n    am3d.rod(\"Leg\", loc, (loc[0], loc[1], leg_h), leg_radius * 2, mat=wood_mat)\n\n# Anchor points\nam3d.anchor(\"ANCHOR_Seat\", (0, 0, back_h / 2 + seat_h))\nam3d.anchor(\"ANCHOR_Backrest\", (0, 0, back_h / 2))\n\nam3d.finish()",
+ "guard_problems": [],
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_01\\asset.py\", line 20, in <module>\n    am3d.bevel(seat_frame, 0.01)\n    ^^^^^^^^^^\nAttributeError: module 'am3d' has no attribute 'bevel'\n",
+ "checks": {},
+ "critique": {
+  "issues": [],
+  "fixes": [],
+  "source": "none (did not run)"
+ },
+ "score": 0.0,
+ "renders": [],
+ "review_sheet": null,
+ "feedback": "The script failed in Blender:\nTraceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\armchair_colab_v1\\iter_01\\asset.py\", line 20, in <module>\n    am3d.bevel(seat_frame, 0.01)\n    ^^^^^^^^^^\nAttributeError: module 'am3d' has no attribute 'bevel'\n\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 34.4
+}

@@ -1,0 +1,27 @@
+{
+  "source": "voice over (2).mp3",
+  "model": "faster-whisper small int8, ffmpeg f32le 16kHz, no prompt",
+  "language": "id",
+  "duration": 1.306,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.02,
+      "text": "di CHAMPING!"
+    }
+  ],
+  "words": [
+    {
+      "word": "di",
+      "start": 0.0,
+      "end": 0.24,
+      "prob": 0.605
+    },
+    {
+      "word": "CHAMPING!",
+      "start": 0.24,
+      "end": 1.02,
+      "prob": 0.694
+    }
+  ]
+}

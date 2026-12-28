@@ -1,0 +1,24 @@
+{
+  "status": "blocking_preview_only",
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "preview_percent": 35,
+  "preview_samples": 16,
+  "sample_percentages": [
+    0,
+    25,
+    50,
+    75,
+    100
+  ],
+  "frame_samples_per_shot": 5,
+  "shots": 13,
+  "updated_shots": 1,
+  "total_preview_frames": 65,
+  "scene_files": "D:\\Anim\\ketika-maneh-jadi-mie-ayam\\scenes\\blocking",
+  "frames": "D:\\Anim\\ketika-maneh-jadi-mie-ayam\\renders\\blocking",
+  "timing_status": "provisional until recorded VO alignment"
+}

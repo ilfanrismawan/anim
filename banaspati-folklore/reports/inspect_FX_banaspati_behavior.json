@@ -1,0 +1,1104 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "blend_path": "d:\\Anim\\banaspati-folklore\\assets\\FX_banaspati_behavior.blend",
+  "scenes": [
+    "Scene"
+  ],
+  "collections": [
+    "FX_banaspati_behavior",
+    "FX_cold_gas_wisp",
+    "FX_cool_flame_orb",
+    "FX_fireflies_ambient",
+    "FX_methane_bubbles",
+    "FX_microlightning_arc",
+    "FX_surface_charges"
+  ],
+  "objects": [
+    {
+      "name": "BUB_Rising_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FX_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "CHARGE_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FX_Root",
+      "collections": [
+        "FX_surface_charges"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "COLDGAS_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FX_Root",
+      "collections": [
+        "FX_cold_gas_wisp"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FIREFLY_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FX_Root",
+      "collections": [
+        "FX_fireflies_ambient"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_ChargeShell_A",
+      "type": "MESH",
+      "dimensions": [
+        0.764,
+        0.764,
+        0.764
+      ],
+      "location": [
+        -0.411,
+        0.0,
+        -0.48
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CHARGE_Root",
+      "collections": [
+        "FX_surface_charges"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_ChargeShell_B",
+      "type": "MESH",
+      "dimensions": [
+        0.484,
+        0.484,
+        0.484
+      ],
+      "location": [
+        0.292,
+        0.0,
+        -0.48
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "CHARGE_Root",
+      "collections": [
+        "FX_surface_charges"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_ColdGasPuff_00",
+      "type": "MESH",
+      "dimensions": [
+        0.213079,
+        0.175763,
+        0.27245
+      ],
+      "location": [
+        0.0,
+        0.04,
+        0.08
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.1,
+        0.9,
+        1.35
+      ],
+      "parent": "COLDGAS_Root",
+      "collections": [
+        "FX_cold_gas_wisp"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_ColdGasPuff_01",
+      "type": "MESH",
+      "dimensions": [
+        0.275329,
+        0.230856,
+        0.355182
+      ],
+      "location": [
+        0.110488,
+        0.021612,
+        0.22
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.1,
+        0.9,
+        1.35
+      ],
+      "parent": "COLDGAS_Root",
+      "collections": [
+        "FX_cold_gas_wisp"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_ColdGasPuff_02",
+      "type": "MESH",
+      "dimensions": [
+        0.339309,
+        0.286127,
+        0.437514
+      ],
+      "location": [
+        0.050558,
+        -0.016646,
+        0.36
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.1,
+        0.9,
+        1.35
+      ],
+      "parent": "COLDGAS_Root",
+      "collections": [
+        "FX_cold_gas_wisp"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_ColdGasPuff_03",
+      "type": "MESH",
+      "dimensions": [
+        0.404632,
+        0.342446,
+        0.518384
+      ],
+      "location": [
+        -0.051533,
+        -0.0396,
+        0.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.1,
+        0.9,
+        1.35
+      ],
+      "parent": "COLDGAS_Root",
+      "collections": [
+        "FX_cold_gas_wisp"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_Firefly_00",
+      "type": "MESH",
+      "dimensions": [
+        0.036,
+        0.036,
+        0.036
+      ],
+      "location": [
+        0.79,
+        0.053847,
+        -0.079
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FIREFLY_Root",
+      "collections": [
+        "FX_fireflies_ambient"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_Firefly_01",
+      "type": "MESH",
+      "dimensions": [
+        0.036,
+        0.036,
+        0.036
+      ],
+      "location": [
+        -0.453462,
+        -0.036446,
+        0.311025
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FIREFLY_Root",
+      "collections": [
+        "FX_fireflies_ambient"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_Firefly_02",
+      "type": "MESH",
+      "dimensions": [
+        0.036,
+        0.036,
+        0.036
+      ],
+      "location": [
+        0.197379,
+        -0.504614,
+        -0.221808
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FIREFLY_Root",
+      "collections": [
+        "FX_fireflies_ambient"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_Firefly_03",
+      "type": "MESH",
+      "dimensions": [
+        0.036,
+        0.036,
+        0.036
+      ],
+      "location": [
+        -0.363169,
+        0.162538,
+        -0.09657
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FIREFLY_Root",
+      "collections": [
+        "FX_fireflies_ambient"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_Firefly_04",
+      "type": "MESH",
+      "dimensions": [
+        0.036,
+        0.036,
+        0.036
+      ],
+      "location": [
+        -0.535449,
+        0.115409,
+        0.206454
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FIREFLY_Root",
+      "collections": [
+        "FX_fireflies_ambient"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_Firefly_05",
+      "type": "MESH",
+      "dimensions": [
+        0.036,
+        0.036,
+        0.036
+      ],
+      "location": [
+        -0.572551,
+        -0.585767,
+        -0.118511
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FIREFLY_Root",
+      "collections": [
+        "FX_fireflies_ambient"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_Firefly_06",
+      "type": "MESH",
+      "dimensions": [
+        0.036,
+        0.036,
+        0.036
+      ],
+      "location": [
+        -0.424768,
+        -0.634644,
+        0.146857
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FIREFLY_Root",
+      "collections": [
+        "FX_fireflies_ambient"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_GasBubble_00",
+      "type": "MESH",
+      "dimensions": [
+        0.031618,
+        0.032106,
+        0.032106
+      ],
+      "location": [
+        -0.064758,
+        -0.10879,
+        0.42
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "BUB_Rising_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_GasBubble_01",
+      "type": "MESH",
+      "dimensions": [
+        0.039696,
+        0.040308,
+        0.040308
+      ],
+      "location": [
+        0.034591,
+        -0.074415,
+        0.54
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "BUB_Rising_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_GasBubble_02",
+      "type": "MESH",
+      "dimensions": [
+        0.056482,
+        0.057354,
+        0.057354
+      ],
+      "location": [
+        -0.008765,
+        -0.014055,
+        0.66
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "BUB_Rising_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_GasBubble_03",
+      "type": "MESH",
+      "dimensions": [
+        0.041115,
+        0.041749,
+        0.041749
+      ],
+      "location": [
+        -0.11211,
+        -0.109811,
+        0.78
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "BUB_Rising_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_GasBubble_04",
+      "type": "MESH",
+      "dimensions": [
+        0.041556,
+        0.042197,
+        0.042197
+      ],
+      "location": [
+        -0.134127,
+        -0.073366,
+        0.9
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "BUB_Rising_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_GasBubble_05",
+      "type": "MESH",
+      "dimensions": [
+        0.063703,
+        0.064686,
+        0.064686
+      ],
+      "location": [
+        -0.061189,
+        -0.04227,
+        1.02
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "BUB_Rising_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_GasBubble_06",
+      "type": "MESH",
+      "dimensions": [
+        0.040004,
+        0.040621,
+        0.040621
+      ],
+      "location": [
+        0.028535,
+        0.018655,
+        1.14
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "BUB_Rising_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_GasBubble_07",
+      "type": "MESH",
+      "dimensions": [
+        0.069106,
+        0.070172,
+        0.070172
+      ],
+      "location": [
+        -0.039379,
+        -0.029604,
+        0.06
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "BUB_Rising_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_GasBubble_08",
+      "type": "MESH",
+      "dimensions": [
+        0.033579,
+        0.034097,
+        0.034097
+      ],
+      "location": [
+        0.019539,
+        -0.098449,
+        0.18
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "BUB_Rising_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_GasBubble_09",
+      "type": "MESH",
+      "dimensions": [
+        0.052463,
+        0.053272,
+        0.053272
+      ],
+      "location": [
+        -0.04149,
+        0.032763,
+        0.3
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "BUB_Rising_Root",
+      "collections": [
+        "FX_methane_bubbles"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_IgnitionBloom",
+      "type": "MESH",
+      "dimensions": [
+        0.3416,
+        0.3416,
+        0.413
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.04
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.22,
+        1.22,
+        1.475
+      ],
+      "parent": "SPARK_Root",
+      "collections": [
+        "FX_microlightning_arc"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_MicrolightningArc",
+      "type": "CURVE",
+      "dimensions": [
+        0.131175,
+        0.030245,
+        0.073815
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SPARK_Root",
+      "collections": [
+        "FX_microlightning_arc"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "FX_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "FX_banaspati_behavior"
+      ],
+      "custom_properties": [
+        "orb_intensity",
+        "orb_phase",
+        "gas_rise_phase",
+        "cold_gas_opacity",
+        "cold_gas_phase",
+        "charge_intensity",
+        "charge_approach",
+        "spark_flash",
+        "ignition_glow",
+        "firefly_intensity",
+        "firefly_phase"
+      ]
+    },
+    {
+      "name": "LIGHT_CoolFlameOrb",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ORB_Root",
+      "collections": [
+        "FX_cool_flame_orb"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_MicroSpark",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -0.05,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "SPARK_Root",
+      "collections": [
+        "FX_microlightning_arc"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ORB_AuraHalo",
+      "type": "MESH",
+      "dimensions": [
+        0.52,
+        0.52,
+        0.6136
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.03
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.18
+      ],
+      "parent": "ORB_Root",
+      "collections": [
+        "FX_cool_flame_orb"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ORB_Core",
+      "type": "MESH",
+      "dimensions": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "ORB_Root",
+      "collections": [
+        "FX_cool_flame_orb"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ORB_FlameWisp",
+      "type": "MESH",
+      "dimensions": [
+        0.281705,
+        0.287437,
+        0.375378
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.28
+      ],
+      "parent": "ORB_Root",
+      "collections": [
+        "FX_cool_flame_orb"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ORB_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FX_Root",
+      "collections": [
+        "FX_cool_flame_orb"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "SPARK_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.01,
+        0.0,
+        -0.48
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "FX_Root",
+      "collections": [
+        "FX_microlightning_arc"
+      ],
+      "custom_properties": []
+    }
+  ],
+  "missing_images": []
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build incremental CapCut handoff, word-level subtitle SRT/CSV, and editorial cue sheets."""
+"""Build incremental editor handoff, word-level subtitle SRT/CSV, and editorial cue sheets."""
 import argparse, csv, json, pathlib, re
 
 
@@ -95,8 +95,8 @@ def main():
         (out/'word_captions.srt').write_text('\n'.join(lines),encoding='utf-8')
     if a.captions:
         (out/'captions.srt').write_text('\n'.join(legacy_lines),encoding='utf-8')
-    guide=f'''# CapCut Pro — shot-by-shot handoff\n\nFPS: {fps}; frames: {duration_frame}; timeline: {duration:.3f}s.\n\n1. Blender MUST use Eevee, with NO overlay/labels/subtitles baked into shot frames.\n2. Render each shot individually to PNG images. Encode into high-quality MP4 with FFmpeg and validate dimensions, FPS, frame count and actual playback.\n3. As soon as ONE shot passes QA, encode and import that MP4 into the SAME active CapCut Pro project. Adjust VO sync, cut timing and editing now. STOP before rendering the next shot by default, until the user confirms CapCut import and edit. This is MANUAL unless supported graphical control is genuinely available.\n4. Edit pacing against recorded Indonesian VO. Narration should be understandable around age 7: short, everyday language, without unexplained technical jargon or CTA.\n5. Import word_captions.srt if produced, check every word against recorded speech, then style captions word-by-word in CapCut. If timings are absent, align manually or generate accurate word timestamps with an audio aligner; never fabricate by word-count division.\n6. Refer to editorial_cues.csv: choose motivated transitions, add transition-specific whoosh/soft movement SFX and separate contextual scene SFX. Avoid overusing transitions; add low BGM with ducking under voice.\n7. Never use Blender/VSE/compositor or FFmpeg to concatenate finished shots. Export final 1080x1920 H.264 30 fps + AAC ONLY from CapCut after all editing; inspect on a mobile-sized screen.\n\nThis handoff does not create a CapCut project or auto-insert clips into CapCut. A valid existing MP4 is not proof its content was inspected. No copyrighted sound assets are supplied.\n'''
-    (out/'CAPCUT_HANDOFF.md').write_text(guide,encoding='utf-8')
+    guide=f'''# Handoff Editor Video\n\nFPS: {fps}; frames: {duration_frame}; timeline: {duration:.3f}s.\n\n1. Blender uses Eevee, with NO overlay/labels/subtitles baked into shot frames; one MP4 per shot, never concatenated.\n2. Validate dimensions, FPS, frame count and playback of every shot.\n3. Word timings must come from the recorded voice-over; never fabricate them.\n4. When all shots pass QA: python tools/post/masuk_editor.py <project> --buka. Rules: references/editor-video.md.\n5. editorial_cues.csv is a planning sheet for motivated cuts and scene SFX.\n\nThis script itself does not load anything into Editor Video.\n'''
+    (out/'EDITOR_HANDOFF.md').write_text(guide,encoding='utf-8')
     (out/'handoff_summary.json').write_text(json.dumps({'fps':fps,'shots':len(rows),'duration_seconds':duration,'word_captions_generated':bool(a.word_captions),'captions_generated':bool(a.captions),'ready_shot':a.ready_shot},indent=2)+'\n',encoding='utf-8')
-    print(f'CapCut handoff created: {out}; {len(rows)} shots; word captions={len(word_rows)}')
+    print(f'Editor handoff created: {out}; {len(rows)} shots; word captions={len(word_rows)}')
 if __name__=='__main__':main()

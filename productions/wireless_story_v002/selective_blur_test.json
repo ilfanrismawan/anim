@@ -1,0 +1,11 @@
+{
+  "seconds": 13.087264099973254,
+  "passes": [
+    "Image",
+    "Alpha",
+    "CryptoObject00",
+    "CryptoObject01",
+    "CryptoObject02"
+  ],
+  "approach": "Selective background blur using Cryptomatte object mask; explanatory foreground preserved. Not an optically exact f/1.4 simulation."
+}

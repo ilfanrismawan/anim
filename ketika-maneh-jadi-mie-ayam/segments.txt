@@ -1,0 +1,13 @@
+# One-shot dibagi jadi rentang frame supaya bisa dirender paralel di Vast.ai.
+# <ID> <blend> <frame awal> <frame akhir> ; digabung lagi tanpa sambungan oleh scripts/gabung_final.py
+OS01 scenes/ONESHOT.blend 1 299
+OS02 scenes/ONESHOT.blend 300 597
+OS03 scenes/ONESHOT.blend 598 896
+OS04 scenes/ONESHOT.blend 897 1195
+OS05 scenes/ONESHOT.blend 1196 1493
+OS06 scenes/ONESHOT.blend 1494 1792
+OS07 scenes/ONESHOT.blend 1793 2090
+OS08 scenes/ONESHOT.blend 2091 2389
+OS09 scenes/ONESHOT.blend 2390 2688
+OS10 scenes/ONESHOT.blend 2689 2986
+OS11 scenes/ONESHOT.blend 2987 3285

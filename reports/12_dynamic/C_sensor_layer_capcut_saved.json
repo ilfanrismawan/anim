@@ -1,0 +1,15 @@
+{
+  "end_ms": 15600,
+  "subtitle_visible": true,
+  "exact_request": "reports/12_dynamic/ABCD_ACTUALLY_PUSHED.json",
+  "start_ms": 14100,
+  "shot": "C_sensor_layer",
+  "vid": "v10b9eg5000cdbq0rivog65kvm32aqn0",
+  "insert_visible": true,
+  "server_package_id": "7706802429618029108",
+  "cloud_saved": true,
+  "request_semantically_matches_prepared": true,
+  "session_id": "21c7b9b2-af72-4654-a2e4-d180ebb9462c",
+  "restore_authorized_by_user": true,
+  "browser_verified_at": "00:14:15"
+}

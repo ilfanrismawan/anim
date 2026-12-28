@@ -1,0 +1,31 @@
+{
+  "phase": "7 sinematografi (blocking + look-dev preview)",
+  "date": "2026-11-28",
+  "scenes": "scenes/shot_S01..S17.blend (60 fps, keyframe diskala x2 dari timing 30 fps VO)",
+  "builder": "scripts/build_shot_scenes.py (+ bk_pose.py, bk_look.py, bk_fx.py)",
+  "contact_sheets": [
+    "previews/contact_v1..v4",
+    "previews/PHASE7_overview.png"
+  ],
+  "motion_tests": {
+    "S04": "busur waktu-beku mulus, tanpa clipping",
+    "S05": "turun ke penampang kulit mulus",
+    "S17": "makro -> mundur memutari kepala -> anak+kucing, mulus"
+  },
+  "keputusan_kreatif": [
+    "Tengkuk: kepala CHR_kid stilistik (rambut menutupi seluruh belakang kepala, kerah menutupi leher) -> tambalan bulu ditaruh di kulit belakang telinga kanan, di atas leher. S01/S04/S17 konsisten.",
+    "Pintu: lubang dipotong di SALINAN dinding kiri per shot (boolean), daun pintu terbuka ke dalam dengan engsel di y=1.33, lorong berlampu hangat ditambahkan per shot.",
+    "S02: kucing di lorong = siluet gelap (material salinan dibuat gelap, khusus shot) supaya twist S11 jujur.",
+    "S03: aksi 'tarik selimut' diganti 'kedua tangan naik ke dagu' (tanpa simulasi kain).",
+    "S12: lampu titik rendah dekat kucing (lampu shot) -> bayangan kucing jauh lebih besar di dinding kiri.",
+    "S14: kucing di atas lutut supaya kepala anak tidak masuk pandangan atas.",
+    "S16: lengan bawah kiri 'digulung' (material kulit di salinan mesh) supaya bulu lengan terlihat.",
+    "S08-S10: studio gelap + anak tembus pandang berdiri (pose rest) karena FX sinyal dibuat di ruang rest anak."
+  ],
+  "polish_sebelum_final": [
+    "S01/S17: tepi tambalan kulit tengkuk terlihat sebagai garis lurus di makro -> sembunyikan tepi (DOF/kamera) atau sesuaikan bentuk tambalan ke kepala.",
+    "S06: garis gelap vertikal tipis di bawah folikel saat tegak (artefak geometri/solidify) -> periksa sebelum render final.",
+    "S05 frame awal masih terang (permukaan atas kulit); S13 lapisan udara terbaca sebagai kotak -> pertimbangkan tepi lembut.",
+    "Kualitas preview: 25% resolusi, 12 sampel. Render final: 100%, 32 sampel, 60 fps, satu shot per kali + gate CapCut."
+  ]
+}

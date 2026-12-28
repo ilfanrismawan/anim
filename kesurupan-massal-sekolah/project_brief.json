@@ -1,0 +1,38 @@
+{
+  "topic": "Kesurupan massal di sekolah: kenapa bisa menular satu kelas",
+  "niche": "psychology-folklore",
+  "audience": "Remaja & anak muda Jawa Barat (TikTok); bahasa tetap bisa dipahami anak 7 tahun",
+  "language": "id",
+  "narrative_question": "Kenapa kalau satu murid kesurupan, satu kelas bisa ikut?",
+  "duration_seconds": 50,
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "stylized realistic educational 3D",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "one verified shot at a time; CapCut edit gate",
+  "voiceover_source": null,
+  "existing_assets_to_inspect": [],
+  "scientific_claims_to_verify": [],
+  "production_status": "planning",
+  "title": "Kenapa kesurupan bisa NULAR satu kelas?",
+  "folder": "kesurupan-massal-sekolah",
+  "topic_id": "kesurupan-massal-sekolah",
+  "language_style": "bahasa dihijiin (campur Sunda-Indonesia), disengaja",
+  "duration_target_s": "40-55",
+  "sensitivity": "tinggi: hormati agama, empati ke korban, tanpa angka '99% perempuan'",
+  "status": {
+    "phase0_research": "lolos 2026-11-28",
+    "phase1_story": "DRAF, menunggu cek Sunda + rekaman VO",
+    "phase2_assets": "belum"
+  },
+  "files": {
+    "script": "script_vo.md",
+    "storyboard": "storyboard.md",
+    "shot_plan": "shot_plan.json",
+    "claims": "research/claims.json"
+  }
+}

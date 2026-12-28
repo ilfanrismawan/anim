@@ -1,0 +1,44 @@
+{
+  "topic": "Mimpi absurd: kebangun jadi mie ayam",
+  "niche": "surreal comedy / clay-stylized 3D short",
+  "audience": "Gen Z & Gen Alpha, 12–25; VO asli mempertahankan campuran Indonesia-Sunda pengguna",
+  "language": "id-ID with user-supplied Indonesian-Sunda VO; subtitles later in full everyday Indonesian except Arabic/INNAMAA beat",
+  "narrative_question": "Sejauh mana dunia mimpi ini berubah sebelum tokohnya kembali ke awal?",
+  "duration_seconds": 63.7,
+  "fps": 60,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "visual_style": "Clay/stylized 3D comedy, soft tactile materials, readable silhouettes, no gore or jumpscare",
+  "render_engine": "Eevee ONLY",
+  "editorial_assembly": "CapCut Pro ONLY",
+  "shot_delivery": "Independent shots; render, inspect, encode, hand off one shot at a time",
+  "voiceover_source": "source_vo.md (text supplied by user; audio not yet supplied)",
+  "scientific_claims_to_verify": [],
+  "story_status": "visual adaptation of supplied surreal VO; not an educational or factual explainer",
+  "timing_status": "provisional estimate until actual recorded VO is aligned",
+  "visual_reveals": [
+    "body transforms into mie ayam",
+    "Sundel with generic Bogo helmet",
+    "risoles/skuter reveal bubur lemu",
+    "Pak Wowo transforms into speaker",
+    "KTP steams inside ramen matcha",
+    "fan scrolls generic feed and match-cuts to streamer",
+    "family chat gag",
+    "angry bolster cleans WC",
+    "coin storm around fan",
+    "ending loops to bedroom opening"
+  ],
+  "reuse_candidates_to_inspect_before_integration": [
+    "ketindihan/assets/SET_bedroom.blend",
+    "rice-cooker-matang/assets/kitchen_set.blend"
+  ],
+  "production_constraints": [
+    "No baked hook/subtitle/labels in Blender",
+    "No brand logos or personal information on phones/cards",
+    "No CTA added",
+    "Use polished assets under assets/polished/",
+    "Check asset orientation and set dressing before scene build"
+  ]
+}

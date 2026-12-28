@@ -1,0 +1,66 @@
+{
+ "time": "2026-11-23T21:10:56",
+ "run": "bench_lora_v1_deco_02",
+ "iter": 1,
+ "prompt": "a picture frame standing on a small easel stand",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\n\nroot = am3d.new_asset(\"PictureFrame\")\n\n# Dimensions\nframe_width = 0.60\nframe_height = 0.40\nframe_thickness = 0.025\neasel_width = 0.15\neasel_height = 0.10\neasel_leg_height = 0.08\n\n# Materials\nframe_mat = am3d.mat_wood(\"FrameWood\", grain_axis=\"X\")\neasel_mat = am3d.mat_metal(\"EaselMetal\")\n\n# Frame parts\nam3d.box(\"Top\", (frame_width, frame_height, frame_thickness), loc=(0, 0, frame_thickness / 2), mat=frame_mat, bevel=0.004)\nam3d.box(\"Bottom\", (frame_width, frame_height, frame_thickness), loc=(0, 0, -frame_thickness / 2), mat=frame_mat, bevel=0.004)\nam3d.rod(\"LeftSide\", (-frame_width / 2, 0, 0), (-frame_width / 2, 0, frame_height + frame_thickness), 0.018, mat=frame_mat)\nam3d.rod(\"RightSide\", (frame_width / 2, 0, 0), (frame_width / 2, 0, frame_height + frame_thickness), 0.018, mat=frame_mat)\n\n# Easel stand\neasel_leg_loc = (0, -easel_width / 2, -easel_leg_height)\nam3d.rod(\"EaselLeg1\", easel_leg_loc, (easel_leg_loc[0], easel_leg_loc[1], 0), 0.018, mat=easel_mat)\nam3d.rod(\"EaselLeg2\", (easel_width / 2, -easel_width / 2, -easel_leg_height), (easel_width / 2, -easel_width / 2, 0), 0.018, mat=easel_mat)\nam3d.rod(\"EaselLeg3\", easel_leg_loc, (-easel_leg_loc[0], easel_leg_loc[1], 0), 0.018, mat=easel_mat)\nam3d.rod(\"EaselLeg4\", (easel_width / 2, -easel_width / 2, -easel_leg_height), (-easel_width / 2, -easel_width / 2, 0), 0.018, mat=easel_mat)\n\n# Easel top\nam3d.box(\"EaselTop\", (easel_width, easel_height, frame_thickness), loc=(0, -easel_width / 2, 0), mat=frame_mat, bevel=0.004)\n\n# Anchors\nam3d.anchor(\"ANCHOR_FrameTop\", (0, 0, frame_height))\nam3d.anchor(\"ANCHOR_EaselStand\", (0, -easel_width / 2, 0))\n\nam3d.finish()",
+ "guard_problems": [],
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 12,
+  "meshes": 9,
+  "faces": 450,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.318,
+   -0.2,
+   -0.0959
+  ],
+  "bbox_max": [
+   0.318,
+   0.2,
+   0.425
+  ],
+  "dims_m": [
+   0.636,
+   0.4,
+   0.5209
+  ],
+  "no_material": [],
+  "floating_parts": [],
+  "issues": [
+   "Asset does not rest on the ground: lowest point z=-0.096 m (should be 0). Shift the parts that reach z=-0.096 by +0.096 m in Z (move the parts, not the root)."
+  ]
+ },
+ "critique": {
+  "prompt_match": 2,
+  "proportions": 3,
+  "craft": 4,
+  "materials": 3,
+  "aesthetic": 2,
+  "issues": [
+   "The frame does not rest on the ground, as indicated by the geometry check. The lowest point of the frame is at z=-0.096 m, which should be at z=0.0 m. The frame appears to be floating above the ground."
+  ],
+  "fixes": [
+   "Move the entire frame 0.096 m in the positive Z direction to ensure it rests on the ground. This will correct the floating issue and align the frame with the requested object's position."
+  ],
+  "source": "vlm"
+ },
+ "score": 2.3,
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_01\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_01\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_01\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_01\\view_top34.png"
+ ],
+ "review_sheet": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_deco_02\\iter_01\\review_sheet.png",
+ "feedback": "It ran. Dimensions (m): [0.636, 0.4, 0.5209], faces: 450, meshes: 9.\n\nAutomatic checks found:\n- Asset does not rest on the ground: lowest point z=-0.096 m (should be 0). Shift the parts that reach z=-0.096 by +0.096 m in Z (move the parts, not the root).\n\nArt director notes:\n- The frame does not rest on the ground, as indicated by the geometry check. The lowest point of the frame is at z=-0.096 m, which should be at z=0.0 m. The frame appears to be floating above the ground.\n\nRequested fixes:\n- Move the entire frame 0.096 m in the positive Z direction to ensure it rests on the ground. This will correct the floating issue and align the frame with the requested object's position.\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 42.0
+}

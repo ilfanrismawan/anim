@@ -1,0 +1,50 @@
+{
+ "script": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_01\\iter_02\\asset.py",
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [
+   "am3d.vessel(): unknown argument 'bevel' was ignored"
+  ],
+  "objects": 7,
+  "meshes": 5,
+  "faces": 616,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.46,
+   -0.44,
+   0.0
+  ],
+  "bbox_max": [
+   0.47,
+   0.44,
+   0.615
+  ],
+  "dims_m": [
+   0.93,
+   0.88,
+   0.615
+  ],
+  "no_material": [],
+  "floating_parts": [
+   {
+    "part": "Top",
+    "nearest": "CenterLeg",
+    "gap_m": 0.0063
+   }
+  ],
+  "issues": [
+   "Part 'Top' floats: not connected to the rest of the asset. Nearest part is 'CenterLeg', 6 mm away. Move or resize it so it touches that part."
+  ]
+ },
+ "renders": [
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_01\\iter_02\\view_front34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_01\\iter_02\\view_side.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_01\\iter_02\\view_back34.png",
+  "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_01\\iter_02\\view_top34.png"
+ ],
+ "blender": "5.2.3 LTS",
+ "exec_seconds": 0.14,
+ "blend": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_furn_01\\iter_02\\asset.blend",
+ "total_seconds": 4.39
+}
