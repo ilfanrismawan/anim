@@ -11,8 +11,8 @@ A = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(A.parent / "tools/post"), str(A / "scripts")]
 import numpy as np  # noqa: E402
 from buat_sub import P  # noqa: E402
-from horor import DM, Horor, rek, ruang  # noqa: E402
-from kit import SR, TAU, N, T, rangkai  # noqa: E402
+from horor import Horor, _muat, rek, ruang  # noqa: E402
+from kit import SR, N, rangkai  # noqa: E402
 from sfx_saja import alas, buat  # noqa: E402
 
 # INNAMAA; "Itu manusia"; setelah "Lima belas"; "ayam goyeng" kedua
@@ -59,20 +59,24 @@ def klik(k=1.):
     return rek("saklar", .27, .14, .002, .06, k)
 
 
-def dering(d):
-    """Lonceng telepon putar: pemukul 24x/dtk pada dua lonceng. Pukulannya rekaman koin, gaung loncengnya buatan (tidak ada di bank)."""
-    r, isi = np.random.default_rng(3), []
-    for i, t in enumerate(np.arange(0, d - .02, 1 / 24)):
-        u = T(.42)
-        f = (1180, 1410)[i % 2]
-        lonceng = sum(a * np.sin(TAU * f * p * u) * np.exp(-u * z) for p, a, z in ((1, 1, 9), (2.71, .5, 14), (5.15, .22, 24)))
-        isi += [(t, lonceng * np.minimum(1, u / .001), r.uniform(.8, 1)), (t, rek("koin", 18.56, .05, .001, .03, 1., 1500, 9000), .5)]
-    return rangkai(d + .42, *isi)
+DERING = ((.27, 1.60), (6.50, 7.79), (12.79, 14.17), (19.04, 20.40))       # awal pukulan, lonceng mulai meredup (telepon_putar.mp3)
 
 
-def dering_ganda():
+def dering(i, d=.42, ekor=.5):
+    """Satu dering Socotel S63 dipendekkan: pukulan asli sepanjang d, disambung redup asli lonceng yang sama."""
+    a, z = DERING[i % 4]
+    x = _muat("telepon_putar")
+    p, q, n = (int(v * SR) for v in (d, ekor, .03))
+    u = np.linspace(0, 1, n)
+    y = np.r_[x[int(a * SR):int(a * SR) + p], x[int(z * SR) + n:int(z * SR) + q]].copy()
+    y[p - n:p] = y[p - n:p] * np.cos(u * np.pi / 2) + x[int(z * SR):int(z * SR) + n] * np.sin(u * np.pi / 2)
+    y[-int(.12 * SR):] *= np.linspace(1, 0, int(.12 * SR))
+    return y / np.abs(x).max()
+
+
+def dering_ganda(k=0):
     """Pola dering Inggris: dua kali pendek (0-0,42 dan 0,58-1,0), sama dengan getar gagang di S08."""
-    return rangkai(1.42, (0, dering(.40), 1), (.58, dering(.40), 1))
+    return rangkai(1.46, (0, dering(2 * k), 1), (.58, dering(2 * k + 1, ekor=.46), 1))
 
 
 pena = lambda a, d, k=1.: rek("pensil", a, d, .02, .06, k, 300, 9000)
@@ -89,7 +93,7 @@ CUE = [
     (8.55, "ini", "kain_menoleh", rek("jaket", 2.55, .4, nada_=.85), -18), *((10.45 + i * .30, "siapa yang buang", "lampu_jendela", klik(.72 + .03 * i), -13) for i in range(6)),
     *alas("angin_malam", 10.2, 14.5, -24, "siapa", "angin", 3500, 48.0),
     # S07 van, S08 telepon berdering
-    (12.95, "kasus nyata", "mesin_van", rek("motor", 1.0, 1.7, .25, .5, .5, 45, 1600), -17), *((14.60 + i * 1.55, "London, 1983", "telepon_berdering", dering_ganda(), db) for i, db in ((0, -17), (1, -19))),
+    (12.95, "kasus nyata", "mesin_van", rek("motor", 1.0, 1.7, .25, .5, .5, 45, 1600), -17), *((14.60 + i * 1.55, "London, 1983", "telepon_berdering", dering_ganda(i), db) for i, db in ((0, -17), (1, -19))),
     # S09 datang membawa kotak alat, S10 mengetuk pintu kamar mandi
     *jalan([17.61 + (.5 + i) / 1.8 for i in range(5)], -15, "tukang ledeng"), *((17.61 + (.5 + i) / 1.8 + .03, "dipanggil", "kotak_alat_goyang", rek("koin", 12.1, .16, .003, .1, .6, 500, 6000), -21) for i in (0, 2, 4)),
     *((20.68 + i * .32, "pengen cepat", "ketuk_pintu", rek("pukul", .73, .13, .002, .06, 1.25, 120, 4500), -15) for i in (0, 1, 2, 4, 5)),

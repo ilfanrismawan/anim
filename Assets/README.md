@@ -38,7 +38,7 @@ Hasil render, pratinjau, dan file shot tetap di folder project masing-masing kar
 | [al-kahfi-109](al-kahfi-109/) |  | 4 |  |  |  |
 | [anneliese-michel](anneliese-michel/) | 1 |  | 1 |  |  |
 | [astronaut-mikrogravitasi](astronaut-mikrogravitasi/) | 7 |  | 1 |  |  |
-| [audio](audio/) |  |  | 37 |  | 1 |
+| [audio](audio/) |  |  | 38 |  | 1 |
 | [banaspati-folklore](banaspati-folklore/) | 4 |  | 1 |  |  |
 | [begadang-subuh](begadang-subuh/) | 3 | 12 | 62 |  | 1 |
 | [bgm](bgm/) |  |  | 77 |  |  |

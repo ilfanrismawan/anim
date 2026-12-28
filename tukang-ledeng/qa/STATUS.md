@@ -4,5 +4,5 @@
 - S29 ditandai KEDIP karena lilin ke-16 memang berkedip.
 - Batas: pratinjau 12 fps, tanpa blur tipis dan raytracing. Kedipan antarframe 60 fps harus dicek lagi setelah render penuh.
 - Pratinjau disetujui pemilik 28 Des 2026.
-- Audio: `scripts/buat_audio.py` (BGM + 85 SFX), cek dengan `scripts/qc_audio.py`. SFX dari rekaman CC0 di `tools/post/sfx_cc0`; pengecualian: gaung lonceng telepon S08 buatan. BGM buatan sendiri. Hening total di INNAMAA, "Itu manusia", setelah "Lima belas", dan "ayam goyeng" kedua.
+- Audio: `scripts/buat_audio.py` (BGM + 85 SFX), cek dengan `scripts/qc_audio.py`. SFX dari rekaman CC0 di `tools/post/sfx_cc0`, termasuk dering telepon S08 (Socotel S63). BGM buatan sendiri. Hening total di INNAMAA, "Itu manusia", setelah "Lima belas", dan "ayam goyeng" kedua.
 - Berikutnya: persetujuan audio, render penuh, rakit di Editor Video.

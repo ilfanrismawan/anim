@@ -356,6 +356,10 @@
 "jenis": "audio"
 },
 {
+"file": "audio/sfx_cc0/telepon_putar.mp3",
+"jenis": "audio"
+},
+{
 "file": "audio/sfx_cc0/tepuk_ramai.mp3",
 "jenis": "audio"
 },

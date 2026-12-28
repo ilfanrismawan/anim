@@ -204,8 +204,10 @@ def media():
 
 def kemas(z):
     z = Path(z or AKAR / "exports" / "media_library.zip"); z.parent.mkdir(exist_ok=True); n = b = 0
-    with zipfile.ZipFile(z, "w", zipfile.ZIP_STORED) as o:
+    t = z.with_name(z.name + ".sebagian")          # nama akhir baru dipakai kalau sudah utuh
+    with zipfile.ZipFile(t, "w", zipfile.ZIP_STORED) as o:
         for p in media(): o.write(p, p.relative_to(AKAR).as_posix()); n += 1; b += p.stat().st_size
+    os.replace(t, z)
     print(f"{z}: {n} file, {b / 1e6:.0f} MB")
 
 

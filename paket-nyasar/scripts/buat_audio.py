@@ -31,7 +31,7 @@ C=[(S['S02']+.02,'mesin_gudang',lambda:r('dengung_listrik',1,1.6),.16),(q('02',2
 (q('21')+.05,'pabrik_onderdil',lambda:r('dengung_listrik',1,2.9),.18),(q('21',1)+.85,'bayar_seblak_koin',lambda:r('koin',0,.9),.5),
 (q('22',1)-.2,'dus_dibuka',lambda:r('kertas',.0,.9,nada_=.85),.5),(q('22',2)-.05,'undangan_dentum',lambda:ruang(N(debam(74,40,1.0,4))),.55),
 (q('23',0)+.75,'jam_sepi',lambda:r('jam',0,1.4,keluar=.4),.35)]
-tr=np.zeros((1,int((dur+.5)*SR)));shutil.rmtree(HO/'sfx',ignore_errors=True);(HO/'sfx').mkdir(parents=True);csv=['no,mulai_dtk,nama,gain,file']
+tr=np.zeros((1,int((dur+.5)*SR)));(HO/'sfx').mkdir(parents=True,exist_ok=True);[x.unlink() for x in (HO/'sfx').iterdir() if x.is_file()];csv=['no,mulai_dtk,nama,gain,file']
 for i,(t,n,f,gn) in enumerate(sorted(C,key=lambda z:z[0]),1):
     x=np.asarray(f());k=int(t*SR);x=x[:tr.shape[1]-k];tr[0,k:k+len(x)]+=x*gn;nm=f'sfx_{i:02d}_{n}.mp3';tulis(HO/'sfx'/nm,x[None]*.8);csv.append(f'{i},{t:.3f},{n},{gn},sfx/{nm}')
 tulis(HO/'sfx_track.mp3',np.clip(tr,-1,1));(HO/'sfx_cues.csv').write_text('\n'.join(csv)+'\n','utf8')
