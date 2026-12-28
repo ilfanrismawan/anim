@@ -2,11 +2,11 @@
 build_ear_brain.py
 Fase 2B — Asset Builder: Mekanisme Telinga (Cochlea), Otak Stylized (Prefrontal & Auditory),
 dan Gelombang Suara 3D (White Noise Acak vs Pola Nama Emas)
-Proyek: D:\Anim\panggilan-nama
+Proyek: D:\Anim\video\panggilan-nama
 Standar: Blender 5.2+ Eevee | 1080x1920 (9:16) | 60 FPS | AgX | USE_VOLUME_HAZE = False
 Output:
-  - D:\Anim\panggilan-nama\assets\ear_brain_mechanism.blend
-  - D:\Anim\panggilan-nama\qa\tmp_ear_brain\qa_01..04.png
+  - D:\Anim\video\panggilan-nama\assets\ear_brain_mechanism.blend
+  - D:\Anim\video\panggilan-nama\qa\tmp_ear_brain\qa_01..04.png
 """
 
 import math
@@ -14,7 +14,7 @@ import os
 import bpy
 from mathutils import Vector
 
-PROJECT_DIR = r"D:\Anim\panggilan-nama"
+PROJECT_DIR = r"D:\Anim\video\panggilan-nama"
 ASSETS_DIR = os.path.join(PROJECT_DIR, "assets")
 QA_DIR = os.path.join(PROJECT_DIR, "qa", "tmp_ear_brain")
 BLEND_OUT = os.path.join(ASSETS_DIR, "ear_brain_mechanism.blend")

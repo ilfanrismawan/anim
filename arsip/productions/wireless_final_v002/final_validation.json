@@ -1,0 +1,41 @@
+{
+  "shots": 24,
+  "frames": 2020,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "samples": 32,
+  "raytracing": false,
+  "all_scene_videos_decoded": true,
+  "subtitle_words": 141,
+  "master_with_VO": "D:\\Anim\\arsip\\productions\\wireless_final_v002\\master\\wireless_v002_with_VO.mp4",
+  "capcut_cloud_saved": true,
+  "source_asset_hashes_unchanged": true,
+  "CapCut_final_export": {
+    "source_download": "C:\\Users\\user\\Downloads\\Wireless_Charging_iPhone_Final_v002.mp4",
+    "final_video": "D:\\Anim\\arsip\\productions\\wireless_final_v002\\master\\wireless_v002_CapCut_Final.mp4",
+    "bytes": 32085336,
+    "sha256": "89ff8d4e971da99d6b00b6b625fdc160c4f08c727e4877ddcb4c5c9dc907f2af",
+    "decode_passed": true,
+    "frames": 2020,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "black_intervals": [],
+    "audio": {
+      "mean_volume": -21.6,
+      "max_volume": -5.5
+    },
+    "CapCut_export": true,
+    "export_quality": "High quality"
+  },
+  "final_visual_samples_checked": true,
+  "capcut_project_replaced": true,
+  "capcut_word_captions": 141,
+  "capcut_SFX": 10,
+  "capcut_transitions": 6
+}

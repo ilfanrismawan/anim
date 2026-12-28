@@ -7,7 +7,7 @@ description: Automatically rent a cost-effective Vast.ai GPU instance, render Bl
 
 This skill automates the full lifecycle: **Search → Create → Setup → Upload → Parallel Render → Download → Auto-Destroy**.
 
-> `<project>/assets` and other old asset paths are junctions into `Assets/` (single library). Plain `tar` packs a junction as an empty link: use `tools/vast_render/make_bundle.sh` (packs textures into the scenes) or `tar -h`. Never `rm -rf` those paths.
+> Projects live in `video/<name>/`; every script in `tools/vast_render/` accepts `<name>` or `video/<name>`, bundles use the bare `<name>`, and bundles/logs go to `hasil/exports/`. `video/<name>/assets` and other old asset paths are junctions into `Assets/` (single library). Plain `tar` packs a junction as an empty link: use `tools/vast_render/make_bundle.sh` (packs textures into the scenes) or `tar -h`. Never `rm -rf` those paths.
 
 ## Prerequisites
 - `VAST_API_KEY` is stored in Windows User environment variables.

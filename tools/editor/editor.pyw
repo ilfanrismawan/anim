@@ -61,7 +61,7 @@ from tampilan import (identitas_taskbar, milik_jendela, AKSEN, DASAR, F_AUDIO, F
 AUDIO_EXT = {".mp3", ".wav", ".m4a", ".ogg", ".flac", ".aac", ".wma", ".opus"}
 VIDEO_EXT = {".mp4", ".mov", ".mkv", ".webm", ".avi", ".m4v"}
 TEKS_EXT = {".srt", ".ass", ".ssa"}
-IMPOR = AKAR / "video-impor"
+IMPOR = AKAR / "hasil/video-impor"
 TEMPLATE = Path(__file__).resolve().parent / "template_subtitle"
 
 FPS = 24
@@ -3348,7 +3348,7 @@ class App(tk.Tk):
     def cari_proyek():
         """Semua project di repo, yang terakhir diubah paling atas."""
         L = []
-        for p in (*AKAR.glob("*/postproduction/proyek.json"), *IMPOR.glob("*/postproduction/proyek.json")):
+        for p in (*AKAR.glob("video/*/postproduction/proyek.json"), *IMPOR.glob("*/postproduction/proyek.json")):
             try:
                 L.append((-p.stat().st_mtime, p.parents[1]))
             except OSError:                                    # sedang diganti

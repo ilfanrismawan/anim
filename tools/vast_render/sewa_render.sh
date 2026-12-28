@@ -2,11 +2,11 @@
 # Sewa 1 GPU -> unggah -> render -> unduh + cek -> HAPUS GPU, satu perintah (dari PC, Git Bash).
 #   bash tools/vast_render/sewa_render.sh <bundle.tar> <proyek> <shot> [<shot> ...]
 # GPU SELALU dihapus saat skrip keluar: selesai, gagal, menganggur +-4 menit, atau lewat BATAS detik.
-# MP4 masuk ke <proyek>/renders/baru/ (tidak menimpa renders/final). Dipakai pertama kali 24 Des 2026.
+# MP4 masuk ke video/<proyek>/renders/baru/ (tidak menimpa renders/final). Dipakai pertama kali 24 Des 2026.
 # Blender diunduh 16 jalur sekaligus (unduh_blender.sh). Jangan matikan paksa skrip ini (kill -9): GPU tidak terhapus.
 # Env: BATAS=2700 PARALLEL=${PARALLEL:-3} CRF=${CRF:-14} HARGA=0.30
 T="$(cd "$(dirname "$0")" && pwd)"; cd "$T/../.."; [ $# -ge 3 ] || { echo "usage: sewa_render.sh <bundle.tar> <proyek> <shot...>"; exit 2; }
-TAR="$1"; P="$2"; shift 2; SH="$*"; export PYTHONUTF8=1 PYTHONIOENCODING=utf-8; ID=""; BARU=$P/renders/baru; mkdir -p $BARU
+TAR="$1"; P="${2#video/}"; shift 2; SH="$*"; export PYTHONUTF8=1 PYTHONIOENCODING=utf-8; ID=""; BARU=video/$P/renders/baru; mkdir -p $BARU
 say(){ echo "[$(date +%T)] $*"; }
 hapus(){ [ -n "$ID" ] && for k in 1 2 3 4 5; do vastai destroy instance $ID -y >/dev/null 2>&1; sleep 3; vastai show instances --raw 2>/dev/null | grep -q "\"id\": $ID" || { say "GPU $ID DIHAPUS"; ID=""; return; }; done; [ -n "$ID" ] && say "BAHAYA: GPU $ID BELUM TERHAPUS"; }
 trap hapus EXIT; trap 'exit 1' INT TERM

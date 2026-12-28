@@ -1,5 +1,5 @@
 # Aset 3D Tukang Ledeng
-Blender 5.2, Eevee, 1080x1920, 60 fps. Tekstur di `tex/ui/` (path relatif). Bangun ulang dari folder `tukang-ledeng`: `python scripts/make_ui.py`, lalu `bash qa/bangun.sh tokoh prop halaman jalan_london koridor potongan_rumah potongan_pipa rumah_lama sel kantor_polisi`. Kantor polisi butuh `disket-btk/assets/`; maneh butuh `Assets/characters/CHR_Seri.blend`.
+Blender 5.2, Eevee, 1080x1920, 60 fps. Tekstur di `tex/ui/` (path relatif). Bangun ulang dari folder `tukang-ledeng`: `python scripts/make_ui.py`, lalu `bash qa/bangun.sh tokoh prop halaman jalan_london koridor potongan_rumah potongan_pipa rumah_lama sel kantor_polisi`. Kantor polisi butuh `video/disket-btk/assets/`; maneh butuh `Assets/characters/CHR_Seri.blend`.
 
 | File | Isi | Shot |
 |---|---|---|

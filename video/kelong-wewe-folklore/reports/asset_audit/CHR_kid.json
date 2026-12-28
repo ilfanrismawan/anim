@@ -1,0 +1,2662 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "blend_path": "D:\\Anim\\video\\ketindihan\\assets\\CHR_kid.blend",
+  "scenes": [
+    "Scene"
+  ],
+  "collections": [
+    "CHR_kid"
+  ],
+  "objects": [
+    {
+      "name": "ANCHOR_Brainstem",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -0.21,
+        -0.015
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_Chest",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -0.08,
+        0.09
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_Diaphragm",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -0.16,
+        0.0
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_EyeL",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.043,
+        -0.128,
+        0.12
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_Forehead",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -0.08,
+        0.125
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_HandL",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.002574,
+        -0.009421,
+        -0.005442
+      ],
+      "rotation_euler": [
+        1.624334,
+        -0.17636,
+        0.167206
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_HandR",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.002574,
+        -0.009421,
+        -0.005442
+      ],
+      "rotation_euler": [
+        1.624334,
+        0.17636,
+        -0.167206
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_HeadCenter",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -0.14,
+        0.0
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_Mouth",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -0.195,
+        0.12
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_ThighL",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.000923,
+        -0.128238,
+        -0.045368
+      ],
+      "rotation_euler": [
+        1.61215,
+        -0.017356,
+        0.016653
+      ],
+      "scale": [
+        1.0,
+        0.999999,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Ankle.L",
+      "type": "MESH",
+      "dimensions": [
+        0.06,
+        0.06,
+        0.07
+      ],
+      "location": [
+        0.0,
+        -0.014988,
+        0.0006
+      ],
+      "rotation_euler": [
+        1.530818,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.03,
+        0.03,
+        0.035
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Ankle.R",
+      "type": "MESH",
+      "dimensions": [
+        0.06,
+        0.06,
+        0.07
+      ],
+      "location": [
+        0.0,
+        -0.014988,
+        0.0006
+      ],
+      "rotation_euler": [
+        1.530818,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        0.03,
+        0.03,
+        0.035
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Brow.L",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.012,
+        0.011
+      ],
+      "location": [
+        0.043,
+        -0.104,
+        1.062
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.02,
+        0.006,
+        0.0055
+      ],
+      "parent": "KID_BrowPivot.L",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Brow.R",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.012,
+        0.011
+      ],
+      "location": [
+        -0.043,
+        -0.104,
+        1.062
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.02,
+        0.006,
+        0.0055
+      ],
+      "parent": "KID_BrowPivot.R",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_BrowPivot.L",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.043,
+        -0.104,
+        1.062
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_BrowPivot.L_Socket",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_BrowPivot.L_Socket",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.043,
+        -0.088,
+        0.104
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_BrowPivot.R",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.043,
+        -0.104,
+        1.062
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_BrowPivot.R_Socket",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_BrowPivot.R_Socket",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.043,
+        -0.088,
+        0.104
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Button0",
+      "type": "MESH",
+      "dimensions": [
+        0.016,
+        0.008,
+        0.016
+      ],
+      "location": [
+        0.0,
+        -0.04,
+        0.088
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Button1",
+      "type": "MESH",
+      "dimensions": [
+        0.016,
+        0.008,
+        0.016
+      ],
+      "location": [
+        0.0,
+        -0.1,
+        0.088
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Button2",
+      "type": "MESH",
+      "dimensions": [
+        0.016,
+        0.008,
+        0.016
+      ],
+      "location": [
+        0.0,
+        -0.16,
+        0.088
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Catchlight.L",
+      "type": "MESH",
+      "dimensions": [
+        0.007,
+        0.0024,
+        0.007
+      ],
+      "location": [
+        0.035,
+        -0.121,
+        1.031
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.0035,
+        0.0012,
+        0.0035
+      ],
+      "parent": "KID_EyePivot.L",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Catchlight.R",
+      "type": "MESH",
+      "dimensions": [
+        0.007,
+        0.0024,
+        0.007
+      ],
+      "location": [
+        -0.051,
+        -0.121,
+        1.031
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.0035,
+        0.0012,
+        0.0035
+      ],
+      "parent": "KID_EyePivot.R",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Collar",
+      "type": "MESH",
+      "dimensions": [
+        0.128,
+        0.128,
+        0.028
+      ],
+      "location": [
+        0.0,
+        0.025,
+        0.0
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Ear.L",
+      "type": "MESH",
+      "dimensions": [
+        0.024,
+        0.048,
+        0.06
+      ],
+      "location": [
+        0.121,
+        -0.15,
+        0.0
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.012,
+        0.024,
+        0.03
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Ear.R",
+      "type": "MESH",
+      "dimensions": [
+        0.024,
+        0.048,
+        0.06
+      ],
+      "location": [
+        -0.121,
+        -0.15,
+        0.0
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.012,
+        0.024,
+        0.03
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Elbow.L",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.09
+      ],
+      "location": [
+        0.0,
+        -0.161555,
+        0.0
+      ],
+      "rotation_euler": [
+        1.616768,
+        -0.13107,
+        0.125194
+      ],
+      "scale": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Elbow.R",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.09
+      ],
+      "location": [
+        -0.0,
+        -0.161555,
+        0.0
+      ],
+      "rotation_euler": [
+        1.616768,
+        0.13107,
+        -0.125194
+      ],
+      "scale": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Eye.L",
+      "type": "MESH",
+      "dimensions": [
+        0.052,
+        0.052,
+        0.052
+      ],
+      "location": [
+        0.043,
+        -0.094,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.026,
+        0.026,
+        0.026
+      ],
+      "parent": "KID_EyePivot.L",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Eye.R",
+      "type": "MESH",
+      "dimensions": [
+        0.052,
+        0.052,
+        0.052
+      ],
+      "location": [
+        -0.043,
+        -0.094,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.026,
+        0.026,
+        0.026
+      ],
+      "parent": "KID_EyePivot.R",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_EyePivot.L",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.043,
+        -0.094,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_EyePivot.L_Socket",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_EyePivot.L_Socket",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.043,
+        -0.128,
+        0.094
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_EyePivot.R",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.043,
+        -0.094,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_EyePivot.R_Socket",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_EyePivot.R_Socket",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.043,
+        -0.128,
+        0.094
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Finger1.L",
+      "type": "MESH",
+      "dimensions": [
+        0.0124,
+        0.0124,
+        0.035549
+      ],
+      "location": [
+        -0.0,
+        -0.015604,
+        -0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.0062,
+        0.0062,
+        0.017774
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Finger1.R",
+      "type": "MESH",
+      "dimensions": [
+        0.0124,
+        0.0124,
+        0.035549
+      ],
+      "location": [
+        0.0,
+        -0.015604,
+        -0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.0062,
+        0.0062,
+        0.017774
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Finger2.L",
+      "type": "MESH",
+      "dimensions": [
+        0.0124,
+        0.0124,
+        0.041515
+      ],
+      "location": [
+        0.0,
+        -0.018588,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.0062,
+        0.0062,
+        0.020758
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Finger2.R",
+      "type": "MESH",
+      "dimensions": [
+        0.0124,
+        0.0124,
+        0.041515
+      ],
+      "location": [
+        -0.0,
+        -0.018588,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.0062,
+        0.0062,
+        0.020758
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Finger3.L",
+      "type": "MESH",
+      "dimensions": [
+        0.0124,
+        0.0124,
+        0.041515
+      ],
+      "location": [
+        0.0,
+        -0.018588,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.0062,
+        0.0062,
+        0.020758
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Finger3.R",
+      "type": "MESH",
+      "dimensions": [
+        0.0124,
+        0.0124,
+        0.041515
+      ],
+      "location": [
+        -0.0,
+        -0.018588,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.0062,
+        0.0062,
+        0.020758
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Finger4.L",
+      "type": "MESH",
+      "dimensions": [
+        0.0124,
+        0.0124,
+        0.035549
+      ],
+      "location": [
+        0.0,
+        -0.015604,
+        -0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.0062,
+        0.0062,
+        0.017774
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Finger4.R",
+      "type": "MESH",
+      "dimensions": [
+        0.0124,
+        0.0124,
+        0.035549
+      ],
+      "location": [
+        0.0,
+        -0.015604,
+        -0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.0062,
+        0.0062,
+        0.017774
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Foot.L",
+      "type": "MESH",
+      "dimensions": [
+        0.07,
+        0.15,
+        0.06
+      ],
+      "location": [
+        0.0,
+        -0.061327,
+        0.022114
+      ],
+      "rotation_euler": [
+        2.718738,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.035,
+        0.075,
+        0.03
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Foot.R",
+      "type": "MESH",
+      "dimensions": [
+        0.07,
+        0.15,
+        0.06
+      ],
+      "location": [
+        0.0,
+        -0.061327,
+        0.022114
+      ],
+      "rotation_euler": [
+        2.718738,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        0.035,
+        0.075,
+        0.03
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Forearm.L",
+      "type": "MESH",
+      "dimensions": [
+        0.086,
+        0.086,
+        0.191655
+      ],
+      "location": [
+        0.0,
+        -0.080778,
+        -0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.043,
+        0.043,
+        0.095827
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Forearm.R",
+      "type": "MESH",
+      "dimensions": [
+        0.086,
+        0.086,
+        0.191655
+      ],
+      "location": [
+        -0.0,
+        -0.080778,
+        -0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.043,
+        0.043,
+        0.095827
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Hair",
+      "type": "MESH",
+      "dimensions": [
+        0.283898,
+        0.264561,
+        0.212307
+      ],
+      "location": [
+        0.0,
+        -0.128,
+        -0.008
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Head",
+      "type": "MESH",
+      "dimensions": [
+        0.244,
+        0.236,
+        0.26
+      ],
+      "location": [
+        0.0,
+        -0.14,
+        0.0
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.122,
+        0.118,
+        0.13
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Iris.L",
+      "type": "MESH",
+      "dimensions": [
+        0.027,
+        0.012,
+        0.027
+      ],
+      "location": [
+        0.043,
+        -0.1154,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.0135,
+        0.006,
+        0.0135
+      ],
+      "parent": "KID_EyePivot.L",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Iris.R",
+      "type": "MESH",
+      "dimensions": [
+        0.027,
+        0.012,
+        0.027
+      ],
+      "location": [
+        -0.043,
+        -0.1154,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.0135,
+        0.006,
+        0.0135
+      ],
+      "parent": "KID_EyePivot.R",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Knee.L",
+      "type": "MESH",
+      "dimensions": [
+        0.116,
+        0.116,
+        0.116
+      ],
+      "location": [
+        0.0,
+        -0.2502,
+        -0.0
+      ],
+      "rotation_euler": [
+        1.530818,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.058,
+        0.058,
+        0.058
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Knee.R",
+      "type": "MESH",
+      "dimensions": [
+        0.116,
+        0.116,
+        0.116
+      ],
+      "location": [
+        0.0,
+        -0.2502,
+        -0.0
+      ],
+      "rotation_euler": [
+        1.530818,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        0.058,
+        0.058,
+        0.058
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Lash.L",
+      "type": "MESH",
+      "dimensions": [
+        0.060052,
+        0.02056,
+        0.004503
+      ],
+      "location": [
+        0.043,
+        -0.094,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_LidPivot.L",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Lash.R",
+      "type": "MESH",
+      "dimensions": [
+        0.060052,
+        0.02056,
+        0.004503
+      ],
+      "location": [
+        -0.043,
+        -0.094,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_LidPivot.R",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Lid.L",
+      "type": "MESH",
+      "dimensions": [
+        0.0598,
+        0.0598,
+        0.030145
+      ],
+      "location": [
+        0.043,
+        -0.094,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_LidPivot.L",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Lid.R",
+      "type": "MESH",
+      "dimensions": [
+        0.0598,
+        0.0598,
+        0.030145
+      ],
+      "location": [
+        -0.043,
+        -0.094,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_LidPivot.R",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_LidPivot.L",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.043,
+        -0.094,
+        1.022
+      ],
+      "rotation_euler": [
+        -0.9,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_LidPivot.L_Socket",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_LidPivot.L_Socket",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.043,
+        -0.128,
+        0.094
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_LidPivot.R",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.043,
+        -0.094,
+        1.022
+      ],
+      "rotation_euler": [
+        -0.9,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_LidPivot.R_Socket",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_LidPivot.R_Socket",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -0.043,
+        -0.128,
+        0.094
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Mouth",
+      "type": "MESH",
+      "dimensions": [
+        0.044,
+        0.016,
+        0.012
+      ],
+      "location": [
+        0.0,
+        -0.195,
+        0.112
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.022,
+        0.008,
+        0.006
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Nail1.L",
+      "type": "MESH",
+      "dimensions": [
+        0.007,
+        0.009,
+        0.012
+      ],
+      "location": [
+        0.004404,
+        -0.005703,
+        -0.000268
+      ],
+      "rotation_euler": [
+        1.662736,
+        -0.070483,
+        0.064288
+      ],
+      "scale": [
+        0.0035,
+        0.0045,
+        0.006
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Nail1.R",
+      "type": "MESH",
+      "dimensions": [
+        0.007,
+        0.009,
+        0.012
+      ],
+      "location": [
+        -0.004404,
+        -0.005703,
+        -0.000268
+      ],
+      "rotation_euler": [
+        1.662736,
+        0.070483,
+        -0.064288
+      ],
+      "scale": [
+        0.0035,
+        0.0045,
+        0.006
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Nail2.L",
+      "type": "MESH",
+      "dimensions": [
+        0.007,
+        0.009,
+        0.012
+      ],
+      "location": [
+        0.004337,
+        -0.005757,
+        -0.000232
+      ],
+      "rotation_euler": [
+        1.648557,
+        -0.058279,
+        0.053917
+      ],
+      "scale": [
+        0.0035,
+        0.0045,
+        0.006
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Nail2.R",
+      "type": "MESH",
+      "dimensions": [
+        0.007,
+        0.009,
+        0.012
+      ],
+      "location": [
+        -0.004337,
+        -0.005757,
+        -0.000232
+      ],
+      "rotation_euler": [
+        1.648557,
+        0.058279,
+        -0.053917
+      ],
+      "scale": [
+        0.0035,
+        0.0045,
+        0.006
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Nail3.L",
+      "type": "MESH",
+      "dimensions": [
+        0.007,
+        0.009,
+        0.012
+      ],
+      "location": [
+        0.004337,
+        -0.005757,
+        -0.000232
+      ],
+      "rotation_euler": [
+        1.648557,
+        -0.058279,
+        0.053917
+      ],
+      "scale": [
+        0.0035,
+        0.0045,
+        0.006
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Nail3.R",
+      "type": "MESH",
+      "dimensions": [
+        0.007,
+        0.009,
+        0.012
+      ],
+      "location": [
+        -0.004337,
+        -0.005757,
+        -0.000232
+      ],
+      "rotation_euler": [
+        1.648557,
+        0.058279,
+        -0.053917
+      ],
+      "scale": [
+        0.0035,
+        0.0045,
+        0.006
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Nail4.L",
+      "type": "MESH",
+      "dimensions": [
+        0.007,
+        0.009,
+        0.012
+      ],
+      "location": [
+        0.004404,
+        -0.005703,
+        -0.000268
+      ],
+      "rotation_euler": [
+        1.662736,
+        -0.070483,
+        0.064288
+      ],
+      "scale": [
+        0.0035,
+        0.0045,
+        0.006
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Nail4.R",
+      "type": "MESH",
+      "dimensions": [
+        0.007,
+        0.009,
+        0.012
+      ],
+      "location": [
+        -0.004404,
+        -0.005703,
+        -0.000268
+      ],
+      "rotation_euler": [
+        1.662736,
+        0.070483,
+        -0.064288
+      ],
+      "scale": [
+        0.0035,
+        0.0045,
+        0.006
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Neck",
+      "type": "MESH",
+      "dimensions": [
+        0.08,
+        0.08,
+        0.09
+      ],
+      "location": [
+        0.0,
+        0.005,
+        0.0
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.04,
+        0.04,
+        0.045
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Nose",
+      "type": "MESH",
+      "dimensions": [
+        0.028,
+        0.024,
+        0.03
+      ],
+      "location": [
+        0.0,
+        -0.155,
+        0.12
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.014,
+        0.012,
+        0.015
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Palm.L",
+      "type": "MESH",
+      "dimensions": [
+        0.032,
+        0.06,
+        0.06
+      ],
+      "location": [
+        -0.000316,
+        -0.025642,
+        0.002897
+      ],
+      "rotation_euler": [
+        1.624334,
+        -0.17636,
+        0.167206
+      ],
+      "scale": [
+        0.016,
+        0.03,
+        0.03
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Palm.R",
+      "type": "MESH",
+      "dimensions": [
+        0.032,
+        0.06,
+        0.06
+      ],
+      "location": [
+        0.000316,
+        -0.025642,
+        0.002897
+      ],
+      "rotation_euler": [
+        1.624334,
+        0.17636,
+        -0.167206
+      ],
+      "scale": [
+        0.016,
+        0.03,
+        0.03
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Pelvis",
+      "type": "MESH",
+      "dimensions": [
+        0.23,
+        0.17,
+        0.17
+      ],
+      "location": [
+        0.0,
+        -0.04,
+        0.0
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.115,
+        0.085,
+        0.085
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Pupil.L",
+      "type": "MESH",
+      "dimensions": [
+        0.0136,
+        0.012,
+        0.0136
+      ],
+      "location": [
+        0.043,
+        -0.116,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.0068,
+        0.006,
+        0.0068
+      ],
+      "parent": "KID_EyePivot.L",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Pupil.R",
+      "type": "MESH",
+      "dimensions": [
+        0.0136,
+        0.012,
+        0.0136
+      ],
+      "location": [
+        -0.043,
+        -0.116,
+        1.022
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.0068,
+        0.006,
+        0.0068
+      ],
+      "parent": "KID_EyePivot.R",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Rig",
+      "type": "ARMATURE",
+      "dimensions": [
+        0.4,
+        0.117,
+        1.125
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "KID_Root",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": [
+        "height_m",
+        "style",
+        "breath",
+        "mouth_open",
+        "eyes_open",
+        "eye_look_x",
+        "eye_look_y",
+        "brow_worry",
+        "lying_howto"
+      ]
+    },
+    {
+      "name": "KID_Shin.L",
+      "type": "MESH",
+      "dimensions": [
+        0.108,
+        0.108,
+        0.23805
+      ],
+      "location": [
+        0.0,
+        -0.15008,
+        0.000999
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.054,
+        0.054,
+        0.119025
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Shin.R",
+      "type": "MESH",
+      "dimensions": [
+        0.108,
+        0.108,
+        0.23805
+      ],
+      "location": [
+        0.0,
+        -0.15008,
+        0.000999
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.054,
+        0.054,
+        0.119025
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Shoulder.L",
+      "type": "MESH",
+      "dimensions": [
+        0.104,
+        0.104,
+        0.104
+      ],
+      "location": [
+        -0.0,
+        -0.173853,
+        0.0
+      ],
+      "rotation_euler": [
+        1.473091,
+        -0.187242,
+        0.206362
+      ],
+      "scale": [
+        0.052,
+        0.052,
+        0.052
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Shoulder.R",
+      "type": "MESH",
+      "dimensions": [
+        0.104,
+        0.104,
+        0.104
+      ],
+      "location": [
+        0.0,
+        -0.173853,
+        0.0
+      ],
+      "rotation_euler": [
+        1.473091,
+        0.187242,
+        -0.206362
+      ],
+      "scale": [
+        0.052,
+        0.052,
+        0.052
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Thigh.L",
+      "type": "MESH",
+      "dimensions": [
+        0.124,
+        0.124,
+        0.283642
+      ],
+      "location": [
+        -0.0,
+        -0.120121,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.062,
+        0.062,
+        0.141821
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Thigh.R",
+      "type": "MESH",
+      "dimensions": [
+        0.124,
+        0.124,
+        0.283642
+      ],
+      "location": [
+        0.0,
+        -0.120121,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.062,
+        0.062,
+        0.141821
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Thumb.L",
+      "type": "MESH",
+      "dimensions": [
+        0.015,
+        0.015,
+        0.037746
+      ],
+      "location": [
+        0.0,
+        -0.016248,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.0075,
+        0.0075,
+        0.018873
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Thumb.R",
+      "type": "MESH",
+      "dimensions": [
+        0.015,
+        0.015,
+        0.037746
+      ],
+      "location": [
+        0.0,
+        -0.016248,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.0075,
+        0.0075,
+        0.018873
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Torso",
+      "type": "MESH",
+      "dimensions": [
+        0.25,
+        0.18,
+        0.3
+      ],
+      "location": [
+        0.0,
+        -0.11,
+        0.0
+      ],
+      "rotation_euler": [
+        -1.570796,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.125,
+        0.09,
+        0.15
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_UpperArm.L",
+      "type": "MESH",
+      "dimensions": [
+        0.094,
+        0.094,
+        0.206753
+      ],
+      "location": [
+        -0.0,
+        -0.086927,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.047,
+        0.047,
+        0.103377
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_UpperArm.R",
+      "type": "MESH",
+      "dimensions": [
+        0.094,
+        0.094,
+        0.206753
+      ],
+      "location": [
+        0.0,
+        -0.086927,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.047,
+        0.047,
+        0.103377
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Wrist.L",
+      "type": "MESH",
+      "dimensions": [
+        0.044,
+        0.036,
+        0.044
+      ],
+      "location": [
+        -0.000877,
+        -0.056117,
+        0.000263
+      ],
+      "rotation_euler": [
+        1.624334,
+        -0.17636,
+        0.167206
+      ],
+      "scale": [
+        0.022,
+        0.018,
+        0.022
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "KID_Wrist.R",
+      "type": "MESH",
+      "dimensions": [
+        0.044,
+        0.036,
+        0.044
+      ],
+      "location": [
+        0.000877,
+        -0.056117,
+        0.000263
+      ],
+      "rotation_euler": [
+        1.624334,
+        0.17636,
+        -0.167206
+      ],
+      "scale": [
+        0.022,
+        0.018,
+        0.022
+      ],
+      "parent": "KID_Rig",
+      "collections": [
+        "CHR_kid"
+      ],
+      "custom_properties": []
+    }
+  ],
+  "missing_images": []
+}

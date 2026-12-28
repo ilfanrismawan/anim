@@ -6,7 +6,7 @@ data_sources:
   - "data/2026-12-08/*.csv"
   - "data/2026-12-08/Screenshot 2026-12-08 *.png"
   - "transcript howcome/*.txt (6 naskah: mesin tik, palu diesel, pompa angguk, yakhchal, Matmata, menara tsunami)"
-  - "naskah sendiri: ketindihan/, kesurupan-massal-sekolah/, ngaca-peuting/ (SRT verbatim), hypnic-jerk/vo_timestamps.txt"
+  - "naskah sendiri: video/ketindihan/, video/kesurupan-massal-sekolah/, video/ngaca-peuting/ (SRT verbatim), video/hypnic-jerk/vo_timestamps.txt"
 supersedes_partially: "2026-12-howcome-benchmark-and-channel-audit.md (bagian 4 Diagnosis)"
 ---
 

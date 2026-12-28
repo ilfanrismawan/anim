@@ -15,7 +15,7 @@ set -uo pipefail
 cd "$(dirname "$0")/../.."
 IP="$1"; PORT="$2"; SHOTS_ARG="$3"; shift 3
 BUNDLES=(); while [ $# -gt 0 ] && [ "$1" != "--" ]; do BUNDLES+=("$1"); shift; done; shift
-PROJS="$*"; [ -n "$PROJS" ] && [ ${#BUNDLES[@]} -gt 0 ] || { echo "usage: lihat kepala skrip"; exit 2; }
+PROJS=$(for x in "$@"; do x="${x#video/}"; echo -n "${x%/} "; done); [ -n "$PROJS" ] && [ ${#BUNDLES[@]} -gt 0 ] || { echo "usage: lihat kepala skrip"; exit 2; }
 O=(-p "$PORT" -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20 -o ServerAliveInterval=30)
 r() { for k in 1 2 3 4 5; do ssh -n "${O[@]}" "root@$IP" "$@" 2>/dev/null && return 0; sleep 15; done; return 1; }   # SSH host bisa putus sesaat
 up() { for k in 1 2 3; do scp -q -P "$PORT" -o StrictHostKeyChecking=accept-new "$@" "root@$IP:/workspace/" && return 0; sleep 15; done; return 1; }

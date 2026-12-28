@@ -1,6 +1,6 @@
 import bpy, os
 from mathutils import Vector
-ROOT=r'D:\Anim\foto-continuity-set-horor'; ASSET=os.path.join(ROOT,'assets'); PRE=os.path.join(ROOT,'previews')
+ROOT=r'D:\Anim\video\foto-continuity-set-horor'; ASSET=os.path.join(ROOT,'assets'); PRE=os.path.join(ROOT,'previews')
 source=os.path.join(ASSET,'film_set_morning_whisper.blend')
 phone_file=os.path.join(ASSET,'phone_photo_reveal.blend')
 out=os.path.join(ASSET,'film_set_phone_reveal_insert.blend')

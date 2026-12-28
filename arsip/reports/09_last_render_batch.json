@@ -1,0 +1,44 @@
+{
+  "preset": "DRAFT",
+  "dimensions": [
+    270,
+    480
+  ],
+  "results": [
+    {
+      "frame": 1,
+      "seconds": 5.011397499998566,
+      "path": "D:\\Anim\\arsip\\previews\\09_clean_checks\\clean_0001.png"
+    },
+    {
+      "frame": 435,
+      "seconds": 4.592650400009006,
+      "path": "D:\\Anim\\arsip\\previews\\09_clean_checks\\clean_0435.png"
+    },
+    {
+      "frame": 688,
+      "seconds": 5.1585139999806415,
+      "path": "D:\\Anim\\arsip\\previews\\09_clean_checks\\clean_0688.png"
+    },
+    {
+      "frame": 937,
+      "seconds": 5.812546700006351,
+      "path": "D:\\Anim\\arsip\\previews\\09_clean_checks\\clean_0937.png"
+    },
+    {
+      "frame": 1149,
+      "seconds": 4.65825509998831,
+      "path": "D:\\Anim\\arsip\\previews\\09_clean_checks\\clean_1149.png"
+    },
+    {
+      "frame": 1237,
+      "seconds": 4.521161299984669,
+      "path": "D:\\Anim\\arsip\\previews\\09_clean_checks\\clean_1237.png"
+    },
+    {
+      "frame": 1686,
+      "seconds": 4.0304495000164025,
+      "path": "D:\\Anim\\arsip\\previews\\09_clean_checks\\clean_1686.png"
+    }
+  ]
+}

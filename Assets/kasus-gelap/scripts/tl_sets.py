@@ -251,7 +251,7 @@ def sel():
 
 # ------------------------------------------------------------ 8. kantor polisi (ubahan disket-btk)
 def kantor_polisi():
-    bpy.ops.wm.open_mainfile(filepath=r"D:\Anim\disket-btk\assets\SET_kantor_polisi.blend"); D = bpy.data; c, l = D.collections["SET_KantorPolisi"], D.collections["LGT_KantorPolisi"]
+    bpy.ops.wm.open_mainfile(filepath=r"D:\Anim\video\disket-btk\assets\SET_kantor_polisi.blend"); D = bpy.data; c, l = D.collections["SET_KantorPolisi"], D.collections["LGT_KantorPolisi"]
     for r in ("KOMPUTER_Root", "PRINTER_Root", "TELEPON_Root", "KALENDER_Root", "KOPI_Root", "KursiManeh"):
         o = D.objects.get(r); [D.objects.remove(k) for k in ([*o.children_recursive, o] if o else [])]
     for o in [q for q in D.objects if q.type == "CAMERA" or q.name.startswith(("Papan_Siluet", "Papan_PakuSiluet", "ANCHOR_", "LGT_LayarCCTV"))]: D.objects.remove(o)

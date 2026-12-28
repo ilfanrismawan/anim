@@ -1,0 +1,26 @@
+{
+ "time": "2026-11-23T21:03:20",
+ "run": "bench_lora_v1_kitch_01",
+ "iter": 3,
+ "prompt": "a ceramic teapot with a spout, a handle and a lid",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\nimport math\n\nroot = am3d.new_asset(\"CeramicTeapot\")\n\n# Teapot body\nbody_mat = am3d.mat_ceramic(\"BodyCeramic\")\nteapot_body = am3d.vessel(\"Body\", radius=0.15, height=0.25, wall=0.004, loc=(0, 0, 0), mat=body_mat)\n\n# Teapot spout\nspout_mat = am3d.mat_ceramic(\"SpoutCeramic\")\nteapot_spout = am3d.arc(\"Spout\", center=(0.15, -0.2, 0.125), radius=0.02, thickness=0.004, start_deg=-90, end_deg=0, plane='XZ', mat=spout_mat)\nam3d.attach(teapot_spout, teapot_body)\n\n# Teapot handle\nhandle_mat = am3d.mat_ceramic(\"HandleCeramic\")\nteapot_handle = am3d.arc(\"Handle\", center=(0.15, -0.2, 0.1), radius=0.01, thickness=0.004, start_deg=-90, end_deg=0, plane='XZ', mat=handle_mat)\nam3d.attach(teapot_handle, teapot_body)\n\n# Teapot lid\nlid_mat = am3d.mat_ceramic(\"LidCeramic\")\nteapot_lid = am3d.vessel(\"Lid\", radius=0.125, height=0.05, wall=0.004, loc=(0, 0, 0.275), mat=lid_mat)\nam3d.attach(teapot_lid, teapot_body)\n\n# Adjust proportions and shape\nteapot_body.scale = (1.05, 1.05, 1.05)  # Slightly increase size to make it more realistic\n\n# Add design elements\nteapot_spout.rotation_euler[2] = math.radians(30)  # Rotate spout slightly for a more natural look\nteapot_handle.rotation_euler[2] = math.radians(-30)  # Rotate handle slightly for a more natural look\n\n# Adjust lighting and shadows\nbpy.context.scene.world.use_nodes = True\nnodes = bpy.context.scene.world.node_tree.nodes\nlinks = bpy.context.scene.world.node_tree.links\nfor node in nodes:\n    if node.type == 'OUTPUT_WORLD':\n        links.remove(node.inputs['Surface'].links[0])\n        light_node = nodes.new('ShaderNodeEmission')\n        light_node.location = (-200, 0)\n        light_node.inputs['Color'].default_value = (1.0, 1.0, 1.0, 1.0)\n        light_node.inputs['Strength'].default_value = 5.0\n        links.new(light_node.outputs['Emission'], node.inputs['Surface'])\n        break\n\n# Finalize\nam3d.finish()",
+ "guard_problems": [],
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_01\\iter_03\\asset.py\", line 33, in <module>\n    bpy.context.scene.world.use_nodes = True\n    ^^^\nNameError: name 'bpy' is not defined\n",
+ "checks": {},
+ "critique": {
+  "issues": [],
+  "fixes": [],
+  "source": "none (did not run)"
+ },
+ "score": 0.0,
+ "renders": [],
+ "review_sheet": null,
+ "feedback": "The script failed in Blender:\nTraceback (most recent call last):\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_01\\iter_03\\asset.py\", line 33, in <module>\n    bpy.context.scene.world.use_nodes = True\n    ^^^\nNameError: name 'bpy' is not defined\n\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 29.3
+}

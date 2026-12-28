@@ -11,7 +11,7 @@ Aset baru kedua sesuai urutan PAD → TX → RX. Tahap ini hanya **kumparan pema
 - `validation.json`: hasil pemeriksaan setelah file hasil dibuka ulang.
 - `sources_before.json`: hash sumber sebelum produksi untuk dibandingkan saat validasi.
 - `asset_manifest.json`: manifest aset ini; tidak menimpa manifest lama.
-- Skrip bpy: `D:/Anim/scripts/build_wireless_tx_v001.py`.
+- Skrip bpy: `D:/Anim/arsip/scripts/build_wireless_tx_v001.py`.
 
 Root **`WC_TX_Root`** berada pada pusat backing, XY sebagai bidang kumparan, +Z sebagai arah permukaan pengisian. Root dan anchor merupakan kontrol transform biasa, belum ada rig/animasi perilaku. Collection anak: `WC_TX_Winding`, `WC_TX_Support`, `WC_TX_DriverConcept`, `WC_TX_Anchors`.
 

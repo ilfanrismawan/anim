@@ -1,7 +1,7 @@
 # Research Notes — Episode Pocong: Asal-Usul Wedon, Tali Kafan, & Kostum Film
 
 ## 1. Pilihan Topik & Alasan Edukatif
-Melanjutkan seri folklor Nusantara dari `d:\Anim\banaspati-folklore\research\`, topik **Pocong** (skor 4.40 / 5, status `verified`) dipilih karena sangat akrab bagi penonton Indonesia dan menyimpan tiga lapisan fakta menarik yang jarang dijelaskan bersama secara ramah anak:
+Melanjutkan seri folklor Nusantara dari `d:\Anim\video\banaspati-folklore\research\`, topik **Pocong** (skor 4.40 / 5, status `verified`) dipilih karena sangat akrab bagi penonton Indonesia dan menyimpan tiga lapisan fakta menarik yang jarang dijelaskan bersama secara ramah anak:
 1. **Lapisan Adab/Fikih Islam**: Tali pengikat kain kafan dipasang semata-mata agar kain rapi dan tidak bergeser saat jenazah diangkat ke liang kubur. Setelah diletakkan di liang lahat, melepas tali hukumnya **sunnah** sebagai adab dan bentuk harapan baik (*tafa'ul*). Jika terlewat pun penguburan tetap sah dan kuburan tidak perlu dibongkar; mitos "bangkit jadi pocong karena tali lupa dilepas" adalah khurafat.
 2. **Lapisan Folklor Jawa (*Wedon*)**: Jauh sebelum sinema modern, tradisi lisan Jawa mengenal roh berkain putih bernama **wedon** (dikaji Suwardi Endraswara dan dirujuk *Historia.id*). Dalam cerita lama, *wedon* justru diceritakan **melayang** atau berdiri kaku, bukan melompat.
 3. **Lapisan Sejarah Film Horor**: Gerakan **melompat-lompat** lahir karena alasan praktis produksi film — aktor yang dibalut kain kafan sempit dengan kaki terikat tidak bisa melangkah bebas sehingga harus melompat di depan kamera. Pasca-Reformasi 1998 dan gelombang horor 2000-an, citra pocong melompat ini membaku menjadi ikon budaya pop utama.
@@ -24,8 +24,8 @@ Melanjutkan seri folklor Nusantara dari `d:\Anim\banaspati-folklore\research\`, 
 ## 3. Audit Aset Workspace yang Bisa Dipertimbangkan untuk Reuse (Fase 2)
 Berdasarkan `DAFTAR_ASSET.md` dan inspeksi direktori `d:\Anim`:
 - `Assets/indonesia_street/05_indonesia_street.blend` — kandidat latar jalanan kampung Indonesia malam hari untuk `SHOT_01` / `SHOT_02` / `SHOT_17` (wajib dicek dengan `scripts/inspect_blend.py` di Fase 2 tanpa mengubah file asli).
-- `ketindihan/assets/CHR_kid.blend` — kandidat karakter pengamat ramah anak untuk shot reaksi & penonton (`SHOT_02`, `SHOT_03`, `SHOT_05`, `SHOT_17`, `SHOT_19`) (wajib dicek di Fase 2).
-- `ketindihan/assets/SET_house_exterior.blend` — kandidat eksterior rumah Indonesia malam hari (perlu dicek kompatibilitas skalanya di Fase 2).
+- `video/ketindihan/assets/CHR_kid.blend` — kandidat karakter pengamat ramah anak untuk shot reaksi & penonton (`SHOT_02`, `SHOT_03`, `SHOT_05`, `SHOT_17`, `SHOT_19`) (wajib dicek di Fase 2).
+- `video/ketindihan/assets/SET_house_exterior.blend` — kandidat eksterior rumah Indonesia malam hari (perlu dicek kompatibilitas skalanya di Fase 2).
 - **Aset baru yang perlu dibuat di Fase 2–3** (setelah VO & storyboard disetujui):
   - `ASSET_mannequin_cloth_rig.blend` (manekin peraga netral + kain kafan berlapis + tali pengikat modular dengan kontrol lepas-ikat).
   - `ASSET_actor_tied_legs.blend` (karakter aktor studio + rig lutut/engsel kaki terikat untuk `xray_orbit` dan animasi melompat vs mencoba melangkah).

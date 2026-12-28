@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Sewa N instance vast.ai yang BENAR-BENAR siap pakai (dari PC, Git Bash, di D:\Anim).
 #   bash tools/vast_render/sewa_vast.sh <jumlah> [--harga-max 0.30]
-# Output: exports/instances_<stamp>.txt  baris "<id> <ip> <port> <gpu> <$/jam> <lokasi>"
+# Output: hasil/exports/instances_<stamp>.txt  baris "<id> <ip> <port> <gpu> <$/jam> <lokasi>"
 #
 # Pelajaran 20 Des 2026 (rugi $0,06 + jule mundur 45 menit) yang dicegah di sini:
 #  - host yang macet "loading" / gagal tarik image (SSL, registry) DIHAPUS OTOMATIS setelah BATAS_LOADING
@@ -18,7 +18,7 @@ N="${1:?usage: sewa_vast.sh <jumlah> [--harga-max X]}"; shift
 HMAX=0.30; [ "${1:-}" = "--harga-max" ] && HMAX="$2"
 BATAS="${BATAS_LOADING:-12}"; DISK="${DISK:-60}"
 IMAGE="${IMAGE:-nvidia/cuda:12.4.1-runtime-ubuntu22.04}"; GPU="${GPU:-RTX_3090,RTX_4090}"
-OUT="exports/instances_$(date +%Y%m%d_%H%M).txt"; LOG="${OUT%.txt}.log"; : > "$OUT"
+OUT="hasil/exports/instances_$(date +%Y%m%d_%H%M).txt"; LOG="${OUT%.txt}.log"; mkdir -p hasil/exports; : > "$OUT"
 say() { echo "[$(date +%H:%M:%S)] $*" | tee -a "$LOG"; }
 BADF="${OUT%.txt}.mesin_gagal"; : > "$BADF"   # machine_id yang sudah dicoba/gagal (file: sewa() jalan di subshell)
 bad() { echo " $(tr '\n' ' ' < "$BADF") "; }

@@ -17,7 +17,7 @@ Lebar panel 116 mm merupakan pilihan ukuran ilustrasi. Panel ini tidak dimaksudk
 - Root masing-masing blok: `POWER_RectifierRoot`, `POWER_FilterRoot`, `POWER_ChargeRoot`. Transform memindahkan blok beserta label dan glyph terkait; belum ada animasi.
 - Tujuh anchor: AC A/B, keluaran penyearah, keluaran filter, BAT positif/negatif, dan pusat modul.
 - `PREVIEW_POWER_Studio` dan `PREVIEW_POWER_FlowLabels` hanya untuk presentasi aset; tidak perlu ikut ke scene produksi.
-- Skrip: `D:/Anim/scripts/build_wireless_power_v001.py`; helper yang digunakan: `D:/Anim/scripts/build_wireless_tx_v001.py`.
+- Skrip: `D:/Anim/arsip/scripts/build_wireless_power_v001.py`; helper yang digunakan: `D:/Anim/arsip/scripts/build_wireless_tx_v001.py`.
 
 ## Penggunaan ulang aset lama
 

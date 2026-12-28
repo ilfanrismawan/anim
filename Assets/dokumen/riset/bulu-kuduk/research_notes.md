@@ -40,6 +40,6 @@ Validasi `validate_research.py`: 13 klaim, 0 error, 1 warning. Warning itu meman
 Kalimat Sunda dan gaya "dihijiin" di atas hanya draf. **Wajib dicek pemilik channel (penutur Sunda)** sebelum VO direkam.
 
 ## Aset yang bisa dipakai ulang (perlu dicek pada fase aset)
-- `SET_bedroom` dan `CHR_kid` dari `ketindihan/` untuk beat kamar malam.
+- `SET_bedroom` dan `CHR_kid` dari `video/ketindihan/` untuk beat kamar malam.
 - `ASSET_brain_stylized` untuk beat sinyal alarm.
 - Aset baru: potongan kulit/folikel/otot arrector pili (cutaway), kucing low-poly.

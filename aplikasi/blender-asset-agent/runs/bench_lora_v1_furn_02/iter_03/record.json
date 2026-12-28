@@ -1,0 +1,66 @@
+{
+ "time": "2026-11-23T20:58:51",
+ "run": "bench_lora_v1_furn_02",
+ "iter": 3,
+ "prompt": "a mid-century armchair with a wooden frame and fabric seat cushion",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\n\nroot = am3d.new_asset(\"MidCenturyArmchair\")\n\n# Dimensions\nW, D, H, T = 0.85, 0.60, 1.20, 0.04  # width, depth, height, seat thickness\nleg_h = H - T\n\n# Materials\nframe_mat = am3d.mat_wood(\"FrameWood\", grain_axis=\"Z\")\nseat_mat = am3d.mat_fabric(\"SeatFabric\")\n\n# Seat cushion\nam3d.box(\"SeatCushion\", (W - 0.04, D - 0.04, T), loc=(0, 0, leg_h + T / 2), mat=seat_mat, bevel=0.005)\n\n# Legs\nfor i, (sx, sy) in enumerate([(1, 1), (-1, 1), (1, -1), (-1, -1)]):\n    x, y = sx * (W / 2 - 0.04), sy * (D / 2 - 0.04)\n    am3d.rod(f\"Leg{i}\", (x, y, 0.0), (x, y, leg_h), 0.018, mat=frame_mat)\n\n# Seat frame\nam3d.box(\"SeatFrame\", (W - 0.02, D - 0.02, T + 0.04), loc=(0, 0, leg_h + T / 2 - 0.02), mat=frame_mat, bevel=0.005)\n\n# Backrest\nback_height = H - T - 0.15\nback_width = W / 3\nback_depth = D / 3\nam3d.box(\"Backrest\", (back_width, back_depth, back_height), loc=(0, 0, leg_h + T / 2 + back_height / 2), mat=frame_mat, bevel=0.005)\n\n# Backrest joint\njoint_width = 0.01\nam3d.box(\"BackrestJoint\", (back_width - 2 * joint_width, joint_width, back_height), loc=(0, 0, leg_h + T / 2 + back_height / 2), mat=frame_mat, bevel=0.005)\n\n# Armrests\narm_width = W / 3\narm_length = H - T - 0.15\nfor i, (sx, sy) in enumerate([(1, 1), (-1, 1)]):\n    x, y = sx * (W / 2 - arm_width / 2 - 0.04), sy * (D / 2 - 0.04)\n    am3d.box(f\"Armrest{i}\", (arm_width, D - 0.08, arm_length), loc=(x, y, leg_h + T / 2 + arm_length / 2), mat=frame_mat, bevel=0.005)\n\n# Anchor points\nam3d.anchor(\"ANCHOR_Seat\", (0, 0, H))\nam3d.anchor(\"ANCHOR_Backrest\", (0, 0, leg_h + T / 2 + back_height))\n\nam3d.finish()",
+ "guard_problems": [],
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 13,
+  "meshes": 10,
+  "faces": 692,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.415,
+   -0.29,
+   0.0
+  ],
+  "bbox_max": [
+   0.415,
+   0.52,
+   2.19
+  ],
+  "dims_m": [
+   0.83,
+   0.81,
+   2.19
+  ],
+  "no_material": [],
+  "floating_parts": [],
+  "issues": []
+ },
+ "critique": {
+  "prompt_match": 2,
+  "proportions": 2,
+  "craft": 2,
+  "materials": 2,
+  "aesthetic": 2,
+  "issues": [
+   "the backrest appears to be made of a single piece of wood, which is not typical for a mid-century armchair",
+   "the seat cushion is not visible in the images, which is a key feature of the armchair"
+  ],
+  "fixes": [
+   "model the backrest as a separate piece of wood with a more realistic joint or seam",
+   "add a fabric texture to the seat cushion to represent the fabric material"
+  ],
+  "source": "vlm"
+ },
+ "score": 2.0,
+ "renders": [
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_02\\iter_03\\view_front34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_02\\iter_03\\view_side.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_02\\iter_03\\view_back34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_02\\iter_03\\view_top34.png"
+ ],
+ "review_sheet": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_02\\iter_03\\review_sheet.png",
+ "feedback": "It ran. Dimensions (m): [0.83, 0.81, 2.19], faces: 692, meshes: 10.\n\nArt director notes:\n- the backrest appears to be made of a single piece of wood, which is not typical for a mid-century armchair\n- the seat cushion is not visible in the images, which is a key feature of the armchair\n\nRequested fixes:\n- model the backrest as a separate piece of wood with a more realistic joint or seam\n- add a fabric texture to the seat cushion to represent the fabric material\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 42.7
+}

@@ -41,5 +41,5 @@ Nomor merujuk ke SKILL.md.
 - Tanpa CTA.
 
 ## 6. Contoh di repo
-- `nguap-nular/script_vo.md` (draf, ditunda): format lengkap tabel naskah + QC + posisi beat.
-- `tidur-duluan/script_vo.md`, `begadang-subuh/script_vo.md`: versi yang sudah direkam, beserta pelajarannya di `Assets/dokumen/learnings/`.
+- `naskah/nguap-nular/script_vo.md` (draf, ditunda): format lengkap tabel naskah + QC + posisi beat.
+- `video/tidur-duluan/script_vo.md`, `video/begadang-subuh/script_vo.md`: versi yang sudah direkam, beserta pelajarannya di `Assets/dokumen/learnings/`.

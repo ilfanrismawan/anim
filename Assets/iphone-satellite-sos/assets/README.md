@@ -16,7 +16,7 @@ Path Blender: `C:\Users\user\AppData\Local\Programs\Blender\blender-5.2.3-window
 | `fx_concepts.blend` | Penampang penghalang (langit terbuka/pohon/bukit/gedung + sinar), pipa sempit, 3 balon pesan → 1, ikon lokasi/ketinggian/baterai | 10, 11, 13, 14 |
 | `phone_ui_sos.blend` | Layar HP ikon saja: tanpa sinyal, panduan arah, tersambung, kuesioner, mengirim, terkirim | 02–04, 07–09, 12, 16, 18 |
 
-Model HP memakai ulang `iphone-crash-detection/assets/phone_exterior_v2.blend` (append, sumber tidak diubah; hash di manifest).
+Model HP memakai ulang `video/iphone-crash-detection/assets/phone_exterior_v2.blend` (append, sumber tidak diubah; hash di manifest).
 
 ## Cara pakai di scene shot
 - Append **collection** yang tercantum, bukan `PREVIEW_*`.

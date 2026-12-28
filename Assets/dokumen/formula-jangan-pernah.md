@@ -1,6 +1,6 @@
 # Formula "Jangan Pernah…"
 
-Dibedah 24 Des 2026 dari 5 transkrip di `transkrip/`. Melengkapi `tiktok-affiliate-remotion/docs/reference-transcripts-analysis.md`, yang membahas pola umum untuk affiliate.
+Dibedah 24 Des 2026 dari 5 transkrip di `Assets/dokumen/transkrip/`. Melengkapi `aplikasi/tiktok-affiliate-remotion/docs/reference-transcripts-analysis.md`, yang membahas pola umum untuk affiliate.
 Performa video aslinya tidak diketahui, jadi ini formula penulisan, bukan bukti bahwa tiap bagiannya mendatangkan views.
 
 ## Inti formula
@@ -58,6 +58,6 @@ Pengecualian: Sutarmin tidak punya beat 2, dan Ardi memakai horor: beat 6 digant
 4. Tulis kalimat terakhir lebih dulu: aturan resmi apa yang membuat masalahnya tidak bisa selesai?
 
 ## Cadangan premis (belum diuji)
-- ~~Pacaran sama Google Maps~~: sudah jadi draf di `jule-pacaran-maps/`.
+- ~~Pacaran sama Google Maps~~: sudah jadi draf di `naskah/jule-pacaran-maps/`.
 - "Jangan pernah minjemin beungeut ke babatemen buat absen." (absen wajah, buka kunci HP, foto KTP)
 - "Jangan pernah tidur di dalam kulkas, meskipun kamar maneh teu aya AC." (tanggal kedaluwarsa, lampu mati saat ditutup, jatah telur)

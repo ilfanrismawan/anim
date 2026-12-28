@@ -2,7 +2,7 @@ import bpy
 import math
 from pathlib import Path
 
-ASSET_PATH = Path(r"D:\Anim\merinding\assets\gang_malam_set.blend")
+ASSET_PATH = Path(r"D:\Anim\video\merinding\assets\gang_malam_set.blend")
 
 def main():
     bpy.ops.wm.open_mainfile(filepath=str(ASSET_PATH))

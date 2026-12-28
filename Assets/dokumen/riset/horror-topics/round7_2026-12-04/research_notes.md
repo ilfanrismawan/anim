@@ -53,7 +53,7 @@ pocongnya ternyata hasil AI bikinan bocah, yang nyebarin ortu di grup WA. Itu pe
 - Ending (loop): HP mamah bunyi deui, "video pocong anyar!" → pemantik komentar: "Grup WA kulawarga maneh pernah ngirim hoaks naon?"
 - Kalimat Arab random diselipkan di bagian ronda.
 
-**Aset:** kamar/rumah (`SET_bedroom`), `CHR_kid`, layar HP (pernah ada di `chat-arwah/`), sosok kain putih (pocong-folklore).
+**Aset:** kamar/rumah (`SET_bedroom`), `CHR_kid`, layar HP (pernah ada di `video/chat-arwah/`), sosok kain putih (pocong-folklore).
 Biaya rendah.
 
 ## 2. Budak leungit 6 poé di Gunung Guntur

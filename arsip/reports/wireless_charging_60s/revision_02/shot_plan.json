@@ -1,0 +1,260 @@
+{
+  "fps": 30,
+  "total_frames": 2020,
+  "audio_duration_seconds": 67.31755102040816,
+  "timing_status": "Total duration measured; per-scene boundaries deliberately unset until audio alignment",
+  "supersedes": "D:/Anim/arsip/reports/wireless_charging_60s/shot_plan.json",
+  "shots": [
+    {
+      "id": "SC01",
+      "title": "Hook: baterai terisi tanpa colokan ponsel",
+      "start_frame": null,
+      "end_frame": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "duration_seconds": null,
+      "narration": "ipon ieu teu dicolok kabel. Innamma Syududu!! Tapi batrena terisi. Listrikna masuk lewat mana?\n\nInnamaqolli Innama Qolla.",
+      "visual": "Medium 3/4: tangan menaruh ponsel telentang di pad. Kabel pad terlihat, port ponsel kosong. Ikon charging muncul setelah ponsel terpasang.",
+      "camera": "Slow push-in; sudut hero dari rig lama, latar meja hangat. Match cut mengikuti kabel pad.",
+      "overlay": "Tanpa kabel ke ponsel?",
+      "claim_ids": [
+        "C1"
+      ],
+      "required_assets": [
+        "PHONE",
+        "HAND",
+        "ENV",
+        "PAD",
+        "UI"
+      ],
+      "qa": "Kabel pad terlihat; jangan menampilkan pengisian sebelum kontak posisi.",
+      "visualization_type": "conceptual",
+      "source_sequence": "planned/renders/SC01/frame_%04d.png",
+      "status": "planned_awaiting_audio_alignment",
+      "timing_status": "Scene boundaries must be aligned to supplied VO; previous 60s boundaries invalid"
+    },
+    {
+      "id": "SC02",
+      "title": "Sumber energi yang tetap berkabel",
+      "start_frame": null,
+      "end_frame": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "duration_seconds": null,
+      "narration": "Charger-nya tetap terhubung ka listrik. Sambungan tanpa kabel cuma ada antara charger dan iPhone.",
+      "visual": "Telusuri kabel menuju pad, lalu perlihatkan batas pad–bodi ponsel. Tidak ada konektor menembus bodi.",
+      "camera": "Tracking kabel ke side cutaway; ruang kerja teknis netral menggantikan meja melalui match framing.",
+      "overlay": "Sumber daya → charger",
+      "claim_ids": [
+        "C1"
+      ],
+      "required_assets": [
+        "PHONE",
+        "ENV",
+        "PAD"
+      ],
+      "qa": "Alur masuk ke pad jelas; fokus bukan rangkaian listrik PLN.",
+      "visualization_type": "conceptual",
+      "source_sequence": "planned/renders/SC02/frame_%04d.png",
+      "status": "planned_awaiting_audio_alignment",
+      "timing_status": "Scene boundaries must be aligned to supplied VO; previous 60s boundaries invalid"
+    },
+    {
+      "id": "SC03",
+      "title": "Pemancar: arus bolak-balik",
+      "start_frame": null,
+      "end_frame": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "duration_seconds": null,
+      "narration": "Di dalam charger ada kumparan. Rangkaian elektronik mengalirkan arus bolak-balik, menghasilkan medan magnet yang terus berubah.",
+      "visual": "Housing pad dibuat transparan secara ilustratif. Tunjukkan TX dan panah arus yang berganti arah; loop medan berubah mengikuti fase.",
+      "camera": "Macro top 3/4 ke TX; key light lembut, rim tembaga. Pertahankan orientasi ponsel di bagian atas frame.",
+      "overlay": "Kumparan pemancar · arus bolak-balik",
+      "claim_ids": [
+        "C2"
+      ],
+      "required_assets": [
+        "PAD",
+        "TX",
+        "FX"
+      ],
+      "qa": "Panah berubah arah; tidak menampilkan arus DC konstan menghasilkan induksi berkelanjutan.",
+      "visualization_type": "conceptual",
+      "source_sequence": "planned/renders/SC03/frame_%04d.png",
+      "status": "planned_awaiting_audio_alignment",
+      "timing_status": "Scene boundaries must be aligned to supplied VO; previous 60s boundaries invalid"
+    },
+    {
+      "id": "SC04",
+      "title": "Reveal: kumparan penerima",
+      "start_frame": null,
+      "end_frame": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "duration_seconds": null,
+      "narration": "Medan ieu menjangkau kumparan penerima di balik bodi ipon, lalu menimbulkan tegangan. Kedua kumparannya bahkan nggak saling bersentuhan.",
+      "visual": "Penampang samping dua kumparan berdekatan. TX tetap dalam pad; RX di sisi belakang ponsel. Loop medan mencakup RX; gelombang AC konseptual muncul.",
+      "camera": "Orthographic side hold untuk mengajar, lalu dolly pendek ke RX. Gap exploded hanya saat label konsep tampil.",
+      "overlay": "Medan magnet berubah → tegangan induksi",
+      "claim_ids": [
+        "C2"
+      ],
+      "required_assets": [
+        "PHONE",
+        "TX",
+        "RX",
+        "FX"
+      ],
+      "qa": "Tidak ada kilat, elektron melompat udara, atau berkas laser. Gap/skala diperbesar diberi label.",
+      "visualization_type": "conceptual",
+      "source_sequence": "planned/renders/SC04/frame_%04d.png",
+      "status": "planned_awaiting_audio_alignment",
+      "timing_status": "Scene boundaries must be aligned to supplied VO; previous 60s boundaries invalid"
+    },
+    {
+      "id": "SC05",
+      "title": "Dari AC menuju daya pengisian",
+      "start_frame": null,
+      "end_frame": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "duration_seconds": null,
+      "narration": "Penye-arah mengubah listrik bolak-balik tadi menjadi arus searah. Lalu, rangkaian pengisian mengatur daya yang masuk ke baterai.",
+      "visual": "RX → blok penyearah dan filter → blok pengatur daya → casing baterai. Mini plot AC, lalu DC tersaring; rangkaian tetap diagram, bukan PCB Apple.",
+      "camera": "Macro follow di sepanjang diagram fungsi; tahan tiap blok cukup lama. Warna jalur diberi legenda.",
+      "overlay": "AC → penyearah → DC → pengatur daya",
+      "claim_ids": [
+        "C3",
+        "C8"
+      ],
+      "required_assets": [
+        "RX",
+        "POWER",
+        "BATTERY",
+        "FX"
+      ],
+      "qa": "Jalur receiver tidak langsung masuk baterai. Blok fungsi tidak dianggap susunan chip fisik terukur.",
+      "visualization_type": "conceptual",
+      "source_sequence": "planned/renders/SC05/frame_%04d.png",
+      "status": "planned_awaiting_audio_alignment",
+      "timing_status": "Scene boundaries must be aligned to supplied VO; previous 60s boundaries invalid"
+    },
+    {
+      "id": "SC06",
+      "title": "Baterai menyimpan energi",
+      "start_frame": null,
+      "end_frame": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "duration_seconds": null,
+      "narration": "Listrikna kemudian disimpan secara kimia. Jadi, bukan elektron yang melompat dari charger, menyeberang celah, langsung masuk ke baterai.",
+      "visual": "Baterai existing sebagai casing. Ikon energi kimia dan label, tanpa zoom molekul. Inset kecil membedakan dua rangkaian yang tidak terhubung kabel.",
+      "camera": "Macro baterai lalu pullback ke kedua kumparan; DOF tipis tidak menutupi label.",
+      "overlay": "Energi tersimpan secara kimia",
+      "claim_ids": [
+        "C4",
+        "C2"
+      ],
+      "required_assets": [
+        "BATTERY",
+        "PHONE",
+        "TX",
+        "RX",
+        "FX"
+      ],
+      "qa": "Tidak menggambar isi sel sebagai tangki cairan listrik. Ikon baterai tidak melonjak penuh dalam hitungan detik.",
+      "visualization_type": "conceptual",
+      "source_sequence": "planned/renders/SC06/frame_%04d.png",
+      "status": "planned_awaiting_audio_alignment",
+      "timing_status": "Scene boundaries must be aligned to supplied VO; previous 60s boundaries invalid"
+    },
+    {
+      "id": "SC07",
+      "title": "Peran magnet MagSafe",
+      "start_frame": null,
+      "end_frame": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "duration_seconds": null,
+      "narration": "Magnet MagSafe membantu kedua kumparan tetap sejajar. Tugasnya menjaga posisi. Listrik pengisiannya tetap berasal dari listrik charger.",
+      "visual": "Inset cincin magnet dengan label terpisah dari kumparan tembaga. Pad bergeser ke posisi sejajar; indikator alur stabil secara kualitatif.",
+      "camera": "Top view untuk alignment, kembali side cutaway. Rim magnet netral, medan aktif tetap warna yang berbeda.",
+      "overlay": "Magnet: posisi · kumparan: transfer",
+      "claim_ids": [
+        "C5",
+        "C7"
+      ],
+      "required_assets": [
+        "PHONE",
+        "PAD",
+        "TX",
+        "RX",
+        "MAGNET",
+        "FX"
+      ],
+      "qa": "Jangan mengganti kumparan dengan magnet atau menjanjikan setiap iPhone mempunyai MagSafe.",
+      "visualization_type": "conceptual",
+      "source_sequence": "planned/renders/SC07/frame_%04d.png",
+      "status": "planned_awaiting_audio_alignment",
+      "timing_status": "Scene boundaries must be aligned to supplied VO; previous 60s boundaries invalid"
+    },
+    {
+      "id": "SC08",
+      "title": "Kenapa terasa hangat",
+      "start_frame": null,
+      "end_frame": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "duration_seconds": null,
+      "narration": "Sebagian energi berubah menjadi panas. Posisi yang kurang pas juga bisa mengganggu transfer.",
+      "visual": "Perbandingan posisi bergeser dan sejajar. Overlay hangat lembut pada pad/ponsel, tanpa angka temperatur. Bukan api atau kegagalan baterai.",
+      "camera": "Split comparison dalam portrait, lalu gabungkan posisi sejajar. Satu anotasi pada satu waktu.",
+      "overlay": "Posisi berpengaruh · ada rugi energi",
+      "claim_ids": [
+        "C6"
+      ],
+      "required_assets": [
+        "PHONE",
+        "PAD",
+        "TX",
+        "RX",
+        "FX"
+      ],
+      "qa": "Tidak memakai panjang/padat garis sebagai data efisiensi. Heat overlay ditandai ilustrasi.",
+      "visualization_type": "conceptual",
+      "source_sequence": "planned/renders/SC08/frame_%04d.png",
+      "status": "planned_awaiting_audio_alignment",
+      "timing_status": "Scene boundaries must be aligned to supplied VO; previous 60s boundaries invalid"
+    },
+    {
+      "id": "SC09",
+      "title": "Resolusi kembali ke keseharian",
+      "start_frame": null,
+      "end_frame": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "duration_seconds": null,
+      "narration": "Kabel berhenti di charger. Medan magnet meneruskan transfer energinya. KEPROK ATUHH!!",
+      "visual": "Match cut kembali ke shot hero awal: pad tetap mendapat daya, ponsel charging. Diagram tiga langkah sederhana menghilang menuju end hold.",
+      "camera": "Slow pullback; warm desk lighting. Tahan komposisi akhir tanpa CTA.",
+      "overlay": "Charger → medan magnet → baterai",
+      "claim_ids": [
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "required_assets": [
+        "PHONE",
+        "PAD",
+        "ENV",
+        "UI"
+      ],
+      "qa": "Tidak ada tombol follow/like atau lonjakan persentase penuh; end hold termasuk dalam 60 detik.",
+      "visualization_type": "conceptual",
+      "source_sequence": "planned/renders/SC09/frame_%04d.png",
+      "status": "planned_awaiting_audio_alignment",
+      "timing_status": "Scene boundaries must be aligned to supplied VO; previous 60s boundaries invalid"
+    }
+  ]
+}

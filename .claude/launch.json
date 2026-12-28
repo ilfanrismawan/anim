@@ -4,7 +4,7 @@
     {
       "name": "chat-ui",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["blender-asset-agent/ui/server.py", "--port", "8765"],
+      "runtimeArgs": ["aplikasi/blender-asset-agent/ui/server.py", "--port", "8765"],
       "port": 8765
     }
   ]

@@ -1,6 +1,6 @@
 # Library aset 3D kasus gelap
 
-Aset siap pakai untuk 13 kasus di [bank kasus](../../docs/bank-kasus-gelap.md). Satu folder per kasus, namanya sama dengan berkas risetnya. Dibuat dan diperiksa 28 Des 2026 (Blender 5.2, Eevee, clay).
+Aset siap pakai untuk 13 kasus di [bank kasus](../dokumen/bank-kasus-gelap.md). Satu folder per kasus, namanya sama dengan berkas risetnya. Dibuat dan diperiksa 28 Des 2026 (Blender 5.2, Eevee, clay).
 
 ## Cara pakai
 
@@ -23,7 +23,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 ### charles-cullen
 
-[Riset](../../docs/riset-kasus-gelap/charles-cullen.md) · [Lembar gambar](qa/lembar_charles-cullen.png)
+[Riset](../dokumen/riset-kasus-gelap/charles-cullen.md) · [Lembar gambar](qa/lembar_charles-cullen.png)
 
 - Tokoh: [CHR_charles_cullen.blend](charles-cullen/CHR_charles_cullen.blend): Detektif1, Detektif2, Perawat, Perawatsiluet, Teman
 - Properti: [PROP_charles_cullen.blend](charles-cullen/PROP_charles_cullen.blend): alat rekam, infus, jadwal jaga, kartu id, lemari obat, monitor pasien
@@ -32,7 +32,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 ### erin-patterson
 
-[Riset](../../docs/riset-kasus-gelap/erin-patterson.md) · [Lembar gambar](qa/lembar_erin-patterson.png)
+[Riset](../dokumen/riset-kasus-gelap/erin-patterson.md) · [Lembar gambar](qa/lembar_erin-patterson.png)
 
 - Tokoh: [CHR_erin_patterson.blend](erin-patterson/CHR_erin_patterson.blend): Tamu1, Tamu2, Tamu3, Tamu4, Tuanrumah
 - Properti: [PROP_erin_patterson.blend](erin-patterson/PROP_erin_patterson.blend): buku resep, jamur, lima piring, palu sidang, pengering makanan, wellington
@@ -41,7 +41,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 ### futoshi-matsunaga
 
-[Riset](../../docs/riset-kasus-gelap/futoshi-matsunaga.md) · [Lembar gambar](qa/lembar_futoshi-matsunaga.png)
+[Riset](../dokumen/riset-kasus-gelap/futoshi-matsunaga.md) · [Lembar gambar](qa/lembar_futoshi-matsunaga.png)
 
 - Tokoh: [CHR_futoshi_matsunaga.blend](futoshi-matsunaga/CHR_futoshi_matsunaga.blend): Keluarga1, Keluarga2, Penipu, Polisi, Rekan, Remaja
 - Properti: [PROP_futoshi_matsunaga.blend](futoshi-matsunaga/PROP_futoshi_matsunaga.blend): catatan utang, futon, pintu gembok, ponsel lipat
@@ -50,7 +50,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 ### harold-shipman
 
-[Riset](../../docs/riset-kasus-gelap/harold-shipman.md) · [Lembar gambar](qa/lembar_harold-shipman.png)
+[Riset](../dokumen/riset-kasus-gelap/harold-shipman.md) · [Lembar gambar](qa/lembar_harold-shipman.png)
 
 - Tokoh: [CHR_harold_shipman.blend](harold-shipman/CHR_harold_shipman.blend): Anakpengacara, Dokter, Doktersiluet, Pasienlansia
 - Properti: [PROP_harold_shipman.blend](harold-shipman/PROP_harold_shipman.blend): cangkir teh, komputer rekam, mesin tik, stetoskop, surat kematian, surat wasiat, tas dokter, telepon putar
@@ -59,7 +59,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 ### israel-keyes
 
-[Riset](../../docs/riset-kasus-gelap/israel-keyes.md) · [Lembar gambar](qa/lembar_israel-keyes.png)
+[Riset](../dokumen/riset-kasus-gelap/israel-keyes.md) · [Lembar gambar](qa/lembar_israel-keyes.png)
 
 - Tokoh: [CHR_israel_keyes.blend](israel-keyes/CHR_israel_keyes.blend): Barista, Polisi, Tukang
 - Properti: [PROP_israel_keyes.blend](israel-keyes/PROP_israel_keyes.blend): atm, ember terkubur, peta titik, ransel, sekop, senter, struk
@@ -72,7 +72,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 **Tahan**: sidang masih berjalan, sebut sebagai dugaan.
 
-[Riset](../../docs/riset-kasus-gelap/jolly-joseph.md) · [Lembar gambar](qa/lembar_jolly-joseph.png)
+[Riset](../dokumen/riset-kasus-gelap/jolly-joseph.md) · [Lembar gambar](qa/lembar_jolly-joseph.png)
 
 - Tokoh: [CHR_jolly_joseph.blend](jolly-joseph/CHR_jolly_joseph.blend): Ayahmertua, Ibumertua, Ipar, Polisi, Terdakwa
 - Properti: [PROP_jolly_joseph.blend](jolly-joseph/PROP_jolly_joseph.blend): enam cangkir, foto keluarga, kartu dosen, lampu minyak, surat harta
@@ -81,7 +81,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 ### jung-yoo-jung
 
-[Riset](../../docs/riset-kasus-gelap/jung-yoo-jung.md) · [Lembar gambar](qa/lembar_jung-yoo-jung.png)
+[Riset](../dokumen/riset-kasus-gelap/jung-yoo-jung.md) · [Lembar gambar](qa/lembar_jung-yoo-jung.png)
 
 - Tokoh: [CHR_jung_yoo_jung.blend](jung-yoo-jung/CHR_jung_yoo_jung.blend): Gurules, Muridpalsu, Sopir
 - Properti: [PROP_jung_yoo_jung.blend](jung-yoo-jung/PROP_jung_yoo_jung.blend): buku les, hp les, interkom, koper troli, monitor lift, seragam
@@ -94,7 +94,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 **Tidak disarankan**: aset simbolis saja, pelaku di bawah umur.
 
-[Riset](../../docs/riset-kasus-gelap/kasus-kobe-1997.md) · [Lembar gambar](qa/lembar_kasus-kobe-1997.png)
+[Riset](../dokumen/riset-kasus-gelap/kasus-kobe-1997.md) · [Lembar gambar](qa/lembar_kasus-kobe-1997.png)
 
 - Tokoh: [CHR_kasus_kobe_1997.blend](kasus-kobe-1997/CHR_kasus_kobe_1997.blend): Bayangan, Detektif, Warga, Wartawan
 - Properti: [PROP_kasus_kobe_1997.blend](kasus-kobe-1997/PROP_kasus_kobe_1997.blend): buku polos, koran, mesin tik, surat coretan
@@ -103,7 +103,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 ### lee-choon-jae
 
-[Riset](../../docs/riset-kasus-gelap/lee-choon-jae.md) · [Lembar gambar](qa/lembar_lee-choon-jae.png)
+[Riset](../dokumen/riset-kasus-gelap/lee-choon-jae.md) · [Lembar gambar](qa/lembar_lee-choon-jae.png)
 
 - Tokoh: [CHR_lee_choon_jae.blend](lee-choon-jae/CHR_lee_choon_jae.blend): Bayangan, Detektif, Yoon, Yoontua
 - Properti: [PROP_lee_choon_jae.blend](lee-choon-jae/PROP_lee_choon_jae.blend): arsip, borgol, dna, kalender 7326, radio, sampel dna, sketsa
@@ -113,7 +113,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 ### luka-magnotta
 
-[Riset](../../docs/riset-kasus-gelap/luka-magnotta.md) · [Lembar gambar](qa/lembar_luka-magnotta.png)
+[Riset](../dokumen/riset-kasus-gelap/luka-magnotta.md) · [Lembar gambar](qa/lembar_luka-magnotta.png)
 
 - Tokoh: [CHR_luka_magnotta.blend](luka-magnotta/CHR_luka_magnotta.blend): Pelaku, Penjagawarnet, Polisi, Warganet1, Warganet2
 - Properti: [PROP_luka_magnotta.blend](luka-magnotta/PROP_luka_magnotta.blend): kucing boneka, laptop forum, papan petunjuk, penyedot debu
@@ -122,7 +122,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 ### rodney-alcala
 
-[Riset](../../docs/riset-kasus-gelap/rodney-alcala.md) · [Lembar gambar](qa/lembar_rodney-alcala.png)
+[Riset](../dokumen/riset-kasus-gelap/rodney-alcala.md) · [Lembar gambar](qa/lembar_rodney-alcala.png)
 
 - Tokoh: [CHR_rodney_alcala.blend](rodney-alcala/CHR_rodney_alcala.blend): Pembawaacara, Penanya, Peserta1, Peserta2, Peserta3
 - Properti: [PROP_rodney_alcala.blend](rodney-alcala/PROP_rodney_alcala.blend): kamera foto, kantong bukti, kotak foto, kuitansi, mikrofon, poster dicari, tv tabung
@@ -133,7 +133,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 **Tidak disarankan**: aset simbolis saja.
 
-[Riset](../../docs/riset-kasus-gelap/takahiro-shiraishi.md) · [Lembar gambar](qa/lembar_takahiro-shiraishi.png)
+[Riset](../dokumen/riset-kasus-gelap/takahiro-shiraishi.md) · [Lembar gambar](qa/lembar_takahiro-shiraishi.png)
 
 - Tokoh: [CHR_takahiro_shiraishi.blend](takahiro-shiraishi/CHR_takahiro_shiraishi.blend): Bayangan, Kakak, Polisi
 - Properti: [PROP_takahiro_shiraishi.blend](takahiro-shiraishi/PROP_takahiro_shiraishi.blend): hp kakak, hp pesan, sembilan lilin
@@ -142,7 +142,7 @@ Pelaku berupa siluet atau muka polos tanpa mata, alis, dan mulut. Tidak ada jena
 
 ### wowon-aki-banyu
 
-[Riset](../../docs/riset-kasus-gelap/wowon-aki-banyu.md) · [Lembar gambar](qa/lembar_wowon-aki-banyu.png)
+[Riset](../dokumen/riset-kasus-gelap/wowon-aki-banyu.md) · [Lembar gambar](qa/lembar_wowon-aki-banyu.png)
 
 - Tokoh: [CHR_wowon_aki_banyu.blend](wowon-aki-banyu/CHR_wowon_aki_banyu.blend): Dukun, Rekan1, Rekan2, Tetangga, Tkw
 - Properti: [PROP_wowon_aki_banyu.blend](wowon-aki-banyu/PROP_wowon_aki_banyu.blend): amplop uang, cangkul, garis polisi, hp jadul, kopi tubruk, sekop, sesajen, tas paspor, wayang golek

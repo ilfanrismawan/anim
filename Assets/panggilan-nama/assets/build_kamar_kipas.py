@@ -3,8 +3,8 @@ build_kamar_kipas.py
 Fase 2 — Asset Builder: Set Kamar Tidur + Hero Kipas Angin (Proyek: panggilan-nama)
 Standar: Blender 5.2+ Eevee | 1080x1920 (9:16) | 60 FPS | AgX | USE_VOLUME_HAZE = False
 Output:
-  - D:\Anim\panggilan-nama\assets\kamar_kipas_set.blend
-  - D:\Anim\panggilan-nama\qa\tmp_kamar_kipas\qa_01..04.png
+  - D:\Anim\video\panggilan-nama\assets\kamar_kipas_set.blend
+  - D:\Anim\video\panggilan-nama\qa\tmp_kamar_kipas\qa_01..04.png
 """
 
 import math
@@ -12,7 +12,7 @@ import os
 import bpy
 from mathutils import Euler, Vector
 
-PROJECT_DIR = r"D:\Anim\panggilan-nama"
+PROJECT_DIR = r"D:\Anim\video\panggilan-nama"
 ASSETS_DIR = os.path.join(PROJECT_DIR, "assets")
 QA_DIR = os.path.join(PROJECT_DIR, "qa", "tmp_kamar_kipas")
 BLEND_OUT = os.path.join(ASSETS_DIR, "kamar_kipas_set.blend")

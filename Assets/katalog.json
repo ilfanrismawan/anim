@@ -11296,6 +11296,18 @@
 "jenis": "audio"
 },
 {
+"file": "sticker-langganan/karakter_lineup.png",
+"jenis": "gambar"
+},
+{
+"file": "sticker-langganan/preview_2_baru.png",
+"jenis": "gambar"
+},
+{
+"file": "sticker-langganan/preview_sheet.png",
+"jenis": "gambar"
+},
+{
 "file": "sticker-langganan/export/dengan_teks/01_innamaa.png",
 "jenis": "gambar"
 },
@@ -11581,6 +11593,10 @@
 },
 {
 "file": "sticker-langganan/export/tanpa_teks/21_kumana.png",
+"jenis": "gambar"
+},
+{
+"file": "sticker-langganan/kamus_story/kamus.png",
 "jenis": "gambar"
 },
 {

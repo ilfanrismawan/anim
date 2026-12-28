@@ -1,0 +1,21 @@
+{
+ "file": "D:\\Anim\\video\\rice-cooker-matang\\assets\\kitchen_set.blend",
+ "blender": "5.2.3 LTS",
+ "engine": "BLENDER_EEVEE",
+ "collections": [
+  "ASSET_KitchenSet"
+ ],
+ "objects": 22,
+ "meshes": 19,
+ "anchors": [
+  "ANCHOR_CookerSpot"
+ ],
+ "roots": [
+  "KIT_Root"
+ ],
+ "controls": {},
+ "drivers": 0,
+ "missing_material": [],
+ "issues": [],
+ "scrub_deterministic": true
+}

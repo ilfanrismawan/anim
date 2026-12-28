@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "project": "banaspati-folklore",
+  "blender_executable": "C:\\Users\\user\\AppData\\Local\\Programs\\Blender\\blender-5.2.3-windows-x64\\blender.exe",
+  "blender_version": "5.2.3 LTS",
+  "render_engine": "BLENDER_EEVEE",
+  "assets": [
+    {
+      "id": "CHR_observer_silhouette",
+      "path": "d:\\Anim\\video\\ketindihan\\assets\\CHR_kid.blend",
+      "phase": "02-master-assets",
+      "status": "reused_readonly",
+      "collection": "CHR_kid",
+      "dependencies": [],
+      "anchors": {
+        "root": "KID_Root",
+        "rig": "KID_Rig",
+        "head": "ANCHOR_HeadCenter",
+        "hand_l": "ANCHOR_HandL",
+        "hand_r": "ANCHOR_HandR"
+      },
+      "source_sha256": "36f4b1b2cc0d447597cfca6bfe1c2117233833a676da02a7d96886fc21e3029e",
+      "inspect_report": "reports/inspect_CHR_kid.json",
+      "shots": ["SHOT_03", "SHOT_16"],
+      "notes": "Reused read-only via Blender library linking/override in shot scenes; never modify source file in ketindihan."
+    },
+    {
+      "id": "SET_village_swamp_graveyard",
+      "path": "assets/SET_village_swamp_graveyard.blend",
+      "phase": "02-master-assets",
+      "status": "complete",
+      "collection": "SET_village_swamp_graveyard",
+      "dependencies": [],
+      "anchors": {
+        "root": "SET_Root",
+        "list": [
+          "ANCHOR_SwampCenter",
+          "ANCHOR_OrbSpawn",
+          "ANCHOR_Waterline",
+          "ANCHOR_ObserverStand",
+          "ANCHOR_BushPeek",
+          "ANCHOR_GraveyardHero",
+          "ANCHOR_FirefliesZone"
+        ]
+      },
+      "controls": {
+        "SET_Root.moon_intensity": {"default": 1.0, "min": 0.1, "max": 3.0, "desc": "Moonlight & night sky brightness multiplier"},
+        "SET_Root.darkness_mode": {"default": 0.0, "min": 0.0, "max": 1.0, "desc": "0=normal night, 1=pitch dark autokinesis mode"},
+        "SET_Root.mist_opacity": {"default": 0.55, "min": 0.0, "max": 1.0, "desc": "Swamp mist visibility"},
+        "SET_Root.wind_phase": {"default": 0.0, "min": 0.0, "max": 10.0, "desc": "Deterministic mist drift phase"}
+      },
+      "source_sha256": "476d63c464cfc19191a4fe98c23cedcad79d387c2290f601be1a3f74c89172f4",
+      "build_script": "scripts/build_swamp_graveyard.py",
+      "inspect_report": "reports/inspect_SET_village_swamp_graveyard.json",
+      "qa_previews": [
+        "previews/assets/swamp_wide_establishing.png",
+        "previews/assets/swamp_bush_peek.png",
+        "previews/assets/swamp_waterline_profile.png",
+        "previews/assets/swamp_overview_top3q.png"
+      ],
+      "shots": ["SHOT_01", "SHOT_02", "SHOT_03", "SHOT_04", "SHOT_05", "SHOT_06", "SHOT_13", "SHOT_14", "SHOT_15", "SHOT_16", "SHOT_17", "SHOT_18"],
+      "notes": "Procedural Indonesian village swamp & old graveyard terrace, Eevee 5.2.3 LTS, zero baked text/overlays. Preview renders used temporary _PREVIEW_OrbProxy which is excluded from saved blend."
+    },
+    {
+      "id": "SET_swamp_cutaway_macro",
+      "path": "assets/SET_swamp_cutaway_macro.blend",
+      "phase": "03-mechanism-assets",
+      "status": "complete",
+      "collection": "SET_swamp_cutaway_macro",
+      "dependencies": [],
+      "anchors": {
+        "root": "CUTAWAY_Root",
+        "list": [
+          "ANCHOR_WaterSurface",
+          "ANCHOR_MudFloor",
+          "ANCHOR_DecayHeroLeaf",
+          "ANCHOR_MicrobeCluster",
+          "ANCHOR_ColdGasSurface"
+        ]
+      },
+      "controls": {
+        "CUTAWAY_Root.front_cutaway_open": {"default": 1.0, "min": 0.0, "max": 1.0, "desc": "1=open front cutaway wall, 0=closed solid block"},
+        "CUTAWAY_Root.water_surface_alpha": {"default": 0.45, "min": 0.0, "max": 1.0, "desc": "Water surface alpha 0..1 for dive transition"},
+        "CUTAWAY_Root.microbe_pulse": {"default": 0.0, "min": 0.0, "max": 10.0, "desc": "Deterministic microbe scale pulse phase"}
+      },
+      "source_sha256": "2704fd5e341b8dd662945c924eb337073faad420915bdf877232725fd277ca43",
+      "build_script": "scripts/build_swamp_cutaway.py",
+      "inspect_report": "reports/inspect_SET_swamp_cutaway_macro.json",
+      "qa_previews": [
+        "previews/assets/cutaway_side_cross_section.png",
+        "previews/assets/cutaway_microbe_macro.png"
+      ],
+      "shots": ["SHOT_06", "SHOT_07", "SHOT_08", "SHOT_09"],
+      "notes": "Contains ASSET_decaying_leaves and ASSET_microbe_schematic (conceptual enlarged scale illustration)."
+    },
+    {
+      "id": "SET_microbubble_lab_set",
+      "path": "assets/SET_microbubble_lab_set.blend",
+      "phase": "03-mechanism-assets",
+      "status": "complete",
+      "collection": "SET_microbubble_lab_set",
+      "dependencies": [],
+      "anchors": {
+        "root": "MICRO_Root",
+        "list": [
+          "ANCHOR_WaterMeniscus",
+          "ANCHOR_BubblePairCenter",
+          "ANCHOR_BubbleA",
+          "ANCHOR_BubbleB",
+          "ANCHOR_SparkGap"
+        ]
+      },
+      "controls": {
+        "MICRO_Root.bubble_approach": {"default": 0.55, "min": 0.0, "max": 1.0, "desc": "0=separated, 1=critical spark gap"},
+        "MICRO_Root.ambient_glow": {"default": 1.0, "min": 0.2, "max": 2.0, "desc": "Deep water rim lighting multiplier"}
+      },
+      "source_sha256": "e5a8853c80d03197e9d559cae32c91f8437684925d6244848fb3c5719286e158",
+      "build_script": "scripts/build_microbubble_set.py",
+      "inspect_report": "reports/inspect_SET_microbubble_lab_set.json",
+      "qa_previews": [
+        "previews/assets/micro_diagonal_approach.png",
+        "previews/assets/micro_spark_gap_profile.png"
+      ],
+      "shots": ["SHOT_10", "SHOT_11", "SHOT_12"],
+      "notes": "Conceptual microscopic water-air interface with unequal-size methane microbubble pair."
+    },
+    {
+      "id": "FX_banaspati_behavior",
+      "path": "assets/FX_banaspati_behavior.blend",
+      "phase": "04-behavior",
+      "status": "complete",
+      "collection": "FX_banaspati_behavior",
+      "subcollections": [
+        "FX_cool_flame_orb",
+        "FX_methane_bubbles",
+        "FX_cold_gas_wisp",
+        "FX_surface_charges",
+        "FX_microlightning_arc",
+        "FX_fireflies_ambient"
+      ],
+      "dependencies": [],
+      "anchors": {
+        "root": "FX_Root",
+        "list": [
+          "ORB_Root",
+          "BUB_Rising_Root",
+          "COLDGAS_Root",
+          "CHARGE_Root",
+          "SPARK_Root",
+          "FIREFLY_Root"
+        ]
+      },
+      "controls": {
+        "FX_Root.orb_intensity": {"default": 1.0, "min": 0.0, "max": 2.0, "desc": "Cool-flame orb emission & light"},
+        "FX_Root.orb_phase": {"default": 0.0, "min": 0.0, "max": 20.0, "desc": "Cool-flame hover/flicker phase"},
+        "FX_Root.gas_rise_phase": {"default": 0.35, "min": 0.0, "max": 2.0, "desc": "Rising methane bubbles progress"},
+        "FX_Root.cold_gas_opacity": {"default": 0.75, "min": 0.0, "max": 1.0, "desc": "Unlit cold gas opacity"},
+        "FX_Root.cold_gas_phase": {"default": 0.0, "min": 0.0, "max": 10.0, "desc": "Cold gas drift phase"},
+        "FX_Root.charge_intensity": {"default": 1.0, "min": 0.0, "max": 1.0, "desc": "Schematic surface charge shell intensity"},
+        "FX_Root.charge_approach": {"default": 0.95, "min": 0.0, "max": 1.0, "desc": "Matches MICRO_Root.bubble_approach"},
+        "FX_Root.spark_flash": {"default": 1.0, "min": 0.0, "max": 1.0, "desc": "Microlightning arc visibility/flash"},
+        "FX_Root.ignition_glow": {"default": 0.85, "min": 0.0, "max": 1.0, "desc": "Blue-violet ignition bloom"},
+        "FX_Root.firefly_intensity": {"default": 1.0, "min": 0.0, "max": 1.0, "desc": "Ambient fireflies brightness"},
+        "FX_Root.firefly_phase": {"default": 0.0, "min": 0.0, "max": 20.0, "desc": "Ambient fireflies flight phase"}
+      },
+      "source_sha256": "397512374ee9a6ded2389fda25dc6ab8549eb14a8cbd48f90904c10551fa4d15",
+      "build_script": "scripts/build_fx_behavior.py",
+      "inspect_report": "reports/inspect_FX_banaspati_behavior.json",
+      "qa_previews": [
+        "previews/assets/fx_cool_flame_orb.png",
+        "previews/assets/fx_charges_before_spark.png",
+        "previews/assets/fx_microlightning_ignition.png"
+      ],
+      "shots": ["SHOT_02", "SHOT_03", "SHOT_04", "SHOT_05", "SHOT_08", "SHOT_09", "SHOT_11", "SHOT_12", "SHOT_13", "SHOT_14", "SHOT_15", "SHOT_16", "SHOT_17", "SHOT_18"],
+      "notes": "All FX use normalized time/phase controls (safe for 30fps authoring -> 60fps shot scaling). Schematic charges and microlightning are conceptual illustrations."
+    }
+  ],
+  "planned_new_assets": [],
+  "notes": "Phase 9 Final Render complete: all 18 shots rendered at 1080x1920 60fps (4332 frames, 72.20s total) to renders/final/SHOT_01.mp4..SHOT_18.mp4 and verified in capcut_handoff_status.json."
+}

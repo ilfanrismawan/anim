@@ -1,8 +1,0 @@
-{
- "script": "D:\\Anim\\blender-asset-agent\\runs\\chat_1121_162358_a_ceramic_coffee_mug_with_a_\\iter_01\\asset.py",
- "ok": false,
- "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\chat_1121_162358_a_ceramic_coffee_mug_with_a_\\iter_01\\asset.py\", line 28, in <module>\n    am3d.mirror_x(root.children[\"Handle\"])\n                  ~~~~~~~~~~~~~^^^^^^^^^^\nTypeError: tuple indices must be integers or slices, not str\n",
- "checks": {},
- "renders": [],
- "blender": "5.2.3 LTS"
-}

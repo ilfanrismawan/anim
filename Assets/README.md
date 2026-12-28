@@ -26,7 +26,7 @@ Cari cepat: `python tools/library/library.py cari <kata>`
 - `Assets/referensi/`: foto dan video acuan.
 - Nama awalan: `CHR_` tokoh, `PROP_` properti, `SET_` lokasi, `VEH_` kendaraan, `LGT_` cahaya.
 
-Path lama seperti `<project>/assets` dan `docs/` masih jalan sebagai sambungan ke sini. Jangan dihapus dengan `rm -rf`, karena isi library ikut terhapus.
+Path lama seperti `video/<nama>/assets` masih jalan sebagai sambungan ke sini. Jangan dihapus dengan `rm -rf`, karena isi library ikut terhapus.
 
 Hasil render, pratinjau, dan file shot tetap di folder project masing-masing karena bukan aset pakai ulang.
 
@@ -102,7 +102,7 @@ Hasil render, pratinjau, dan file shot tetap di folder project masing-masing kar
 | [rice-cooker-matang](rice-cooker-matang/) | 10 |  | 28 |  | 1 |
 | [scenes](scenes/) | 7 |  |  |  |  |
 | [semut-zombie](semut-zombie/) | 11 |  | 1 |  |  |
-| [sticker-langganan](sticker-langganan/) |  | 96 |  |  |  |
+| [sticker-langganan](sticker-langganan/) |  | 100 |  |  |  |
 | [tidur-duluan](tidur-duluan/) | 3 | 2 | 47 |  | 1 |
 | [trio-nyemil-bel-sekolah](trio-nyemil-bel-sekolah/) | 9 | 1 | 1 |  |  |
 | [tukang-ledeng](tukang-ledeng/) | 11 | 30 | 88 |  | 2 |

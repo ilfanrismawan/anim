@@ -8,7 +8,7 @@ Aset baru kelima dalam urutan **PAD → TX → RX → POWER → MAGNET**. Cincin
 - Root `WC_MAGNET_Root`; anak `WC_MAGNET_Segments`, `WC_MAGNET_Carrier`, `WC_MAGNET_Anchors`.
 - Lima anchor: pusat, muka, belakang, sumbu X dan sumbu Y. +Z lokal adalah normal ring.
 - Tiap segmen merupakan mesh tertutup dengan bevel dan material prosedural metalik. Semua segmen berada di bawah root; transform dapat diatur nanti, belum ada animasi atau simulasi gaya.
-- Skrip `D:/Anim/scripts/build_wireless_magnet_v001.py`, dengan helper fungsi yang digunakan ulang dari skrip TX tanpa mengeksekusi pembuat TX.
+- Skrip `D:/Anim/arsip/scripts/build_wireless_magnet_v001.py`, dengan helper fungsi yang digunakan ulang dari skrip TX tanpa mengeksekusi pembuat TX.
 - Preview akhir: `previews/magnet_hero.png`, `magnet_top.png`, `magnet_context.png`.
 - `validation.json`, `sources_before.json`, dan `asset_manifest.json` mencatat pemeriksaan serta dependensi.
 

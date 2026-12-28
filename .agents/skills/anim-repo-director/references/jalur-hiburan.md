@@ -4,8 +4,8 @@ Pakai jalur ini kalau video **hanya untuk dinikmati**: tidak menjelaskan apa pun
 
 | Jenis | Rasa | Contoh di repo |
 |---|---|---|
-| **B1. Horor hantu nyata** | Teror, merinding, ada korban (fiktif) | `segmen-tong-dilanggar/`, `notif-kos-fiksi/`, kandidat di `Assets/dokumen/riset/horror-topics/round13_2026-12-20/` |
-| **B2. Absurd / komedi** | "Ga nyambung" yang disengaja, logika dibelokkan | `ketika-maneh-jadi-mie-ayam/`, `jule-ngecas-pusar/`, `kalo-maneh-hamil-ban-stum/`, `santa-nyangkut-angin-angin/`, Jule v2 |
+| **B1. Horor hantu nyata** | Teror, merinding, ada korban (fiktif) | `naskah/segmen-tong-dilanggar/`, `naskah/notif-kos-fiksi/`, kandidat di `Assets/dokumen/riset/horror-topics/round13_2026-12-20/` |
+| **B2. Absurd / komedi** | "Ga nyambung" yang disengaja, logika dibelokkan | `video/ketika-maneh-jadi-mie-ayam/`, `video/jule-ngecas-pusar/`, `video/kalo-maneh-hamil-ban-stum/`, `naskah/santa-nyangkut-angin-angin/`, Jule v2 |
 
 Aturan umum di `SKILL.md` tetap berlaku: konflik detik 0, tanpa teks hook, VO dihijiin + subtitle Indonesia, INNAMAA 1×, Arab random berjarak, tanpa CTA, tanpa Part 2, tanpa makian, tanpa gore/jumpscare, 60 fps, Clay/Stylized, QC naskah.
 
@@ -28,7 +28,7 @@ Aturan umum di `SKILL.md` tetap berlaku: konflik detik 0, tanpa teks hook, VO di
 ### Rumus
 > Maneh **[konflik/pelanggaran]** karena **[alasan manusiawi]**, lalu **[teror makin dekat]**, dan ternyata **[rahasia sosoknya]**, jadi **[bayaran: korban/hilang/hampir mati]**.
 
-Isi 8 kotak dan struktur babak di `segmen-tong-dilanggar/TEMPLATE_NASKAH.md` sebelum menulis VO.
+Isi 8 kotak dan struktur babak di `naskah/segmen-tong-dilanggar/TEMPLATE_NASKAH.md` sebelum menulis VO.
 
 ### Aturan khusus
 - **Aturan dunia hantu boleh, nasihat tidak.** Contoh boleh: "kalau ditanya mau beli apa, jawab daun" (aturan di dalam cerita, ada yang melanggar, ada akibatnya). Contoh tidak boleh: "makanya kalau naik gunung bawa jaket".

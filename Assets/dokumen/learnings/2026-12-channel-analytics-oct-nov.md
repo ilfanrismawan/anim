@@ -116,7 +116,7 @@ Kesimpulan dari data ini:
 
 ## 2c. Data awal "kesurupan massal di sekolah" (posting 2 Des, snapshot ±1 jam setelah tayang)
 
-Sumber: screenshot aplikasi TikTok pukul 11.50, 2 Des 2026. Folder proyek: `kesurupan-massal-sekolah/`. **Ini data 1 jam, belum layak dibandingkan langsung.** Ambil ulang di 48 jam dan 7 hari, lalu buat file learning sendiri untuk video ini.
+Sumber: screenshot aplikasi TikTok pukul 11.50, 2 Des 2026. Folder proyek: `video/kesurupan-massal-sekolah/`. **Ini data 1 jam, belum layak dibandingkan langsung.** Ambil ulang di 48 jam dan 7 hari, lalu buat file learning sendiri untuk video ini.
 
 | Metrik | Nilai (±1 jam) |
 |---|---|

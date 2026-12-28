@@ -8,7 +8,7 @@ status: kandidat Fase 0. Belum ada naskah, aset, atau render
 
 Riset lengkapnya memakai skill `educational-3d-director` Fase 0 dan aturan AGENTS.md:
 - Horror: [`Assets/dokumen/riset/horror-topics/round3_2026-11-29/`](riset/horror-topics/round3_2026-11-29/research_notes.md)
-- iPhone: [`iphone-facts/research/round4_2026-11-29/`](riset/iphone-facts/round4_2026-11-29/research_notes.md)
+- iPhone: [`video/iphone-facts/research/round4_2026-11-29/`](riset/iphone-facts/round4_2026-11-29/research_notes.md)
 
 Isi tiap folder: `topic_candidates.json`, `ranked_topics.json` (hasil `rank_topics.py`), `claims.json` (lolos `validate_research.py` dengan 0 error), dan `sources.json` (kolom `inspected` mencatat apakah full text benar-benar dibaca).
 

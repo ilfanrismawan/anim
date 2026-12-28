@@ -7,7 +7,7 @@
 > - **CBC (wawancara Koester)** gagal dibuka (403).
 > Kasus anak hilang yang ternyata kejahatan atau kecelakaan juga muncul di hasil pencarian. Ini alasan naskah tidak boleh meremehkan pencarian dan perlu ditutup dengan pesan "lapor RT/polisi".
 
-> **Revisi 1 (27 Nov 2026):** pemilik channel (penutur Sunda) mengoreksi bahwa orang Sunda sehari-hari menyebut sosok penculik anak saat magrib **"kélong wewe"**, bukan sandekala. Folder proyek diganti nama dari `sandekala-folklore/` menjadi `kelong-wewe-folklore/`.
+> **Revisi 1 (27 Nov 2026):** pemilik channel (penutur Sunda) mengoreksi bahwa orang Sunda sehari-hari menyebut sosok penculik anak saat magrib **"kélong wewe"**, bukan sandekala. Folder proyek diganti nama dari `sandekala-folklore/` menjadi `video/kelong-wewe-folklore/`.
 > Sumber tambahan:
 > - iNews "Korban Penculikan Kalong Wewe" (2022), dibaca penuh. Isinya: kalong wewe adalah kerabat wewe gombel, menculik anak yang diabaikan orang tuanya, dan mengembalikannya setelah orang tua sadar.
 > - Wikipedia "Wewe Gombel", hanya dari ringkasan pencarian. Isinya: dalam lore Sunda, sarangnya di pucuk pohon aren.

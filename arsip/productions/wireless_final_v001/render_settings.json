@@ -1,0 +1,19 @@
+{
+  "source": "D:\\Anim\\arsip\\productions\\wireless_story_v001\\wireless_story_v001.blend",
+  "source_sha256": "77dd431e8cdceffcb557ba909310ff5174ef023d832d64519f77971e83bd4421",
+  "animation_fingerprint": "593f972f3982100a3a7abc4fcaef9de06b29dac1b12126aa6123a14806446b29",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "engine": "BLENDER_EEVEE",
+  "overlay_compositing": false,
+  "eevee_settings": {
+    "taa_samples": "16",
+    "taa_render_samples": "8",
+    "volumetric_samples": "64",
+    "volumetric_sample_distribution": "0.800000011920929",
+    "volumetric_shadow_samples": "16"
+  }
+}

@@ -9,6 +9,7 @@ Build **mechanism-first educational animations** (default **9:16, 1080×1920, 60
 
 ## CRITICAL: SINGLE ASSET LIBRARY (repo `D:\Anim`, overrides any other asset location rule)
 
+- Repo layout: video projects live in `video/<name>/`, script-only ideas in `naskah/<name>/`, cross-project output in `hasil/`. Never create folders in the repo root. Below, `<project>` means `video/<name>`, except inside `Assets/<project>/`, where it is just the name.
 - Before modeling, sourcing audio, or researching, search the library: `python tools/library/library.py cari <keyword>` or read `Assets/README.md`. Reuse or derive from what exists; build new only when nothing fits, and name what you checked.
 - Store results in the library: models/textures `Assets/<project>/assets/`, voice `Assets/<project>/vo/`, SFX `Assets/<project>/sfx/`, research `Assets/dokumen/riset/<project>/`, lessons `Assets/dokumen/learnings/`.
 - Scripts may still write to `<project>/assets` or `<project>/research`; then run `python tools/library/library.py pindah --jalankan`, `katalog`, and `cek`.

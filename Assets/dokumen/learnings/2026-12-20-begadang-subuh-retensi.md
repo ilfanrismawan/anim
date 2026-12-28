@@ -24,7 +24,7 @@ missing: [like_timing, traffic_source, sound_posts, ig_reels]
 
 > Pembanding: [foto bertiga](2026-12-17-foto-bertiga-1juta-tiktok-ig.md), [mie ayam](2026-12-18-mie-ayam-data-awal.md).
 > Kurva dibaca otomatis dari warna garis di screenshot (±2 poin, ±1 dtk). Nilai detik 0–2 tertutup penanda grafik, jadi tidak dipakai.
-> Naskah dan timing VO: `begadang-subuh/script_vo.md` (versi rekaman, 130,8 dtk).
+> Naskah dan timing VO: `video/begadang-subuh/script_vo.md` (versi rekaman, 130,8 dtk).
 
 ## 0. Angka utama
 

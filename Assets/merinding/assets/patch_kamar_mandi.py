@@ -1,7 +1,7 @@
 import bpy
 from pathlib import Path
 
-ASSET_PATH = Path(r"D:\Anim\merinding\assets\kamar_mandi_indo.blend")
+ASSET_PATH = Path(r"D:\Anim\video\merinding\assets\kamar_mandi_indo.blend")
 
 def main():
     bpy.ops.wm.open_mainfile(filepath=str(ASSET_PATH))

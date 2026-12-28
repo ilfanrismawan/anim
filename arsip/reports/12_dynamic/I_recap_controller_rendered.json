@@ -1,0 +1,26 @@
+{
+  "shot": {
+    "id": "I_recap_controller",
+    "first": 1465,
+    "last": 1509,
+    "source_first": 1100,
+    "mode": "panel",
+    "direction": [
+      0.18,
+      0.1,
+      1.8
+    ],
+    "end_direction": [
+      -0.08,
+      0.12,
+      1.8
+    ],
+    "purpose": "Narration recap: same existing controller event, not a second tap"
+  },
+  "file": "D:\\Anim\\hasil\\exports\\12_dynamic\\I_recap_controller.mp4",
+  "bytes": 1245638,
+  "sha256": "33958133f88787ec20cfcefe1ed8a13dbb9c4dc844a8a88df428c373a2da7cdf",
+  "frames": 45,
+  "source_sha256": "dba82bdaff7c1ef0a7f18944f6412849dd57640d504361ab3cc5ae1565774d8c",
+  "next_action": "Upload this clip and save it into the existing CapCut draft before the next render."
+}

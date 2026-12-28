@@ -3,7 +3,7 @@ import math
 import os
 from mathutils import Vector
 
-ROOT=r"D:\Anim\foto-continuity-set-horor"
+ROOT=r"D:\Anim\video\foto-continuity-set-horor"
 ASSET_DIR=os.path.join(ROOT,"assets")
 PREVIEW_DIR=os.path.join(ROOT,"previews")
 os.makedirs(ASSET_DIR,exist_ok=True)

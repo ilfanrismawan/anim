@@ -1,6 +1,6 @@
 import bpy, math, os, sys
 from mathutils import Matrix, Vector
-ROOT=r'D:\Anim\foto-continuity-set-horor'
+ROOT=r'D:\Anim\video\foto-continuity-set-horor'
 ASSET=os.path.join(ROOT,'assets'); PRE=os.path.join(ROOT,'previews')
 os.makedirs(ASSET,exist_ok=True); os.makedirs(PRE,exist_ok=True)
 bpy.context.preferences.filepaths.save_version=0

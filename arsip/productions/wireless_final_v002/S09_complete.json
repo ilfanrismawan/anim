@@ -1,0 +1,30 @@
+{
+  "shot": {
+    "id": "S09",
+    "start_frame": 633,
+    "end_frame": 708,
+    "start_seconds": 21.066666666666666,
+    "end_seconds": 23.6,
+    "duration_seconds": 2.533333333333333,
+    "title": "Medan berubah terbentuk",
+    "narration": "menghasilkan medan magnet yang terus berubah.",
+    "visual_action": "Loop tertutup muncul dan pulsa arah berubah mengikuti fase AC.",
+    "focus_subjects": [
+      "TX",
+      "FIELD"
+    ],
+    "environment": "technical",
+    "samples": 32,
+    "samples_64_condition": "Only if final-resolution motion test shows unresolved shimmer/noise.",
+    "background_separation": "Keep relevant mechanism sharp; blur environment selectively. Literal f/1.4 may be used only where the required subject remains readable.",
+    "qa": "VO phrase must name the visible action/object; no fake measurements; no model recreation."
+  },
+  "video": "D:\\Anim\\arsip\\productions\\wireless_final_v002\\scenes\\S09.mp4",
+  "frames_validated": 76,
+  "samples": 32,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30
+}

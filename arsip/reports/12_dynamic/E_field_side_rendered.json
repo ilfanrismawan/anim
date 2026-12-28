@@ -1,0 +1,26 @@
+{
+  "shot": {
+    "id": "E_field_side",
+    "first": 841,
+    "last": 885,
+    "source_first": 841,
+    "mode": "field",
+    "direction": [
+      -1.4,
+      0.3,
+      0.85
+    ],
+    "end_direction": [
+      -1.1,
+      0.45,
+      1.05
+    ],
+    "purpose": "Conductive finger and local capacitive coupling; field curves are illustrative, not sparks"
+  },
+  "file": "D:\\Anim\\hasil\\exports\\12_dynamic\\E_field_side.mp4",
+  "bytes": 6873040,
+  "sha256": "5c53c1b4e14df2025dffcfe7e0883fb5aa18a9d29df7de802fe88d95c2487ac7",
+  "frames": 45,
+  "source_sha256": "dba82bdaff7c1ef0a7f18944f6412849dd57640d504361ab3cc5ae1565774d8c",
+  "next_action": "Upload this clip and save it into the existing CapCut draft before the next render."
+}

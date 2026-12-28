@@ -8,7 +8,7 @@
   python tools/library/library.py kemas [file.zip]    bungkus yang tidak ikut GitHub (audio, file shot, sebagian gambar)
   python tools/library/library.py buka file.zip       pasang bungkusan itu di PC baru
 
-File asli ada di Assets/. Path lama (<project>/assets, docs, dst.) tinggal sambungan folder (junction) supaya skrip dan file
+File asli ada di Assets/. Path di folder project (video/<project>/assets, dst.) tinggal sambungan folder (junction) supaya skrip dan file
 Blender lama tetap jalan. JANGAN hapus path lama dengan rm -rf: isi library ikut terhapus. Lepas dengan `rmdir <path>` di cmd.
 """
 import json
@@ -28,12 +28,11 @@ GAMBAR = {".png", ".jpg", ".jpeg", ".webp", ".jfif", ".svg", ".hdr", ".exr"}
 VIDEO = {".mp4", ".mov", ".webm"}
 MODEL = {".blend", ".glb", ".gltf", ".fbx", ".obj", ".usdz"}
 DOK = {".md", ".txt", ".pdf", ".csv"}
-BUKAN_PROJECT = {"Assets", "docs", "tools", "horror-topics", "transkrip", "References", "produk affiliate", "audio", "exports", "previews", "renders", "reports", "scenes", "scripts", "plugin-output", "video-impor", "visualizer", "riset-kisah", "riset-naskah dan kisah"}
-UMUM = {"docs": "dokumen", "horror-topics/research": "dokumen/riset/horror-topics", "transkrip": "dokumen/transkrip", "riset-naskah dan kisah": "dokumen/riset/naskah-dan-kisah",
-        "References": "referensi/umum", "produk affiliate": "referensi/produk-affiliate", "audio": "audio/touchscreen", "tools/post/sfx_cc0": "audio/sfx_cc0"}
+INDUK = ("video", "naskah")          # tempat folder project
+UMUM = {"tools/post/sfx_cc0": "audio/sfx_cc0"}
 SUB = {"assets": "assets", "research": None, "audio": "audio", "ui_screens": "ui_screens", "scenes/tex": "tex_scene", "postproduction/capcut_handoff/sfx": "sfx", "postproduction/editor/sfx": "sfx_editor",
        "postproduction/sfx": "sfx", "postproduction/auto_audio/sfx": "sfx", "story_mukbang/audio": "audio_mukbang", "sfx": "sfx"}
-LAGI = {"productions/holder_motor_capcut_v001/sfx": "holder-motor/sfx", "productions/holder_motor_production_v001/assets": "holder-motor/assets", "sticker-langganan/raw": "sticker-langganan/raw", "sticker-langganan/export": "sticker-langganan/export"}
+LAGI = {"arsip/productions/holder_motor_capcut_v001/sfx": "holder-motor/sfx", "arsip/productions/holder_motor_production_v001/assets": "holder-motor/assets"}
 
 
 def baca():
@@ -56,11 +55,12 @@ def rencana():
     """({folder lama: folder library}, {file lama: file library}), hanya yang belum tersambung."""
     F, B = {}, {}
     for a, b in {**UMUM, **LAGI}.items(): F[a] = b
-    for d in sorted(AKAR.iterdir()):
-        if not d.is_dir() or d.name.startswith((".", "_")) or d.name in BUKAN_PROJECT: continue
-        for a, b in SUB.items(): F[f"{d.name}/{a}"] = f"{d.name}/{b}" if b else f"dokumen/riset/{d.name}"
+    for d in sorted(x for i in INDUK if (AKAR / i).is_dir() for x in (AKAR / i).iterdir()):
+        if not d.is_dir() or d.is_junction() or d.name.startswith((".", "_")): continue
+        k = d.relative_to(AKAR).as_posix()
+        for a, b in SUB.items(): F[f"{k}/{a}"] = f"{d.name}/{b}" if b else f"dokumen/riset/{d.name}"
         for f in d.iterdir():
-            if f.is_file() and f.suffix.lower() in AUDIO: B[f"{d.name}/{f.name}"] = f"{d.name}/vo/{f.name}"
+            if f.is_file() and f.suffix.lower() in AUDIO: B[f"{k}/{f.name}"] = f"{d.name}/vo/{f.name}"
     for f in AKAR.iterdir():
         if f.is_file() and f.suffix.lower() in AUDIO: B[f.name] = f"audio/vo-lama/{f.name}"
         if f.is_file() and f.suffix.lower() in GAMBAR: B[f.name] = f"referensi/umum/{f.name}"
@@ -72,11 +72,11 @@ def rencana():
 def sambung(a, b):
     """a (lama) -> b (di library)."""
     import _winapi
-    a.parent.mkdir(parents=True, exist_ok=True); _winapi.CreateJunction(str(b), str(a))
+    a.parent.mkdir(parents=True, exist_ok=True); _winapi.CreateJunction(os.path.normpath(b), str(a))
 
 
 def pindah(jalan, hanya=(), kecuali=()):
-    F, B = rencana(); ok = lambda a: (not hanya or a.split("/")[0] in hanya) and a.split("/")[0] not in kecuali
+    F, B = rencana(); ok = lambda a: (not hanya or set(a.split("/")) & set(hanya)) and not set(a.split("/")) & set(kecuali)
     F, B = {a: b for a, b in F.items() if ok(a)}, {a: b for a, b in B.items() if ok(a)}; d = baca(); gagal = []
     for a, b in F.items():
         p, q = AKAR / a, LIB / b
@@ -102,8 +102,8 @@ def pindah(jalan, hanya=(), kecuali=()):
         except OSError as e: gagal.append((a, str(e)))
     if jalan:
         for q in sorted(LIB.glob("*/assets*")):          # aset lama yang sudah di library tetapi project-nya belum punya sambungan
-            a = f"{q.parent.name}/{q.name}"
-            if q.is_dir() and (AKAR / q.parent.name).is_dir() and not (AKAR / a).exists() and ok(a): sambung(AKAR / a, q); d["folder"][a] = a
+            a = next((f"{i}/{q.parent.name}/{q.name}" for i in INDUK if (AKAR / i / q.parent.name).is_dir()), None)
+            if a and q.is_dir() and not (AKAR / a).exists() and ok(a): sambung(AKAR / a, q); d["folder"][a] = q.relative_to(LIB).as_posix()
         simpan(d)
     print(f"{len(F)} folder, {len(B)} file" + ("" if jalan else " (baru rencana; tambah --jalankan)")); [print("GAGAL", *g) for g in gagal]
     return not gagal
@@ -168,7 +168,7 @@ def katalog():
          f"| Aset 13 kasus kriminal | {link('kasus-gelap/README.md')} |", f"| Musik | {link('bgm/', 'bgm/')} |", f"| Efek suara bebas pakai | {link('audio/sfx_cc0/SUMBER.md', 'audio/sfx_cc0/')} |",
          f"| Pelajaran video dan data | {link('dokumen/learnings/', 'dokumen/learnings/')} |", f"| Riset per topik | {link('dokumen/riset/', 'dokumen/riset/')} |", f"| Kamus gaya bahasa | {link('dokumen/kamus-dihijiin.md')} |", f"| Rencana video berikutnya | {link('dokumen/NEXT_VIDEO_PLAN.md')} |", f"| Foto dan video referensi | {link('referensi/', 'referensi/')} |", "",
          "## Susunan", "", "- `Assets/<project>/`: `assets/` model dan tekstur, `vo/` rekaman suara, `audio/`, `sfx/` efek suara.", "- `Assets/dokumen/`: riset, pelajaran, karakter, kamus, transkrip.", "- `Assets/audio/`, `Assets/bgm/`: suara dan musik umum.", "- `Assets/referensi/`: foto dan video acuan.", "- Nama awalan: `CHR_` tokoh, `PROP_` properti, `SET_` lokasi, `VEH_` kendaraan, `LGT_` cahaya.", "",
-         "Path lama seperti `<project>/assets` dan `docs/` masih jalan sebagai sambungan ke sini. Jangan dihapus dengan `rm -rf`, karena isi library ikut terhapus.", "",
+         "Path lama seperti `video/<nama>/assets` masih jalan sebagai sambungan ke sini. Jangan dihapus dengan `rm -rf`, karena isi library ikut terhapus.", "",
          "Hasil render, pratinjau, dan file shot tetap di folder project masing-masing karena bukan aset pakai ulang.", "", "## Isi per folder", "", "| Folder | " + " | ".join(J) + " |", "|---|" + "---:|" * len(J)]
     for k, v in sorted(T.items(), key=lambda q: q[0].lower()): t.append(f"| {link(k + '/', k) if not k.startswith('(') else k} | " + " | ".join(str(len(v.get(j, []))) if j in v else "" for j in J) + " |")
     t += ["", "## Dokumen", ""]
@@ -203,7 +203,7 @@ def media():
 
 
 def kemas(z):
-    z = Path(z or AKAR / "exports" / "media_library.zip"); z.parent.mkdir(exist_ok=True); n = b = 0
+    z = Path(z or AKAR / "hasil/exports/media_library.zip"); z.parent.mkdir(parents=True, exist_ok=True); n = b = 0
     t = z.with_name(z.name + ".sebagian")          # nama akhir baru dipakai kalau sudah utuh
     with zipfile.ZipFile(t, "w", zipfile.ZIP_STORED) as o:
         for p in media(): o.write(p, p.relative_to(AKAR).as_posix()); n += 1; b += p.stat().st_size

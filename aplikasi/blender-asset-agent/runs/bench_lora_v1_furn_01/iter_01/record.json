@@ -1,0 +1,26 @@
+{
+ "time": "2026-11-23T20:55:50",
+ "run": "bench_lora_v1_furn_01",
+ "iter": 1,
+ "prompt": "a small round coffee table with three tapered legs",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\n\nroot = am3d.new_asset(\"SmallRoundCoffeeTable\")\n\n# Dimensions\ntable_radius = 0.45\nleg_height = 0.60\nleg_thickness = 0.02\ntop_thickness = 0.01\ntable_top_radius = table_radius - leg_thickness / 2\n\n# Materials\ntable_mat = am3d.mat_wood(\"TableWood\", grain_axis=\"Z\")\nleg_mat = am3d.mat_metal(\"LegMetal\")\n\n# Table top\nam3d.vessel(\"Top\", radius=table_top_radius, height=top_thickness, loc=(0, 0, leg_height + top_thickness / 2), mat=table_mat, bevel=0.01)\n\n# Legs\nfor i in range(3):\n    angle = i * (2 * math.pi / 3)\n    x = table_radius * math.cos(angle)\n    y = table_radius * math.sin(angle)\n    am3d.rod(f\"Leg{i}\", (x, y, 0), (x, y, leg_height), radius=leg_thickness, mat=leg_mat)\n\n# Centering the legs\ncenter_leg = am3d.rod(\"CenterLeg\", (-table_radius + leg_thickness / 2, 0, 0), (-table_radius + leg_thickness / 2, 0, leg_height), radius=leg_thickness, mat=leg_mat)\nam3d.attach(center_leg, root)\n\n# Anchor for the top surface\nam3d.anchor(\"ANCHOR_TopSurface\", (0, 0, leg_height + top_thickness))\n\n# Finish building\nam3d.finish()",
+ "guard_problems": [],
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_01\\iter_01\\asset.py\", line 21, in <module>\n    angle = i * (2 * math.pi / 3)\n                     ^^^^\nNameError: name 'math' is not defined. Did you forget to import 'math'?\n",
+ "checks": {},
+ "critique": {
+  "issues": [],
+  "fixes": [],
+  "source": "none (did not run)"
+ },
+ "score": 0.0,
+ "renders": [],
+ "review_sheet": null,
+ "feedback": "The script failed in Blender:\nTraceback (most recent call last):\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_01\\iter_01\\asset.py\", line 21, in <module>\n    angle = i * (2 * math.pi / 3)\n                     ^^^^\nNameError: name 'math' is not defined. Did you forget to import 'math'?\n\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 17.1
+}

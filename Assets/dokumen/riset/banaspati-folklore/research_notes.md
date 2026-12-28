@@ -30,5 +30,5 @@ Dari 6 kandidat folklor hantu Nusantara yang diriset dan diberi skor:
 ## 3. Aset Workspace yang Bisa Dipertimbangkan untuk Reuse (Fase 2 nanti)
 Berdasarkan `DAFTAR_ASSET.md`:
 - `Assets/indonesia_street/` (nuansa lingkungan lokal Indonesia)
-- `ketindihan/assets/CHR_kid.blend` (karakter anak jika butuh sosok pengamat dari kejauhan, perlu dicek dulu di Fase 2)
+- `video/ketindihan/assets/CHR_kid.blend` (karakter anak jika butuh sosok pengamat dari kejauhan, perlu dicek dulu di Fase 2)
 - Belum ada aset rawa, kuburan desa, lumpur cutaway, dan mikro-gelembung — akan dibuat bersih & non-destruktif di Fase 2–3 setelah storyboard & VO disetujui.

@@ -24,7 +24,7 @@ status: "menunggu pilihan pemilik channel"
 |---|---|---:|---:|---|---|---:|---|
 | 1 | **Live uji nyali: penonton lihat dia di belakang Asep** | 10 | 9 | Asep tidak pernah keluar; akunnya masih live tiap malam Jumat | Generik (rumah kosong, kuntilanak); fenomena video TikTok "sosok di belakang" nyata | 9 | Rumah kosong baru + UI live |
 | 2 | **Naik gunung, kedengeran suara pasar tengah malam** (pasar setan) | 8 | 10 | Asep "jajan", lalu hilang; suaranya kedengeran ikut jualan | Kuat: mitos pasar setan Lawu diberitakan banyak media | 8 | Set gunung + tenda baru |
-| 3 | **Sleep call: ada suara ketiga yang manggil nama maneh** | 10 | 8 | Jule tidak pernah bangun dari sleep call itu | Generik ("jangan nyahut panggilan malam"); dekat dengan `panggilan-nama/` | 8 | Kamar (pakai ulang) |
+| 3 | **Sleep call: ada suara ketiga yang manggil nama maneh** | 10 | 8 | Jule tidak pernah bangun dari sleep call itu | Generik ("jangan nyahut panggilan malam"); dekat dengan `video/panggilan-nama/` | 8 | Kamar (pakai ulang) |
 | 4 | **Order ojol tengah malam, tujuannya TPU** | 8 | 8 | Driver-nya ternyata sudah meninggal tahun lalu | Pola legenda global *vanishing hitchhiker* (putaran 6 #3) | 7 | Jalan malam + motor baru |
 | 5 | **Road trip ke Bandung lewat KM 97** | 7 | 8 | Mobil di depan maneh "jadi tumbal" | Kuat (Cipularang, Gunung Hejo, perempuan putih) | 6 | Tol malam + mobil baru |
 | cadangan | Anak hilang 6 hari di Gunung Guntur, "siang terus, nggak ada malam" (putaran 7 #2) | 8 | 7 | Selamat | Kejadian nyata 2021 | 6 | Gunung |
@@ -76,7 +76,7 @@ status: "menunggu pilihan pemilik channel"
 ## 3. Sleep call, suara ketiga
 - Maneh sleep call sama Jule (Jule kos sendirian). Jule ketiduran. Dari mic Jule, ada yang berbisik memanggil nama maneh, pelan, dari dekat sekali.
 - **Tangga:** maneh mute → bisikannya tetap kedengeran; maneh tutup telepon → Jule (yang tidur) menelepon balik; maneh chat teman kos Jule → katanya kamar Jule kosong sejak sore; dari telepon terdengar Jule bilang "maneh di mana? aing di depan kamar maneh".
-- Dekat dengan proyek `panggilan-nama/`; pastikan sudut ceritanya beda sebelum dipilih.
+- Dekat dengan proyek `video/panggilan-nama/`; pastikan sudut ceritanya beda sebelum dipilih.
 
 ## 4. Ojol ke TPU
 - Maneh pesan ojol jam 1 malam. Driver datang, helmnya tidak dibuka, aplikasi menunjukkan rute ke TPU padahal tujuan maneh rumah. Lihat putaran 6 #3 untuk dasar legendanya.

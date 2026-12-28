@@ -23,7 +23,7 @@ import random
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(REPO / "kalo-maneh-hamil-ban-stum" / "scripts"))
+sys.path.insert(0, str(REPO / "video" / "kalo-maneh-hamil-ban-stum" / "scripts"))
 from mathutils import Euler, Matrix
 from mathutils.bvhtree import BVHTree
 import char_lib as LB

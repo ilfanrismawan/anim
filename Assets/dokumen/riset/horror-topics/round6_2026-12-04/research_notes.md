@@ -118,7 +118,7 @@ dan air/ombak di Eevee mahal.
 
 Ronggeng Nyi Sadea diundang menari di peresmian Terowongan Lampegan (Cianjur), lalu konon hilang di dalam terowongan.
 Paling sinematik dan paling "nol edukasi", tetapi **mirip profil pocong** (folklore murni, share rendah) dan elemen
-"dipanggil namanya" tumpang tindih dengan `panggilan-nama/`. Versi nasibnya berbeda-beda (diambil penguasa gaib vs
+"dipanggil namanya" tumpang tindih dengan `video/panggilan-nama/`. Versi nasibnya berbeda-beda (diambil penguasa gaib vs
 tumbal); tahun 1882 hanya dari satu sumber (detikJabar). Sumber: GNFI, Mojok, detikJabar.
 
 ## 6. Rumah Kentang Bandung (cadangan)

@@ -42,7 +42,7 @@ def kumpul(akar, folder):
                 r = p.relative_to(akar)
                 j = jenis_repo(r)
                 if j:
-                    out.append((p, j, "umum" if "sfx_cc0" in r.parts else r.parts[1] if r.parts[0] in ("video-impor", "Assets") else r.parts[0]))
+                    out.append((p, j, "umum" if "sfx_cc0" in r.parts else r.parts[2] if r.parts[:2] == ("hasil", "video-impor") else r.parts[1] if r.parts[0] in ("video", "naskah", "aplikasi", "arsip", "Assets") else r.parts[0]))
     for q in folder:
         for d, ds, fs in os.walk(q["path"]):
             ds.sort()

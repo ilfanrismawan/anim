@@ -1,0 +1,66 @@
+{
+ "time": "2026-11-23T20:59:23",
+ "run": "bench_lora_v1_furn_03",
+ "iter": 1,
+ "prompt": "a three-shelf bookcase made of painted plywood",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\n\nroot = am3d.new_asset(\"Bookcase\")\n\n# Dimensions\nW, D, H = 1.20, 0.80, 1.50  # width, depth, height\nshelf_thickness = 0.025\nback_panel_thickness = 0.025\nside_panel_thickness = 0.025\n\n# Materials\npaint_mat = am3d.mat_wood(\"PaintedWood\", grain_axis=\"Z\")\n\n# Back panel\nam3d.box(\"BackPanel\", (W, D, back_panel_thickness), loc=(0, 0, H / 2 - back_panel_thickness / 2), mat=paint_mat, bevel=0.01)\n\n# Side panels\nside_panel = am3d.box(\"SidePanel\", (side_panel_thickness, D, H), loc=(-W / 2 + side_panel_thickness / 2, 0, H / 2 - back_panel_thickness / 2), mat=paint_mat, bevel=0.01)\nam3d.mirror_x(side_panel)\n\n# Shelves\nshelf_height = H / 3\nfor i in range(3):\n    shelf_y = D / 2 - shelf_height * (i + 1) / 4\n    am3d.box(f\"Shelf{i}\", (W, shelf_thickness, shelf_height), loc=(0, shelf_y, H / 2 - back_panel_thickness / 2 - shelf_height / 2), mat=paint_mat, bevel=0.01)\n\n# Anchors for shelves\nfor i in range(3):\n    am3d.anchor(f\"ANCHOR_Shelf{i}\", (0, D / 2 - shelf_height * (i + 1) / 4, H / 2 - back_panel_thickness / 2 - shelf_height / 2))\n\n# Finish\nam3d.finish()",
+ "guard_problems": [],
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 9,
+  "meshes": 5,
+  "faces": 588,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.6,
+   -0.4,
+   -0.0125
+  ],
+  "bbox_max": [
+   0.6,
+   0.4,
+   1.4875
+  ],
+  "dims_m": [
+   1.2,
+   0.8,
+   1.5
+  ],
+  "no_material": [],
+  "floating_parts": [],
+  "issues": [
+   "Asset does not rest on the ground: lowest point z=-0.012 m (should be 0). Shift the parts that reach z=-0.012 by +0.012 m in Z (move the parts, not the root)."
+  ]
+ },
+ "critique": {
+  "prompt_match": 7,
+  "proportions": 8,
+  "craft": 8,
+  "materials": 7,
+  "aesthetic": 7,
+  "issues": [
+   "The bookcase does not rest on the ground, as indicated by the geometry check. The lowest point of the bookcase is at z=-0.012 m, which should be at z=0.0 m. The bookcase should be shifted upwards by 0.012 m in the Z-axis to ensure it rests on the ground properly."
+  ],
+  "fixes": [
+   "Move the entire bookcase upwards by 0.012 m in the Z-axis to ensure it rests on the ground properly."
+  ],
+  "source": "vlm"
+ },
+ "score": 6.9,
+ "renders": [
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_03\\iter_01\\view_front34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_03\\iter_01\\view_side.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_03\\iter_01\\view_back34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_03\\iter_01\\view_top34.png"
+ ],
+ "review_sheet": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_furn_03\\iter_01\\review_sheet.png",
+ "feedback": "It ran. Dimensions (m): [1.2, 0.8, 1.5], faces: 588, meshes: 5.\n\nAutomatic checks found:\n- Asset does not rest on the ground: lowest point z=-0.012 m (should be 0). Shift the parts that reach z=-0.012 by +0.012 m in Z (move the parts, not the root).\n\nArt director notes:\n- The bookcase does not rest on the ground, as indicated by the geometry check. The lowest point of the bookcase is at z=-0.012 m, which should be at z=0.0 m. The bookcase should be shifted upwards by 0.012 m in the Z-axis to ensure it rests on the ground properly.\n\nRequested fixes:\n- Move the entire bookcase upwards by 0.012 m in the Z-axis to ensure it rests on the ground properly.\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 30.9
+}

@@ -23,9 +23,10 @@ Channel ini membuat dua jenis video. Aturannya berbeda di riset, struktur jawaba
 
 ## 1. Protokol Konteks & Referensi Proyek
 
-Sebelum mengeksekusi produksi video baru (seperti folder `tuyul-folklore/`, `pocong-folklore/`, `banaspati-folklore/`, atau topik baru), **baca langsung** file berikut dari repo `D:\Anim`:
+Sebelum mengeksekusi produksi video baru (seperti folder `video/tuyul-folklore/`, `video/pocong-folklore/`, `video/banaspati-folklore/`, atau topik baru), **baca langsung** file berikut dari repo `D:\Anim`:
 
 - `AGENTS.md` — aturan singkat repo.
+- **Struktur repo:** project video di `video/<nama>/`, ide naskah di `naskah/<nama>/`, keluaran di `hasil/`; jangan membuat folder baru di akar (lihat `AGENTS.md` bagian "Struktur repo").
 - `Assets/README.md` — **katalog library tunggal** (aset visual, audio, dokumen). Wajib dicek sebelum membuat aset, memilih audio, atau memulai riset: `python tools/library/library.py cari <kata>`. Hasil baru disimpan ke library; aturannya di `AGENTS.md` bagian "Library tunggal".
 - `Assets/dokumen/NEXT_VIDEO_PLAN.md` — rencana urutan & perbaikan.
 - `Assets/dokumen/riset/horror-topics/round10_2026-12-09/research_notes.md` — kandidat topik terbaru (lolos uji Gen Z/Alpha), klaim, dan sumber. Putaran 2–8 hanya arsip.
@@ -52,7 +53,7 @@ Aturan turunannya:
 - **Folklore & mitos lama boleh, asal masuk lewat pintu Gen Z:** Mitosnya sampai ke mereka lewat FYP, grup WA kelas, cerita teman, game, atau thread horor, lalu dialami di dunia mereka (misal "pocong ketuk panto ternyata video AI", bukan "dulu di kampung…"). Dilarang memakai referensi yang asing bagi mereka: film/TV lawas, radio, kaset, telepon rumah, primbon, "jaman dulu".
 - **Pembuka POV pakai situasi mereka:** *"Maneh keur push rank jam 2 peuting…"*, *"HP maneh geter, tapi pas dibuka teu aya notif…"* (lalu geser konfliknya ke 5–6 kata pertama, aturan No. 1), bukan *"Waktu kecil maneh pasti dicarekan…"*.
 - **Karakter default remaja** (seragam sekolah, hoodie, earphone, HP). Hindari tokoh utama orang tua/kakek.
-- **Bank topik terbaru:** Edukasi → `Assets/dokumen/riset/horror-topics/round11_2026-12-17/` dan `round10_2026-12-09/`. Hiburan-horor → `Assets/dokumen/riset/horror-topics/round13_2026-12-20/` dan `segmen-tong-dilanggar/BANK_TOPIK.md`. Kandidat di putaran 2–8 wajib diuji ulang dengan 4 pertanyaan di atas sebelum dipakai. (`round12_2026-12-20` berisi topik sains-keselamatan yang ditolak; arsip saja.)
+- **Bank topik terbaru:** Edukasi → `Assets/dokumen/riset/horror-topics/round11_2026-12-17/` dan `round10_2026-12-09/`. Hiburan-horor → `Assets/dokumen/riset/horror-topics/round13_2026-12-20/` dan `naskah/segmen-tong-dilanggar/BANK_TOPIK.md`. Kandidat di putaran 2–8 wajib diuji ulang dengan 4 pertanyaan di atas sebelum dipakai. (`round12_2026-12-20` berisi topik sains-keselamatan yang ditolak; arsip saja.)
 
 ### Pola Acuan: Foto Bertiga (dipakai sebagai kerangka awal naskah baru)
 Data 17 Des 2026. Baru satu video, jadi ini titik awal yang kuat, bukan jaminan.

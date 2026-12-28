@@ -1,0 +1,47 @@
+{
+ "nama": "editor",
+ "vo": "postproduction/capcut_handoff/voice_over_final.wav",
+ "dur": 5.0,
+ "masuk": "D:\\Anim\\video\\pasukan-gajah\\renders\\final\\S01.mp4",
+ "keluar": "renders/pasukan-gajah_FINAL.mp4",
+ "kerja": "postproduction/editor",
+ "shot": [
+  {
+   "file": "D:\\Anim\\video\\pasukan-gajah\\renders\\final\\S02.mp4",
+   "dur": 6.0
+  },
+  {
+   "file": "D:\\Anim\\video\\pasukan-gajah\\renders\\final\\S03.mp4",
+   "dur": 5.0
+  },
+  {
+   "file": "D:\\Anim\\video\\pasukan-gajah\\renders\\final\\S04.mp4",
+   "dur": 7.0
+  },
+  {
+   "file": "D:\\Anim\\video\\pasukan-gajah\\renders\\final\\S05.mp4",
+   "dur": 5.0
+  },
+  {
+   "file": "D:\\Anim\\video\\pasukan-gajah\\renders\\final\\S06A.mp4",
+   "dur": 3.5
+  },
+  {
+   "file": "D:\\Anim\\video\\pasukan-gajah\\renders\\final\\S06B.mp4",
+   "dur": 3.5
+  },
+  {
+   "file": "D:\\Anim\\video\\pasukan-gajah\\renders\\final\\S07.mp4",
+   "dur": 5.0
+  }
+ ],
+ "teks": {
+  "baris": [],
+  "kartu": [],
+  "hook": [],
+  "y": null
+ },
+ "sidik": {
+  "teks": ""
+ }
+}

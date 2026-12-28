@@ -7,7 +7,7 @@ Aset keenam: rig visual medan, arus AC/DC, zona panas kualitatif, serta legenda.
 - `wireless_charging_fx_v001.blend`: append/link collection **`WC_FX`**.
 - Root/kontrol `FX_Master`. Collection anak `WC_FX_Field`, `WC_FX_AC`, `WC_FX_DC`, `WC_FX_Heat`, `WC_FX_Legend`, `WC_FX_Anchors`.
 - `PREVIEW_FX_Studio` berisi kamera, lampu, lantai dan instance TX/RX/POWER. Tautan sumber disimpan relatif; folder sumber tetap dibutuhkan.
-- Skrip `D:/Anim/scripts/build_wireless_fx_v001.py` memakai helper yang sudah ada tanpa menjalankan pembuat objek lama.
+- Skrip `D:/Anim/arsip/scripts/build_wireless_fx_v001.py` memakai helper yang sudah ada tanpa menjalankan pembuat objek lama.
 - Preview: `fx_field.png`, `fx_flow.png`, `fx_heat.png`, `fx_overview.png`.
 - Demo motion: 60 frame sumber pada 30 fps, disampling setiap dua frame menjadi 30 gambar pada **15 fps / 360×360 / 2 detik**. Ini tes gerak aset, bukan standar ekspor film final.
 

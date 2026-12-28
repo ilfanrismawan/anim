@@ -305,7 +305,7 @@ if __name__ == "__main__":
     p.add_argument("--timpa", action="store_true", help="susun ulang dari nol; project lama dicadangkan")
     p.add_argument("--buka", action="store_true", help="tampilkan di aplikasi")
     q = p.parse_args()
-    A = Path(q.folder) if Path(q.folder).exists() else REPO / q.folder
+    A = next((p for p in (Path(q.folder), REPO / q.folder, REPO / "video" / q.folder) if p.exists()), REPO / "video" / q.folder)
     try:
         masukkan(A, q.shot, q.vo, q.timpa, q.teks_baru)
     except (Salah, ValueError) as e:

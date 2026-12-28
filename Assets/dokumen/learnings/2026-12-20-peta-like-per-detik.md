@@ -21,7 +21,7 @@ Sumber: grafik **Suka** di TikTok Studio > Analisis video > Engagement, diambil 
 | **Begadang subuh** (2:11) | **Tidak ada benjolan** setelah 0–2 dtk ("Jam tiga malam. Kamu masih push rank"). Ekor kecil sampai ±25 dtk. Headset nyelip, Jule, INNAMAA (69 dtk), dan tonjokan tidak menghasilkan like |
 | **Ketindihan** (1:21) | **Tidak ada benjolan** setelah ±25 dtk |
 
-**Catatan Jule v2:** waktu diambil dari `tiktok-affiliate-remotion/out/jule_v2/jule_subtitle_per_kata.srt`. Pembuka larangan absurd ("Jangan pernah kamu … sambil nyemilin ban stum") menghasilkan like awal paling tebal dari keenam video.
+**Catatan Jule v2:** waktu diambil dari `aplikasi/tiktok-affiliate-remotion/out/jule_v2/jule_subtitle_per_kata.srt`. Pembuka larangan absurd ("Jangan pernah kamu … sambil nyemilin ban stum") menghasilkan like awal paling tebal dari keenam video.
 
 ## 3. Pola yang terlihat
 1. **Like tengah video datang dari gambar absurd yang sangat spesifik, bukan dari informasi.** Semua benjolan jatuh di gabungan dua hal yang tidak nyambung plus detail konkret: helm bogo, Vario 160 cc, speaker masjid, streamer jomok, foto dengan guling, ucing-babi-singa, perangkat canggih Iron Man, Godzilla jilid 2 di tujuh benua, pusar bercahaya pink kecoklatan.

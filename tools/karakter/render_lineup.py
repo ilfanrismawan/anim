@@ -2,14 +2,14 @@
 
   blender -b Assets/characters/CHR_Seri.blend --python tools/karakter/render_lineup.py
 
-Hasil: docs/karakter/img/lineup_chr_seri.png (kamera ortografis, skala antartokoh bisa dibandingkan).
+Hasil: Assets/dokumen/karakter/img/lineup_chr_seri.png (kamera ortografis, skala antartokoh bisa dibandingkan).
 """
 import bpy
 from pathlib import Path
 from mathutils import Vector
 
 REPO = Path(bpy.data.filepath).resolve().parents[2]
-OUT = REPO / "docs" / "karakter" / "img" / "lineup_chr_seri.png"
+OUT = REPO / "Assets" / "dokumen" / "karakter" / "img" / "lineup_chr_seri.png"
 ORDER = ["CHR_maneh", "CHR_jule", "CHR_jule_kerudung", "CHR_asep", "CHR_Abel", "CHR_Deyan_Bonteng", "CHR_indung",
          "CHR_PakWowo", "CHR_Sundel_Baddie", "CHR_Kunti_Baddie", "CHR_Kuyang_Introvert", "CHR_MieAyam"]
 GAP = 1.05

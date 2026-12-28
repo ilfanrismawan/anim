@@ -1,5 +1,5 @@
 import bpy
-p=r'D:\Anim\productions\holder_motor_production_v001\shot_09\shot_09_full_60fps_1080.blend'; bpy.ops.wm.open_mainfile(filepath=p)
+p=r'D:\Anim\arsip\productions\holder_motor_production_v001\shot_09\shot_09_full_60fps_1080.blend'; bpy.ops.wm.open_mainfile(filepath=p)
 o=bpy.data.objects['S09_HAND_AnatomicalMesh']
 for m in o.data.materials:
  print('MAT',m.name)

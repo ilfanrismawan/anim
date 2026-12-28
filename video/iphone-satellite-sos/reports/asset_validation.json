@@ -1,0 +1,132 @@
+{
+ "env_mountain": {
+  "file": "D:\\Anim\\video\\iphone-satellite-sos\\assets\\env_mountain.blend",
+  "blender": "5.2.3 LTS",
+  "engine": "BLENDER_EEVEE",
+  "objects": 835,
+  "meshes": 56,
+  "triangles": 40620,
+  "collections": [
+   "ENV_Mountain",
+   "ENV_PineSource",
+   "ENV_Sky",
+   "PREVIEW_Env"
+  ],
+  "actions": [],
+  "errors": [],
+  "warnings": [],
+  "status": "PASS"
+ },
+ "char_hiker": {
+  "file": "D:\\Anim\\video\\iphone-satellite-sos\\assets\\char_hiker.blend",
+  "blender": "5.2.3 LTS",
+  "engine": "BLENDER_EEVEE",
+  "objects": 63,
+  "meshes": 47,
+  "triangles": 3558,
+  "collections": [
+   "ASSET_Phone",
+   "CHAR_Hiker",
+   "PREVIEW_Char"
+  ],
+  "actions": [
+   "ANIM_LookAround",
+   "POSE_HoldPhone",
+   "POSE_Sit",
+   "POSE_Stand"
+  ],
+  "errors": [],
+  "warnings": [],
+  "status": "PASS"
+ },
+ "char_operator": {
+  "file": "D:\\Anim\\video\\iphone-satellite-sos\\assets\\char_operator.blend",
+  "blender": "5.2.3 LTS",
+  "engine": "BLENDER_EEVEE",
+  "objects": 34,
+  "meshes": 25,
+  "triangles": 1776,
+  "collections": [
+   "CHAR_Operator",
+   "PREVIEW_Char"
+  ],
+  "actions": [
+   "POSE_SitDesk"
+  ],
+  "errors": [],
+  "warnings": [],
+  "status": "PASS"
+ },
+ "space_set": {
+  "file": "D:\\Anim\\video\\iphone-satellite-sos\\assets\\space_set.blend",
+  "blender": "5.2.3 LTS",
+  "engine": "BLENDER_EEVEE",
+  "objects": 80,
+  "meshes": 63,
+  "triangles": 37892,
+  "collections": [
+   "PREVIEW_Space",
+   "SPACE_Earth",
+   "SPACE_Light",
+   "SPACE_Satellite"
+  ],
+  "actions": [],
+  "errors": [],
+  "warnings": [],
+  "status": "PASS"
+ },
+ "fx_concepts": {
+  "file": "D:\\Anim\\video\\iphone-satellite-sos\\assets\\fx_concepts.blend",
+  "blender": "5.2.3 LTS",
+  "engine": "BLENDER_EEVEE",
+  "objects": 106,
+  "meshes": 76,
+  "triangles": 3732,
+  "collections": [
+   "FX_BlockerSet",
+   "FX_Message",
+   "FX_Pipe",
+   "PREVIEW_FX"
+  ],
+  "actions": [],
+  "errors": [],
+  "warnings": [],
+  "status": "PASS"
+ },
+ "relay_room": {
+  "file": "D:\\Anim\\video\\iphone-satellite-sos\\assets\\relay_room.blend",
+  "blender": "5.2.3 LTS",
+  "engine": "BLENDER_EEVEE",
+  "objects": 132,
+  "meshes": 104,
+  "triangles": 3388,
+  "collections": [
+   "CHAR_Operator",
+   "ENV_RelayRoom",
+   "PREVIEW_Relay"
+  ],
+  "actions": [
+   "POSE_SitDesk"
+  ],
+  "errors": [],
+  "warnings": [],
+  "status": "PASS"
+ },
+ "phone_ui_sos": {
+  "file": "D:\\Anim\\video\\iphone-satellite-sos\\assets\\phone_ui_sos.blend",
+  "blender": "5.2.3 LTS",
+  "engine": "BLENDER_EEVEE",
+  "objects": 92,
+  "meshes": 76,
+  "triangles": 6360,
+  "collections": [
+   "ASSET_Phone",
+   "ASSET_PhoneUI_SOS",
+   "PREVIEW_UI"
+  ],
+  "actions": [],
+  "errors": [],
+  "warnings": [],
+  "status": "PASS"
+ }
+}

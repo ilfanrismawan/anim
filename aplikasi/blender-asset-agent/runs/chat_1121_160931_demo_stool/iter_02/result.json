@@ -1,0 +1,39 @@
+{
+ "script": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\chat_1121_160931_demo_stool\\iter_02\\asset.py",
+ "ok": true,
+ "error": null,
+ "checks": {
+  "objects": 17,
+  "meshes": 14,
+  "faces": 6384,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.1747,
+   -0.1747,
+   0.0
+  ],
+  "bbox_max": [
+   0.1747,
+   0.1747,
+   0.488
+  ],
+  "dims_m": [
+   0.3495,
+   0.3495,
+   0.488
+  ],
+  "no_material": [],
+  "floating_parts": [],
+  "issues": []
+ },
+ "renders": [
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\chat_1121_160931_demo_stool\\iter_02\\view_front34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\chat_1121_160931_demo_stool\\iter_02\\view_side.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\chat_1121_160931_demo_stool\\iter_02\\view_back34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\chat_1121_160931_demo_stool\\iter_02\\view_top34.png"
+ ],
+ "blender": "5.2.3 LTS",
+ "exec_seconds": 0.28,
+ "blend": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\chat_1121_160931_demo_stool\\iter_02\\asset.blend",
+ "total_seconds": 3.67
+}

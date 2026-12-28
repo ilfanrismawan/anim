@@ -1,0 +1,15 @@
+{
+  "video": "D:\\Anim\\arsip\\productions\\wireless_story_v001\\wireless_story_preview_360x640.mp4",
+  "dimensions": [
+    360,
+    640
+  ],
+  "container_fps": 30,
+  "timeline_frames": 2020,
+  "visual_samples": 409,
+  "visual_sampling_fps": 6,
+  "duration_seconds": 67.33333333333333,
+  "voice_original_speed": true,
+  "full_decode_passed": true,
+  "final_rendered": false
+}

@@ -1,0 +1,60 @@
+{
+ "script": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_01\\iter_01\\asset.py",
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 7,
+  "meshes": 4,
+  "faces": 1832,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.15,
+   -0.204,
+   0.0
+  ],
+  "bbox_max": [
+   0.174,
+   0.15,
+   0.325
+  ],
+  "dims_m": [
+   0.324,
+   0.354,
+   0.325
+  ],
+  "no_material": [],
+  "floating_parts": [
+   {
+    "part": "Spout",
+    "nearest": "Handle",
+    "gap_m": 0.0016
+   },
+   {
+    "part": "Handle",
+    "nearest": "Spout",
+    "gap_m": 0.0016
+   },
+   {
+    "part": "Lid",
+    "nearest": "Body",
+    "gap_m": 0.0362
+   }
+  ],
+  "issues": [
+   "Part 'Spout' floats: not connected to the rest of the asset. Nearest part is 'Handle', 2 mm away. Move or resize it so it touches that part.",
+   "Part 'Handle' floats: not connected to the rest of the asset. Nearest part is 'Spout', 2 mm away. Move or resize it so it touches that part.",
+   "Part 'Lid' floats: not connected to the rest of the asset. Nearest part is 'Body', 36 mm away. Move or resize it so it touches that part."
+  ]
+ },
+ "renders": [
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_01\\iter_01\\view_front34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_01\\iter_01\\view_side.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_01\\iter_01\\view_back34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_01\\iter_01\\view_top34.png"
+ ],
+ "blender": "5.2.3 LTS",
+ "exec_seconds": 0.12,
+ "blend": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_01\\iter_01\\asset.blend",
+ "total_seconds": 3.28
+}

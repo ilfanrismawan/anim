@@ -1,0 +1,8 @@
+{
+ "script": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_space_01\\iter_01\\asset.py",
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_space_01\\iter_01\\asset.py\", line 21, in <module>\n    am3d.box(f\"Panel_{i}_{j}\", panel_size, loc=(x, y, sat_size / 2), mat=panel_mat, parent=root)\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\asset_lib\\am3d.py\", line 342, in wrapper\n    return fn(*args, **kwargs)\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\asset_lib\\am3d.py\", line 77, in box\n    o.scale = size\n    ^^^^^^^\nValueError: bpy_struct: item.attr = val: sequences of dimension 0 should contain 3 items, not 2\n",
+ "checks": {},
+ "renders": [],
+ "blender": "5.2.3 LTS"
+}

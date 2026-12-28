@@ -1,6 +1,6 @@
 """Bangun library tokoh seri: Assets/characters/CHR_Seri.blend
 
-Menyatukan versi kanonik tiap tokoh (lihat docs/karakter/README.md) ke satu file,
+Menyatukan versi kanonik tiap tokoh (lihat Assets/dokumen/karakter/README.md) ke satu file,
 supaya video baru tidak lagi mengambil tokoh dari folder video lama.
 
 Jalankan dari root repo:
@@ -27,21 +27,21 @@ OUT = REPO / "Assets" / "characters" / "CHR_Seri.blend"
 # jadi API dipanggil dengan prefix baru, mis. apply_pose("JULEK", "idle").
 SOURCES = [
     # Tokoh seri inti
-    ("SERI_Inti", "begadang-subuh/assets/characters_begadang.blend", "CHR_maneh"),
-    ("SERI_Inti", "begadang-subuh/assets/characters_begadang.blend", "CHR_jule"),
-    ("SERI_Inti", "tidur-duluan/assets/characters_tidur.blend", "CHR_asep"),
-    ("SERI_Inti", "kalo-maneh-hamil-ban-stum/assets/abel/CHR_Abel.blend", "CHR_Abel"),
-    ("SERI_Inti", "foto-bertiga/assets/characters_library.blend", "CHR_jule",
+    ("SERI_Inti", "Assets/begadang-subuh/assets/characters_begadang.blend", "CHR_maneh"),
+    ("SERI_Inti", "Assets/begadang-subuh/assets/characters_begadang.blend", "CHR_jule"),
+    ("SERI_Inti", "Assets/tidur-duluan/assets/characters_tidur.blend", "CHR_asep"),
+    ("SERI_Inti", "Assets/kalo-maneh-hamil-ban-stum/assets/abel/CHR_Abel.blend", "CHR_Abel"),
+    ("SERI_Inti", "Assets/foto-bertiga/assets/characters_library.blend", "CHR_jule",
      ("JULE", "JULEK", "CHR_jule_kerudung")),
-    ("SERI_Inti", "foto-bertiga/assets/characters_library.blend", "CHR_indung"),
+    ("SERI_Inti", "Assets/foto-bertiga/assets/characters_library.blend", "CHR_indung"),
     ("SERI_Inti", "Assets/characters/deyan_bonteng/CHR_Deyan_Bonteng.blend", "CHR_Deyan_Bonteng"),
     # Pendukung berulang
-    ("SERI_Pendukung", "ketika-maneh-jadi-mie-ayam/assets/pak_wowo/CHR_PakWowo.blend", "CHR_PakWowo"),
-    ("SERI_Pendukung", "kalo-maneh-hamil-ban-stum/assets/sundel_baddie_v2/CHR_Sundel_Baddie.blend", "CHR_Sundel_Baddie"),
-    ("SERI_Pendukung", "ketika-maneh-jadi-mie-ayam/assets/kunti_baddie/CHR_Kunti_Baddie.blend", "CHR_Kunti_Baddie"),
+    ("SERI_Pendukung", "Assets/ketika-maneh-jadi-mie-ayam/assets/pak_wowo/CHR_PakWowo.blend", "CHR_PakWowo"),
+    ("SERI_Pendukung", "Assets/kalo-maneh-hamil-ban-stum/assets/sundel_baddie_v2/CHR_Sundel_Baddie.blend", "CHR_Sundel_Baddie"),
+    ("SERI_Pendukung", "Assets/ketika-maneh-jadi-mie-ayam/assets/kunti_baddie/CHR_Kunti_Baddie.blend", "CHR_Kunti_Baddie"),
     ("SERI_Pendukung", "Assets/characters/kuyang_introvert/CHR_Kuyang_Introvert.blend", "CHR_Kuyang_Introvert"),
     # Bentuk episode khusus
-    ("SERI_EpisodeKhusus", "ketika-maneh-jadi-mie-ayam/assets/mie_ayam_tokoh/CHR_MieAyam.blend", "CHR_MieAyam"),
+    ("SERI_EpisodeKhusus", "Assets/ketika-maneh-jadi-mie-ayam/assets/mie_ayam_tokoh/CHR_MieAyam.blend", "CHR_MieAyam"),
 ]
 
 # Aksi pose yang ikut dibawa walau tidak sedang aktif di rig (append collection hanya membawa aksi aktif).

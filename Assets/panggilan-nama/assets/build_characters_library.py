@@ -1,15 +1,15 @@
 """
 build_characters_library.py
 Fase 2C — Asset Builder: Reusable Clay / Stylized Character Library
-Proyek: D:\Anim\panggilan-nama
+Proyek: D:\Anim\video\panggilan-nama
 Standar: Blender 5.2+ Eevee | 1080x1920 (9:16) | 60 FPS | AgX | USE_VOLUME_HAZE = False
 Karakter:
   1. Char_Main (Remaja/Anak Muda — kaos tidur santai + celana santai, alis terpisah ekspresif)
      - Decoupled collections: Asset_CharacterBody & Asset_CharacterHands
   2. Char_Crowd_Silhouette (Figur gelap untuk S08 Cocktail Party Effect)
 Output:
-  - D:\Anim\panggilan-nama\assets\characters_library.blend
-  - D:\Anim\panggilan-nama\qa\tmp_characters\qa_01..04.png
+  - D:\Anim\video\panggilan-nama\assets\characters_library.blend
+  - D:\Anim\video\panggilan-nama\qa\tmp_characters\qa_01..04.png
 """
 
 import math
@@ -17,7 +17,7 @@ import os
 import bpy
 from mathutils import Vector
 
-PROJECT_DIR = r"D:\Anim\panggilan-nama"
+PROJECT_DIR = r"D:\Anim\video\panggilan-nama"
 ASSETS_DIR = os.path.join(PROJECT_DIR, "assets")
 QA_DIR = os.path.join(PROJECT_DIR, "qa", "tmp_characters")
 BLEND_OUT = os.path.join(ASSETS_DIR, "characters_library.blend")

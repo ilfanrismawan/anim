@@ -42,7 +42,7 @@ Temuan di bawah berasal dari studi lab atau survei. Penerapannya ke naskah adala
 7. **Bayar lunas di akhir.**
 8. **Rancang alasan share secara terpisah** dari rasa penasaran.
 
-**Contoh penerapan:** `penghuni-lemari/script_vo.md`. Dugaan lupa atau kucing (baris 5–6), dipatahkan (12), pertanyaan kedua (14), jawaban (16), dan dugaan "lupa" ternyata benar dengan arti lain (20).
+**Contoh penerapan:** `naskah/penghuni-lemari/script_vo.md`. Dugaan lupa atau kucing (baris 5–6), dipatahkan (12), pertanyaan kedua (14), jawaban (16), dan dugaan "lupa" ternyata benar dengan arti lain (20).
 
 **Yang perlu dicek setelah tayang:** apakah retensi lebih landai di bagian dugaan (±17–25 dtk) dan setelah pertanyaan kedua (±50 dtk), dibanding video kasus nyata lain.
 

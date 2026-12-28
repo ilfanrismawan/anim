@@ -2,7 +2,7 @@ import bpy
 import math
 from pathlib import Path
 
-PROJECT_DIR = Path(r"D:\Anim\merinding")
+PROJECT_DIR = Path(r"D:\Anim\video\merinding")
 ASSET_OUT = PROJECT_DIR / "assets" / "kamar_mandi_indo.blend"
 QA_TMP_DIR = PROJECT_DIR / "previews" / "tmp"
 

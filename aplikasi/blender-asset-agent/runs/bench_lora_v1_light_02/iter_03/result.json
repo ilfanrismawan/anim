@@ -1,0 +1,8 @@
+{
+ "script": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_light_02\\iter_03\\asset.py",
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_light_02\\iter_03\\asset.py\", line 17, in <module>\n    am3d.move(globe, (0, 0, globe_height / 2))\n    ^^^^^^^^^\nAttributeError: module 'am3d' has no attribute 'move'\n",
+ "checks": {},
+ "renders": [],
+ "blender": "5.2.3 LTS"
+}

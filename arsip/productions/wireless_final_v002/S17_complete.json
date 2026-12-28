@@ -1,0 +1,31 @@
+{
+  "shot": {
+    "id": "S17",
+    "start_frame": 1266,
+    "end_frame": 1358,
+    "start_seconds": 42.166666666666664,
+    "end_seconds": 45.266666666666666,
+    "duration_seconds": 3.1,
+    "title": "Tidak ada elektron melompat di celah",
+    "narration": "Jadi, bukan elektron yang melompat dari charger,",
+    "visual_action": "Kembali ke celah pad\u2013ponsel, hanya loop medan di ruang udara; tidak ada electron beam.",
+    "focus_subjects": [
+      "TX",
+      "RX",
+      "FIELD"
+    ],
+    "environment": "technical",
+    "samples": 32,
+    "samples_64_condition": "Only if final-resolution motion test shows unresolved shimmer/noise.",
+    "background_separation": "Keep relevant mechanism sharp; blur environment selectively. Literal f/1.4 may be used only where the required subject remains readable.",
+    "qa": "VO phrase must name the visible action/object; no fake measurements; no model recreation."
+  },
+  "video": "D:\\Anim\\arsip\\productions\\wireless_final_v002\\scenes\\S17.mp4",
+  "frames_validated": 93,
+  "samples": 32,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30
+}

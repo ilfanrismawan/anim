@@ -1,0 +1,29 @@
+{
+  "project": "Wireless Charging iPhone",
+  "mode": "research_and_plan_only",
+  "language": "Indonesian–Sundanese as supplied",
+  "duration_seconds": 67.33333333333333,
+  "fps": 30,
+  "total_frames": 2020,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "style": "Stylized realistic educational 3D",
+  "platforms": [
+    "TikTok",
+    "Instagram Reels"
+  ],
+  "cta": false,
+  "final_editor": "CapCut Pro",
+  "narrative_question": "Bagaimana energi mencapai baterai ketika tidak ada kabel yang masuk ke iPhone?",
+  "model_policy": "Gunakan existing phone sebagai konteks visual. Internal konseptual; tidak mengunci SKU berdasarkan nama file.",
+  "scientific_scope": "Near-field magnetic induction; fungsi penyearahan, pengaturan pengisian, alignment dan rugi energi. Tidak mengajar detail protokol, RF charging jarak jauh, atau kimia sel secara mendalam.",
+  "timing_status": "Total duration measured; individual scene alignment pending",
+  "narration_word_count": 141,
+  "audio_duration_seconds": 67.31755102040816,
+  "duration_policy": "Follow supplied VO at original speed; pad video end to next whole frame",
+  "cta_policy": "No promotional CTA; preserve supplied humorous closing",
+  "voice_over_path": "D:/Anim/arsip/reports/wireless_charging_60s/revision_02/Voice Over wireless charger.mp3",
+  "supersedes": "D:/Anim/arsip/reports/wireless_charging_60s/project_brief.json"
+}

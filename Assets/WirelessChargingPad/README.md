@@ -10,7 +10,7 @@ Aset eksternal generik untuk seri edukasi wireless charging. Dibangun menggunaka
 - `previews/pad_underside.png`: bagian bawah.
 - `validation.json`: hasil pemeriksaan data setelah file dibuka ulang.
 - `asset_manifest.json`: manifest khusus aset baru; manifest proyek lama tidak ditimpa.
-- Skrip produksi: `D:/Anim/scripts/build_wireless_pad_v001.py`.
+- Skrip produksi: `D:/Anim/arsip/scripts/build_wireless_pad_v001.py`.
 
 ## Desain dan integrasi
 

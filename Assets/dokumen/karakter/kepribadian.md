@@ -292,7 +292,7 @@ Cukup lima lapis. Jangan didalami melebihi tokoh inti.
 | **Kunti Baddie** | Jadi yang paling dibicarakan di tongkrongan arwah | Tampil tanpa harus sempurna | Tawanya pernah fals di depan arwah lain. "Kalau nggak sempurna, mending nggak muncul" | Perfeksionis, sering telat menakuti karena belum siap | "Hihihi" yang rapi = pamer. "Hihihi" yang putus-putus = dia gugup |
 | **Kuyang Introvert (Kuy)** | Punya teman tanpa harus ketemu | Ditemani tanpa mengambil apa pun dari orang itu | Setiap kali muncul utuh, orang bubar. "Lewat chat saja, lebih aman buat semua" | Tidak pernah bilang keberatan sampai semuanya terlambat | Selalu sopan. **Makin sopan ketikannya, makin berbahaya** 📄 |
 
-**Kuy dan trio SMA** (26 Des 2026): naskah v1 dan v2 dihapus dan akan dibuat ulang pemilik channel, jadi kejadian lamanya (Kuy memakai badan Asep) bukan kanon lagi. ✅ Hubungannya berjalan dalam empat fase, dari teror sampai berteman; Kuy baru boleh tampil lucu setelah titik balik (fase 3). Lengkapnya: [cerita_dan_universe.md](../../../kuyang-introvert/cerita_dan_universe.md).
+**Kuy dan trio SMA** (26 Des 2026): naskah v1 dan v2 dihapus dan akan dibuat ulang pemilik channel, jadi kejadian lamanya (Kuy memakai badan Asep) bukan kanon lagi. ✅ Hubungannya berjalan dalam empat fase, dari teror sampai berteman; Kuy baru boleh tampil lucu setelah titik balik (fase 3). Lengkapnya: [cerita_dan_universe.md](../../../naskah/kuyang-introvert/cerita_dan_universe.md).
 
 **Kuy: jarang ngomong, sekalinya ngomong dark joke** ✅ (26 Des 2026)
 

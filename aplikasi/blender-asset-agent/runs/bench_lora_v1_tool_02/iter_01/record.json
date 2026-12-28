@@ -1,0 +1,89 @@
+{
+ "time": "2026-11-23T21:17:25",
+ "run": "bench_lora_v1_tool_02",
+ "iter": 1,
+ "prompt": "a metal toolbox with a carrying handle and latches",
+ "revision_of": null,
+ "instruction": null,
+ "code": "import am3d\n\nroot = am3d.new_asset(\"MetalToolbox\")\n\n# Toolbox dimensions\nW, D, H = 0.5, 0.4, 0.6  # width, depth, height\nH_LATCH = 0.1  # height of the latch\nH_HANDLE = 0.08  # height of the handle\n\n# Materials\ntoolbox_mat = am3d.mat_metal(\"ToolboxMetal\", color=(0.75, 0.75, 0.75), rough=0.2)\nlatch_mat = am3d.mat_metal(\"LatchMetal\", color=(0.8, 0.8, 0.8))\nhandle_mat = am3d.mat_plastic(\"HandlePlastic\", color=(0.9, 0.1, 0.1), rough=0.35)\n\n# Toolbox body\nam3d.box(\"Body\", (W, D, H), mat=toolbox_mat, bevel=0.004)\n\n# Latches\nlatch_width = W / 2 - 0.02\nfor i in range(2):\n    x = (-1 + 2 * i) * latch_width / 2\n    am3d.box(f\"Latch{i}\", (latch_width, H_LATCH, 0.05), loc=(x, D / 2 - 0.01, H - H_LATCH), mat=latch_mat, bevel=0.004)\n\n# Handle\nhandle_length = W + 0.02\nam3d.rod(\"Handle\", (W / 2, D / 2 + H_HANDLE / 2, 0.0), (W / 2, D / 2 + H_HANDLE / 2 + handle_length, 0.0), radius=0.015, mat=handle_mat)\n\n# Anchors\nam3d.anchor(\"ANCHOR_Top\", (0, 0, H))\nam3d.anchor(\"ANCHOR_Handle\", (W / 2, D / 2 + H_HANDLE / 2 + handle_length, 0.0))\n\nam3d.finish()",
+ "guard_problems": [],
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [],
+  "objects": 7,
+  "meshes": 4,
+  "faces": 320,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.25,
+   -0.2,
+   -0.3
+  ],
+  "bbox_max": [
+   0.265,
+   0.76,
+   0.525
+  ],
+  "dims_m": [
+   0.515,
+   0.96,
+   0.825
+  ],
+  "no_material": [],
+  "floating_parts": [
+   {
+    "part": "Latch0",
+    "nearest": "Latch1",
+    "gap_m": 0.0
+   },
+   {
+    "part": "Latch1",
+    "nearest": "Latch0",
+    "gap_m": 0.0
+   },
+   {
+    "part": "Handle",
+    "nearest": "Body",
+    "gap_m": 0.04
+   }
+  ],
+  "issues": [
+   "Asset does not rest on the ground: lowest point z=-0.300 m (should be 0). Shift the parts that reach z=-0.300 by +0.300 m in Z (move the parts, not the root).",
+   "Part 'Latch0' floats: not connected to the rest of the asset. Nearest part is 'Latch1', 0 mm away. Move or resize it so it touches that part.",
+   "Part 'Latch1' floats: not connected to the rest of the asset. Nearest part is 'Latch0', 0 mm away. Move or resize it so it touches that part.",
+   "Part 'Handle' floats: not connected to the rest of the asset. Nearest part is 'Body', 40 mm away. Move or resize it so it touches that part."
+  ]
+ },
+ "critique": {
+  "prompt_match": 2,
+  "proportions": 5,
+  "craft": 3,
+  "materials": 2,
+  "aesthetic": 2,
+  "issues": [
+   "The toolbox does not rest on the ground; the lowest point is at z=-0.300 m.",
+   "The latches ('Latch0' and 'Latch1') are floating and not connected to the rest of the asset.",
+   "The handle is floating and not connected to the rest of the asset."
+  ],
+  "fixes": [
+   "Shift the parts that reach z=-0.300 by +0.300 m in Z.",
+   "Move or resize the 'Latch0' and 'Latch1' parts so they touch each other.",
+   "Move or resize the 'Handle' part so it touches the 'Body' part."
+  ],
+  "source": "vlm"
+ },
+ "score": 0.8,
+ "renders": [
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_tool_02\\iter_01\\view_front34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_tool_02\\iter_01\\view_side.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_tool_02\\iter_01\\view_back34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_tool_02\\iter_01\\view_top34.png"
+ ],
+ "review_sheet": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_tool_02\\iter_01\\review_sheet.png",
+ "feedback": "It ran. Dimensions (m): [0.515, 0.96, 0.825], faces: 320, meshes: 4.\n\nAutomatic checks found:\n- Asset does not rest on the ground: lowest point z=-0.300 m (should be 0). Shift the parts that reach z=-0.300 by +0.300 m in Z (move the parts, not the root).\n- Part 'Latch0' floats: not connected to the rest of the asset. Nearest part is 'Latch1', 0 mm away. Move or resize it so it touches that part.\n- Part 'Latch1' floats: not connected to the rest of the asset. Nearest part is 'Latch0', 0 mm away. Move or resize it so it touches that part.\n- Part 'Handle' floats: not connected to the rest of the asset. Nearest part is 'Body', 40 mm away. Move or resize it so it touches that part.\n\nArt director notes:\n- The toolbox does not rest on the ground; the lowest point is at z=-0.300 m.\n- The latches ('Latch0' and 'Latch1') are floating and not connected to the rest of the asset.\n- The handle is floating and not connected to the rest of the asset.\n\nRequested fixes:\n- Shift the parts that reach z=-0.300 by +0.300 m in Z.\n- Move or resize the 'Latch0' and 'Latch1' parts so they touch each other.\n- Move or resize the 'Handle' part so it touches the 'Body' part.\n\nReturn the complete corrected script.",
+ "brief": null,
+ "coder": "qwen7b-am3d",
+ "critic": "qwen2.5vl:7b",
+ "seconds": 37.2
+}

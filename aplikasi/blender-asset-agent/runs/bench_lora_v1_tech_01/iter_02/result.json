@@ -1,0 +1,8 @@
+{
+ "script": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_tech_01\\iter_02\\asset.py",
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_tech_01\\iter_02\\asset.py\", line 26, in <module>\n    knob1 = am3d.arc(\"Knob1\", center=(0, -radio_d / 2 + knob_d / 2), radius=knob_d / 2, thickness=knob_d / 4, start_deg=-90, end_deg=90, plane='XZ', mat=knob_mat, parent=root)\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\asset_lib\\am3d.py\", line 342, in wrapper\n    return fn(*args, **kwargs)\n  File \"D:\\Anim\\aplikasi\\blender-asset-agent\\asset_lib\\am3d.py\", line 152, in arc\n    sp.points[i].co = (center[0] + off[0], center[1] + off[1], center[2] + off[2], 1)\n                                                               ~~~~~~^^^\nIndexError: tuple index out of range\n",
+ "checks": {},
+ "renders": [],
+ "blender": "5.2.3 LTS"
+}

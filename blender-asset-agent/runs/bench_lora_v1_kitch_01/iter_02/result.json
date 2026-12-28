@@ -1,8 +1,0 @@
-{
- "script": "D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_kitch_01\\iter_02\\asset.py",
- "ok": false,
- "error": "Traceback (most recent call last):\n  File \"D:\\Anim\\blender-asset-agent\\blender_side\\run_and_render.py\", line 28, in <module>\n    exec(compile(code, str(script), \"exec\"), {\"__name__\": \"__asset__\"})\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Anim\\blender-asset-agent\\runs\\bench_lora_v1_kitch_01\\iter_02\\asset.py\", line 28, in <module>\n    teapot_spout.rotation_euler[2] = math.radians(30)  # Rotate spout slightly for a more natural look\n                                     ^^^^\nNameError: name 'math' is not defined. Did you forget to import 'math'?\n",
- "checks": {},
- "renders": [],
- "blender": "5.2.3 LTS"
-}

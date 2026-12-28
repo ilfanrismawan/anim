@@ -1,0 +1,30 @@
+{
+  "shot": {
+    "id": "S04",
+    "start_frame": 171,
+    "end_frame": 295,
+    "start_seconds": 5.666666666666667,
+    "end_seconds": 9.833333333333334,
+    "duration_seconds": 4.166666666666667,
+    "title": "Pertanyaan: jalur energi",
+    "narration": "Listrikna masuk lewat mana? Innamaqolli Innama Qolla.",
+    "visual_action": "Kamera mengitari tepi ponsel lalu turun menuju batas pad; aksi berubah sepanjang beat ad-lib.",
+    "focus_subjects": [
+      "PHONE",
+      "PAD"
+    ],
+    "environment": "desk",
+    "samples": 32,
+    "samples_64_condition": "Only if final-resolution motion test shows unresolved shimmer/noise.",
+    "background_separation": "Keep relevant mechanism sharp; blur environment selectively. Literal f/1.4 may be used only where the required subject remains readable.",
+    "qa": "VO phrase must name the visible action/object; no fake measurements; no model recreation."
+  },
+  "video": "D:\\Anim\\arsip\\productions\\wireless_final_v002\\scenes\\S04.mp4",
+  "frames_validated": 125,
+  "samples": 32,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30
+}

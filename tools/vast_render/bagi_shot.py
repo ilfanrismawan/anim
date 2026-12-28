@@ -14,7 +14,7 @@ import json
 import subprocess
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[2] / "video"
 BLENDER = r"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe"
 
 
@@ -51,7 +51,7 @@ v = [float(x) for x in a.kecepatan.split(",")] if a.kecepatan else [1.0] * a.ins
 assert len(v) == a.instance, "--kecepatan harus satu angka per instance"
 semua = []
 for pb in a.proyek:
-    proj, _, w = pb.partition(":")
+    proj, _, w = pb.removeprefix("video/").partition(":")
     semua += [(n * float(w or 1), n, f"{proj}/{i}") for i, n in jobs(proj)]
 beban, isi, fr = [0.0] * a.instance, [[] for _ in v], [0] * a.instance
 for kerja, n, j in sorted(semua, reverse=True):          # LPT: job terberat dulu, ke instance yang paling cepat selesai

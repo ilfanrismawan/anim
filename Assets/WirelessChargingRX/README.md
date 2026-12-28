@@ -40,7 +40,7 @@ Ponsel lama merupakan model eksterior, dan pad lama belum memiliki rongga intern
 - `phone_instance_audit.json`: dasar normalisasi instance sumber ponsel.
 - `sources_before.json`: hash sumber sebelum produksi.
 - `asset_manifest.json`: manifest RX; manifest/aset lama tidak ditimpa.
-- Skrip: `D:/Anim/scripts/build_wireless_rx_v001.py`; skrip helper: `D:/Anim/scripts/build_wireless_tx_v001.py`.
+- Skrip: `D:/Anim/arsip/scripts/build_wireless_rx_v001.py`; skrip helper: `D:/Anim/arsip/scripts/build_wireless_tx_v001.py`.
 
 Untuk melihat context di Blender, aktifkan tiga instance preview, pilih kamera `CAM_RX_context`, dan gunakan transform presentasi RX yang dicatat di atas. File disimpan pada kondisi hero terisolasi agar mudah dipakai ulang. Parameter transform tersebut belum merupakan rig perilaku charging.
 

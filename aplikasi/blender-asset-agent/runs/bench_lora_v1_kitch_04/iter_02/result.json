@@ -1,0 +1,63 @@
+{
+ "script": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_04\\iter_02\\asset.py",
+ "ok": true,
+ "error": null,
+ "checks": {
+  "warnings": [
+   "am3d.arc('HangingHole'): thickness 0.025 m is very large for radius 0.020 m; thickness is the tube radius (usually 3-8 mm)"
+  ],
+  "objects": 6,
+  "meshes": 4,
+  "faces": 698,
+  "nonmanifold_edges": 0,
+  "bbox_min": [
+   -0.4,
+   -0.3025,
+   -0.025
+  ],
+  "bbox_max": [
+   0.425,
+   0.3075,
+   0.1875
+  ],
+  "dims_m": [
+   0.825,
+   0.61,
+   0.2125
+  ],
+  "no_material": [],
+  "floating_parts": [
+   {
+    "part": "Top",
+    "nearest": "JuiceGroove",
+    "gap_m": 0.0
+   },
+   {
+    "part": "JuiceGroove",
+    "nearest": "Top",
+    "gap_m": 0.0
+   },
+   {
+    "part": "HangingHole",
+    "nearest": "Top",
+    "gap_m": 0.0288
+   }
+  ],
+  "issues": [
+   "Asset does not rest on the ground: lowest point z=-0.025 m (should be 0). Shift the parts that reach z=-0.025 by +0.025 m in Z (move the parts, not the root).",
+   "Part 'Top' floats: not connected to the rest of the asset. Nearest part is 'JuiceGroove', 0 mm away. Move or resize it so it touches that part.",
+   "Part 'JuiceGroove' floats: not connected to the rest of the asset. Nearest part is 'Top', 0 mm away. Move or resize it so it touches that part.",
+   "Part 'HangingHole' floats: not connected to the rest of the asset. Nearest part is 'Top', 29 mm away. Move or resize it so it touches that part."
+  ]
+ },
+ "renders": [
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_04\\iter_02\\view_front34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_04\\iter_02\\view_side.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_04\\iter_02\\view_back34.png",
+  "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_04\\iter_02\\view_top34.png"
+ ],
+ "blender": "5.2.3 LTS",
+ "exec_seconds": 0.12,
+ "blend": "D:\\Anim\\aplikasi\\blender-asset-agent\\runs\\bench_lora_v1_kitch_04\\iter_02\\asset.blend",
+ "total_seconds": 3.23
+}

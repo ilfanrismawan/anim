@@ -1,0 +1,267 @@
+{
+ "dur": 1.8,
+ "tambahan": [
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S02.mp4",
+   "dur": 4.7
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S03.mp4",
+   "dur": 2.3
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S04.mp4",
+   "dur": 1.6
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S05.mp4",
+   "dur": 1.85
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S06.mp4",
+   "dur": 1.85
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S07.mp4",
+   "dur": 3.95
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S08.mp4",
+   "dur": 2.75
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S09.mp4",
+   "dur": 3.7
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S10.mp4",
+   "dur": 2.3
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S11.mp4",
+   "dur": 3.5
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S12.mp4",
+   "dur": 2.3
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S13.mp4",
+   "dur": 3.9
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S14.mp4",
+   "dur": 4.85
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S15.mp4",
+   "dur": 1.5
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S16.mp4",
+   "dur": 2.1
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S17.mp4",
+   "dur": 4.85
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S18.mp4",
+   "dur": 3.05
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S19.mp4",
+   "dur": 1.7
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S20.mp4",
+   "dur": 2.1333333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S21.mp4",
+   "dur": 1.9333333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S22.mp4",
+   "dur": 1.9666666666666666
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S23.mp4",
+   "dur": 2.1
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S24.mp4",
+   "dur": 2.1166666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S25.mp4",
+   "dur": 2.65
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S26.mp4",
+   "dur": 2.3666666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S27.mp4",
+   "dur": 4.65
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S28.mp4",
+   "dur": 2.433333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S29.mp4",
+   "dur": 2.9
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S30.mp4",
+   "dur": 3.4
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S31.mp4",
+   "dur": 2.433333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S32.mp4",
+   "dur": 2.25
+  },
+  {
+   "file": "D:\\Anim\\video\\disket-btk\\renders\\final\\S33.mp4",
+   "dur": 1.9333333333333333
+  }
+ ],
+ "klip": [
+  [
+   0.0,
+   1.8
+  ],
+  [
+   1.8,
+   6.5
+  ],
+  [
+   6.5,
+   8.8
+  ],
+  [
+   8.8,
+   10.4
+  ],
+  [
+   10.4,
+   12.25
+  ],
+  [
+   12.25,
+   14.1
+  ],
+  [
+   14.1,
+   18.05
+  ],
+  [
+   18.05,
+   20.8
+  ],
+  [
+   20.8,
+   24.5
+  ],
+  [
+   24.5,
+   26.8
+  ],
+  [
+   26.8,
+   30.3
+  ],
+  [
+   30.3,
+   32.6
+  ],
+  [
+   32.6,
+   36.5
+  ],
+  [
+   36.5,
+   41.35
+  ],
+  [
+   41.35,
+   42.85
+  ],
+  [
+   42.85,
+   44.95
+  ],
+  [
+   44.95,
+   49.800000000000004
+  ],
+  [
+   49.800000000000004,
+   52.85
+  ],
+  [
+   52.85,
+   54.550000000000004
+  ],
+  [
+   54.550000000000004,
+   56.68333333333334
+  ],
+  [
+   56.68333333333334,
+   58.61666666666667
+  ],
+  [
+   58.61666666666667,
+   60.583333333333336
+  ],
+  [
+   60.583333333333336,
+   62.68333333333334
+  ],
+  [
+   62.68333333333334,
+   64.8
+  ],
+  [
+   64.8,
+   67.45
+  ],
+  [
+   67.45,
+   69.81666666666666
+  ],
+  [
+   69.81666666666666,
+   74.46666666666667
+  ],
+  [
+   74.46666666666667,
+   76.9
+  ],
+  [
+   76.9,
+   79.80000000000001
+  ],
+  [
+   79.80000000000001,
+   83.20000000000002
+  ],
+  [
+   83.20000000000002,
+   85.63333333333335
+  ],
+  [
+   85.63333333333335,
+   87.88333333333335
+  ],
+  [
+   87.88333333333335,
+   89.81666666666669
+  ]
+ ]
+}

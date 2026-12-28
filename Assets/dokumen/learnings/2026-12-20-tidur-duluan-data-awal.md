@@ -24,7 +24,7 @@ missing: [ig_reels, sound_posts, data_24jam]
 # Tidur duluan: data ±2 jam pertama
 
 > Pembanding: [begadang subuh](2026-12-20-begadang-subuh-retensi.md), [foto bertiga](2026-12-17-foto-bertiga-1juta-tiktok-ig.md), [peta like per detik](2026-12-20-peta-like-per-detik.md).
-> Naskah dan timing VO: `tidur-duluan/script_vo.md` (v6, versi rekaman 198,9 dtk).
+> Naskah dan timing VO: `video/tidur-duluan/script_vo.md` (v6, versi rekaman 198,9 dtk).
 > Kurva dibaca kasar dari screenshot (±3 poin, ±2 dtk).
 
 ## 0. Angka utama

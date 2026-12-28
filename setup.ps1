@@ -91,7 +91,7 @@ if ($pubKeys) {
 if ($hasPython) {
     Write-Host "`nMenyiapkan library aset (Assets/)..." -ForegroundColor Cyan
     $lib = Join-Path $rootDir "tools\library\library.py"
-    $zip = @((Join-Path $rootDir "media_library.zip"), (Join-Path $rootDir "exports\media_library.zip")) | Where-Object { Test-Path $_ } | Select-Object -First 1
+    $zip = @((Join-Path $rootDir "media_library.zip"), (Join-Path $rootDir "hasil\exports\media_library.zip")) | Where-Object { Test-Path $_ } | Select-Object -First 1
     if ($zip) {
         & python $lib buka $zip
     } else {

@@ -12,7 +12,7 @@ Kelompok aset ketujuh: ikon charging generik, status charging, dan sembilan labe
 - `previews/ui_vertical_mockup.png`: contoh penempatan pada frame **1080×1920**, menggunakan kembali PNG FX yang sudah selesai sebagai background.
 - `labels.json`: daftar teks, mapping scene, path PNG dan catatan penempatan; tidak berisi timing VO yang diklaim terverifikasi.
 - `validation.json`, `asset_manifest.json`, `sources_before.json`.
-- Skrip `D:/Anim/scripts/build_wireless_ui_v001.py`.
+- Skrip `D:/Anim/arsip/scripts/build_wireless_ui_v001.py`.
 
 PNG merupakan overlay transparan, bukan background frame penuh dan bukan native project CapCut. Pilih komponen sesuai shot, bukan menumpuk semua label sekaligus.
 

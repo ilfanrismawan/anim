@@ -1,0 +1,4280 @@
+{
+  "blender_version": "5.2.3 LTS",
+  "blend_path": "D:\\Anim\\video\\pocong-folklore\\assets\\SET_indonesia_village_night.blend",
+  "scenes": [
+    "Scene"
+  ],
+  "collections": [
+    "SET_indonesia_village_night"
+  ],
+  "objects": [
+    {
+      "name": "ANCHOR_ObserverSpot",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -1.05,
+        -1.2,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "ANCHOR_PocongSpot",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        4.2,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "EMPTY_village_road_end",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        6.0,
+        0.9
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_Moon",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        1.012291,
+        0.314159,
+        -2.443461
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_NightRim",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -3.5,
+        4.0,
+        3.2
+      ],
+      "rotation_euler": [
+        1.134464,
+        0.0,
+        -0.785398
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "LIGHT_PorchWarm",
+      "type": "LIGHT",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        1.15,
+        2.6,
+        1.98
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_0",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        -3.0,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_1",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        -1.6,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_10",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        11.0,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_2",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        -0.2,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_3",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        1.2,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_4",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        2.6,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_5",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        4.0,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_6",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        5.4,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_7",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        6.8,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_8",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        8.2,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FencePost_9",
+      "type": "MESH",
+      "dimensions": [
+        0.09,
+        0.09,
+        0.92
+      ],
+      "location": [
+        -1.35,
+        9.6,
+        0.46
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FenceRail_0.38",
+      "type": "MESH",
+      "dimensions": [
+        0.056,
+        0.056,
+        14.400003
+      ],
+      "location": [
+        -1.35,
+        4.0,
+        0.38
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_FenceRail_0.76",
+      "type": "MESH",
+      "dimensions": [
+        0.056,
+        0.056,
+        14.400003
+      ],
+      "location": [
+        -1.35,
+        4.0,
+        0.76
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_0",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.435147
+      ],
+      "location": [
+        -1.950996,
+        -0.14157,
+        0.16
+      ],
+      "rotation_euler": [
+        0.148207,
+        -0.080622,
+        4.012603
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_1",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.409627
+      ],
+      "location": [
+        2.135249,
+        -0.554572,
+        0.16
+      ],
+      "rotation_euler": [
+        0.015752,
+        0.111451,
+        3.330621
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_10",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.417274
+      ],
+      "location": [
+        -1.903541,
+        9.553911,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.123836,
+        -0.161228,
+        2.707001
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_11",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.403943
+      ],
+      "location": [
+        1.820084,
+        4.472394,
+        0.16
+      ],
+      "rotation_euler": [
+        0.069346,
+        0.193666,
+        0.618064
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_12",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.426484
+      ],
+      "location": [
+        -1.784456,
+        2.428842,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.100537,
+        -0.123916,
+        2.817293
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_13",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.322467
+      ],
+      "location": [
+        1.817199,
+        1.456722,
+        0.16
+      ],
+      "rotation_euler": [
+        0.169306,
+        -0.022748,
+        5.409272
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_14",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.449878
+      ],
+      "location": [
+        -2.035553,
+        -2.190587,
+        0.16
+      ],
+      "rotation_euler": [
+        0.134411,
+        0.187598,
+        5.817585
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_15",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.362559
+      ],
+      "location": [
+        2.542783,
+        -0.339022,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.114501,
+        -0.039584,
+        0.36823
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_16",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.325085
+      ],
+      "location": [
+        -1.744254,
+        12.764941,
+        0.16
+      ],
+      "rotation_euler": [
+        0.113628,
+        -0.017997,
+        2.656487
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_17",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.374481
+      ],
+      "location": [
+        2.72744,
+        12.926763,
+        0.16
+      ],
+      "rotation_euler": [
+        0.087363,
+        -0.138081,
+        1.863325
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_18",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.372173
+      ],
+      "location": [
+        -2.746806,
+        6.266885,
+        0.16
+      ],
+      "rotation_euler": [
+        0.09919,
+        -0.177134,
+        3.668635
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_19",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.306764
+      ],
+      "location": [
+        1.954846,
+        10.643518,
+        0.16
+      ],
+      "rotation_euler": [
+        0.184312,
+        -0.167955,
+        1.166981
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_2",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.283311
+      ],
+      "location": [
+        -1.100972,
+        2.186497,
+        0.16
+      ],
+      "rotation_euler": [
+        0.171639,
+        0.151489,
+        5.222859
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_20",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.319985
+      ],
+      "location": [
+        -2.11156,
+        7.803401,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.152045,
+        0.156115,
+        1.546232
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_21",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.351268
+      ],
+      "location": [
+        2.110682,
+        6.910104,
+        0.16
+      ],
+      "rotation_euler": [
+        0.033469,
+        0.009113,
+        5.869955
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_22",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.320577
+      ],
+      "location": [
+        -1.447241,
+        8.459069,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.041686,
+        0.068676,
+        1.883982
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_23",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.292332
+      ],
+      "location": [
+        1.637501,
+        9.029832,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.016686,
+        0.199382,
+        6.255486
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_24",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.325084
+      ],
+      "location": [
+        -1.224543,
+        0.410469,
+        0.16
+      ],
+      "rotation_euler": [
+        0.173304,
+        0.152346,
+        5.521817
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_25",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.421737
+      ],
+      "location": [
+        1.728196,
+        -0.476051,
+        0.16
+      ],
+      "rotation_euler": [
+        0.081416,
+        0.044671,
+        6.199824
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_26",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.418908
+      ],
+      "location": [
+        -2.21176,
+        -2.87483,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.080248,
+        0.065355,
+        5.896481
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_27",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.298196
+      ],
+      "location": [
+        1.328295,
+        -1.153141,
+        0.16
+      ],
+      "rotation_euler": [
+        0.021289,
+        -0.091061,
+        3.798331
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_28",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.38782
+      ],
+      "location": [
+        -2.319941,
+        0.257557,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.094406,
+        -0.004587,
+        5.685513
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_29",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.352008
+      ],
+      "location": [
+        2.538376,
+        -1.523224,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.089328,
+        -0.198582,
+        4.842629
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_3",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.429262
+      ],
+      "location": [
+        1.622774,
+        -2.073197,
+        0.16
+      ],
+      "rotation_euler": [
+        0.17878,
+        -0.165739,
+        3.05202
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_30",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.406009
+      ],
+      "location": [
+        -2.183093,
+        1.191284,
+        0.16
+      ],
+      "rotation_euler": [
+        0.020672,
+        -0.028925,
+        0.060726
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_31",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.433668
+      ],
+      "location": [
+        1.227915,
+        11.129703,
+        0.16
+      ],
+      "rotation_euler": [
+        0.018236,
+        0.133838,
+        3.65816
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_32",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.332404
+      ],
+      "location": [
+        -1.351759,
+        -0.960872,
+        0.16
+      ],
+      "rotation_euler": [
+        0.159593,
+        0.118449,
+        5.405212
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_33",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.32242
+      ],
+      "location": [
+        2.628172,
+        0.361225,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.158883,
+        0.112046,
+        5.552366
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_34",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.306274
+      ],
+      "location": [
+        -1.790842,
+        6.930584,
+        0.16
+      ],
+      "rotation_euler": [
+        0.171952,
+        0.145842,
+        6.130574
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_35",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.284214
+      ],
+      "location": [
+        2.478312,
+        11.102659,
+        0.16
+      ],
+      "rotation_euler": [
+        0.094626,
+        -0.067126,
+        5.845524
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_4",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.410192
+      ],
+      "location": [
+        -1.217661,
+        9.169635,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.148643,
+        -0.009887,
+        3.452767
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_5",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.351933
+      ],
+      "location": [
+        1.550596,
+        10.958929,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.115281,
+        0.015718,
+        4.583967
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_6",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.449175
+      ],
+      "location": [
+        -1.441957,
+        1.987461,
+        0.16
+      ],
+      "rotation_euler": [
+        0.059951,
+        -0.02476,
+        3.250376
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_7",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.337475
+      ],
+      "location": [
+        1.305707,
+        0.595157,
+        0.16
+      ],
+      "rotation_euler": [
+        0.035323,
+        -0.107954,
+        1.382965
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_8",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.31892
+      ],
+      "location": [
+        -1.220688,
+        7.097647,
+        0.16
+      ],
+      "rotation_euler": [
+        0.162168,
+        0.143854,
+        0.444984
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Grass_9",
+      "type": "MESH",
+      "dimensions": [
+        0.266296,
+        0.253262,
+        0.31642
+      ],
+      "location": [
+        1.504608,
+        7.703644,
+        0.16
+      ],
+      "rotation_euler": [
+        -0.147075,
+        0.174206,
+        3.586151
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Ground",
+      "type": "MESH",
+      "dimensions": [
+        28.0,
+        34.0,
+        0.1
+      ],
+      "location": [
+        0.0,
+        5.0,
+        -0.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_HouseBase",
+      "type": "MESH",
+      "dimensions": [
+        4.2,
+        5.0,
+        0.24
+      ],
+      "location": [
+        2.9,
+        3.2,
+        0.12
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_HouseDoor",
+      "type": "MESH",
+      "dimensions": [
+        0.06,
+        0.85,
+        1.9
+      ],
+      "location": [
+        1.49,
+        2.6,
+        1.15
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_HouseRoof_L",
+      "type": "MESH",
+      "dimensions": [
+        2.7,
+        5.2,
+        0.12
+      ],
+      "location": [
+        2.35,
+        3.2,
+        3.1
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.453786,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_HouseRoof_R",
+      "type": "MESH",
+      "dimensions": [
+        2.4,
+        5.2,
+        0.12
+      ],
+      "location": [
+        4.15,
+        3.2,
+        3.1
+      ],
+      "rotation_euler": [
+        0.0,
+        0.453786,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_HouseWall",
+      "type": "MESH",
+      "dimensions": [
+        3.4,
+        4.6,
+        2.6
+      ],
+      "location": [
+        3.2,
+        3.2,
+        1.3
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_HouseWindow",
+      "type": "MESH",
+      "dimensions": [
+        0.06,
+        0.95,
+        0.9
+      ],
+      "location": [
+        1.49,
+        4.15,
+        1.45
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -3.5,
+        5.5,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Blossom_0",
+      "type": "MESH",
+      "dimensions": [
+        0.126,
+        0.126,
+        0.126
+      ],
+      "location": [
+        2.7125,
+        -5.5,
+        3.0135
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Blossom_1",
+      "type": "MESH",
+      "dimensions": [
+        0.126,
+        0.126,
+        0.126
+      ],
+      "location": [
+        4.3925,
+        -5.71,
+        3.1185
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Blossom_2",
+      "type": "MESH",
+      "dimensions": [
+        0.126,
+        0.126,
+        0.126
+      ],
+      "location": [
+        3.5525,
+        -6.6025,
+        3.2235
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Br0",
+      "type": "MESH",
+      "dimensions": [
+        0.1785,
+        0.1785,
+        1.531309
+      ],
+      "location": [
+        3.16925,
+        -5.3425,
+        2.31
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Br1",
+      "type": "MESH",
+      "dimensions": [
+        0.168,
+        0.168,
+        1.499185
+      ],
+      "location": [
+        3.99875,
+        -5.44225,
+        2.3625
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Br2",
+      "type": "MESH",
+      "dimensions": [
+        0.1575,
+        0.1575,
+        1.49981
+      ],
+      "location": [
+        3.58925,
+        -5.89375,
+        2.43075
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Leaf_0_0",
+      "type": "MESH",
+      "dimensions": [
+        1.424019,
+        1.4973,
+        0.88536
+      ],
+      "location": [
+        2.7125,
+        -5.1325,
+        3.15
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Leaf_0_1",
+      "type": "MESH",
+      "dimensions": [
+        1.424019,
+        1.4973,
+        0.88536
+      ],
+      "location": [
+        3.1115,
+        -4.9225,
+        2.9925
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Leaf_0_2",
+      "type": "MESH",
+      "dimensions": [
+        1.424019,
+        1.4973,
+        0.88536
+      ],
+      "location": [
+        2.345,
+        -5.3425,
+        3.045
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Leaf_1_0",
+      "type": "MESH",
+      "dimensions": [
+        1.424019,
+        1.4973,
+        0.88536
+      ],
+      "location": [
+        4.3925,
+        -5.3425,
+        3.255
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Leaf_1_1",
+      "type": "MESH",
+      "dimensions": [
+        1.424019,
+        1.4973,
+        0.88536
+      ],
+      "location": [
+        4.7915,
+        -5.1325,
+        3.0975
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Leaf_1_2",
+      "type": "MESH",
+      "dimensions": [
+        1.424019,
+        1.4973,
+        0.88536
+      ],
+      "location": [
+        4.025,
+        -5.5525,
+        3.15
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Leaf_2_0",
+      "type": "MESH",
+      "dimensions": [
+        1.424019,
+        1.4973,
+        0.88536
+      ],
+      "location": [
+        3.5525,
+        -6.235,
+        3.36
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Leaf_2_1",
+      "type": "MESH",
+      "dimensions": [
+        1.424019,
+        1.4973,
+        0.88536
+      ],
+      "location": [
+        3.9515,
+        -6.025,
+        3.2025
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Leaf_2_2",
+      "type": "MESH",
+      "dimensions": [
+        1.424019,
+        1.4973,
+        0.88536
+      ],
+      "location": [
+        3.185,
+        -6.445,
+        3.255
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L1_Trunk",
+      "type": "MESH",
+      "dimensions": [
+        0.294,
+        0.294,
+        1.790211
+      ],
+      "location": [
+        3.563,
+        -5.52625,
+        0.8925
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        -3.1,
+        10.5,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Blossom_0",
+      "type": "MESH",
+      "dimensions": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "location": [
+        2.1625,
+        -10.5,
+        3.5875
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Blossom_1",
+      "type": "MESH",
+      "dimensions": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "location": [
+        4.1625,
+        -10.75,
+        3.7125
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Blossom_2",
+      "type": "MESH",
+      "dimensions": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "location": [
+        3.1625,
+        -11.8125,
+        3.8375
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Br0",
+      "type": "MESH",
+      "dimensions": [
+        0.2125,
+        0.2125,
+        1.822987
+      ],
+      "location": [
+        2.70625,
+        -10.3125,
+        2.75
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Br1",
+      "type": "MESH",
+      "dimensions": [
+        0.2,
+        0.2,
+        1.784744
+      ],
+      "location": [
+        3.69375,
+        -10.43125,
+        2.8125
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Br2",
+      "type": "MESH",
+      "dimensions": [
+        0.1875,
+        0.1875,
+        1.785488
+      ],
+      "location": [
+        3.20625,
+        -10.96875,
+        2.89375
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Leaf_0_0",
+      "type": "MESH",
+      "dimensions": [
+        1.695261,
+        1.7825,
+        1.054
+      ],
+      "location": [
+        2.1625,
+        -10.0625,
+        3.75
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Leaf_0_1",
+      "type": "MESH",
+      "dimensions": [
+        1.695261,
+        1.7825,
+        1.054
+      ],
+      "location": [
+        2.6375,
+        -9.8125,
+        3.5625
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Leaf_0_2",
+      "type": "MESH",
+      "dimensions": [
+        1.695261,
+        1.7825,
+        1.054
+      ],
+      "location": [
+        1.725,
+        -10.3125,
+        3.625
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Leaf_1_0",
+      "type": "MESH",
+      "dimensions": [
+        1.695261,
+        1.7825,
+        1.054
+      ],
+      "location": [
+        4.1625,
+        -10.3125,
+        3.875
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Leaf_1_1",
+      "type": "MESH",
+      "dimensions": [
+        1.695261,
+        1.7825,
+        1.054
+      ],
+      "location": [
+        4.6375,
+        -10.0625,
+        3.6875
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Leaf_1_2",
+      "type": "MESH",
+      "dimensions": [
+        1.695261,
+        1.7825,
+        1.054
+      ],
+      "location": [
+        3.725,
+        -10.5625,
+        3.75
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Leaf_2_0",
+      "type": "MESH",
+      "dimensions": [
+        1.695261,
+        1.7825,
+        1.054
+      ],
+      "location": [
+        3.1625,
+        -11.375,
+        4.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Leaf_2_1",
+      "type": "MESH",
+      "dimensions": [
+        1.695261,
+        1.7825,
+        1.054
+      ],
+      "location": [
+        3.6375,
+        -11.125,
+        3.8125
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Leaf_2_2",
+      "type": "MESH",
+      "dimensions": [
+        1.695261,
+        1.7825,
+        1.054
+      ],
+      "location": [
+        2.725,
+        -11.625,
+        3.875
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_L2_Trunk",
+      "type": "MESH",
+      "dimensions": [
+        0.35,
+        0.35,
+        2.131204
+      ],
+      "location": [
+        3.175,
+        -10.53125,
+        1.0625
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_L2",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        2.8,
+        9.2,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Blossom_0",
+      "type": "MESH",
+      "dimensions": [
+        0.132,
+        0.132,
+        0.132
+      ],
+      "location": [
+        -3.625,
+        -9.2,
+        3.157
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Blossom_1",
+      "type": "MESH",
+      "dimensions": [
+        0.132,
+        0.132,
+        0.132
+      ],
+      "location": [
+        -1.865,
+        -9.42,
+        3.267
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Blossom_2",
+      "type": "MESH",
+      "dimensions": [
+        0.132,
+        0.132,
+        0.132
+      ],
+      "location": [
+        -2.745,
+        -10.355,
+        3.377
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Br0",
+      "type": "MESH",
+      "dimensions": [
+        0.187,
+        0.187,
+        1.604228
+      ],
+      "location": [
+        -3.1465,
+        -9.035,
+        2.42
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Br1",
+      "type": "MESH",
+      "dimensions": [
+        0.176,
+        0.176,
+        1.570575
+      ],
+      "location": [
+        -2.2775,
+        -9.1395,
+        2.475
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Br2",
+      "type": "MESH",
+      "dimensions": [
+        0.165,
+        0.165,
+        1.57123
+      ],
+      "location": [
+        -2.7065,
+        -9.6125,
+        2.5465
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Leaf_0_0",
+      "type": "MESH",
+      "dimensions": [
+        1.491829,
+        1.5686,
+        0.92752
+      ],
+      "location": [
+        -3.625,
+        -8.815,
+        3.3
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Leaf_0_1",
+      "type": "MESH",
+      "dimensions": [
+        1.491829,
+        1.5686,
+        0.92752
+      ],
+      "location": [
+        -3.207,
+        -8.594999,
+        3.135
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Leaf_0_2",
+      "type": "MESH",
+      "dimensions": [
+        1.491829,
+        1.5686,
+        0.92752
+      ],
+      "location": [
+        -4.01,
+        -9.035,
+        3.19
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Leaf_1_0",
+      "type": "MESH",
+      "dimensions": [
+        1.491829,
+        1.5686,
+        0.92752
+      ],
+      "location": [
+        -1.865,
+        -9.035,
+        3.41
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Leaf_1_1",
+      "type": "MESH",
+      "dimensions": [
+        1.491829,
+        1.5686,
+        0.92752
+      ],
+      "location": [
+        -1.447,
+        -8.815,
+        3.245
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Leaf_1_2",
+      "type": "MESH",
+      "dimensions": [
+        1.491829,
+        1.5686,
+        0.92752
+      ],
+      "location": [
+        -2.25,
+        -9.255,
+        3.3
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Leaf_2_0",
+      "type": "MESH",
+      "dimensions": [
+        1.491829,
+        1.5686,
+        0.92752
+      ],
+      "location": [
+        -2.745,
+        -9.969999,
+        3.52
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Leaf_2_1",
+      "type": "MESH",
+      "dimensions": [
+        1.491829,
+        1.5686,
+        0.92752
+      ],
+      "location": [
+        -2.327,
+        -9.75,
+        3.355
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Leaf_2_2",
+      "type": "MESH",
+      "dimensions": [
+        1.491829,
+        1.5686,
+        0.92752
+      ],
+      "location": [
+        -3.13,
+        -10.19,
+        3.41
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Kamboja_R1_Trunk",
+      "type": "MESH",
+      "dimensions": [
+        0.308,
+        0.308,
+        1.87546
+      ],
+      "location": [
+        -2.734,
+        -9.2275,
+        0.935
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Kamboja_R1",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_MoonDisc",
+      "type": "MESH",
+      "dimensions": [
+        1.599999,
+        1.599999,
+        1.6
+      ],
+      "location": [
+        -4.5,
+        22.0,
+        10.5
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Path",
+      "type": "MESH",
+      "dimensions": [
+        2.2,
+        32.0,
+        0.02
+      ],
+      "location": [
+        0.0,
+        5.0,
+        0.005
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_PorchLantern",
+      "type": "MESH",
+      "dimensions": [
+        0.22,
+        0.22,
+        0.22
+      ],
+      "location": [
+        1.15,
+        2.6,
+        2.05
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_PorchPost_1.3",
+      "type": "MESH",
+      "dimensions": [
+        0.12,
+        0.12,
+        2.11
+      ],
+      "location": [
+        1.05,
+        1.3,
+        1.295
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_PorchPost_5.1",
+      "type": "MESH",
+      "dimensions": [
+        0.12,
+        0.12,
+        2.11
+      ],
+      "location": [
+        1.05,
+        5.1,
+        1.295
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": null,
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": [
+        "moon_strength",
+        "porch_warmth",
+        "peaceful_bright"
+      ]
+    },
+    {
+      "name": "VIL_Stone_0",
+      "type": "MESH",
+      "dimensions": [
+        0.284252,
+        0.278504,
+        0.022
+      ],
+      "location": [
+        0.153369,
+        -4.0,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.166074
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_1",
+      "type": "MESH",
+      "dimensions": [
+        0.395039,
+        0.364905,
+        0.022
+      ],
+      "location": [
+        0.260118,
+        -3.25,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.247837
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_10",
+      "type": "MESH",
+      "dimensions": [
+        0.28779,
+        0.271906,
+        0.022
+      ],
+      "location": [
+        0.225029,
+        3.5,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.126367
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_11",
+      "type": "MESH",
+      "dimensions": [
+        0.319574,
+        0.25414,
+        0.022
+      ],
+      "location": [
+        -0.462229,
+        4.25,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.133216
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_12",
+      "type": "MESH",
+      "dimensions": [
+        0.342021,
+        0.291825,
+        0.022
+      ],
+      "location": [
+        0.149253,
+        5.0,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.174296
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_13",
+      "type": "MESH",
+      "dimensions": [
+        0.439231,
+        0.330725,
+        0.022
+      ],
+      "location": [
+        -0.256324,
+        5.75,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.065479
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_14",
+      "type": "MESH",
+      "dimensions": [
+        0.403952,
+        0.262876,
+        0.022
+      ],
+      "location": [
+        -0.361747,
+        6.5,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.072327
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_15",
+      "type": "MESH",
+      "dimensions": [
+        0.3888,
+        0.317973,
+        0.022
+      ],
+      "location": [
+        0.538476,
+        7.25,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.110769
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_16",
+      "type": "MESH",
+      "dimensions": [
+        0.41192,
+        0.272067,
+        0.022
+      ],
+      "location": [
+        0.377137,
+        8.0,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.28074
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_17",
+      "type": "MESH",
+      "dimensions": [
+        0.325516,
+        0.269538,
+        0.022
+      ],
+      "location": [
+        -0.203002,
+        8.75,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.265746
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_18",
+      "type": "MESH",
+      "dimensions": [
+        0.333495,
+        0.331761,
+        0.022
+      ],
+      "location": [
+        0.414004,
+        9.5,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.062621
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_19",
+      "type": "MESH",
+      "dimensions": [
+        0.358005,
+        0.277083,
+        0.022
+      ],
+      "location": [
+        0.456002,
+        10.25,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.152023
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_2",
+      "type": "MESH",
+      "dimensions": [
+        0.285066,
+        0.270609,
+        0.022
+      ],
+      "location": [
+        -0.085886,
+        -2.5,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.003213
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_20",
+      "type": "MESH",
+      "dimensions": [
+        0.324666,
+        0.321842,
+        0.022
+      ],
+      "location": [
+        0.067505,
+        11.0,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.238694
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_21",
+      "type": "MESH",
+      "dimensions": [
+        0.317285,
+        0.379655,
+        0.022
+      ],
+      "location": [
+        -0.110659,
+        11.75,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.005716
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_22",
+      "type": "MESH",
+      "dimensions": [
+        0.28801,
+        0.255351,
+        0.022
+      ],
+      "location": [
+        -0.45,
+        12.5,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.076468
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_23",
+      "type": "MESH",
+      "dimensions": [
+        0.351767,
+        0.248894,
+        0.022
+      ],
+      "location": [
+        0.321287,
+        13.25,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.071028
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_24",
+      "type": "MESH",
+      "dimensions": [
+        0.369949,
+        0.375951,
+        0.022
+      ],
+      "location": [
+        0.545734,
+        14.0,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.216468
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_25",
+      "type": "MESH",
+      "dimensions": [
+        0.402523,
+        0.335439,
+        0.022
+      ],
+      "location": [
+        -0.537371,
+        14.75,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.022182
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_26",
+      "type": "MESH",
+      "dimensions": [
+        0.388964,
+        0.255617,
+        0.022
+      ],
+      "location": [
+        -0.256492,
+        15.5,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.039141
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_27",
+      "type": "MESH",
+      "dimensions": [
+        0.442149,
+        0.362619,
+        0.022
+      ],
+      "location": [
+        -0.050904,
+        16.25,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.141967
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_3",
+      "type": "MESH",
+      "dimensions": [
+        0.313802,
+        0.330984,
+        0.022
+      ],
+      "location": [
+        -0.52081,
+        -1.75,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.026965
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_4",
+      "type": "MESH",
+      "dimensions": [
+        0.380175,
+        0.35332,
+        0.022
+      ],
+      "location": [
+        -0.307515,
+        -1.0,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.296101
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_5",
+      "type": "MESH",
+      "dimensions": [
+        0.398684,
+        0.287635,
+        0.022
+      ],
+      "location": [
+        0.336401,
+        -0.25,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.206712
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_6",
+      "type": "MESH",
+      "dimensions": [
+        0.337221,
+        0.252984,
+        0.022
+      ],
+      "location": [
+        0.502934,
+        0.5,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        -0.24197
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_7",
+      "type": "MESH",
+      "dimensions": [
+        0.382633,
+        0.352998,
+        0.022
+      ],
+      "location": [
+        0.382244,
+        1.25,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.137839
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_8",
+      "type": "MESH",
+      "dimensions": [
+        0.44543,
+        0.292995,
+        0.022
+      ],
+      "location": [
+        0.039851,
+        2.0,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.031224
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    },
+    {
+      "name": "VIL_Stone_9",
+      "type": "MESH",
+      "dimensions": [
+        0.385148,
+        0.360639,
+        0.022
+      ],
+      "location": [
+        0.362345,
+        2.75,
+        0.015
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.046411
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "parent": "VIL_Root",
+      "collections": [
+        "SET_indonesia_village_night"
+      ],
+      "custom_properties": []
+    }
+  ],
+  "missing_images": []
+}

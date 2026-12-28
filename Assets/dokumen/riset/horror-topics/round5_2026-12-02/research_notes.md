@@ -62,7 +62,7 @@ Tidak diulang: topik yang sedang diproduksi (tuyul, pocong, banaspati, kélong w
 - r5-c04 (qualified, angka sekunder): Cheyne dkk. (dikutip lewat Paradis dkk.) melaporkan sekitar 75% orang yang mengalami ketindihan mengalami halusinasi dan ±51% merasa ada "penyusup" di kamar. **Angka asli belum dibuka dari paper Cheyne.**
 - r5-c05 (qualified): sampel klinis 185 pasien (Sleep Medicine, lewat Live Science): ±58% merasakan kehadiran, biasanya bukan manusia.
 - r5-c06 (qualified, penyeimbang): meta-analisis menyebut **kebanyakan kasus ketindihan tidak disertai halusinasi**, dan angka berbeda karena definisi/kuesioner. Konsekuensi naskah: **jangan pakai angka persentase**, cukup "loba nu ngalaman".
-- Klaim c05–c08 di `ketindihan/research/claims.json` (otot lemas saat REM, pikiran bangun duluan) bisa dipakai ulang.
+- Klaim c05–c08 di `video/ketindihan/research/claims.json` (otot lemas saat REM, pikiran bangun duluan) bisa dipakai ulang.
 
 **Inti cerita:** pas ketindihan, otak masih setengah mimpi; bagian otak yang "jaga bahaya" aktif, sedangkan tubuh tidak bisa bergerak → otak "membuat" sosok untuk menjelaskan rasa terancam. Penutup menenangkan + loop ke sosok yang ternyata partikel mimpi.
 

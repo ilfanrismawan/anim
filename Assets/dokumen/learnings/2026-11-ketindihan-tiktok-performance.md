@@ -1,7 +1,7 @@
 ---
 doc_type: video_performance_learning
 video_id: ketindihan
-project_folder: ketindihan/
+project_folder: video/ketindihan/
 platform: TikTok
 posted_at: 2026-11-25T17:08+07:00
 data_captured: "±2026-11-27, sekitar 1–2 hari setelah posting (screenshot TikTok Analitik)"
@@ -45,10 +45,10 @@ derived_rates_per_view:
 
 - Topik: ketindihan (sleep paralysis). Dijelaskan secara ilmiah: otot dibuat lemas saat bermimpi, pikiran bangun lebih dulu, jadi "bukan hantu".
 - Gaya: animasi 3D low-poly yang lembut. Kamar malam diterangi cahaya bulan biru, karakter anak di kasur. Nuansa seram hanya lewat suasana, tanpa jumpscare.
-- Naskah tertulis memakai Bahasa Indonesia untuk anak ±7 tahun, tanpa CTA (`ketindihan/script_vo.md`).
-- **Rekaman VO aslinya berbeda dari naskah.** Narator memakai campuran Sunda dan Indonesia, misalnya "Maneh terbangun…", "mata Maneh", "Suara Maneh gak keluar", "otak Maneh". Ada juga ad-lib teriakan **"Innamashududu!"** di 0:07–0:09 (sumber: `ketindihan/postproduction/vo_alignment/LISTEN_CHECK.md`, hasil Whisper).
+- Naskah tertulis memakai Bahasa Indonesia untuk anak ±7 tahun, tanpa CTA (`video/ketindihan/script_vo.md`).
+- **Rekaman VO aslinya berbeda dari naskah.** Narator memakai campuran Sunda dan Indonesia, misalnya "Maneh terbangun…", "mata Maneh", "Suara Maneh gak keluar", "otak Maneh". Ada juga ad-lib teriakan **"Innamashududu!"** di 0:07–0:09 (sumber: `video/ketindihan/postproduction/vo_alignment/LISTEN_CHECK.md`, hasil Whisper).
 - **Subtitle memakai kata "Kamu" sementara VO-nya mengucapkan "maneh".** Teks dan suara tidak cocok.
-- Struktur 20 shot ada di `ketindihan/storyboard.md`. Shot S01 berdurasi 0–2,13 dtk: shot lebar top-down, kamera diam.
+- Struktur 20 shot ada di `video/ketindihan/storyboard.md`. Shot S01 berdurasi 0–2,13 dtk: shot lebar top-down, kamera diam.
 
 ## 2. Angka utama
 

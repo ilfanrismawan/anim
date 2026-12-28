@@ -1,0 +1,53 @@
+{
+ "file": "D:\\Anim\\video\\rice-cooker-matang\\assets\\circuit_tracer.blend",
+ "blender": "5.2.3 LTS",
+ "engine": "BLENDER_EEVEE",
+ "collections": [
+  "ASSET_CircuitTracer"
+ ],
+ "objects": 7,
+ "meshes": 4,
+ "anchors": [
+  "ANCHOR_TraceContact",
+  "ANCHOR_TraceElement"
+ ],
+ "roots": [
+  "TRACE_Root"
+ ],
+ "controls": {
+  "TRACE_Root.flow": {
+   "default": 1.0,
+   "min": 0.0,
+   "max": 1.0,
+   "desc": "Current shown 0..1 (driven by SENS attached: bridge closed = 1)"
+  },
+  "TRACE_Root.speed": {
+   "default": 1.0,
+   "min": 0.0,
+   "max": 4.0,
+   "desc": "Dash travel speed multiplier (schematic)"
+  },
+  "TRACE_Root.cutaway": {
+   "default": 0,
+   "min": 0,
+   "max": 1,
+   "desc": "1 = cut the element part at x<0 (matches heater cutaway)"
+  },
+  "TRACE_Root.path_length_m": {
+   "default": 0.8902,
+   "min": -3.4028234663852886e+38,
+   "max": 3.4028234663852886e+38,
+   "desc": null
+  },
+  "TRACE_Root.dash_count": {
+   "default": 74,
+   "min": -2147483648,
+   "max": 2147483647,
+   "desc": null
+  }
+ },
+ "drivers": 4,
+ "missing_material": [],
+ "issues": [],
+ "scrub_deterministic": true
+}
