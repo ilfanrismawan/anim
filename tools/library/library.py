@@ -198,7 +198,7 @@ def media():
         if f in lama or f.startswith(sambungan) or d & {"node_modules", "_build", "exports", "_pre_final_settings"}: continue
         if f.startswith("Assets/"): ok = not d & LEWAT and e in AUDIO | GAMBAR | VIDEO | MODEL and not (e == ".wav" and p.with_suffix(".mp3").exists())
         elif e != ".blend": ok = ("public" in d and e in GAMBAR | VIDEO | AUDIO or e in AUDIO) and not d & {"previews", "qa", "tmp", "renders", "reports", "out", "cadangan", "cache", "visualizer"} and not (e == ".wav" and p.with_suffix(".mp3").exists())
-        else: ok = not d & {"previews", "qa", "tmp"} and not any(q.startswith("arsip") for q in d)
+        else: ok = not d & {"previews", "qa", "tmp"} and not any(q.startswith("arsip") for q in p.relative_to(AKAR).parts[1:-1])
         if ok and p.is_file(): yield p
 
 
