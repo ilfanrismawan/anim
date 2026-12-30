@@ -1,0 +1,17 @@
+nama,shot,detik,rms_db,frekuensi_pusat_hz,sumber
+swipe_layar,S01 S04 S20 S21,0.24,-24.4,5226,bank CC0
+mie_basah,S02 S07,1.10,-18.8,947,bank CC0
+rantai_gembok,S03,0.80,-27.3,3189,bank CC0
+sandal_ditaruh,S05,0.50,-21.0,561,bank CC0
+tetes_kuah,S07,1.00,-20.8,1226,bank CC0
+langkah_ribut,S08,1.80,-17.9,500,bank CC0
+napas_hantu,S11,1.90,-15.5,1252,bank CC0
+klik_pulpen,S11,0.30,-27.0,4999,bank CC0
+garam_jatuh,S12,0.90,-32.3,8677,bank CC0
+tombol_checkout,S16,0.22,-26.1,7550,bank CC0
+mie_layu,S19,1.00,-20.2,375,bank CC0
+seruput_mie,S05 S13,1.30,-25.5,1925,bank CC0
+printer_struk,S15,1.25,-15.6,3407,bank CC0
+mangkok_denting,S08 S17,0.30,-23.4,1549,bank CC0
+mangkok_berantai,S17,2.30,-23.3,1872,bank CC0
+kereta_mainan,S06,2.60,-18.7,2492,bank CC0

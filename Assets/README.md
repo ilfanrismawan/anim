@@ -38,10 +38,10 @@ Hasil render, pratinjau, dan file shot tetap di folder project masing-masing kar
 | [al-kahfi-109](al-kahfi-109/) |  | 4 |  |  |  |
 | [anneliese-michel](anneliese-michel/) | 1 |  | 1 |  |  |
 | [astronaut-mikrogravitasi](astronaut-mikrogravitasi/) | 7 |  | 1 |  |  |
-| [audio](audio/) |  |  | 38 |  | 1 |
+| [audio](audio/) |  |  | 51 |  | 2 |
 | [banaspati-folklore](banaspati-folklore/) | 4 |  | 1 |  |  |
 | [begadang-subuh](begadang-subuh/) | 3 | 12 | 62 |  | 1 |
-| [bgm](bgm/) |  |  | 77 |  |  |
+| [bgm](bgm/) |  |  | 79 |  |  |
 | [blender-asset-agent](blender-asset-agent/) | 64 |  |  |  |  |
 | [bulu-kuduk](bulu-kuduk/) | 7 |  | 1 |  |  |
 | [characters](characters/) | 3 | 2 |  |  |  |
@@ -49,7 +49,7 @@ Hasil render, pratinjau, dan file shot tetap di folder project masing-masing kar
 | [chat-arwah-part2](chat-arwah-part2/) |  | 11 | 1 |  |  |
 | [desa-anu-batu-ginyal](desa-anu-batu-ginyal/) | 6 |  | 196 |  | 1 |
 | [disket-btk](disket-btk/) | 10 | 38 | 81 |  | 2 |
-| [dokumen](dokumen/) |  | 159 |  |  | 110 |
+| [dokumen](dokumen/) |  | 159 |  |  | 111 |
 | [dukun-as](dukun-as/) | 8 | 42 | 127 |  | 2 |
 | [enfield-poltergeist](enfield-poltergeist/) | 19 |  | 1 |  |  |
 | [fixed-new-york-highway-interstate-95s](fixed-new-york-highway-interstate-95s/) |  | 69 |  |  |  |
@@ -89,6 +89,7 @@ Hasil render, pratinjau, dan file shot tetap di folder project masing-masing kar
 | [low_poly_living_room](low_poly_living_room/) | 1 | 1 |  |  | 1 |
 | [merinding](merinding/) | 4 |  | 1 |  |  |
 | [mie-ayam](mie-ayam/) |  |  | 1 |  |  |
+| [murid-les-palsu](murid-les-palsu/) | 8 | 29 | 1 |  | 1 |
 | [ngaca-peuting](ngaca-peuting/) | 6 |  | 2 |  |  |
 | [overlay](overlay/) |  | 1 |  |  |  |
 | [paket-nyasar](paket-nyasar/) |  |  | 29 |  |  |
@@ -102,9 +103,11 @@ Hasil render, pratinjau, dan file shot tetap di folder project masing-masing kar
 | [rice-cooker-matang](rice-cooker-matang/) | 10 |  | 28 |  | 1 |
 | [scenes](scenes/) | 7 |  |  |  |  |
 | [semut-zombie](semut-zombie/) | 11 |  | 1 |  |  |
+| [siluman-mie-ayam](siluman-mie-ayam/) | 5 | 3 | 19 |  | 1 |
 | [sticker-langganan](sticker-langganan/) |  | 100 |  |  |  |
+| [tahun-baru-beringin](tahun-baru-beringin/) | 7 | 6 | 4 |  |  |
 | [tidur-duluan](tidur-duluan/) | 3 | 2 | 47 |  | 1 |
-| [trio-nyemil-bel-sekolah](trio-nyemil-bel-sekolah/) | 9 | 1 | 1 |  |  |
+| [trio-nyemil-bel-sekolah](trio-nyemil-bel-sekolah/) | 10 | 2 | 6 |  | 1 |
 | [tukang-ledeng](tukang-ledeng/) | 11 | 30 | 88 |  | 2 |
 | [tuyul-folklore](tuyul-folklore/) | 5 |  | 1 |  |  |
 | [vario_psx_style_-_han66st](vario_psx_style_-_han66st/) | 1 | 2 |  |  | 1 |
@@ -139,6 +142,7 @@ Hasil render, pratinjau, dan file shot tetap di folder project masing-masing kar
 - [karakter/arsip/README_2026-12-27.md](dokumen/karakter/arsip/README_2026-12-27.md): Character Bible: tokoh seri channel
 - [karakter/arsip/kepribadian_2026-12-26.md](dokumen/karakter/arsip/kepribadian_2026-12-26.md): Kepribadian tokoh seri
 - [karakter/arsip/kepribadian_2026-12-27.md](dokumen/karakter/arsip/kepribadian_2026-12-27.md): Kepribadian tokoh seri
+- [karakter/arsip/kepribadian_2026-12-30.md](dokumen/karakter/arsip/kepribadian_2026-12-30.md): Kepribadian tokoh seri
 - [learnings/2026-11-ketindihan-tiktok-performance.md](dokumen/learnings/2026-11-ketindihan-tiktok-performance.md): Pelajaran dari video TikTok "Ketindihan" (Nov 2026)
 - [learnings/2026-12-08-howcome-vs-channel-diagnosis.md](dokumen/learnings/2026-12-08-howcome-vs-channel-diagnosis.md): HowCome vs Channel Kita: Kenapa Mentok di 100–150K? (8 Des 2026)
 - [learnings/2026-12-17-foto-bertiga-1juta-tiktok-ig.md](dokumen/learnings/2026-12-17-foto-bertiga-1juta-tiktok-ig.md): Foto bertiga tembus 1 juta: apa yang berubah? (17 Des 2026)
@@ -275,6 +279,7 @@ Hasil render, pratinjau, dan file shot tetap di folder project masing-masing kar
 - **loft_13_living_room_interior**: [scene](loft_13_living_room_interior/scene.gltf)
 - **low_poly_living_room**: [scene](low_poly_living_room/scene.gltf)
 - **merinding**: [anatomi_kulit_piloerection](merinding/assets/anatomi_kulit_piloerection.blend), [gang_malam_set](merinding/assets/gang_malam_set.blend), [kamar_mandi_indo](merinding/assets/kamar_mandi_indo.blend), [otak_amigdala_kucing](merinding/assets/otak_amigdala_kucing.blend)
+- **murid-les-palsu**: [CHR_muridlespalsu](murid-les-palsu/assets/CHR_muridlespalsu.blend), [PROP_muridlespalsu](murid-les-palsu/assets/PROP_muridlespalsu.blend), [SET_dalam_taksi](murid-les-palsu/assets/SET_dalam_taksi.blend), [SET_jalan_malam](murid-les-palsu/assets/SET_jalan_malam.blend), [SET_jembatan_malam](murid-les-palsu/assets/SET_jembatan_malam.blend), [SET_kamar_les](murid-les-palsu/assets/SET_kamar_les.blend), [SET_ruang_makan](murid-les-palsu/assets/SET_ruang_makan.blend), [VEH_muridlespalsu](murid-les-palsu/assets/VEH_muridlespalsu.blend)
 - **ngaca-peuting**: [ASSET_neuro](ngaca-peuting/assets/ASSET_neuro.blend), [CHR_kid](ngaca-peuting/assets/CHR_kid.blend), [CHR_kid_v1](ngaca-peuting/assets/CHR_kid_v1.blend), [CHR_parent](ngaca-peuting/assets/CHR_parent.blend), [PROP_ngaca](ngaca-peuting/assets/PROP_ngaca.blend), [SET_bedroom](ngaca-peuting/assets/SET_bedroom.blend)
 - **panggilan-nama**: [characters_library](panggilan-nama/assets/characters_library.blend), [ear_brain_mechanism](panggilan-nama/assets/ear_brain_mechanism.blend), [kamar_kipas_set](panggilan-nama/assets/kamar_kipas_set.blend)
 - **pocong-folklore**: [ASSET_mannequin_cloth_rig](pocong-folklore/assets/ASSET_mannequin_cloth_rig.blend), [ASSET_pocong_figures](pocong-folklore/assets/ASSET_pocong_figures.blend), [SET_film_studio_cinema](pocong-folklore/assets/SET_film_studio_cinema.blend), [SET_folklore_wedon_stage](pocong-folklore/assets/SET_folklore_wedon_stage.blend), [SET_indonesia_village_night](pocong-folklore/assets/SET_indonesia_village_night.blend)
@@ -284,8 +289,10 @@ Hasil render, pratinjau, dan file shot tetap di folder project masing-masing kar
 - **rice-cooker-matang**: [circuit_tracer](rice-cooker-matang/assets/circuit_tracer.blend), [heater_plate](rice-cooker-matang/assets/heater_plate.blend), [inner_pot](rice-cooker-matang/assets/inner_pot.blend), [kitchen_set](rice-cooker-matang/assets/kitchen_set.blend), [micro_water_set](rice-cooker-matang/assets/micro_water_set.blend), [rice_cooker_body](rice-cooker-matang/assets/rice_cooker_body.blend), [rice_grain_macro_set](rice-cooker-matang/assets/rice_grain_macro_set.blend), [steam_fx](rice-cooker-matang/assets/steam_fx.blend), [thermo_sensor](rice-cooker-matang/assets/thermo_sensor.blend), [water_rice](rice-cooker-matang/assets/water_rice.blend)
 - **scenes**: [05_proximity_test](scenes/05_proximity_test.blend), [06_signal_processing_test](scenes/06_signal_processing_test.blend), [07_touch_response_test](scenes/07_touch_response_test.blend), [09_final_animation](scenes/09_final_animation.blend), [09_final_animation_clean](scenes/09_final_animation_clean.blend), [09_final_animation_optimized](scenes/09_final_animation_optimized.blend), [10_final_animation_temporal_qa](scenes/10_final_animation_temporal_qa.blend)
 - **semut-zombie**: [ASSET_muscle_fungus_network](semut-zombie/assets/ASSET_muscle_fungus_network.blend), [CHR_ant](semut-zombie/assets/CHR_ant.blend), [CHR_ant_actions](semut-zombie/assets/CHR_ant_actions.blend), [CHR_ant_cutaway](semut-zombie/assets/CHR_ant_cutaway.blend), [CHR_ant_dead_stalk](semut-zombie/assets/CHR_ant_dead_stalk.blend), [CHR_ant_signal](semut-zombie/assets/CHR_ant_signal.blend), [FX_daynight](semut-zombie/assets/FX_daynight.blend), [FX_spores](semut-zombie/assets/FX_spores.blend), [PROP_ruler](semut-zombie/assets/PROP_ruler.blend), [PROP_sapling](semut-zombie/assets/PROP_sapling.blend), [SET_forest_floor](semut-zombie/assets/SET_forest_floor.blend)
+- **siluman-mie-ayam**: [CHR_Deyan_Siluman](siluman-mie-ayam/assets/chr_deyan/CHR_Deyan_Siluman.blend), [CHR_HantuMie_Siluman](siluman-mie-ayam/assets/chr_hantu/CHR_HantuMie_Siluman.blend), [CHR_TemanKKN](siluman-mie-ayam/assets/chr_teman/CHR_TemanKKN.blend), [PROP_Liburan](siluman-mie-ayam/assets/props/PROP_Liburan.blend), [PROP_Siluman](siluman-mie-ayam/assets/props/PROP_Siluman.blend)
+- **tahun-baru-beringin**: [CHR_Abel_TahunBaru](tahun-baru-beringin/assets/chr_abel/CHR_Abel_TahunBaru.blend), [CHR_JurigBeringin](tahun-baru-beringin/assets/chr_jurig/CHR_JurigBeringin.blend), [FX_KembangApi](tahun-baru-beringin/assets/fx/FX_KembangApi.blend), [PROP_AkarCengkeram](tahun-baru-beringin/assets/props/PROP_AkarCengkeram.blend), [PROP_NisanTrio](tahun-baru-beringin/assets/props/PROP_NisanTrio.blend), [PROP_TahunBaru](tahun-baru-beringin/assets/props/PROP_TahunBaru.blend), [SET_Beringin](tahun-baru-beringin/assets/sets/SET_Beringin.blend)
 - **tidur-duluan**: [SET_tidur](tidur-duluan/assets/SET_tidur.blend), [characters_tidur](tidur-duluan/assets/characters_tidur.blend), [props_tidur](tidur-duluan/assets/props_tidur.blend)
-- **trio-nyemil-bel-sekolah**: [CHR_Abel_Perut](trio-nyemil-bel-sekolah/assets/chr_abel/CHR_Abel_Perut.blend), [CHR_AyamJago](trio-nyemil-bel-sekolah/assets/chr_ayam/CHR_AyamJago.blend), [CHR_KepsekAsli](trio-nyemil-bel-sekolah/assets/chr_kepsek_asli/CHR_KepsekAsli.blend), [CHR_KepsekMini](trio-nyemil-bel-sekolah/assets/chr_kepsek_mini/CHR_KepsekMini.blend), [PROP_BelSekolah](trio-nyemil-bel-sekolah/assets/props/PROP_BelSekolah.blend), [PROP_KecilAlat](trio-nyemil-bel-sekolah/assets/props/PROP_KecilAlat.blend), [PROP_KecilKelas](trio-nyemil-bel-sekolah/assets/props/PROP_KecilKelas.blend), [PROP_Prestasi](trio-nyemil-bel-sekolah/assets/props/PROP_Prestasi.blend), [SET_RuangKepsek](trio-nyemil-bel-sekolah/assets/sets/SET_RuangKepsek.blend)
+- **trio-nyemil-bel-sekolah**: [CHR_Abel_Perut](trio-nyemil-bel-sekolah/assets/chr_abel/CHR_Abel_Perut.blend), [CHR_AyamJago](trio-nyemil-bel-sekolah/assets/chr_ayam/CHR_AyamJago.blend), [CHR_HantuMie](trio-nyemil-bel-sekolah/assets/chr_hantu_mie/CHR_HantuMie.blend), [CHR_KepsekAsli](trio-nyemil-bel-sekolah/assets/chr_kepsek_asli/CHR_KepsekAsli.blend), [CHR_KepsekMini](trio-nyemil-bel-sekolah/assets/chr_kepsek_mini/CHR_KepsekMini.blend), [PROP_BelSekolah](trio-nyemil-bel-sekolah/assets/props/PROP_BelSekolah.blend), [PROP_KecilAlat](trio-nyemil-bel-sekolah/assets/props/PROP_KecilAlat.blend), [PROP_KecilKelas](trio-nyemil-bel-sekolah/assets/props/PROP_KecilKelas.blend), [PROP_Prestasi](trio-nyemil-bel-sekolah/assets/props/PROP_Prestasi.blend), [SET_RuangKepsek](trio-nyemil-bel-sekolah/assets/sets/SET_RuangKepsek.blend)
 - **tukang-ledeng**: [CHR_tukangledeng](tukang-ledeng/assets/CHR_tukangledeng.blend), [PROP_tukangledeng](tukang-ledeng/assets/PROP_tukangledeng.blend), [SET_halaman](tukang-ledeng/assets/SET_halaman.blend), [SET_jalan_london](tukang-ledeng/assets/SET_jalan_london.blend), [SET_kantor_polisi](tukang-ledeng/assets/SET_kantor_polisi.blend), [SET_koridor](tukang-ledeng/assets/SET_koridor.blend), [SET_potongan_pipa](tukang-ledeng/assets/SET_potongan_pipa.blend), [SET_potongan_rumah](tukang-ledeng/assets/SET_potongan_rumah.blend), [SET_rumah_lama](tukang-ledeng/assets/SET_rumah_lama.blend), [SET_sel](tukang-ledeng/assets/SET_sel.blend), [VEH_van_ledeng](tukang-ledeng/assets/VEH_van_ledeng.blend)
 - **tuyul-folklore**: [ASSET_coins_and_cashbox](tuyul-folklore/assets/ASSET_coins_and_cashbox.blend), [ASSET_trade_exploded_set](tuyul-folklore/assets/ASSET_trade_exploded_set.blend), [CHR_tuyul_silhouette](tuyul-folklore/assets/CHR_tuyul_silhouette.blend), [SET_java_1929_diorama](tuyul-folklore/assets/SET_java_1929_diorama.blend), [SET_room_and_money_adapter](tuyul-folklore/assets/SET_room_and_money_adapter.blend)
 - **vario_psx_style_-_han66st**: [scene](vario_psx_style_-_han66st/scene.gltf)

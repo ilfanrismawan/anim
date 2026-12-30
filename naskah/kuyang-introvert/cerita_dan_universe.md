@@ -6,11 +6,13 @@
 
 Tanda: 🔒 berasal dari naskah v1 yang sudah dihapus, tidak mengikat. 📝 usulan baru, menunggu persetujuan.
 
+> **Sifat Kuy diubah 30 Des 2026** ✅: dari pemalu yang takut ditinggal menjadi tenang, gelap, dan jujur. Lembar lengkapnya di [kepribadian.md](../../Assets/dokumen/karakter/kepribadian.md) bagian 3. Kalau ada catatan lama yang bertentangan, ikuti lembar itu.
+
 ## Inti 📝
 
-> **Kuy takut orang pergi kalau dia muncul. Jadi sekarang dia muncul pakai badan temannya.**
+> **Kuy cuma mau tenang. Lalu dia ketemu tiga orang paling berisik, dan anehnya dia tidak pergi.**
 
-Trio memberi Kuy yang dia mau, yaitu teman. Bagi Kuy, makin dekat seorang teman, makin dekat juga badannya untuk dipinjam.
+Kuy menganggap terikat pada manusia itu merepotkan, karena mereka cepat mati. Dia tidak akan mengaku peduli pada trio; penonton yang menyimpulkannya dari tindakannya. Di fase horor, sifat yang sama terasa mengancam: dia meminjam badan orang setenang meminjam charger.
 
 ## Dua dunia ✅
 
@@ -25,10 +27,10 @@ Trio memberi Kuy yang dia mau, yaitu teman. Bagi Kuy, makin dekat seorang teman,
 |---|---|---|---|
 | **1. Teror** (v1 di sini) | Seram sungguhan, ada korban | Kena akibatnya | B1 |
 | **2. Curiga** | Masih seram, tapi terlihat punya aturan | Mulai hafal aturannya | B1 |
-| **3. Titik balik** | Kuy muncul utuh dan siap ditinggal | Tidak ada yang lari | B1, akhir hangat |
+| **3. Titik balik** | Kuy muncul utuh, yakin mereka akan bubar dan dia kembali tenang | Tidak ada yang lari | B1, akhir hangat |
 | **4. Berteman** | Kuy ikut nongkrong | Tetap kena masalah | B2 |
 
-**Adegan titik balik** 📝: Kuy memperlihatkan diri dan menunggu mereka bubar. Abel cuma geser sedikit, memberi tempat duduk, lalu tidur lagi. Asep, yang badannya pernah dipakai, hanya protes "Balikin hoodie aing." Ini cocok dengan garis batas Kuy di bawah.
+**Adegan titik balik** 📝: Kuy memperlihatkan diri supaya mereka bubar dan dia bisa tenang lagi. Tidak ada yang bubar, dan Kuy tidak menyuruh mereka pergi. Abel cuma geser sedikit, memberi tempat duduk, lalu tidur lagi. Asep, yang badannya pernah dipakai, hanya protes "Balikin hoodie aing." Ini cocok dengan garis batas Kuy di bawah.
 
 **Pagar fase:**
 1. Tiap video tetap tuntas sendiri. Pertemanan mereka harus terbaca dari satu gambar, tanpa "episode sebelumnya" dan tanpa Part 2.
@@ -62,9 +64,9 @@ Aturan 5 menjawab masalah terbesar kanon ini: **bagaimana Asep bisa normal lagi 
 
 | | Yang menyambungkan | Yang menggesek | Yang bikin merinding |
 |---|---|---|---|
-| **Jule** | Sama-sama takut ditinggal. Jule yang memasukkan Kuy ke grup dan yang mengajak ke kosnya | Jule selalu ingin circle-nya lengkap. Sekarang lengkap, tapi salah satunya bukan orangnya | Kuy tidak akan pernah pamit duluan. Itu persis yang Jule minta selama ini |
-| **Asep** | Asep selalu turun tangan tanpa diminta, termasuk untuk Kuy | Asep tidak pernah bertanya dulu, Kuy tidak pernah bilang keberatan. Badan yang paling berisik jatuh ke penghuni yang paling diam | Teman-temannya baru benar-benar memperhatikan Asep setelah dia berhenti bicara |
-| **Abel** | Dua-duanya meninggalkan badan tiap malam: Abel lewat tidur, Kuy betulan | Abel bisa tidur di mana saja, termasuk di kursi itu. Dia korban paling mudah | Kuy tidak pernah mengambilnya. Abel satu-satunya yang membukakan pintu tanpa bertanya |
+| **Jule** | Jule yang memasukkan Kuy ke grup dan yang mengajak ke kosnya. Kuy bisa keluar kapan saja, tapi tidak pernah | Jule terlalu lengket, Kuy terlalu dingin. Jule ingin circle-nya lengkap; sekarang lengkap, tapi salah satunya bukan orangnya | Kuy bilang dia tidak butuh siapa-siapa, tapi tidak pernah pamit. Itu persis yang Jule minta selama ini |
+| **Asep** | Asep selalu turun tangan tanpa diminta, termasuk untuk Kuy | Asep tidak pernah bertanya dulu, dan mengira tatapan datar Kuy itu izin. Badan yang paling berisik jatuh ke penghuni yang paling diam | Teman-temannya baru benar-benar memperhatikan Asep setelah dia berhenti bicara |
+| **Abel** | Dua-duanya meninggalkan badan tiap malam: Abel lewat tidur, Kuy betulan | Abel bisa tidur di mana saja, termasuk di kursi itu. Dia korban paling mudah | Kuy tidak pernah mengambilnya. Abel satu-satunya yang membukakan pintu tanpa bertanya. Kalau ditanya alasannya: "Dia nggak berisik." |
 
 **Jule × Kuy.** Jule yang paling dulu curiga, karena dia hafal kebiasaan semua orang. Tapi mengaku curiga berarti mengaku bahwa dialah yang memasukkan nomor itu. Dia memilih diam dan memantau.
 

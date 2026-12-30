@@ -1,0 +1,261 @@
+{
+ "fps": 60,
+ "total_frames": 7606,
+ "shots": [
+  {
+   "shot": "S01",
+   "start_frame": 0,
+   "end_frame": 205
+  },
+  {
+   "shot": "S02",
+   "start_frame": 205,
+   "end_frame": 343
+  },
+  {
+   "shot": "S03",
+   "start_frame": 343,
+   "end_frame": 522
+  },
+  {
+   "shot": "S04",
+   "start_frame": 522,
+   "end_frame": 657
+  },
+  {
+   "shot": "S05",
+   "start_frame": 657,
+   "end_frame": 946
+  },
+  {
+   "shot": "S06",
+   "start_frame": 946,
+   "end_frame": 1063
+  },
+  {
+   "shot": "S07",
+   "start_frame": 1063,
+   "end_frame": 1155
+  },
+  {
+   "shot": "S08",
+   "start_frame": 1155,
+   "end_frame": 1221
+  },
+  {
+   "shot": "S09",
+   "start_frame": 1221,
+   "end_frame": 1295
+  },
+  {
+   "shot": "S10",
+   "start_frame": 1295,
+   "end_frame": 1441
+  },
+  {
+   "shot": "S11",
+   "start_frame": 1441,
+   "end_frame": 1601
+  },
+  {
+   "shot": "S12",
+   "start_frame": 1601,
+   "end_frame": 1815
+  },
+  {
+   "shot": "S13",
+   "start_frame": 1815,
+   "end_frame": 1963
+  },
+  {
+   "shot": "S14",
+   "start_frame": 1963,
+   "end_frame": 2046
+  },
+  {
+   "shot": "S15",
+   "start_frame": 2046,
+   "end_frame": 2181
+  },
+  {
+   "shot": "S16",
+   "start_frame": 2181,
+   "end_frame": 2334
+  },
+  {
+   "shot": "S17",
+   "start_frame": 2334,
+   "end_frame": 2553
+  },
+  {
+   "shot": "S18",
+   "start_frame": 2553,
+   "end_frame": 2719
+  },
+  {
+   "shot": "S19",
+   "start_frame": 2719,
+   "end_frame": 2844
+  },
+  {
+   "shot": "S20",
+   "start_frame": 2844,
+   "end_frame": 3012
+  },
+  {
+   "shot": "S21",
+   "start_frame": 3012,
+   "end_frame": 3090
+  },
+  {
+   "shot": "S22",
+   "start_frame": 3090,
+   "end_frame": 3261
+  },
+  {
+   "shot": "S23",
+   "start_frame": 3261,
+   "end_frame": 3450
+  },
+  {
+   "shot": "S24",
+   "start_frame": 3450,
+   "end_frame": 3603
+  },
+  {
+   "shot": "S25",
+   "start_frame": 3603,
+   "end_frame": 3717
+  },
+  {
+   "shot": "S26",
+   "start_frame": 3717,
+   "end_frame": 3849
+  },
+  {
+   "shot": "S27",
+   "start_frame": 3849,
+   "end_frame": 3954
+  },
+  {
+   "shot": "S28",
+   "start_frame": 3954,
+   "end_frame": 4087
+  },
+  {
+   "shot": "S29",
+   "start_frame": 4087,
+   "end_frame": 4191
+  },
+  {
+   "shot": "S30",
+   "start_frame": 4191,
+   "end_frame": 4280
+  },
+  {
+   "shot": "S31",
+   "start_frame": 4280,
+   "end_frame": 4463
+  },
+  {
+   "shot": "S32",
+   "start_frame": 4463,
+   "end_frame": 4653
+  },
+  {
+   "shot": "S33",
+   "start_frame": 4653,
+   "end_frame": 4829
+  },
+  {
+   "shot": "S34",
+   "start_frame": 4829,
+   "end_frame": 4992
+  },
+  {
+   "shot": "S35",
+   "start_frame": 4992,
+   "end_frame": 5152
+  },
+  {
+   "shot": "S36",
+   "start_frame": 5152,
+   "end_frame": 5340
+  },
+  {
+   "shot": "S37",
+   "start_frame": 5340,
+   "end_frame": 5565
+  },
+  {
+   "shot": "S38",
+   "start_frame": 5565,
+   "end_frame": 5756
+  },
+  {
+   "shot": "S39",
+   "start_frame": 5756,
+   "end_frame": 5857
+  },
+  {
+   "shot": "S40",
+   "start_frame": 5857,
+   "end_frame": 5989
+  },
+  {
+   "shot": "S41",
+   "start_frame": 5989,
+   "end_frame": 6089
+  },
+  {
+   "shot": "S42",
+   "start_frame": 6089,
+   "end_frame": 6231
+  },
+  {
+   "shot": "S43",
+   "start_frame": 6231,
+   "end_frame": 6462
+  },
+  {
+   "shot": "S44",
+   "start_frame": 6462,
+   "end_frame": 6570
+  },
+  {
+   "shot": "S45",
+   "start_frame": 6570,
+   "end_frame": 6687
+  },
+  {
+   "shot": "S46",
+   "start_frame": 6687,
+   "end_frame": 6869
+  },
+  {
+   "shot": "S47",
+   "start_frame": 6869,
+   "end_frame": 6963
+  },
+  {
+   "shot": "S48",
+   "start_frame": 6963,
+   "end_frame": 7068
+  },
+  {
+   "shot": "S49",
+   "start_frame": 7068,
+   "end_frame": 7315
+  },
+  {
+   "shot": "S50",
+   "start_frame": 7315,
+   "end_frame": 7499
+  },
+  {
+   "shot": "S51",
+   "start_frame": 7499,
+   "end_frame": 7606
+  }
+ ]
+}

@@ -38,7 +38,9 @@ Pelaku berpura-pura menjadi ibu yang mencari guru les, lalu datang sendiri sebag
 - **Umur:** 23 saat kejadian; berita berikutnya menulis 24 dan 25. **Ejaan:** Jung Yoo-jung atau Jeong Yu-jeong.
 
 ## Yang masih perlu dicek
-- Angka 54 berasal dari media yang mengutip penyelidik; cari berita Korea aslinya sebelum masuk naskah.
+- Selesai 30 Des 2026: angka 54 berasal dari jaksa ([Seoul Shinmun](https://m.seoul.co.kr/news/2023/06/21/20230621500146)).
+- Jam naik taksi berbeda: 00.50 ([Segye](https://www.segye.com/newsView/20230630515518), [Seoul Shinmun](https://m.seoul.co.kr/news/2023/06/07/20230607500005)) atau sekitar 03.00 (Asia Business Daily).
+- Klaim per baris naskah: [claims.json](../riset/murid-les-palsu/claims.json).
 
 ## Bahan alur
 - **Konflik detik 0:** Murid les barumu datang sendirian, pakai seragam, dan ibunya tidak pernah ada.

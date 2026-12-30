@@ -1,0 +1,627 @@
+{
+ "nama": "editor",
+ "vo": "voice over.mp3",
+ "dur": 3.4166666666666665,
+ "masuk": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S01.mp4",
+ "keluar": "renders/tahun-baru-beringin_FINAL.mp4",
+ "kerja": "postproduction/editor",
+ "shot": [
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S02.mp4",
+   "dur": 2.3
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S03.mp4",
+   "dur": 2.9833333333333334
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S04.mp4",
+   "dur": 2.25
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S05.mp4",
+   "dur": 4.816666666666666
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S06.mp4",
+   "dur": 1.95
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S07.mp4",
+   "dur": 1.5333333333333334
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S08.mp4",
+   "dur": 1.1
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S09.mp4",
+   "dur": 1.2333333333333334
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S10.mp4",
+   "dur": 2.433333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S11.mp4",
+   "dur": 2.6666666666666665
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S12.mp4",
+   "dur": 3.566666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S13.mp4",
+   "dur": 2.466666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S14.mp4",
+   "dur": 1.3833333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S15.mp4",
+   "dur": 2.25
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S16.mp4",
+   "dur": 2.55
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S17.mp4",
+   "dur": 3.65
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S18.mp4",
+   "dur": 2.7666666666666666
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S19.mp4",
+   "dur": 2.0833333333333335
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S20.mp4",
+   "dur": 2.8
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S21.mp4",
+   "dur": 1.3
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S22.mp4",
+   "dur": 2.85
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S23.mp4",
+   "dur": 3.15
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S24.mp4",
+   "dur": 2.55
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S25.mp4",
+   "dur": 1.9
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S26.mp4",
+   "dur": 2.2
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S27.mp4",
+   "dur": 1.75
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S28.mp4",
+   "dur": 2.216666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S29.mp4",
+   "dur": 1.7333333333333334
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S30.mp4",
+   "dur": 1.4833333333333334
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S31.mp4",
+   "dur": 3.05
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S32.mp4",
+   "dur": 3.1666666666666665
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S33.mp4",
+   "dur": 2.933333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S34.mp4",
+   "dur": 2.716666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S35.mp4",
+   "dur": 2.6666666666666665
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S36.mp4",
+   "dur": 3.1333333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S37.mp4",
+   "dur": 3.75
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S38.mp4",
+   "dur": 3.183333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S39.mp4",
+   "dur": 1.6833333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S40.mp4",
+   "dur": 2.2
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S41.mp4",
+   "dur": 1.6666666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S42.mp4",
+   "dur": 2.3666666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S43.mp4",
+   "dur": 3.85
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S44.mp4",
+   "dur": 1.8
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S45.mp4",
+   "dur": 1.95
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S46.mp4",
+   "dur": 3.033333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S47.mp4",
+   "dur": 1.5666666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S48.mp4",
+   "dur": 1.75
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S49.mp4",
+   "dur": 4.116666666666666
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S50.mp4",
+   "dur": 3.066666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\tahun-baru-beringin\\renders\\final\\S51.mp4",
+   "dur": 1.7833333333333334
+  }
+ ],
+ "teks": {
+  "baris": [
+   [
+    "@0.000 Di @0.107 kampung",
+    0.48
+   ],
+   [
+    "@0.480 ini,",
+    0.85
+   ],
+   [
+    "@1.120 dilarang @1.691 menyalakan @2.406 api",
+    2.62
+   ],
+   [
+    "@2.620 dekat @2.877 pohon @3.134 beringin @3.546 tua",
+    3.7
+   ],
+   [
+    "@3.700 pada @4.070 saat",
+    4.44
+   ],
+   [
+    "@4.440 malam @4.801 tahun @5.161 baru.",
+    5.45
+   ],
+   [
+    "@5.800 Jangan @6.198 dinyalakan!",
+    6.86
+   ],
+   [
+    "@7.240 Aku @7.402 masih @7.671 belum",
+    7.9399999999999995
+   ],
+   [
+    "@7.940 mau @8.180 mati!",
+    8.5
+   ],
+   [
+    "@8.900 Jule @9.235 selalu @9.737 paling",
+    10.24
+   ],
+   [
+    "@10.240 nekat.",
+    10.76
+   ],
+   [
+    "@11.150 Tapi @11.407 malam @11.728 itu,",
+    11.92
+   ],
+   [
+    "@12.320 kenekatannya",
+    13.02
+   ],
+   [
+    "@13.020 membawa @13.580 petaka",
+    14.06
+   ],
+   [
+    "@14.060 kepada @14.604 dua @14.875 temannya.",
+    15.6
+   ],
+   [
+    "@15.920 Halah,",
+    16.62
+   ],
+   [
+    "@16.820 mitos.",
+    17.45
+   ],
+   [
+    "@17.940 Sep,",
+    18.3
+   ],
+   [
+    "@18.540 berani @18.780 nggak?",
+    18.98
+   ],
+   [
+    "@19.460 Cekés!",
+    20.2
+   ],
+   [
+    "@20.580 Udah.",
+    21.15
+   ],
+   [
+    "@21.750 Tuh,",
+    22.12
+   ],
+   [
+    "@22.420 nggak @22.784 ada @23.003 apa-apa,",
+    23.44
+   ],
+   [
+    "@23.560 Bel.",
+    23.8
+   ],
+   [
+    "@24.240 Kamu @24.549 tuh @24.781 orangnya",
+    25.4
+   ],
+   [
+    "@25.400 penakut @26.057 banget.",
+    26.62
+   ],
+   [
+    "@26.700 Eh,",
+    27.05
+   ],
+   [
+    "@27.360 kedengaran @27.920 nggak,",
+    28.2
+   ],
+   [
+    "@28.840 ada @29.036 suara @29.362 langkah @29.819 kaki.",
+    30.08
+   ],
+   [
+    "@30.700 Tapi @30.933 itu @31.108 bukan",
+    31.4
+   ],
+   [
+    "@31.400 suara @31.780 kembang @32.312 api.",
+    32.54
+   ],
+   [
+    "@32.920 Mereka @33.372 pun @33.598 lari,",
+    33.9
+   ],
+   [
+    "@34.240 tapi @34.527 Abel @34.813 Gehu",
+    35.1
+   ],
+   [
+    "@35.100 tiba-tiba @35.625 berhenti.",
+    36.15
+   ],
+   [
+    "@36.560 Katanya,",
+    37.2
+   ],
+   [
+    "@37.420 ada @37.584 yang @37.803 pegang @38.132 tengkuknya.",
+    38.68
+   ],
+   [
+    "@39.080 Aku @39.331 nggak @39.750 lihat @40.169 sih,",
+    40.42
+   ],
+   [
+    "@41.080 tapi @41.443 aku @41.715 dengar,",
+    42.26
+   ],
+   [
+    "@42.800 si @43.008 dia",
+    43.32
+   ],
+   [
+    "@43.320 sebut-sebut @44.458 namaku.",
+    45.14
+   ],
+   [
+    "@45.520 Mereka @45.940 lari @46.220 secepat @46.710 mungkin,",
+    47.2
+   ],
+   [
+    "@47.500 tapi @47.744 suara @48.049 langkah @48.476 kaki",
+    48.72
+   ],
+   [
+    "@48.720 semakin @49.317 mendekat.",
+    50.0
+   ],
+   [
+    "@50.380 Abel @50.733 pingsan,",
+    51.35
+   ],
+   [
+    "@51.620 sedang @51.924 tangannya",
+    52.38
+   ],
+   [
+    "@52.380 berada @52.995 di @53.200 mulutnya.",
+    54.02
+   ],
+   [
+    "@57.800 Apa @58.070 katanya?",
+    58.7
+   ],
+   [
+    "@59.030 Nggak @59.524 tahu.",
+    59.92
+   ],
+   [
+    "@60.300 Ada @60.505 yang @60.777 pegang @61.186 tengkukku!",
+    61.8
+   ],
+   [
+    "@62.100 INNAMAA @63.007 SYUDUDUU!!",
+    64.02
+   ],
+   [
+    "@64.380 Itu @65.040 aku!",
+    65.7
+   ],
+   [
+    "@66.080 Terus @66.280 tadi @66.440 yang",
+    66.6
+   ],
+   [
+    "@66.600 pegang @66.940 kakiku",
+    67.28
+   ],
+   [
+    "@67.280 siapa, @67.737 ha?",
+    67.92
+   ],
+   [
+    "@68.240 Semua @68.665 api @68.920 mengecil.",
+    69.6
+   ],
+   [
+    "@69.940 Akar @70.218 beringin @70.774 bangkit,",
+    71.26
+   ],
+   [
+    "@71.440 membentuk @72.124 sosok @72.504 tinggi",
+    72.96
+   ],
+   [
+    "@72.960 bermata @73.660 kosong.",
+    74.26
+   ],
+   [
+    "@74.540 Matikan @75.315 apinya!",
+    75.98
+   ],
+   [
+    "@76.260 Matikan!",
+    77.36
+   ],
+   [
+    "@77.680 Sosok @78.080 itu",
+    78.32
+   ],
+   [
+    "@78.320 melongo",
+    79.44
+   ],
+   [
+    "@79.440 ke @79.618 Abel @79.974 Gehu.",
+    80.33
+   ],
+   [
+    "@80.650 Tangan @81.014 Abel @81.256 Gehu @81.498 pun",
+    81.68
+   ],
+   [
+    "@81.680 nggak @82.092 bisa @82.421 bergerak,",
+    83.08
+   ],
+   [
+    "@83.380 ujungnya",
+    83.88
+   ],
+   [
+    "@83.880 menyala @84.540 abangku",
+    85.2
+   ],
+   [
+    "@85.200 semongko.",
+    85.72
+   ],
+   [
+    "@86.020 Jule,",
+    86.5
+   ],
+   [
+    "@86.630 lari!",
+    87.31
+   ],
+   [
+    "@87.560 Jule!",
+    88.12
+   ],
+   [
+    "@88.400 Jul—",
+    88.88
+   ],
+   [
+    "@89.170 Mulut @89.616 Abel @89.973 Gehu",
+    90.33
+   ],
+   [
+    "@90.330 tetap @90.726 menjerit,",
+    91.36
+   ],
+   [
+    "@91.620 tapi @91.871 suaranya @92.373 hilang.",
+    92.75
+   ],
+   [
+    "@92.960 Jurignya @93.579 mencoba",
+    94.12
+   ],
+   [
+    "@94.120 memakan @94.773 teman @95.240 si @95.427 Jule.",
+    95.8
+   ],
+   [
+    "@96.120 Balikin @96.785 temanku!",
+    97.45
+   ],
+   [
+    "@97.780 Tepat @98.140 pukul",
+    98.5
+   ],
+   [
+    "@98.500 00:00,",
+    99.8
+   ],
+   [
+    "@99.820 kembang @100.495 api @100.785 meledak,",
+    101.46
+   ],
+   [
+    "@101.460 dan @101.730 Asep @102.090 Stum @102.450 pun",
+    102.72
+   ],
+   [
+    "@102.720 berteriak:",
+    103.67
+   ],
+   [
+    "@103.980 Sini @104.465 kamu!",
+    104.95
+   ],
+   [
+    "@105.280 Aku @105.600 aduin @106.133 kamu",
+    106.56
+   ],
+   [
+    "@106.560 sama @106.945 bapakku!",
+    107.62
+   ],
+   [
+    "@107.960 Bapakku @108.670 tentara!",
+    109.38
+   ],
+   [
+    "@109.700 Tapi @109.962 kan @110.158 kamu",
+    110.42
+   ],
+   [
+    "@110.420 yatim.",
+    111.3
+   ],
+   [
+    "@111.630 Untungnya @112.322 si @112.476 jurig",
+    112.86
+   ],
+   [
+    "@112.860 mantap @113.304 itu @113.526 nggak @113.896 dengar,",
+    114.34
+   ],
+   [
+    "@114.600 dia @114.801 pergi @115.136 sambil @115.538 bilang:",
+    115.94
+   ],
+   [
+    "@116.240 Dasar @116.665 tukang @117.175 ngadu!",
+    117.6
+   ],
+   [
+    "@117.960 Malam @118.308 tahun @118.655 baru @118.933 selesai,",
+    119.42
+   ],
+   [
+    "@119.760 dan @119.927 malam @120.206 itu @120.373 pun",
+    120.54
+   ],
+   [
+    "@120.540 kembali @121.218 normal.",
+    121.8
+   ],
+   [
+    "@122.300 Trio @122.552 bandel @122.931 pun",
+    123.12
+   ],
+   [
+    "@123.120 menikmati @123.823 sisa @124.135 malamnya",
+    124.76
+   ],
+   [
+    "@124.760 dengan @125.225 ngemukbang",
+    126.0
+   ],
+   [
+    "@126.000 batu @126.267 nisan.",
+    126.6
+   ]
+  ],
+  "kartu": [
+   [
+    55.92,
+    57.43,
+    "الذُّرَةُ لَا تُرِيدُ الزَّوَاجَ",
+    "Adz-dzuratu laa turiiduz-zawaaj"
+   ]
+  ],
+  "hook": [],
+  "y": null
+ },
+ "sidik": {
+  "teks": "93f0671dc1943ca1b701b48455b88635f2ffc2c4"
+ }
+}

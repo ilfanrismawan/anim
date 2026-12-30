@@ -1,0 +1,58 @@
+# daftar view QA per file aset; dijalankan oleh render_qa.py
+if FN == "PROP_TahunBaru":
+    shot("01_korek_kayu", (.04, 0, .09), .55, 14, .30)
+    shot("02_korek_gas", (.5, 0, .10), .50, 20, .12)
+    shot("03_kembang_api_tetes", (1, 0, .24), .95, 0, .08)
+    shot("04_kotak_kembang_api", (1.78, 0, .15), 1.25, 26, .35)
+    shot("05_roket", (2.5, 0, .36), 1.5, 12, .06, nyala=1)
+    shot("06_terompet", (3.1, 0, .22), 1.15, 18, .25)
+    shot("07_topi", (3.6, 0, .16), .95, 0, .12)
+    shot("08_api_unggun", (4.5, 0, .32), 2.3, 0, .22)
+    shot("09_api_unggun_kecil", (4.5, 0, .32), 2.3, 0, .22, api=0)
+    shot("10_obor", (5.5, 0, .95), 4.2, 0, .04)
+    shot("11_jagung", (6.2, 0, .17), .75, 0, .1)
+    shot("12_jagung_pengantin", (6.7, 0, .20), .62, 0, .08, geleng=0)
+    shot("13_semongko", (7.3, 0, .11), .80, 20, .12)
+    shot("14_hp_2359", (7.9, 0, .085), .46, 12, .05)
+    shot("15_hp_0000", (7.9, 0, .085), .46, 12, .05, tepat=1)
+elif FN == "FX_KembangApi":
+    shot("01_pecah", (0, 0, 7), 24, 0, 0, 35, fase=.12)
+    shot("02_mekar", (0, 0, 7), 24, 0, 0, 35, fase=.45)
+    shot("03_padam", (0, 0, 7), 24, 0, 0, 35, fase=.85)
+elif FN == "CHR_JurigBeringin":
+    rg = bpy.data.objects["JURIG_Rig"]
+    def A_(n): return lambda: setattr(rg.animation_data, "action", bpy.data.actions["JURIG_POSE_" + n])
+    B_ = (0, 0, 1.65)
+    shot("01_tegak", B_, 7.2, 10, .02, pre=A_("Tegak"))
+    shot("02_wajah_kosong", (0, -.1, 2.78), 1.9, 8, .0, pre=A_("Tegak"))
+    shot("03_popolongoan", (0, -.35, 2.45), 2.8, 18, -.05, pre=A_("Popolongoan"), melongo=1)
+    shot("04_mukbang", (0, -.2, 2.35), 3.4, 0, -.12, pre=A_("Menerkam"), mukbang=1, mata=1, alis=1)
+    shot("05_pegang", B_, 6.4, 40, .05, pre=A_("Pegang"), mukbang=.6)
+    shot("06_pergi", B_, 6.8, -20, .02, pre=A_("Pergi"), melongo=.35, alis=1)
+    shot("07_bangkit", (0, 0, 1.2), 6.4, 12, .12, pre=A_("Tegak"), bangkit=.5)
+    shot("08_belakang", B_, 7.2, 165, .05, pre=A_("Tegak"))
+    shot("09_kobar", B_, 7.6, 10, .02, pre=A_("Tegak"), kobar=1)
+    shot("10_kobar_menerkam", (0, -.2, 2.1), 5.0, 14, -.08, pre=A_("Menerkam"), kobar=1, mukbang=1, mata=1, alis=1)
+    shot("11_kobar_kecil", B_, 7.6, 10, .02, pre=A_("Popolongoan"), kobar=.35, melongo=1)
+elif FN == "PROP_AkarCengkeram":
+    shot("01_genggam", (0, .1, .12), 1.1, 25, .35)
+    shot("02_terbuka", (0, .1, .16), 1.1, 25, .35, cengkeram=0)
+    shot("03_merayap", (2, .2, .05), 3.6, 0, .75, merayap=.6)
+elif FN == "PROP_NisanTrio":
+    shot("01_tiga_nisan", (.9, 0, .36), 4.2, 10, .12)
+elif FN == "CHR_Abel_TahunBaru":
+    rg, rt = bpy.data.objects["ABEL_Rig"], bpy.data.objects["ABEL_Root"]
+    def A_(n): return lambda: setattr(rg.animation_data, "action", bpy.data.actions["ABEL_POSE_" + n])
+    shot("01_panik", (0, 0, .9), 3.6, 15, .05, pre=A_("Panik"), mouth_open=1, takut=1, smile=0, blink=0)
+    shot("02_lari", (0, 0, .9), 3.8, 55, .05, pre=A_("Lari"), mouth_open=.7, takut=1, smile=0, blink=0)
+    shot("03_kaku_nyala", (0, -.1, 1.25), 1.9, 10, .05, pre=A_("Kaku"), nyala=1, semongko=1, mouth_open=1, takut=1, smile=0, blink=0)
+    shot("04_kokod_semongko", (.19, -.3, 1.24), .75, 15, .05, pre=A_("Kaku"), nyala=.8, semongko=1)
+    shot("05_pingsan", (0, .5, .15), 3.0, 60, .55, pre=A_("Pingsan"), blink=1, mouth_open=.5)
+    shot("06_gigit", (0, 0, .8), 3.2, 20, .08, pre=A_("GigitNisan"), mouth_open=.8, blink=0)
+elif FN == "SET_Beringin":
+    shot("01_lebar", (0, 2, 2.6), 11, 0, .0, 28)
+    shot("02_mata_orang", (0, 2.5, 1.9), 6.2, -8, -.06, 26)
+    shot("03_papan", (-1.75, 2, 1.25), 2.6, 0, .0, 35)
+    shot("04_api_kecil", (0, 2, 2.4), 9, 14, .0, 28, api=0, lampu=.05)
+    shot("05_dari_bawah", (0, 4, 4.2), 5.5, 0, -.65, 22)
+    shot("06_spanduk", (3.2, 2.1, 2.2), 4.2, -14, .0, 32)

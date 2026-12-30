@@ -6,3 +6,4 @@
 - Pratinjau disetujui pemilik 28 Des 2026.
 - Audio: `scripts/buat_audio.py` (BGM + 85 SFX), cek dengan `scripts/qc_audio.py`. SFX dari rekaman CC0 di `tools/post/sfx_cc0`, termasuk dering telepon S08 (Socotel S63). BGM buatan sendiri. Hening total di INNAMAA, "Itu manusia", setelah "Lima belas", dan "ayam goyeng" kedua.
 - Berikutnya: persetujuan audio, render penuh, rakit di Editor Video.
+- Render penuh di PC: `LANJUT_RENDER.bat` (P = jeda, L = lanjut, Q = keluar) dan `PAUSE_RENDER.bat`; skrip `scripts/render_penuh.py`. Hasil per shot di `renders/final/`. Terukur 32-55 dtk/frame saat PC juga merender proyek lain.

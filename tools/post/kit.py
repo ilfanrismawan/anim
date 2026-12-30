@@ -700,6 +700,46 @@ GAYA = {"gaya": None, "ass": None, "tampil": True}
 AREA = {"TikTok": ((0, 0, 1080, 130), (940, 800, 1080, 1480), (0, 1500, 1080, 1920)), "Reels": ((0, 0, 1080, 220), (940, 1050, 1080, 1600), (0, 1500, 1080, 1920))}
 
 
+# Tampilan gambar per klip dari aplikasi (<proyek>/postproduction/pengaturan_gambar.json): nama -> nilai terkecil (0 = asli, terbesar 100)
+RUPA = {"eksposur": -100, "kecerahan": -100, "kontras": -100, "highlight": -100, "shadow": -100, "saturasi": -100, "suhu": -100, "tint": -100, "ketajaman": 0, "blur": 0, "vignette": 0}
+
+
+def kurva_rupa(r):
+    """Kurva warna merah, hijau, biru untuk pengaturan r: (titik masuk, tiga baris titik keluar), semuanya 0..1."""
+    v = {k: r.get(k, 0) / 100 for k in RUPA}
+    x = np.linspace(0, 1, 33)
+    out = []
+    for g in (1 + .22 * v["suhu"] + .06 * v["tint"], 1 - .16 * v["tint"], 1 - .22 * v["suhu"] + .06 * v["tint"]):
+        y = np.clip(x * g * 2 ** v["eksposur"], 0, 1)
+        y = y ** (2 ** -v["kecerahan"])                      # hitam dan putihnya tetap, yang di antaranya naik turun
+        k = v["kontras"]
+        y = y * (1 - k) + y ** 3 * (y * (6 * y - 15) + 10) * k if k > 0 else .5 + (y - .5) * (1 + .7 * k)
+        y = y + .1 * v["shadow"] * y * (1 - y) ** 3 / .1055 + .1 * v["highlight"] * (1 - y) * y ** 3 / .1055
+        out.append(np.maximum.accumulate(np.clip(y, 0, 1)))
+    return x, out
+
+
+def filter_rupa(r, skala=1.):
+    """Pengaturan gambar -> rangkaian filter ffmpeg ("" = asli). skala: ukuran gambar dibanding 1080x1920, supaya blur di preview sama dengan ekspor."""
+    r = {k: v for k, v in (r or {}).items() if v}
+    L = []
+    if r.get("blur"):
+        L.append(f"gblur=sigma={max(.1, r['blur'] * .3 * skala):.3f}")
+    if r.get("ketajaman"):
+        n = 5 if skala > .75 else 3
+        L.append(f"unsharp={n}:{n}:{r['ketajaman'] * .02:.3f}:{n}:{n}:0")
+    if r.get("saturasi"):
+        L.append(f"eq=saturation={1 + r['saturasi'] / 100:.3f}")
+    if set(r) & {"eksposur", "kecerahan", "kontras", "highlight", "shadow", "suhu", "tint"}:
+        x, K = kurva_rupa(r)
+        titik = (" ".join(f"{a:.5f}/{b:.5f}" for a, b in zip(x, y)) for y in K)
+        teliti = "scale=flags=bicubic+accurate_rnd+full_chroma_int"
+        L.append(f"{teliti},format=gbrp,curves=interp=pchip:" + ":".join(f"{n}='{q}'" for n, q in zip("rgb", titik)) + f",{teliti},format=yuv420p")
+    if r.get("vignette"):
+        L.append(f"vignette=angle={r['vignette'] * .011:.4f}")
+    return ",".join(L)
+
+
 # Pengaturan suara dari aplikasi Editor Video. Ditimpa oleh <proyek>/postproduction/pengaturan_audio.json
 AUDIO = {"musik": 100, "sfx": 100, "musik_file": "", "ubah": {}, "tambah": [], "bisu": [], "solo": []}
 
@@ -902,6 +942,12 @@ class Proyek:
             d = json.loads(s.f_potong.read_text(encoding="utf-8"))
             if abs(d["dur"] - s.dur) < .02:                  # video utama berganti panjang -> potongan lama tidak berlaku
                 s.tambahan, s.klip = d["tambahan"], d["klip"]
+        # Tampilan gambar: [{"a", "z" (waktu sumber), nama di RUPA: nilai}], tidak bertumpuk. Daftarnya selalu diganti, tidak diubah di tempat.
+        s.rupa, s.f_rupa = [], s.akar / "postproduction/pengaturan_gambar.json"
+        if s.f_rupa.exists():
+            d = json.loads(s.f_rupa.read_text(encoding="utf-8"))
+            if abs(d["dur"] - s.dur) < .02:
+                s.rupa = d["klip"]
 
     # ------------------------------------------------------------ klip
     @property
@@ -953,14 +999,39 @@ class Proyek:
     def nomor(s, v):
         return max(i for i, (_, a, _) in enumerate(s.sumber()) if a <= v + 1e-6)
 
-    def lari(s, suara=False):
-        """Klip yang bersambung digabung: [(a, z, mulai di hasil)]. suara=True: shot yang berbagi satu VO juga disatukan (untuk suara dan teks)."""
-        out, T0 = [], 0.
+    def rupa_klip(s, a, z):
+        """Pengaturan gambar klip [a, z), dicari menurut waktu sumbernya: yang paling banyak menutupinya. Yang nilainya 0 tidak ikut."""
+        q = max(s.rupa, key=lambda q: min(z, q["z"]) - max(a, q["a"]), default=None)
+        return {k: q[k] for k in RUPA if q.get(k)} if q and min(z, q["z"]) - max(a, q["a"]) > 1e-4 else {}
+
+    def atur_rupa(s, ubah):
+        """Simpan pengaturan gambar untuk beberapa klip: [((a, z), {nama: nilai})]. Dikerjakan sekaligus; klip lain tetap."""
+        # klip yang ada dicatat penuh lebih dulu, termasuk yang asli: tepi klip bisa sudah bergeser sejak pengaturannya disimpan
+        baru = {tuple(k): s.rupa_klip(*k) for k in s.klip}
+        baru.update({tuple(k): {n: v for n, v in r.items() if v} for k, r in ubah})
+        sisa = []
+        for q in s.rupa:                                     # bagian yang sedang tidak dipakai (klip terhapus) tetap diingat
+            L = [(q["a"], q["z"])]
+            for a, z in baru:
+                L = [k for x, y in L for k in ((x, min(y, a)), (max(x, z), y)) if k[1] - k[0] > 1e-4]
+            sisa += [{**q, "a": x, "z": y} for x, y in L]
+        s.rupa = sorted(sisa + [{"a": a, "z": z, **r} for (a, z), r in baru.items()], key=lambda q: q["a"])
+        s.simpan_rupa()
+
+    def simpan_rupa(s):
+        s.tulis(s.f_rupa, json.dumps({"dur": s.dur, "klip": s.rupa}, ensure_ascii=False, indent=1))
+
+    def lari(s, suara=False, rupa=False):
+        """Klip yang bersambung digabung: [(a, z, mulai di hasil)]. suara=True: shot yang berbagi satu VO juga disatukan (untuk suara dan teks).
+        rupa=True: yang pengaturan gambarnya berbeda tetap dipisah."""
+        out, T0, r0 = [], 0., None
         for a, z in s.klip:
-            if out and abs(out[-1][1] - a) < 1e-4 and (s.nomor(out[-1][0]) == s.nomor(a) or suara and z <= s.dur_vo + 1e-4):
+            r = s.rupa_klip(a, z) if rupa else None
+            if out and r == r0 and abs(out[-1][1] - a) < 1e-4 and (s.nomor(out[-1][0]) == s.nomor(a) or suara and z <= s.dur_vo + 1e-4):
                 out[-1][1] = z
             else:
                 out.append([a, z, T0])
+            r0 = r
             T0 += z - a
         return out
 
@@ -1018,24 +1089,28 @@ class Proyek:
         """Hasilkan gambar mentah dari detik t0, klip demi klip (satu ffmpeg per klip, klip berikutnya disiapkan lebih dulu)."""
         besar, src = int(w * h * (3 if pix == "rgb24" else 1.5)), s.sumber()
         t1, tugas, jalan = s.total if t1 is None else t1, [], []
+
+        def rupa(a, z):
+            q = filter_rupa(s.rupa_klip(a, z), .5 if proksi else 1.)      # preview: berkas 540x960
+            return q and q + ","                             # sebelum teks: subtitle tidak ikut berubah warna
         # preview didahulukan dari render latar (Blender) yang memenuhi prosesor; ekspor tetap prioritas biasa
         dulu = getattr(subprocess, "CREATE_NO_WINDOW", 0) | (getattr(subprocess, "ABOVE_NORMAL_PRIORITY_CLASS", 0) if proksi else 0)
-        for a, z, T0 in s.lari():
+        for a, z, T0 in s.lari(rupa=True):
             x, y = max(T0, t0), min(T0 + z - a, t1)
             f0, f1 = round((x - t0) * fps), round((y - t0) * fps)
             if f1 > f0:
                 i = s.nomor(a)
-                tugas.append((proksi[i] if proksi else src[i][0], a + x - T0 - src[i][1], t0 + f0 / fps, f1 - f0))
+                tugas.append((proksi[i] if proksi else src[i][0], a + x - T0 - src[i][1], t0 + f0 / fps, f1 - f0, rupa(a, z)))
 
         def buka(q):
-            f, lokal, T, n = q
+            f, lokal, T, n, gb = q
             vf = f"scale=1080:1920:force_original_aspect_ratio=decrease:flags=lanczos,pad=1080:1920:-1:-1," if not proksi else ""
-            vf += f"setsar=1,fps={fps}:start_time=0,setpts=PTS+{T:.5f}/TB" + (f",ass={s.ass.name}" if teks else "") + (f",scale={w}:{h}" if proksi or (w, h) != (1080, 1920) else "")
+            vf += f"setsar=1,{gb}fps={fps}:start_time=0,setpts=PTS+{T:.5f}/TB" + (f",ass={s.ass.name}" if teks else "") + (f",scale={w}:{h}" if proksi or (w, h) != (1080, 1920) else "")
             return subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{max(0, lokal):.5f}", "-i", str(Path(f).resolve()), "-an", "-vf", vf, "-fps_mode", "passthrough", "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", pix, "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, cwd=s.ho, bufsize=besar, creationflags=dulu)
         def terakhir(q):
             """Gambar terakhir berkas q, dengan teks di detik q[2]; None kalau memang tidak terbaca."""
             vf = f"scale=1080:1920:force_original_aspect_ratio=decrease:flags=lanczos,pad=1080:1920:-1:-1," if not proksi else ""
-            vf += f"setsar=1,setpts={q[2]:.5f}/TB" + (f",ass={s.ass.name}" if teks else "") + (f",scale={w}:{h}" if proksi or (w, h) != (1080, 1920) else "")
+            vf += f"setsar=1,{q[4]}setpts={q[2]:.5f}/TB" + (f",ass={s.ass.name}" if teks else "") + (f",scale={w}:{h}" if proksi or (w, h) != (1080, 1920) else "")
             b = subprocess.run(["ffmpeg", "-v", "error", "-sseof", "-0.3", "-i", str(Path(q[0]).resolve()), "-an", "-vf", vf, "-fps_mode", "passthrough", "-f", "rawvideo", "-pix_fmt", pix, "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, cwd=s.ho).stdout
             return b[-besar:] if len(b) >= besar and len(b) % besar == 0 else None
         try:
@@ -1667,9 +1742,10 @@ class Proyek:
         s.masuk = masuk
         tmp = keluar.with_name(keluar.stem + "_tmp.mp4")
         enc = ["-c:v", "h264_amf", "-quality", "quality", "-rc", "cqp", "-qp_i", "20", "-qp_p", "22"] if gpu else ["-c:v", "libx264", "-preset", "medium", "-crf", str(crf)]
-        if not s.utuh:
+        gb = filter_rupa(s.rupa_klip(*s.klip[0]))
+        if not s.utuh or len(s.lari(rupa=True)) > 1:
             return s._video_klip(keluar, tmp, enc, lapor, proses)
-        p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-progress", "pipe:1", "-i", str(masuk), "-i", str(s.mix.resolve()), "-map", "0:v", "-map", "1:a", "-vf", f"scale=1080:1920:force_original_aspect_ratio=decrease:flags=lanczos,pad=1080:1920:-1:-1,fps=60,ass={s.ass.name}",
+        p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-progress", "pipe:1", "-i", str(masuk), "-i", str(s.mix.resolve()), "-map", "0:v", "-map", "1:a", "-vf", f"scale=1080:1920:force_original_aspect_ratio=decrease:flags=lanczos,pad=1080:1920:-1:-1,{gb and gb + ','}fps=60,ass={s.ass.name}",
                               *enc, "-pix_fmt", "yuv420p", "-c:a", "copy", "-t", f"{s.dur:.3f}", "-movflags", "+faststart", str(tmp)], cwd=s.ho, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
         if proses:
             proses(p)

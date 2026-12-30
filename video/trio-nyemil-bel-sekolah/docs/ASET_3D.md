@@ -9,7 +9,8 @@
 | Kelas | `Assets/kesurupan-massal-sekolah/assets/SET_classroom_smp.blend` | S01–S04, S06–S07, S09–S18, S24–S27 | `CTRL_Class` mengatur cahaya |
 | Halaman dan koridor | `Assets/kesurupan-massal-sekolah/assets/SET_school_campus_mini.blend` | S05, S08, S19, S22 | Cek dulu apakah koridornya cukup untuk kamera dekat |
 | Siswa | `.../CHR_students.blend` (9 siswa) | S06–S09, S12–S13, S19, S25 | Kerumunan = instance |
-| Siluman mie ayam | `video/ketika-maneh-jadi-mie-ayam/assets/mie_ayam_tokoh/CHR_MieAyam.blend` (`CHR_MieAyam`, `MIE_Root`, `MIE_Rig`) | S27 | **Sudah diperiksa 28 Des 2026, layak pakai:** 77 objek, tinggi 1,80 m, tekstur tertanam, driver sehat. Kontrol wajah `blink`, `mouth_open`, `smile`, `frown`, `worry`, `panic`, `look_x/y`, `noodle_sway`, `noodle_shock`, `sweat`, `steam`; pose Netral, Panik, Bingung, Duduk. Belum ada pose menyodorkan sumpit, dan ukurannya harus diperkecil supaya keluar dari HP |
+| Siluman mie ayam | `video/ketika-maneh-jadi-mie-ayam/assets/mie_ayam_tokoh/CHR_MieAyam.blend` (`CHR_MieAyam`, `MIE_Root`, `MIE_Rig`) | tidak dipakai lagi (diganti hantu) | **Sudah diperiksa 28 Des 2026, layak pakai:** 77 objek, tinggi 1,80 m, tekstur tertanam, driver sehat. Kontrol wajah `blink`, `mouth_open`, `smile`, `frown`, `worry`, `panic`, `look_x/y`, `noodle_sway`, `noodle_shock`, `sweat`, `steam`; pose Netral, Panik, Bingung, Duduk. Belum ada pose menyodorkan sumpit, dan ukurannya harus diperkecil supaya keluar dari HP |
+| Hantu siluman mie ayam | `assets/chr_hantu_mie/CHR_HantuMie.blend` (`CHR_HantuMie`, `MIE_Root`, `MIE_Rig`; dibuat `scripts/build_hantu_mie.py` dari CHR_MieAyam) | S27 | daster sobek, rambut mie sepanjang lutut, mata merah, cakar. Kontrol tambahan `menganga`, `nyala`, `goyang` |
 
 ## Sudah dibangun untuk video ini
 | Aset | File | Kontrol | Shot |

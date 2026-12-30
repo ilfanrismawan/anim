@@ -1,0 +1,465 @@
+{
+  "musik": 71.0,
+  "sfx": 100.0,
+  "musik_file": "D:\\Anim\\video\\tahun-baru-beringin\\postproduction\\audio_tambahan\\The Macabre Waltz.mp3",
+  "ubah": {
+    "102.200|kembang_api_jauh": {
+      "db": -11.5
+    },
+    "115.600|langkah_berat": {
+      "db": -11.5
+    },
+    "44.300|bisikan_angin": {
+      "db": -11.5
+    },
+    "78.200|kayu_berderit": {
+      "db": -11.5
+    },
+    "71.600|kayu_berderit": {
+      "db": -11.5
+    },
+    "29.950|langkah_berat": {
+      "db": -11.5
+    },
+    "108.000|api_meredup": {
+      "db": -11.5
+    },
+    "0.020|korek_menyala": {
+      "db": -11.5
+    },
+    "100.600|kembang_api": {
+      "db": -11.5
+    },
+    "36.450|jantung": {
+      "db": -11.5
+    },
+    "49.600|langkah_berat": {
+      "db": -11.5
+    },
+    "0.000|jangkrik": {
+      "db": -11.5
+    },
+    "34.046|langkah_lari": {
+      "db": -11.5
+    },
+    "122.000|gigit_batu": {
+      "db": -11.5
+    },
+    "119.700|kembang_api_jauh": {
+      "db": -11.5
+    },
+    "34.602|langkah_lari": {
+      "db": -11.5
+    },
+    "33.491|langkah_lari": {
+      "db": -11.5
+    },
+    "35.080|berhenti_mendadak": {
+      "db": -11.5
+    },
+    "97.700|detik_jam": {
+      "db": -11.5
+    },
+    "49.250|langkah_lari": {
+      "db": -11.5
+    },
+    "45.906|langkah_lari": {
+      "db": -11.5
+    },
+    "13.600|akar_merayap": {
+      "db": -11.5
+    },
+    "45.535|langkah_lari": {
+      "db": -11.5
+    },
+    "21.600|kembang_api_tetes": {
+      "db": -11.5
+    },
+    "3.450|angin_daun": {
+      "db": -11.5
+    },
+    "48.250|langkah_lari": {
+      "db": -11.5
+    },
+    "46.091|langkah_lari": {
+      "db": -11.5
+    },
+    "107.700|kembang_api_jauh": {
+      "db": -11.5
+    },
+    "67.300|akar_mencengkeram": {
+      "db": -11.5
+    },
+    "109.500|jangkrik": {
+      "db": -11.5
+    },
+    "49.050|langkah_lari": {
+      "db": -11.5
+    },
+    "69.950|tanah_retak": {
+      "db": -11.5
+    },
+    "121.950|api_unggun": {
+      "db": -11.5
+    },
+    "56.000|jagung_geleng": {
+      "db": -11.5
+    },
+    "100.020|kembang_api": {
+      "db": -11.5
+    },
+    "48.750|langkah_berat": {
+      "db": -11.5
+    },
+    "74.500|injak_api": {
+      "db": -11.5
+    },
+    "117.900|jangkrik": {
+      "db": -11.5
+    },
+    "48.250|langkah_berat": {
+      "db": -11.5
+    },
+    "56.990|jagung_geleng": {
+      "db": -11.5
+    },
+    "20.400|kembang_api_tetes": {
+      "db": -11.5
+    },
+    "60.080|bangkit": {
+      "db": -11.5
+    },
+    "49.200|langkah_berat": {
+      "db": -11.5
+    },
+    "48.050|langkah_lari": {
+      "db": -11.5
+    },
+    "75.760|injak_api": {
+      "db": -11.5
+    },
+    "85.150|semangka_muncul": {
+      "db": -11.5
+    },
+    "18.200|jangkrik": {
+      "db": -11.5
+    },
+    "47.650|langkah_lari": {
+      "db": -11.5
+    },
+    "49.950|langkah_berat": {
+      "db": -11.5
+    },
+    "50.050|langkah_lari": {
+      "db": -11.5
+    },
+    "37.600|jantung": {
+      "db": -11.5
+    },
+    "33.120|langkah_lari": {
+      "db": -11.5
+    },
+    "45.350|langkah_lari": {
+      "db": -11.5
+    },
+    "33.306|langkah_lari": {
+      "db": -11.5
+    },
+    "48.850|langkah_lari": {
+      "db": -11.5
+    },
+    "55.600|jagung_muncul": {
+      "db": -11.5
+    },
+    "12.300|akar_merayap": {
+      "db": -11.5
+    },
+    "46.461|langkah_lari": {
+      "db": -11.5
+    },
+    "30.400|langkah_berat": {
+      "db": -11.5
+    },
+    "118.600|kembang_api_jauh": {
+      "db": -11.5
+    },
+    "83.900|api_menyala": {
+      "db": -11.5
+    },
+    "125.960|gigit_batu": {
+      "db": -11.5
+    },
+    "114.600|langkah_berat": {
+      "db": -11.5
+    },
+    "46.831|langkah_lari": {
+      "db": -11.5
+    },
+    "33.861|langkah_lari": {
+      "db": -11.5
+    },
+    "47.700|langkah_berat": {
+      "db": -11.5
+    },
+    "96.100|langkah_maju": {
+      "db": -11.5
+    },
+    "50.860|badan_jatuh": {
+      "db": -11.5
+    },
+    "99.800|kembang_api": {
+      "db": -11.5
+    },
+    "124.300|gigit_batu": {
+      "db": -11.5
+    },
+    "94.600|rahang_kayu": {
+      "db": -11.5
+    },
+    "76.720|api_membesar": {
+      "db": -11.5
+    },
+    "93.000|api_berkobar": {
+      "db": -11.5
+    },
+    "74.920|injak_api": {
+      "db": -11.5
+    },
+    "47.202|langkah_lari": {
+      "db": -11.5
+    },
+    "48.450|langkah_lari": {
+      "db": -11.5
+    },
+    "47.387|langkah_lari": {
+      "db": -11.5
+    },
+    "34.972|langkah_lari": {
+      "db": -11.5
+    },
+    "75.340|injak_api": {
+      "db": -11.5
+    },
+    "98.150|detik_jam": {
+      "db": -11.5
+    },
+    "108.250|kayu_berderit": {
+      "db": -11.5
+    },
+    "68.450|api_meredup": {
+      "db": -11.5
+    },
+    "49.650|langkah_lari": {
+      "db": -11.5
+    },
+    "76.180|injak_api": {
+      "db": -11.5
+    },
+    "56.330|jagung_geleng": {
+      "db": -11.5
+    },
+    "73.100|kayu_berderit": {
+      "db": -11.5
+    },
+    "47.450|langkah_lari": {
+      "db": -11.5
+    },
+    "118.050|obor_menyala": {
+      "db": -11.5
+    },
+    "122.600|kunyah_batu": {
+      "db": -11.5
+    },
+    "120.800|kembang_api_jauh": {
+      "db": -11.5
+    },
+    "34.417|langkah_lari": {
+      "db": -11.5
+    },
+    "56.660|jagung_geleng": {
+      "db": -11.5
+    },
+    "34.787|langkah_lari": {
+      "db": -11.5
+    },
+    "47.850|langkah_lari": {
+      "db": -11.5
+    },
+    "28.240|langkah_berat": {
+      "db": -11.5
+    },
+    "32.750|langkah_lari": {
+      "db": -11.5
+    },
+    "28.680|langkah_berat": {
+      "db": -11.5
+    },
+    "46.276|langkah_lari": {
+      "db": -11.5
+    },
+    "32.935|langkah_lari": {
+      "db": -11.5
+    },
+    "103.000|kembang_api_jauh": {
+      "db": -11.5
+    },
+    "48.650|langkah_lari": {
+      "db": -11.5
+    },
+    "34.231|langkah_lari": {
+      "db": -11.5
+    },
+    "33.676|langkah_lari": {
+      "db": -11.5
+    },
+    "45.720|langkah_lari": {
+      "db": -11.5
+    },
+    "49.450|langkah_lari": {
+      "db": -11.5
+    },
+    "46.646|langkah_lari": {
+      "db": -11.5
+    },
+    "104.900|kembang_api_jauh": {
+      "db": -11.5
+    },
+    "49.850|langkah_lari": {
+      "db": -11.5
+    },
+    "100.300|kembang_api": {
+      "db": -11.5
+    },
+    "47.017|langkah_lari": {
+      "db": -11.5
+    },
+    "115.100|langkah_berat": {
+      "db": -11.5
+    },
+    "19.460|korek_digesek": {
+      "db": -11.5
+    },
+    "30.750|akar_merayap": {
+      "db": -11.5
+    }
+  },
+  "tambah": [],
+  "bisu": [],
+  "solo": [],
+  "lapis": {
+    "0.000|jangkrik": 2,
+    "0.020|korek_menyala": 3,
+    "3.450|angin_daun": 3,
+    "12.300|akar_merayap": 3,
+    "13.600|akar_merayap": 3,
+    "18.200|jangkrik": 3,
+    "19.460|korek_digesek": 2,
+    "20.400|kembang_api_tetes": 4,
+    "21.600|kembang_api_tetes": 2,
+    "28.240|langkah_berat": 2,
+    "28.680|langkah_berat": 3,
+    "29.950|langkah_berat": 2,
+    "30.400|langkah_berat": 3,
+    "30.750|akar_merayap": 4,
+    "32.750|langkah_lari": 2,
+    "32.935|langkah_lari": 3,
+    "33.120|langkah_lari": 2,
+    "33.306|langkah_lari": 3,
+    "33.491|langkah_lari": 2,
+    "33.676|langkah_lari": 3,
+    "33.861|langkah_lari": 2,
+    "34.046|langkah_lari": 3,
+    "34.231|langkah_lari": 2,
+    "34.417|langkah_lari": 3,
+    "34.602|langkah_lari": 2,
+    "34.787|langkah_lari": 3,
+    "34.972|langkah_lari": 2,
+    "35.080|berhenti_mendadak": 4,
+    "36.450|jantung": 2,
+    "37.600|jantung": 2,
+    "44.300|bisikan_angin": 2,
+    "45.350|langkah_lari": 3,
+    "45.535|langkah_lari": 2,
+    "45.720|langkah_lari": 3,
+    "45.906|langkah_lari": 2,
+    "46.091|langkah_lari": 3,
+    "46.276|langkah_lari": 2,
+    "46.461|langkah_lari": 3,
+    "46.646|langkah_lari": 2,
+    "46.831|langkah_lari": 3,
+    "47.017|langkah_lari": 2,
+    "47.202|langkah_lari": 3,
+    "47.387|langkah_lari": 2,
+    "47.450|langkah_lari": 4,
+    "47.650|langkah_lari": 3,
+    "47.700|langkah_berat": 2,
+    "47.850|langkah_lari": 4,
+    "48.050|langkah_lari": 3,
+    "48.250|langkah_berat": 4,
+    "48.250|langkah_lari": 5,
+    "48.450|langkah_lari": 3,
+    "48.650|langkah_lari": 5,
+    "48.750|langkah_berat": 3,
+    "48.850|langkah_lari": 6,
+    "49.050|langkah_lari": 5,
+    "49.200|langkah_berat": 2,
+    "49.250|langkah_lari": 6,
+    "49.450|langkah_lari": 5,
+    "49.600|langkah_berat": 6,
+    "49.650|langkah_lari": 7,
+    "49.850|langkah_lari": 4,
+    "49.950|langkah_berat": 5,
+    "50.050|langkah_lari": 7,
+    "50.860|badan_jatuh": 2,
+    "55.600|jagung_muncul": 2,
+    "56.000|jagung_geleng": 2,
+    "56.330|jagung_geleng": 2,
+    "56.660|jagung_geleng": 2,
+    "56.990|jagung_geleng": 2,
+    "60.080|bangkit": 2,
+    "67.300|akar_mencengkeram": 2,
+    "68.450|api_meredup": 2,
+    "69.950|tanah_retak": 2,
+    "71.600|kayu_berderit": 3,
+    "73.100|kayu_berderit": 2,
+    "74.500|injak_api": 3,
+    "74.920|injak_api": 3,
+    "75.340|injak_api": 2,
+    "75.760|injak_api": 2,
+    "76.180|injak_api": 2,
+    "76.720|api_membesar": 2,
+    "78.200|kayu_berderit": 2,
+    "83.900|api_menyala": 2,
+    "85.150|semangka_muncul": 2,
+    "93.000|api_berkobar": 2,
+    "94.600|rahang_kayu": 3,
+    "96.100|langkah_maju": 2,
+    "97.700|detik_jam": 2,
+    "98.150|detik_jam": 2,
+    "99.800|kembang_api": 2,
+    "100.020|kembang_api": 3,
+    "100.300|kembang_api": 4,
+    "100.600|kembang_api": 5,
+    "102.200|kembang_api_jauh": 6,
+    "103.000|kembang_api_jauh": 7,
+    "104.900|kembang_api_jauh": 2,
+    "107.700|kembang_api_jauh": 3,
+    "108.000|api_meredup": 4,
+    "108.250|kayu_berderit": 5,
+    "109.500|jangkrik": 2,
+    "114.600|langkah_berat": 2,
+    "115.100|langkah_berat": 3,
+    "115.600|langkah_berat": 4,
+    "117.900|jangkrik": 2,
+    "118.050|obor_menyala": 3,
+    "118.600|kembang_api_jauh": 4,
+    "119.700|kembang_api_jauh": 3,
+    "120.800|kembang_api_jauh": 5,
+    "121.950|api_unggun": 6,
+    "122.000|gigit_batu": 7,
+    "122.600|kunyah_batu": 4,
+    "124.300|gigit_batu": 3,
+    "125.960|gigit_batu": 3
+  },
+  "vo": 100.0
+}

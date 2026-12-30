@@ -1,6 +1,6 @@
 # Bank kasus gelap
 
-Disusun 28 Des 2026 untuk Jalur A (kasus nyata). **Belum ada yang dipilih untuk diproduksi.**
+Disusun 28 Des 2026 untuk Jalur A (kasus nyata). **Dipilih 30 Des 2026: Jung Yoo-jung**, dikerjakan di `video/murid-les-palsu/`.
 Kelompok A = kasus yang disimpan lebih dulu. Kelompok B = pencarian berikutnya yang lebih gelap.
 Riset tiap kasus ada di [`riset-kasus-gelap/`](riset-kasus-gelap/). Kasus yang dipilih tetap wajib dibuatkan `claims.json` sebelum naskah ditulis.
 

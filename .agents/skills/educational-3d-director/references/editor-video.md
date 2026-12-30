@@ -13,7 +13,7 @@ Video dirakit di aplikasi milik channel: `D:\Anim\Editor Video.exe` (`tools/edit
 | Shot | `renders/final/<ID>.mp4` (atau `renders/baru/`) | 1080×1920, 60 fps, lolos QC. Nama = ID shot (`S01`, `S04A`, `SHOT_01`) |
 | Waktu shot | `postproduction/capcut_handoff/shot_timing.json` (`shots`: `shot`, `start_frame`, `end_frame`) atau `shot_plan.json` | Bersambung tanpa celah, dikunci ke VO. Tanpa file ini shot diurutkan menurut nama dan jumlah panjangnya harus sama dengan VO |
 | VO | `voice over.mp3` di folder video, atau `capcut_handoff/voice_over_final.wav` | Rekaman final |
-| Subtitle | `capcut_handoff/subtitle_id_words.srt` + `subtitle_id_chunks.srt` | Satu kata per cue dari waktu Whisper, bahasa Indonesia penuh. Kartu Arab: baris 1 Arab, baris 2 cara baca |
+| Subtitle | `capcut_handoff/subtitle_id_words.srt` + `subtitle_id_chunks.srt` | Satu kata per cue dari waktu Whisper, bahasa Indonesia penuh. Kartu Mandarin: baris 1 Hanzi, baris 2 pinyin (project lama: Arab lalu cara baca) |
 | SFX | `capcut_handoff/sfx/sfx_cues.csv` + file bunyinya | Dibuat `tools/post/sfx_saja.py` atau `kit.py` |
 | BGM | `capcut_handoff/bgm_*.mp3` (paling banyak satu) | Opsional; pemilik bisa memilih dari Library BGM di aplikasi |
 
@@ -34,7 +34,7 @@ python tools/post/masuk_editor.py <folder-video> --buka
 - Jangan menulis `proyek.json`, `potongan.json`, `pengaturan_*.json`, atau `gaya_subtitle.json` dengan tangan.
 
 ## Membaca project (kalau pemilik bertanya soal editannya)
-Semua di `<folder>/postproduction/`: `proyek.json` (shot, VO, teks), `potongan.json` (klip yang dipakai dan urutannya), `pengaturan_audio.json` (musik, SFX tambahan, volume, Mute/Solo), `pengaturan_teks.json` dan `gaya_subtitle.json` (ukuran, posisi, gaya). Dari Python: `Proyek.buka(folder)` di `tools/post/kit.py`.
+Semua di `<folder>/postproduction/`: `proyek.json` (shot, VO, teks), `potongan.json` (klip yang dipakai dan urutannya), `pengaturan_audio.json` (musik, SFX tambahan, volume, Mute/Solo), `pengaturan_gambar.json` (kecerahan, kontras, warna, dll. per klip), `pengaturan_teks.json` dan `gaya_subtitle.json` (ukuran, posisi, gaya). Dari Python: `Proyek.buka(folder)` di `tools/post/kit.py`.
 
 ## Arahan editorial
 - VO adalah patokan waktu. Cut tegas atau match cut sebagai bawaan. Editor belum punya transisi, efek, atau stiker: transisi yang penting harus dibangun di shot Blender-nya.

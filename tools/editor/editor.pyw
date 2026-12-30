@@ -54,7 +54,7 @@ from PIL import Image, ImageColor, ImageDraw, ImageTk  # noqa: E402
 
 import perpustakaan  # noqa: E402
 import pemutar  # noqa: E402
-from kit import tanpa_ms, SR, TEKS, Proyek, baca_ass, buang, dikurangi, gaya_dari_ass, hidup, tulis_utuh  # noqa: E402
+from kit import tanpa_ms, RUPA, SR, TEKS, Proyek, baca_ass, buang, dikurangi, gaya_dari_ass, hidup, tulis_utuh  # noqa: E402
 from tampilan import (identitas_taskbar, milik_jendela, AKSEN, DASAR, F_AUDIO, F_AUDIO2, F_GEL, F_TEKS, F_VIDEO, GARIS, HURUF, KEPALA, LAJUR, MATI, PANEL, REDUP, SOROT, TERANG, TOMBOL,  # noqa: E402
                       Geser, Gulung, Jendela, Panel, SatuSaja, Tip, Tombol, gambar_ikon, huruf, kotak_bulat)
 
@@ -207,7 +207,7 @@ class App(tk.Tk):
         s.protocol("WM_DELETE_WINDOW", s.tutup)
         for tombol, fn in (("<space>", s.putar), ("<Delete>", s.hapus), ("<BackSpace>", s.hapus), ("<Control-z>", s.urungkan), ("<Control-Shift-Z>", s.ulangi), ("<Control-y>", s.ulangi),
                            ("<Key-s>", s.potong), ("<Control-b>", s.potong), ("<Key-q>", lambda: s.buang_sisi("kiri")), ("<Key-w>", lambda: s.buang_sisi("kanan")),
-                           ("<Return>", lambda: s.edit_teks()), ("<F2>", lambda: s.edit_teks()), ("<Key-o>", s.ganti_overlay), ("<Key-f>", s.layar_penuh), ("<F11>", s.layar_penuh), ("<Control-a>", s.pilih_semua), ("<Escape>", lambda: s.P and s.pilih_lain(None)), ("<Control-i>", s.impor), ("<Control-n>", s.proyek_baru), ("<Control-e>", s.buka_ekspor),
+                           ("<Return>", lambda: s.edit_teks()), ("<F2>", lambda: s.edit_teks()), ("<Key-o>", s.ganti_overlay), ("<Key-f>", s.layar_penuh), ("<F11>", s.layar_penuh), ("<Control-a>", s.pilih_semua), ("<Escape>", lambda: s.P and s.pilih_lain(None)), ("<Control-i>", s.impor), ("<Control-n>", s.proyek_baru), ("<Control-o>", s.dialog_buka), ("<Control-e>", s.buka_ekspor),
                            ("<Left>", lambda: s.langkah_bingkai(-1 / 30)), ("<Right>", lambda: s.langkah_bingkai(1 / 30)), ("<Home>", lambda: s.ke(0)), ("<End>", lambda: s.P and s.ke(s.P.total))):
             s.bind(tombol, lambda e, fn=fn: None if isinstance(e.widget, (tk.Entry, ttk.Entry, tk.Text)) else fn())
         s.bind("<Button-1>", s.lepas_angka, add="+")
@@ -290,7 +290,7 @@ class App(tk.Tk):
         tk.Label(f, image=s.logo, bg=DASAR, bd=0).pack(side="left", padx=(12, 6))
         s.label(f, "Editor Video", font=("Segoe UI Semibold", 9)).pack(side="left", padx=(0, 12))
         m = Tombol(f, None, "bawah", "Menu", "isi", tinggi=22, px=12)
-        m.perintah = lambda: s.buka_menu(m, ("Project baru", s.proyek_baru, "Ctrl+N"), ("Ganti nama project", s.ganti_nama), ("Impor file…", s.impor, "Ctrl+I"), ("Buka folder project", lambda: s.P and os.startfile(s.P.akar)), None,
+        m.perintah = lambda: s.buka_menu(m, ("Project baru", s.proyek_baru, "Ctrl+N"), ("Buka project…", s.dialog_buka, "Ctrl+O"), ("Ganti nama project", s.ganti_nama), ("Impor file…", s.impor, "Ctrl+I"), ("Buka folder project", lambda: s.P and os.startfile(s.P.akar)), None,
                                          ("Kembalikan video utuh", s.klip_utuh), ("Samakan teks ke video lain…", s.salin_teks), None, ("Ekspor…", s.buka_ekspor, "Ctrl+E"), None, ("Tutup", s.tutup))
         m.pack(side="left")
         s.l_simpan = s.label(f, warna=MATI)
@@ -386,7 +386,10 @@ class App(tk.Tk):
         s.rak.k.bind("<Configure>", lambda e: s.after_idle(s.isi_media), add="+")
         s.lebar_rak = 0
         f = s.halaman_baru("Project")
-        Tombol(f, s.proyek_baru, "impor", "Project baru", "isi", tinggi=26, px=14).pack(anchor="w", pady=(0, 10))
+        a = tk.Frame(f, bg=PANEL)
+        a.pack(fill="x", pady=(0, 10))
+        Tombol(a, s.proyek_baru, "impor", "Project baru", "isi", tinggi=26, px=14).pack(side="left")
+        Tombol(a, s.dialog_buka, "film", "Buka…", "isi", tinggi=26, px=14, tip="Pilih dari project terakhir, dengan gambarnya (Ctrl+O)").pack(side="left", padx=6)
         s.rak_proyek = Gulung(f)
         s.rak_proyek.pack(fill="both", expand=True)
 
@@ -1275,11 +1278,11 @@ class App(tk.Tk):
         f = s.kn["detail"]
         s.isian = {k: s.isian_baris(f, k) for k in ("Nama", "Jalur", "Video", "Resolusi", "Frame rate", "Durasi", "Klip", "Subtitle", "Musik")}
         f = s.kn["klip"]
-        s.isian.update({"k" + k: s.isian_baris(f, k) for k in ("File", "Mulai di sumber", "Selesai di sumber", "Durasi")})
         b = tk.Frame(f, bg=PANEL)
-        b.pack(anchor="w", pady=12)
+        b.pack(anchor="w", pady=(0, 10))
         for t, fn in (("Potong", s.potong), ("Hapus", s.hapus), ("Ke depan", lambda: s.pindah_pilihan(-1)), ("Ke belakang", lambda: s.pindah_pilihan(1))):
             Tombol(b, fn, teks=t, gaya="isi", tinggi=26).pack(side="left", padx=(0, 6))
+        s.susun_rupa(f)
         f = s.kn["teks"]
         s.ukuran, s.px, s.py = tk.DoubleVar(value=84), tk.DoubleVar(value=500), tk.DoubleVar(value=1290)
         s.tb_semua = Tombol(f, s.saklar_semua, "cek", "Terapkan ke semua teks", tinggi=26, px=16, aktif=True, tip="Nyala: perubahan berlaku untuk semua teks sejenis. Mati: hanya teks yang dipilih")
@@ -1358,6 +1361,62 @@ class App(tk.Tk):
         Tombol(b, lambda: s.ganti_musik(""), teks="Musik bawaan", gaya="isi", tinggi=26).pack(side="left", padx=6)
         s.kanan("detail")
 
+    def susun_rupa(s, f):
+        """Pengaturan gambar klip (kecerahan, kontras, warna, …), lalu keterangan klipnya; bisa digulung."""
+        tk.Frame(f, bg=GARIS, height=1).pack(fill="x", pady=(0, 8))
+        b = tk.Frame(f, bg=PANEL)
+        b.pack(fill="x", pady=(0, 4))
+        s.rupa_semua = False
+        s.tb_rupa_semua = Tombol(b, s.saklar_rupa, "cek_kosong", "Terapkan ke semua klip", tinggi=26, px=16, tip="Nyala: nilai yang digeser berlaku untuk semua klip. Mati: hanya klip yang dipilih")
+        s.tb_rupa_semua.pack(side="left")
+        Tombol(b, s.rupa_awal, teks="Atur ulang", gaya="isi", tinggi=26, tip="Kembalikan semua pengaturan gambar ke asli").pack(side="right")
+        g = Gulung(f)
+        g.pack(fill="both", expand=True)
+        s.v_rupa = {}
+        for k, a in RUPA.items():
+            s.v_rupa[k] = tk.DoubleVar(value=0)
+            s.baris_geser(g.isi, k.capitalize(), s.v_rupa[k], a, 100, lambda k=k: s.rupa_berubah(k), halus=1)
+        tk.Frame(g.isi, bg=GARIS, height=1).pack(fill="x", pady=8)
+        s.isian.update({"k" + k: s.isian_baris(g.isi, k) for k in ("File", "Mulai di sumber", "Selesai di sumber", "Durasi")})
+
+    def rupa_sasaran(s):
+        """Nomor klip yang sedang diatur gambarnya."""
+        if s.rupa_semua:
+            return list(range(len(s.P.klip)))
+        return sorted(i for j, i in s.dipilih() if j == "klip" and i < len(s.P.klip))
+
+    def isi_rupa(s):
+        """Slider mengikuti klip yang dipilih; beberapa klip: yang pertama."""
+        L = sorted(i for j, i in s.dipilih() if j == "klip" and i < len(s.P.klip))
+        r = s.P.rupa_klip(*s.P.klip[L[0]]) if L else {}
+        for k, v in s.v_rupa.items():
+            v.set(r.get(k, 0))
+
+    def pasang_rupa(s, ubah):
+        """ubah(pengaturan lama satu klip) -> pengaturan barunya, untuk semua klip sasaran."""
+        L = s.rupa_sasaran() if s.P else []
+        if not L or s.terkunci("video"):
+            return s.P and s.isi_rupa()
+        s.catat("gambar", "rupa", gabung=True)
+        s.P.atur_rupa([(s.P.klip[i], ubah(s.P.rupa_klip(*s.P.klip[i]))) for i in L])
+        s.minta_gambar()
+        return True
+
+    def rupa_berubah(s, k):
+        v = round(s.v_rupa[k].get(), 3)
+        s.pasang_rupa(lambda r: {**r, k: v})
+
+    def rupa_awal(s):
+        s.gaya_jam = 0.                                        # satu langkah Ctrl+Z sendiri
+        if s.pasang_rupa(lambda r: {}):
+            s.isi_rupa()
+            s.status.set("Gambar kembali asli" + (" di semua klip" if s.rupa_semua else "") + " (Ctrl+Z untuk mengembalikan)")
+
+    def saklar_rupa(s):
+        s.rupa_semua = not s.rupa_semua
+        s.tb_rupa_semua.atur(ikon="cek" if s.rupa_semua else "cek_kosong", aktif=s.rupa_semua)
+        s.status.set("Nilai yang digeser berikutnya berlaku untuk semua klip" if s.rupa_semua else "Hanya klip yang dipilih yang berubah")
+
     def isian_baris(s, induk, nama):
         f = tk.Frame(induk, bg=PANEL)
         f.pack(fill="x", pady=5)
@@ -1383,6 +1442,12 @@ class App(tk.Tk):
         for k, v in {"Nama": s.nama_tampil(s.nama), "Jalur": str(P.akar), "Video": P.masuk.name, "Resolusi": "1080 × 1920 (9:16)", "Frame rate": "60 fps", "Durasi": kode(P.total), "Klip": str(len(P.klip)),
                      "Subtitle": P.G["ass"] or (P.G["gaya"] or {"nama": "Bawaan channel"})["nama"], "Musik": s.teks_musik(), "musik": s.teks_musik()}.items():
             d[k].configure(text=v)
+        if s.kn_kini == "klip":
+            s.isi_rupa()
+            if s.klip_pilih is None:                           # beberapa klip sekaligus
+                L = [P.klip[i] for j, i in s.banyak if j == "klip" and i < len(P.klip)]
+                for k, v in (("kFile", f"{len(L)} klip dipilih"), ("kMulai di sumber", "-"), ("kSelesai di sumber", "-"), ("kDurasi", kode(sum(z - a for a, z in L)))):
+                    d[k].configure(text=v)
         if s.klip_pilih is not None and s.klip_pilih < len(P.klip):
             a, z = P.klip[s.klip_pilih]
             f, awal, _ = P.sumber()[P.nomor(a)]
@@ -2276,7 +2341,7 @@ class App(tk.Tk):
             teks = [i for j, i in K if j == "teks"]
             if teks and len(teks) == len(K):
                 s.cocokkan_jenis(teks)
-            s.kanan("detail" if not K else "teks" if len(teks) == len(K) else "banyak")
+            s.kanan("detail" if not K else "teks" if len(teks) == len(K) else "klip" if all(j == "klip" for j, _ in K) else "banyak")
             if K:
                 s.status.set(f"{len(K)} dipilih. Del menghapus semuanya, Esc melepas pilihan")
         s.gambar_garis()
@@ -2762,7 +2827,7 @@ class App(tk.Tk):
     def potret(s, kunci):
         d = {}
         for k in kunci:
-            d[k] = {"klip": lambda: s.P.klip, "t": lambda: s.P.t, "A": lambda: copy.deepcopy({"ubah": s.A["ubah"], "tambah": s.A["tambah"], "lapis": s.A.get("lapis", {}), "rentang": s.A.get("rentang", {})}),
+            d[k] = {"klip": lambda: s.P.klip, "rupa": lambda: s.P.rupa, "t": lambda: s.P.t, "A": lambda: copy.deepcopy({"ubah": s.A["ubah"], "tambah": s.A["tambah"], "lapis": s.A.get("lapis", {}), "rentang": s.A.get("rentang", {})}),
                     "S": lambda: {"vo": 100, "pudar": {}, **{q: s.A[q] for q in ("vo", "musik", "sfx", "musik_file", "pudar") if q in s.A}}, "M": lambda: {"mati": list(s.A.get("mati", []))},
                     "teks": lambda: s.potret_teks(kunci[k][1] if isinstance(kunci, dict) else None)[1:]}[k]()
         return d
@@ -2783,8 +2848,12 @@ class App(tk.Tk):
         if s.ekspor_proses or s.sibuk:
             s.status.set("Tunggu proses yang sedang berjalan selesai dulu")
             return False
-        if any(k in d and s.terkunci(n) for k, n in (("klip", "video"), ("teks", "teks"), ("t", "teks"))):
+        if any(k in d and s.terkunci(n) for k, n in (("klip", "video"), ("rupa", "video"), ("teks", "teks"), ("t", "teks"))):
             return False
+        if "rupa" in d:
+            s.P.rupa = d["rupa"]
+            s.P.simpan_rupa()
+            s.minta_gambar()
         if "teks" in d:
             s.pasang_teks(*d["teks"])
         if "A" in d:
@@ -3260,7 +3329,7 @@ class App(tk.Tk):
         s.tb_urung.atur(hidup=False)
         s.tb_ulang.atur(hidup=False)
         s.judul.set(s.nama_tampil(nama))
-        s.simpan_pilihan(terakhir=nama)
+        s.simpan_pilihan(terakhir=nama, dibuka={**s.pilihan_app.get("dibuka", {}), nama: round(time.time())})
         s.isi_proyek()
         s.tab("Media", "Media")
         s.petunjuk()
@@ -3355,6 +3424,118 @@ class App(tk.Tk):
                 pass
         return {p.name: p for _, p in sorted(L)}
 
+    def segarkan_proyek(s):
+        """Ikutkan project yang baru dibuat di luar aplikasi, buang yang sudah tidak ada."""
+        s.proyek = {**s.cari_proyek(), **{k: p for k, p in s.proyek.items() if (p / "postproduction/proyek.json").exists()}}
+
+    def terakhir_dipakai(s, n):
+        """Kapan project terakhir dibuka atau diubah."""
+        jam = s.pilihan_app.get("dibuka", {}).get(n, 0)
+        for f in (s.proyek[n] / "postproduction").glob("*.json"):
+            try:
+                jam = max(jam, f.stat().st_mtime)
+            except OSError:                                    # sedang diganti
+                pass
+        return jam
+
+    @staticmethod
+    def gambar_sampul(akar):
+        """Gambar detik pertama video sebuah project (disimpan di _preview_sampul.jpg, boleh dihapus); None kalau belum ada videonya."""
+        d = akar / "postproduction"
+        f = d / "_preview_sampul.jpg"
+        try:
+            v = d / "_preview.mp4"
+            if not v.exists():
+                v = akar / json.loads((d / "proyek.json").read_text(encoding="utf-8"))["masuk"]
+            if not f.exists() or f.stat().st_mtime < v.stat().st_mtime:
+                for t in ("1", "0"):                           # video lebih pendek dari 1 detik: gambar pertamanya
+                    b = subprocess.run(["ffmpeg", "-v", "error", "-ss", t, "-i", str(v), "-frames:v", "1", "-vf", "scale=270:480:force_original_aspect_ratio=decrease", "-c:v", "mjpeg", "-q:v", "4", "-f", "image2pipe", "-"], capture_output=True).stdout
+                    if b:
+                        break
+                Image.open(io.BytesIO(b)).load()               # terputus: jangan disimpan setengah
+                tulis_utuh(f, b)
+            with Image.open(f) as im:
+                return im.convert("RGB")
+        except (OSError, ValueError, KeyError):
+            return None
+
+    def dialog_buka(s):
+        """Project terakhir sebagai kartu bergambar; klik untuk membukanya."""
+        if s.ekspor_proses or s.sibuk:
+            return s.status.set("Tunggu proses yang sedang berjalan selesai dulu")
+        s.segarkan_proyek()
+        s.isi_proyek()
+        L, W, H, K = sorted(s.proyek, key=s.terakhir_dipakai, reverse=True), 126, 224, 6
+        j = s.kotak_dialog("Buka project")
+        a = tk.Frame(j.badan, bg=PANEL)
+        a.pack(fill="x", padx=16, pady=(12, 8))
+        s.label(a, "Terakhir dipakai" if L else "Belum ada project", REDUP).pack(side="left")
+
+        def buka(n):
+            j.destroy()
+            if n is None:
+                s.proyek_baru()
+            elif n != s.nama:
+                s.buka(n)
+        Tombol(a, lambda: buka(None), "impor", "Project baru", "isi", tinggi=26, px=14).pack(side="right")
+        rak = Gulung(j.badan)
+        rak.k.configure(width=K * (W + 16) - 4, height=min(560, max(300, s.winfo_height() - 220)))
+        rak.pack(fill="both", expand=True, padx=(16, 8), pady=(0, 14))
+        j.bind("<Destroy>", lambda e: e.widget is j and s.unbind_all("<MouseWheel>"))      # roda tidak menunjuk ke rak yang sudah hilang
+        j.foto, j.kartu = {}, {}
+
+        def pasang(n, im):
+            """Gambar di tengah kartu; None = project tanpa video."""
+            if not j.winfo_exists():
+                return
+            b = Image.new("RGB", (W, H), "#161616")
+            if im:
+                im = im.copy()
+                im.thumbnail((W, H), Image.LANCZOS)
+                b.paste(im, ((W - im.width) // 2, (H - im.height) // 2))
+            else:
+                ImageDraw.Draw(b).text((W // 2, H // 2), "Belum ada video", font=huruf(11), fill=REDUP, anchor="mm")
+            if n == s.nama:
+                g = ImageDraw.Draw(b)
+                g.rectangle((0, 0, 58, 20), fill=AKSEN)
+                g.text((29, 10), "Terbuka", font=huruf(11), fill="white", anchor="mm")
+            j.foto[n] = ImageTk.PhotoImage(b)
+            j.kartu[n].configure(image=j.foto[n])
+
+        kosong = ImageTk.PhotoImage(Image.new("RGB", (W, H), "#161616"))
+        j.foto[None] = kosong
+        hari = time.strftime("%d/%m/%Y")
+        for i, n in enumerate(L):
+            k = tk.Frame(rak.isi, bg=PANEL, cursor="hand2")
+            k.grid(row=i // K, column=i % K, padx=(0, 12), pady=(0, 14), sticky="n")
+            q = j.kartu[n] = tk.Label(k, image=kosong, bd=0, bg=PANEL, highlightthickness=2, highlightbackground=AKSEN if n == s.nama else PANEL)
+            q.pack()
+            nama, jam = s.nama_tampil(n), time.localtime(s.terakhir_dipakai(n))
+            b = [q, s.label(k, muat_teks(nama, W, 12)), s.label(k, time.strftime("Hari ini %H:%M" if time.strftime("%d/%m/%Y", jam) == hari else "%d/%m/%Y", jam), REDUP)]
+            for w in b[1:]:
+                w.pack(anchor="w", padx=2, pady=(3 if w is b[1] else 0, 0))
+            for w in (k, *b):
+                w.bind("<Button-1>", lambda e, n=n: buka(n))
+            k.bind("<Enter>", lambda e, q=q: q.configure(highlightbackground="#ffffff"))
+            k.bind("<Leave>", lambda e, q=q, n=n: q.configure(highlightbackground=AKSEN if n == s.nama else PANEL))
+            if muat_teks(nama, W, 12) != nama:
+                Tip(b[1], nama)
+        akar = {n: s.proyek[n] for n in L}
+
+        def satu(n):
+            try:
+                s.ui(pasang, n, s.gambar_sampul(akar[n]))
+            except Exception:                                  # satu project bermasalah tidak menghalangi yang lain
+                traceback.print_exc()
+                s.ui(pasang, n, None)
+
+        def muat():
+            with ThreadPoolExecutor(PREVIEW) as ex:
+                list(ex.map(satu, L))
+        threading.Thread(target=muat, daemon=True).start()
+        s.tampilkan(j)
+        return j
+
     def minta_buka(s):
         """Project yang dimasukkan lewat tools/post/masuk_editor.py --buka (namanya di buka.txt)."""
         try:
@@ -3364,7 +3545,7 @@ class App(tk.Tk):
         if s.ekspor_proses or s.sibuk or s.main or s.ed:       # jangan memotong pekerjaan; dicoba lagi detik berikutnya
             return False
         BUKA.unlink(missing_ok=True)
-        s.proyek = {**s.cari_proyek(), **{k: p for k, p in s.proyek.items() if (p / "postproduction/proyek.json").exists()}}
+        s.segarkan_proyek()
         if n not in s.proyek:
             return False
         s.after(50, lambda: s.buka(n))
@@ -3427,7 +3608,7 @@ class App(tk.Tk):
         s.t = max(0., min(P.total - .05, t)) if isinstance(t, (int, float)) else min(1.0, P.total)
         s.kosong = None
         s.petunjuk()
-        s.simpan_pilihan(terakhir=nama)
+        s.simpan_pilihan(terakhir=nama, dibuka={**s.pilihan_app.get("dibuka", {}), nama: round(time.time())})
         s.judul.set(s.nama_tampil(nama))
         s.pasang_panjang()
         s.tujuan.set(str(P.keluar))
@@ -3540,6 +3721,8 @@ class App(tk.Tk):
             s.pekerja.kerja(lambda: bytes(W * H * 3), lambda b: s.P is P and (not s.main or s.main.loncat is not None) and s.tampil(b, W, H), gambar=True)
             return
 
+        rupa = P.rupa_klip(*P.klip[s.pk[0]]) if v is not None and s.pk else {}
+
         def buat():
             P.t = teks if P.t == teks else P.t
             Q, t_ = copy.copy(P), t
@@ -3548,6 +3731,7 @@ class App(tk.Tk):
                 Q.ass, t_ = P.ass, min(t, P.total - .05)
             else:
                 Q.klip, t_ = [[v, v + .5]], 0
+                Q.rupa = [{**rupa, "a": v, "z": v + .5}]       # gambar klip yang sedang ditarik, bukan klip sebelahnya
             g = Q.bingkai(t_, FPS, W, H, proksi=s.proksi(P), t1=t_ + 1 / FPS, teks=v is None)
             try:
                 return next(g, b"")
@@ -3803,7 +3987,7 @@ class App(tk.Tk):
                 return buang(Q.nama_ass)
             if p.loncat is not None:
                 t1, tukar = p.loncat, None
-            elif not p.gambar.telat(p.suara.posisi()[1]) and Q.klip == p.P.klip and Q.isi_ass == p.P.isi_ass and (p.gambar.w, p.gambar.h) == (s.W, s.H):
+            elif not p.gambar.telat(p.suara.posisi()[1]) and Q.klip == p.P.klip and Q.rupa == p.P.rupa and Q.isi_ass == p.P.isi_ass and (p.gambar.w, p.gambar.h) == (s.W, s.H):
                 buang(Q.nama_ass)                              # hanya suaranya yang berubah: gambarnya terus
                 p.nanti = gen, Q, p.gambar, y, 0., 0.
                 return

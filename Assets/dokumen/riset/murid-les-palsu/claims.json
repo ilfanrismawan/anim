@@ -1,0 +1,173 @@
+{
+  "round": "murid-les-palsu_2026-12-30",
+  "claims": [
+    {
+      "id": "ml-c01",
+      "topic_id": "murid-les-palsu",
+      "status": "verified",
+      "claim": "Pelaku menyamar di aplikasi les sebagai ibu yang mencari guru untuk anaknya, kelas 3 SMP, pelajaran Inggris, sekitar dua hari sebelum kejadian.",
+      "sources": [
+        "s04",
+        "s07",
+        "s10"
+      ],
+      "notes": "Kelas dan mata pelajaran: s07, s10. Dua hari sebelumnya: s10."
+    },
+    {
+      "id": "ml-c02",
+      "topic_id": "murid-les-palsu",
+      "status": "qualified",
+      "claim": "Guru sempat menolak karena jauh, lalu mau setelah diminta mencoba sekali.",
+      "sources": [
+        "s09",
+        "s10"
+      ],
+      "notes": "s09: sempat menolak. Alasan jarak dan bujukan: s10 (cuplikan)."
+    },
+    {
+      "id": "ml-c03",
+      "topic_id": "murid-les-palsu",
+      "status": "verified",
+      "claim": "Pelaku datang ke rumah guru sebagai murid, memakai seragam sekolah bekas.",
+      "sources": [
+        "s01",
+        "s04",
+        "s07"
+      ],
+      "notes": "'Sendirian' disimpulkan: tidak ada sumber yang menyebut orang lain."
+    },
+    {
+      "id": "ml-c04",
+      "topic_id": "murid-les-palsu",
+      "status": "verified",
+      "claim": "27 Mei 2023 dini hari pelaku naik taksi ke tepi Sungai Nakdong di Yangsan.",
+      "sources": [
+        "s03",
+        "s04",
+        "s08"
+      ],
+      "notes": "BERBEDA: 00.50 (s03, s04) atau sekitar 03.00 (s08). VO: 'tengah malem'."
+    },
+    {
+      "id": "ml-c05",
+      "topic_id": "murid-les-palsu",
+      "status": "qualified",
+      "claim": "Sopir awalnya mengira ia bepergian sendirian.",
+      "sources": [
+        "s04"
+      ],
+      "notes": "Satu sumber."
+    },
+    {
+      "id": "ml-c06",
+      "topic_id": "murid-les-palsu",
+      "status": "qualified",
+      "claim": "Koper bocor, tangan sopir basah, dan ada darah.",
+      "sources": [
+        "s04",
+        "s08"
+      ],
+      "notes": "Tangan basah: cerita rekan sopir ke JTBC lewat s04. Noda darah: s04, s08."
+    },
+    {
+      "id": "ml-c07",
+      "topic_id": "murid-les-palsu",
+      "status": "verified",
+      "claim": "Sopir melapor, pelaku ditangkap sekitar pukul 06.00.",
+      "sources": [
+        "s04",
+        "s05",
+        "s07"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ml-c08",
+      "topic_id": "murid-les-palsu",
+      "status": "qualified",
+      "claim": "Awalnya pelaku mengaku hanya memindahkan, orang lain yang membunuh.",
+      "sources": [
+        "s07"
+      ],
+      "notes": "Lalu mengaku tidak sengaja saat bertengkar, lalu mengakui."
+    },
+    {
+      "id": "ml-c09",
+      "topic_id": "murid-les-palsu",
+      "status": "verified",
+      "claim": "Pelaku menghubungi 54 guru di aplikasi, menurut jaksa.",
+      "sources": [
+        "s01",
+        "s02",
+        "s07"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ml-c10",
+      "topic_id": "murid-les-palsu",
+      "status": "verified",
+      "claim": "Ia menanyakan apakah guru tinggal sendiri dan apakah les bisa di rumah guru.",
+      "sources": [
+        "s01",
+        "s02"
+      ],
+      "notes": "Kalimat VO terjemahan bebas."
+    },
+    {
+      "id": "ml-c11",
+      "topic_id": "murid-les-palsu",
+      "status": "verified",
+      "claim": "Pelaku dan korban tidak saling kenal dan tidak ada dendam.",
+      "sources": [
+        "s01",
+        "s06"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ml-c12",
+      "topic_id": "murid-les-palsu",
+      "status": "verified",
+      "claim": "Ia mengaku ingin mencoba membunuh.",
+      "sources": [
+        "s01",
+        "s07"
+      ],
+      "notes": "JANGAN disebut satu-satunya motif: s02 dan s07 menyebut amarah lama dan kegagalan. Di VO cukup 'dia ngaku'."
+    },
+    {
+      "id": "ml-c13",
+      "topic_id": "murid-les-palsu",
+      "status": "verified",
+      "claim": "Umurnya 23 saat kejadian.",
+      "sources": [
+        "s01",
+        "s02",
+        "s03"
+      ],
+      "notes": "s06 menulis 24 karena terbit 2024."
+    },
+    {
+      "id": "ml-c14",
+      "topic_id": "murid-les-palsu",
+      "status": "verified",
+      "claim": "Hukuman seumur hidup final pada 13 Juni 2024.",
+      "sources": [
+        "s06",
+        "s07"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "ml-c15",
+      "topic_id": "murid-les-palsu",
+      "status": "qualified",
+      "claim": "Pengadilan menilai perbuatannya direncanakan.",
+      "sources": [
+        "s07"
+      ],
+      "notes": "Hanya s07 yang dibaca; pengakuan terencana di sidang juga muncul di ringkasan hasil pencarian 30 Des."
+    }
+  ]
+}

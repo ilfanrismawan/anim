@@ -1,0 +1,159 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.000,kasus nyata,jangkrik_malam,sfx_01_jangkrik_malam.mp3,-25,0.03877
+2,0.360,kasus nyata,tetes,sfx_02_tetes.mp3,-8,0.26807
+3,0.810,kasus nyata,tetes,sfx_03_tetes.mp3,-8,0.29197
+4,1.280,kasus nyata,tetes,sfx_04_tetes.mp3,-8,0.28069
+5,1.530,Busan,taksi_lewat,sfx_05_taksi_lewat.mp3,-15,0.14434
+6,3.020,sopir taksi,mesin_taksi,sfx_06_mesin_taksi.mp3,-21,0.08044
+7,3.080,tahun 2023,kalender_goyang,sfx_07_kalender_goyang.mp3,-16,0.45361
+8,4.628,tengah malem,josjis,sfx_08_josjis.mp3,-2,0.49293
+9,5.520,sopir taksi,mesin_taksi,sfx_09_mesin_taksi.mp3,-21,0.08044
+10,8.020,sopir taksi,mesin_taksi,sfx_10_mesin_taksi.mp3,-21,0.08044
+11,9.059,minta dianterkin,koper_diangkat,sfx_11_koper_diangkat.mp3,-15,0.13129
+12,10.520,sopir taksi,mesin_taksi,sfx_12_mesin_taksi.mp3,-21,0.11115
+13,11.309,pinggir sungai,koper_masuk_bagasi,sfx_13_koper_masuk_bagasi.mp3,-10,0.55151
+14,11.660,koper,jangkrik_malam,sfx_14_jangkrik_malam.mp3,-26,0.03455
+15,11.709,koper,koper_diangkat,sfx_15_koper_diangkat.mp3,-11,0.20782
+16,12.639,bocor,tetes,sfx_16_tetes.mp3,-8,0.29298
+17,13.079,bocor,tetes,sfx_17_tetes.mp3,-8,0.33102
+18,13.364,bocor,josjis,sfx_18_josjis.mp3,-2,0.49293
+19,13.459,bocor,tetes,sfx_19_tetes.mp3,-8,0.29830
+20,14.596,basah,tetes_tangan,sfx_20_tetes_tangan.mp3,-13,0.17987
+21,14.956,basah,tetes_tangan,sfx_21_tetes_tangan.mp3,-13,0.20370
+22,15.316,basah,tetes_tangan,sfx_22_tetes_tangan.mp3,-13,0.18294
+23,15.319,basah,josjis,sfx_23_josjis.mp3,-2,0.49293
+24,15.676,basah,tetes_tangan,sfx_24_tetes_tangan.mp3,-13,0.19841
+25,16.014,cai,kibas_tangan,sfx_25_kibas_tangan.mp3,-14,0.18021
+26,16.234,cai,kibas_tangan,sfx_26_kibas_tangan.mp3,-14,0.18028
+27,16.454,cai,kibas_tangan,sfx_27_kibas_tangan.mp3,-14,0.20766
+28,16.684,cai,lap_celana,sfx_28_lap_celana.mp3,-11,0.18786
+29,17.544,kena lampu,langkah,sfx_29_langkah.mp3,-13,0.35768
+30,17.924,kena lampu,langkah,sfx_30_langkah.mp3,-13,0.38944
+31,18.304,kena lampu,langkah,sfx_31_langkah.mp3,-13,0.35768
+32,19.544,beureum,detak_jantung,sfx_32_detak_jantung.mp3,-9,0.55151
+33,20.164,beureum,detak_jantung,sfx_33_detak_jantung.mp3,-9,0.55151
+34,20.203,beureum,josjis,sfx_34_josjis.mp3,-2,0.49293
+35,20.803,sendirian,angin_sungai,sfx_35_angin_sungai.mp3,-24,0.08507
+36,24.243,liburan,angin_pantai,sfx_36_angin_pantai.mp3,-21,0.06904
+37,26.080,semak-semak,jangkrik_malam,sfx_37_jangkrik_malam.mp3,-25,0.03877
+38,26.183,semak-semak,ilalang,sfx_38_ilalang.mp3,-15,0.09138
+39,27.183,semak-semak,ilalang,sfx_39_ilalang.mp3,-17,0.07941
+40,27.951,semak-semak,josjis,sfx_40_josjis.mp3,-2,0.49293
+41,28.643,telepon,nada_sambung,sfx_41_nada_sambung.mp3,-20,0.02223
+42,29.713,telepon,nada_sambung,sfx_42_nada_sambung.mp3,-20,0.02223
+43,30.693,ketangkep,angin_fajar,sfx_43_angin_fajar.mp3,-22,0.06829
+44,30.943,ketangkep,langkah,sfx_44_langkah.mp3,-15,0.28411
+45,31.363,ketangkep,langkah,sfx_45_langkah.mp3,-15,0.30934
+46,31.783,ketangkep,langkah,sfx_46_langkah.mp3,-15,0.28411
+47,32.203,ketangkep,langkah,sfx_47_langkah.mp3,-15,0.30934
+48,32.900,ketangkep,josjis,sfx_48_josjis.mp3,-2,0.49293
+49,33.790,Bīngxiāng,kulkas_dibuka,sfx_49_kulkas_dibuka.mp3,-10,0.35585
+50,33.800,Bīngxiāng,dengung_lampu,sfx_50_dengung_lampu.mp3,-22,0.03758
+51,35.610,si dia bilang,dengung_lampu,sfx_51_dengung_lampu.mp3,-26,0.02634
+52,37.990,memindahkeun,gelas_digeser,sfx_52_gelas_digeser.mp3,-10,0.16119
+53,39.110,memindahkeun,gelas_berhenti,sfx_53_gelas_berhenti.mp3,-13,0.55151
+54,39.710,guru les,detik_jam,sfx_54_detik_jam.mp3,-15,0.19875
+55,40.510,guru les,detik_jam,sfx_55_detik_jam.mp3,-15,0.27130
+56,41.310,guru les,detik_jam,sfx_56_detik_jam.mp3,-15,0.19875
+57,41.980,dua hari,kalender_dibalik,sfx_57_kalender_dibalik.mp3,-8,0.55151
+58,42.480,dua hari,kalender_dibalik,sfx_58_kalender_dibalik.mp3,-8,0.55151
+59,44.070,chat,chat_masuk,sfx_59_chat_masuk.mp3,-7,0.21825
+60,46.050,anaknya,kertas_berdiri,sfx_60_kertas_berdiri.mp3,-11,0.53040
+61,46.290,anaknya,kertas_berdiri,sfx_61_kertas_berdiri.mp3,-13,0.28294
+62,48.970,menolak,ketik_hp,sfx_62_ketik_hp.mp3,-18,0.19669
+63,49.140,menolak,ketik_hp,sfx_63_ketik_hp.mp3,-18,0.19851
+64,49.310,menolak,ketik_hp,sfx_64_ketik_hp.mp3,-18,0.20653
+65,49.480,menolak,ketik_hp,sfx_65_ketik_hp.mp3,-18,0.19669
+66,49.650,menolak,ketik_hp,sfx_66_ketik_hp.mp3,-18,0.19851
+67,49.990,kejauhan,chat_terkirim,sfx_67_chat_terkirim.mp3,-14,0.09076
+68,51.510,memohon,hp_bergetar,sfx_68_hp_bergetar.mp3,-9,0.13773
+69,52.410,memohon,hp_bergetar,sfx_69_hp_bergetar.mp3,-9,0.19006
+70,53.590,memohon,hp_bergetar,sfx_70_hp_bergetar.mp3,-9,0.19006
+71,54.210,memohon,hp_bergetar,sfx_71_hp_bergetar.mp3,-9,0.13772
+72,55.890,ngaheu'euhkeun,ketik_hp,sfx_72_ketik_hp.mp3,-18,0.19669
+73,56.090,ngaheu'euhkeun,ketik_hp,sfx_73_ketik_hp.mp3,-18,0.19851
+74,56.290,ngaheu'euhkeun,ketik_hp,sfx_74_ketik_hp.mp3,-18,0.20653
+75,56.490,ngaheu'euhkeun,ketik_hp,sfx_75_ketik_hp.mp3,-18,0.19669
+76,56.750,ngaheu'euhkeun,chat_terkirim,sfx_76_chat_terkirim.mp3,-14,0.09076
+77,57.620,muridnyah dateng,bel_interkom,sfx_77_bel_interkom.mp3,-9,0.13797
+78,58.930,sorangan,dengung_lampu,sfx_78_dengung_lampu.mp3,-25,0.02825
+79,60.480,saragam,pintu_terbuka,sfx_79_pintu_terbuka.mp3,-9,0.48239
+80,61.060,diselidiki,gulir_laptop,sfx_80_gulir_laptop.mp3,-19,0.17530
+81,61.246,diselidiki,gulir_laptop,sfx_81_gulir_laptop.mp3,-19,0.17693
+82,61.424,diselidiki,gulir_laptop,sfx_82_gulir_laptop.mp3,-19,0.18407
+83,61.594,diselidiki,gulir_laptop,sfx_83_gulir_laptop.mp3,-19,0.17530
+84,61.756,diselidiki,gulir_laptop,sfx_84_gulir_laptop.mp3,-19,0.17693
+85,61.910,diselidiki,gulir_laptop,sfx_85_gulir_laptop.mp3,-19,0.18407
+86,62.056,diselidiki,gulir_laptop,sfx_86_gulir_laptop.mp3,-19,0.17530
+87,62.194,diselidiki,gulir_laptop,sfx_87_gulir_laptop.mp3,-19,0.17693
+88,62.324,diselidiki,gulir_laptop,sfx_88_gulir_laptop.mp3,-19,0.18407
+89,62.446,diselidiki,gulir_laptop,sfx_89_gulir_laptop.mp3,-19,0.17530
+90,62.560,diselidiki,gulir_laptop,sfx_90_gulir_laptop.mp3,-19,0.17693
+91,62.666,diselidiki,gulir_laptop,sfx_91_gulir_laptop.mp3,-19,0.18407
+92,62.764,diselidiki,gulir_laptop,sfx_92_gulir_laptop.mp3,-19,0.17530
+93,62.854,diselidiki,gulir_laptop,sfx_93_gulir_laptop.mp3,-19,0.17693
+94,62.936,diselidiki,gulir_laptop,sfx_94_gulir_laptop.mp3,-19,0.18407
+95,63.010,diselidiki,gulir_laptop,sfx_95_gulir_laptop.mp3,-19,0.17530
+96,63.076,diselidiki,gulir_laptop,sfx_96_gulir_laptop.mp3,-19,0.17693
+97,66.113,lima puluh empat,layar_menyala,sfx_97_layar_menyala.mp3,-19,0.15284
+98,66.213,lima puluh empat,layar_menyala,sfx_98_layar_menyala.mp3,-19,0.15575
+99,66.295,lima puluh empat,layar_menyala,sfx_99_layar_menyala.mp3,-19,0.15540
+100,66.368,lima puluh empat,layar_menyala,sfx_100_layar_menyala.mp3,-19,0.15931
+101,66.435,lima puluh empat,layar_menyala,sfx_101_layar_menyala.mp3,-19,0.15855
+102,66.497,lima puluh empat,layar_menyala,sfx_102_layar_menyala.mp3,-19,0.16129
+103,66.557,lima puluh empat,layar_menyala,sfx_103_layar_menyala.mp3,-19,0.16267
+104,66.614,lima puluh empat,layar_menyala,sfx_104_layar_menyala.mp3,-19,0.16383
+105,66.669,lima puluh empat,layar_menyala,sfx_105_layar_menyala.mp3,-19,0.16509
+106,66.723,lima puluh empat,layar_menyala,sfx_106_layar_menyala.mp3,-19,0.16834
+107,66.775,lima puluh empat,layar_menyala,sfx_107_layar_menyala.mp3,-19,0.16934
+108,66.825,lima puluh empat,layar_menyala,sfx_108_layar_menyala.mp3,-19,0.17327
+109,66.874,lima puluh empat,layar_menyala,sfx_109_layar_menyala.mp3,-19,0.17530
+110,66.922,lima puluh empat,layar_menyala,sfx_110_layar_menyala.mp3,-19,0.17022
+111,66.969,lima puluh empat,layar_menyala,sfx_111_layar_menyala.mp3,-19,0.17911
+112,67.016,lima puluh empat,layar_menyala,sfx_112_layar_menyala.mp3,-19,0.17939
+113,67.061,lima puluh empat,layar_menyala,sfx_113_layar_menyala.mp3,-19,0.17899
+114,67.106,lima puluh empat,layar_menyala,sfx_114_layar_menyala.mp3,-19,0.17650
+115,67.149,lima puluh empat,layar_menyala,sfx_115_layar_menyala.mp3,-19,0.18612
+116,67.193,lima puluh empat,layar_menyala,sfx_116_layar_menyala.mp3,-19,0.17872
+117,67.235,lima puluh empat,layar_menyala,sfx_117_layar_menyala.mp3,-19,0.18733
+118,67.277,lima puluh empat,layar_menyala,sfx_118_layar_menyala.mp3,-19,0.18629
+119,67.319,lima puluh empat,layar_menyala,sfx_119_layar_menyala.mp3,-19,0.18853
+120,67.360,lima puluh empat,layar_menyala,sfx_120_layar_menyala.mp3,-19,0.18637
+121,67.400,lima puluh empat,layar_menyala,sfx_121_layar_menyala.mp3,-19,0.19032
+122,67.440,lima puluh empat,layar_menyala,sfx_122_layar_menyala.mp3,-19,0.19246
+123,67.480,lima puluh empat,layar_menyala,sfx_123_layar_menyala.mp3,-19,0.19372
+124,67.940,ditanyaan,chat_masuk,sfx_124_chat_masuk.mp3,-8,0.15316
+125,70.310,di rumah you,chat_masuk,sfx_125_chat_masuk.mp3,-8,0.15316
+126,71.880,indung you,ketik_hp,sfx_126_ketik_hp.mp3,-19,0.17530
+127,72.080,biasa banget,detik_jam,sfx_127_detik_jam.mp3,-19,0.12540
+128,72.330,indung you,ketik_hp,sfx_128_ketik_hp.mp3,-19,0.17693
+129,72.780,indung you,ketik_hp,sfx_129_ketik_hp.mp3,-19,0.18407
+130,72.880,biasa banget,detik_jam,sfx_130_detik_jam.mp3,-19,0.17118
+131,73.230,indung you,ketik_hp,sfx_131_ketik_hp.mp3,-19,0.17530
+132,73.680,indung you,ketik_hp,sfx_132_ketik_hp.mp3,-19,0.17693
+133,73.680,biasa banget,detik_jam,sfx_133_detik_jam.mp3,-19,0.12540
+134,74.130,indung you,ketik_hp,sfx_134_ketik_hp.mp3,-19,0.18407
+135,74.480,biasa banget,detik_jam,sfx_135_detik_jam.mp3,-19,0.17118
+136,74.580,indung you,ketik_hp,sfx_136_ketik_hp.mp3,-19,0.17530
+137,75.030,indung you,ketik_hp,sfx_137_ketik_hp.mp3,-19,0.17693
+138,77.030,ini,foto_hilang,sfx_138_foto_hilang.mp3,-10,0.28615
+139,78.670,nggak pernah aya,kertas_jatuh,sfx_139_kertas_jatuh.mp3,-8,0.43690
+140,80.350,nggak aya,kertas_jatuh,sfx_140_kertas_jatuh.mp3,-9,0.24885
+141,81.280,orang yang sarua,lampu_sorot,sfx_141_lampu_sorot.mp3,-7,0.20934
+142,83.200,umurnyah,gantungan_baju,sfx_142_gantungan_baju.mp3,-17,0.34266
+143,85.290,beli urut,label_berayun,sfx_143_label_berayun.mp3,-11,0.47428
+144,86.300,koper,gantungan_berdenting,sfx_144_gantungan_berdenting.mp3,-20,0.21998
+145,87.390,mengangkat,koper_diangkat,sfx_145_koper_diangkat.mp3,-13,0.16529
+146,88.830,namanya,map_ditaruh,sfx_146_map_ditaruh.mp3,-8,0.55151
+147,90.910,nggak wauh,detik_jam,sfx_147_detik_jam.mp3,-16,0.17714
+148,91.710,nggak wauh,detik_jam,sfx_148_detik_jam.mp3,-16,0.24180
+149,92.510,nggak wauh,detik_jam,sfx_149_detik_jam.mp3,-16,0.17714
+150,92.930,naon-naon,lampu_mati,sfx_150_lampu_mati.mp3,-8,0.42014
+151,94.000,ditanya kenaha,dengung_lampu,sfx_151_dengung_lampu.mp3,-26,0.02490
+152,96.340,nyoba,pena_menulis,sfx_152_pena_menulis.mp3,-13,0.15865
+153,99.110,seumur hirup,pintu_sel,sfx_153_pintu_sel.mp3,-5,0.38453
+154,100.300,direncanain,koper_ditaruh,sfx_154_koper_ditaruh.mp3,-12,0.45338
+155,102.800,koper,tetes,sfx_155_tetes.mp3,-11,0.23435
+156,104.480,bocor,tetes_genangan,sfx_156_tetes_genangan.mp3,-3,0.51892
+157,104.680,bocor,tetes_genangan,sfx_157_tetes_genangan.mp3,-8,0.30069
+158,105.450,JOSJIS,tepuk_tangan,sfx_158_tepuk_tangan.mp3,-4,0.55151

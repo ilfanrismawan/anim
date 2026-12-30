@@ -1,10 +1,10 @@
 # Kamus Dihijiin
 
-Kamus kata dan frasa untuk menulis VO bergaya "bahasa dihijiin" (Indonesia–Sunda + sisipan Arab). Dibuat 20 Des 2026. **Tambahkan kata baru setiap kali menemukannya.**
+Kamus kata dan frasa untuk menulis VO bergaya "bahasa dihijiin" (Indonesia–Sunda + "you" + sisipan Mandarin). Dibuat 20 Des 2026. **Tambahkan kata baru setiap kali menemukannya.**
 
 **Cara pakai**
-- Kolom **VO** = yang diucapkan. Kolom **Subtitle** = padanan bahasa Indonesia untuk subtitle kata per kata (aturan channel: subtitle Indonesia penuh, kecuali kalimat Arab dan INNAMAA).
-- Dasar kalimat VO tetap bahasa Indonesia sehari-hari. Kata Sunda disisipkan di kata ganti, reaksi, dan punchline. Kalau satu kalimat isinya Sunda semua, ganti sebagian ke Indonesia.
+- Kolom **VO** = yang diucapkan. Kolom **Subtitle** = padanan bahasa Indonesia untuk subtitle kata per kata (aturan channel: subtitle Indonesia penuh, kecuali kalimat Mandarin dan INNAMAA).
+- Dasar kalimat VO tetap bahasa Indonesia sehari-hari. Kata ganti penonton memakai **"you"**, bukan "maneh" (aturan 30 Des 2026). Kata Sunda disisipkan di bumbu, reaksi, dan punchline. Kalau satu kalimat isinya Sunda semua, ganti sebagian ke Indonesia.
 - Kolom **Status**:
   - ✅ **Terbukti**: ada bukti dari data engagement (puncak like, viral di komentar, atau retensi landai).
   - 🟡 **Dipakai**: sudah muncul di naskah yang tayang, belum ada data khusus.
@@ -86,8 +86,9 @@ Kata Indonesia dan kata Sunda yang artinya sama dilebur jadi satu.
 | emung (Ih, emung!) | nggak mau | Ejaan pemilik channel untuk Sunda "embung", huruf "b" hilang. Dipakai di sticker langganan (Jule kerudung) | 📝 |
 | again (sakali again) | lagi (sekali lagi) | Sisipan Inggris di tengah Sunda | 🟡 (begadang) |
 | middle-middle (di wayah middle-middle) | di tengah-tengah | Terjemahan harfiah ke Inggris | 🟡 (begadang) |
-| you / you teh | kamu | Sisipan Inggris pengganti "maneh" | 📝 (disket BTK) |
+| you / you teh | kamu | **Kata ganti utama penonton sejak 30 Des 2026**, menggantikan "maneh" | 📝 (disket BTK) |
 | laun-pelan | pelan-pelan | "lalaunan" + "pelan" | 📝 (disket BTK) |
+| josjis | josjis | Jokes berulang yang sengaja overused dan tidak perlu nyambung; audio `Assets/audio/josjis/sfx_josjis.wav` (aturan 30 Des 2026) | 📝 |
 | nteu | nggak | "henteu" dipendekkan | 📝 (disket BTK) |
 
 **Rumus membuat kata baru:**
@@ -105,7 +106,8 @@ Kata bumbu untuk disisipkan ke kalimat Indonesia.
 ### 2.1 Kata ganti dan orang
 | VO | Subtitle | Catatan |
 |---|---|---|
-| maneh | kamu | Kata ganti utama POV penonton. Wajib di kalimat pertama |
+| you | kamu | **Kata ganti utama POV penonton (30 Des 2026).** Wajib di kalimat pertama |
+| ~~maneh~~ | kamu | Tidak dipakai lagi untuk menyapa penonton; tinggal sebagai nama tokoh Maneh dan di naskah lama |
 | aing | aku | Dipakai di penutup seri ("Besok aing bahas naon lagih?") |
 | urang | aku / kita | |
 | maraneh | kalian | |
@@ -175,7 +177,7 @@ Kata bumbu untuk disisipkan ke kalimat Indonesia.
 ### 2.6 Partikel (bumbu nada)
 | VO | Fungsi | Contoh |
 |---|---|---|
-| téh | penegas subjek | "Maneh téh di tengah weh." |
+| téh | penegas subjek | "You téh di tengah weh." |
 | mah | penegas/kontras | "Beropat mah teu aya tengahnyah." |
 | atuh | mendesak, "dong" | "Hiji deui, atuh." |
 | euy | seruan akrab | "Seueur euy." |
@@ -238,15 +240,29 @@ Kata yang muncul di komentar penonton:
 |---|---|---|
 | Penutup seri (sekarang) | "Besok aing bahas naon lagih?" | 🟡 sejak begadang (9 Des) |
 | Penutup seri (lama) | "Isukan urang bongkar naon deui?" | Arsip |
-| Pembuka POV | "Maneh lagi …" / "Kalau maneh …" | ✅ dipakai di video terbaik |
+| Pembuka POV | "You lagi …" / "Kalau you …" | 📝 sejak 30 Des 2026 |
+| Pembuka POV (lama) | "Maneh lagi …" / "Kalau maneh …" | Arsip, ✅ dipakai di video terbaik |
 
 Aturan channel: pembuka dan penutup seri selalu sama, tanpa teks hook.
 
 ---
 
-## 5. Kalimat Arab random yang sudah dipakai
+## 5. Kalimat Mandarin random absurd
 
-Supaya tidak terulang. Tambahkan setiap kali memakai kalimat baru.
+Aturan 30 Des 2026: kalimat random di VO memakai bahasa Mandarin yang artinya absurd, menggantikan bahasa Arab. Tulis Hanzi sederhana, pinyin bernada, cara baca, dan arti. Pakai kalimat Mandarin sungguhan, bukan bunyi tiruan, dan jangan menertawakan orang atau aksennya. Isi kolom Video begitu dipakai supaya tidak terulang.
+
+| Video | Mandarin | Pinyin | Cara baca kira-kira | Arti |
+|---|---|---|---|---|
+| murid les palsu | 冰箱在偷看我的作业 | Bīngxiāng zài tōukàn wǒ de zuòyè | Ping-siang cai thou-khan wo te cuo-ye | Kulkas sedang mengintip PR-ku |
+| modol sikap lilin (draf) | 我的拖鞋昨天结婚了 | Wǒ de tuōxié zuótiān jiéhūn le | Wo te thuo-sie cuo-thien cie-hun le | Sandalku kemarin menikah |
+| 🧪 belum dipakai | 那只鸭子欠我五块钱 | Nà zhī yāzi qiàn wǒ wǔ kuài qián | Na ce ya-ce chien wo wu khuai chien | Bebek itu berutang lima yuan kepadaku |
+| 🧪 belum dipakai | 西瓜今天不想上班 | Xīguā jīntiān bù xiǎng shàngbān | Si-kua cin-thien pu siang shang-pan | Semangka hari ini malas masuk kerja |
+| 🧪 belum dipakai | 请不要叫醒我的勺子 | Qǐng bú yào jiàoxǐng wǒ de sháozi | Ching pu yao ciao-sing wo te shao-ce | Tolong jangan bangunkan sendokku |
+| 🧪 belum dipakai | 香蕉不会骑摩托车 | Xiāngjiāo bú huì qí mótuōchē | Siang-ciao pu hui chi mo-thuo-che | Pisang tidak bisa naik motor |
+
+### 5.1 Arsip: kalimat Arab random (sampai 30 Des 2026)
+
+Tidak dipakai lagi untuk naskah baru. Artinya boleh jadi inspirasi, asal tidak diulang mentah.
 
 | Video | Arab | Cara baca | Arti |
 |---|---|---|---|
@@ -276,6 +292,7 @@ Supaya tidak terulang. Tambahkan setiap kali memakai kalimat baru.
 | disket BTK (final) | اَلطَّابِعَةُ لَا تَشْرَبُ الْقَهْوَةَ | Ath-thaabi'atu laa tasyrabul-qahwah | Printer tidak minum kopi |
 | tukang ledeng | اَلدَّلْوُ يُحِبُّ الْمُوسِيقَى | Ad-dalwu yuhibbul-muusiiqaa | Ember suka musik |
 | trio nyemil bel sekolah (final) | اَلْمِمْحَاةُ لَا تُحِبُّ يَوْمَ الِاثْنَيْنِ | Al-mimhaatu laa tuhibbu yaumal-itsnain | Penghapus tidak suka hari Senin |
+| siluman mie ayam | اَلسَّلَامُ عَلَيْكُمْ | As-salaamu 'alaykum | Salam; diucapkan siluman sebelum masuk telinga |
 | penghuni lemari (draf) | اَلثَّلَّاجَةُ لَا تَكْذِبُ | Ats-tsallaajatu laa takdzib | Kulkas tidak berbohong |
 
 Yang paling pas: kalimat sehari-hari yang remeh (pisang, kunci, sandal, kucing) dan kebetulan nyambung tipis dengan adegan (sandal hilang di pos ronda, kucing di kursi dekat jaket). Jangan memakai ayat, doa, atau kalimat ibadah.

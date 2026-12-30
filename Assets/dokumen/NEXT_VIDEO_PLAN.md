@@ -9,7 +9,15 @@ status: proposal — menunggu keputusan pemilik channel
 
 # Rencana video berikutnya (setelah sukses "Ketindihan")
 
-> **Update 28 Des 2026 (2):** 13 kasus kriminal nyata disimpan dan dibandingkan di [`bank-kasus-gelap.md`](bank-kasus-gelap.md). Belum ada yang dipilih.
+> **Update 30 Des 2026 (2):** draf naskah v1 + storyboard **`naskah/modol-sikap-lilin/`** (jalur **B2**, ±67 dtk, Gen Z fit 9/10), premis "boker sambil sikap lilin, jadi lilin beneran". Hook dari pemilik. Menunggu persetujuan dan rekaman VO; belum masuk urutan tayang. Jangan berdekatan dengan `video/siluman-mie-ayam/`.
+
+> **Update 30 Des 2026:** naskah final + VO 106,3 dtk + storyboard v1 (46 shot) **`video/murid-les-palsu/`** (jalur **A Edukasi**, kasus nyata Jung Yoo-jung, Gen Z fit 8/10), dipilih dari
+> [`bank-kasus-gelap.md`](bank-kasus-gelap.md). Storyboard disetujui 30 Des dan aset 3D selesai (`Assets/murid-les-palsu/assets/`). 46 shot sudah disusun dan ada video pratinjau gabungannya (SFX dan BGM sudah dibuat), belum render penuh, dan belum masuk urutan tayang. Jangan berdekatan dengan disket-btk, tukang-ledeng, atau dukun-as.
+
+> **Update 28 Des 2026 (3):** naskah final sesuai VO + storyboard **`video/siluman-mie-ayam/`** (jalur **B2**, 68,7 dtk, Gen Z fit 8/10), premis pemilik channel
+> "scroll TikTok pake bo'ol, kesurupan siluman mie ayam". Aset 3D sudah dibangun (`docs/ASET_3D.md`) dan 26 shot sudah disusun di `scenes/` (29 Des). Render penuh, subtitle, dan SFX selesai, sudah masuk Editor Video (30 Des). Tinggal BGM dan ekspor oleh pemilik. Tayang sesudah `video/trio-nyemil-bel-sekolah/`, jarak ≥3 hari.
+
+> **Update 28 Des 2026 (2):** 13 kasus kriminal nyata disimpan dan dibandingkan di [`bank-kasus-gelap.md`](bank-kasus-gelap.md). Yang dipilih: Jung Yoo-jung (30 Des).
 
 > **Update 28 Des 2026:** draf naskah v1 **`naskah/penghuni-lemari/`** (jalur **A Edukasi**, kasus nyata Jepang 2008, Gen Z fit 9/10), premis
 > "makanan hilang terus, padahal tinggal sendirian". **Disimpan** untuk dikerjakan nanti; belum ada storyboard dan belum masuk urutan tayang.
@@ -99,7 +107,7 @@ Jangan diproduksi dulu:
 Ketiganya berdurasi 72–83 dtk dan VO-nya sudah terkunci, jadi tidak perlu render ulang. Perbaiki di tahap edit:
 
 1. **Detik 0–2:** langsung kejadian di frame pertama, **tanpa teks hook** (aturan 17 Des 2026). Kalau shot pertama statis atau berupa establishing shot, mulai dari momen aksi, misalnya uang melayang, bola api muncul, atau pocong melompat.
-2. ~~Subtitle harus verbatim mengikuti VO.~~ **Diganti 9 Des 2026:** subtitle kata per kata ditulis bahasa Indonesia penuh (kecuali kalimat Arab dan INNAMAA SYUDUDUU!!), timing tetap dari alignment Whisper + `LISTEN_CHECK.md`. Lihat skill `anim-repo-director` aturan 8.
+2. ~~Subtitle harus verbatim mengikuti VO.~~ **Diganti 9 Des 2026:** subtitle kata per kata ditulis bahasa Indonesia penuh (kecuali kalimat Mandarin, dulu Arab, dan INNAMAA SYUDUDUU!!), timing tetap dari alignment Whisper + `LISTEN_CHECK.md`. Lihat skill `anim-repo-director` aturan 8.
 3. **Rapatkan jeda.** Buang semua jeda lebih dari 0,4 dtk di antara kalimat. Targetnya pengurangan 5–10 dtk tanpa memotong isi.
 4. **Beat "INNAMMAA SYUDUDU" cukup sekali.** Pocong dan tuyul punya dua beat reaksi, jadi pertimbangkan membuang beat kedua ("Maqoli inna…") kalau terasa menahan alur.
 5. **Penutup tuntas, tanpa janji Part 2** (aturan baru 1 Des 2026). Boleh label seri "Seri Hantu vs Sains #2" atau pertanyaan pemantik komentar, tapi jangan teks "Part 2: …?" atau "Next: …". Tidak perlu mengubah VO.

@@ -410,20 +410,46 @@ def A25():
     cahaya(t, 176, .9)
 
 
+HANTU = SA.ROOT / "assets/chr_hantu_mie/CHR_HantuMie.blend"
+
+
+def tiktok():
+    """Ganti gambar layar HP dengan tampilan aplikasi video pendek (scripts/gambar_tiktok.py)."""
+    im = bpy.data.images.load(str(SA.ROOT / "assets/props/textures/video_tiktok.png")); im.pack()
+    for m in O("HP_Layar").data.materials:
+        for q in m.node_tree.nodes:
+            if q.type == "TEX_IMAGE": q.image = im
+
+
 def A26():
-    kelas(-.52); kosongkan(1, 2, kol=(1, 2, 3, 4)); n = SA.panjang("S26"); X, Y = 0, -1.9
+    """Kepala sekolah menggulir HP raksasa dengan pantat: tiap usapan naik, video berganti."""
+    kelas(-.52); kosongkan(1, 2, kol=(1, 2, 3, 4)); n = SA.panjang("S26"); X, Y = 0, -2.62
     for o in bpy.data.objects:
         if o.name.startswith(("SET_Board_Stroke", "SET_Teacher", "SET_Desk_r2", "SET_Chair_r2")): o.hide_render = True
-    letak("SET_Chair_r2_c2_R", X, Y); O("SET_Chair_r2_c2_R").rotation_euler.z += math.pi
-    KA.load(KA.ASLI, "CHR_KepsekAsli"); KA.load(KA.ALAT, "PROP_HP", "PROP_LayarProyektor")
-    r = "KEPSEK_ASLI_Root"; taruh(r, (X, Y - .02, .10), (0, 0, 180)); O(r)["duduk"] = 1.; prop(r, "duduk", lambda t: 1.); F = (54, 80, 106)
-    G(r, ry=[K((1, 0), (44, 0), (54, 11), (68, 0), (80, -11), (94, 0), (106, 11), (120, 0))], lz=HIT(.02, 54, 80, 106, naik=6, turun=10))
-    prop(r, "mouth_open", lambda t: (.2 + .5 * abs(math.sin(t * .21))) * (8 < t < 118)); prop(r, "nasihat", K((1, .9), (120, .9), (132, 0))); prop(r, "angguk", K((120, 0), (146, 1))); prop(r, "lotot", K((146, 0), (154, 1))); prop(r, "geleng", K((120, 0), (146, .3))); prop(r, "kedip", lambda t: max(0, 1 - abs(t - 128) / 6))
-    ge = K((1, 0), (50, 0), (58, 1), (76, 1), (84, 2), (102, 2), (110, 3)); taruh("LAYAR_Root", (1.35, -2.75, 0), (0, 0, -78))
-    prop("LAYAR_Root", "geser", ge); O("HP_Root")["nyala"] = 1.; prop("HP_Root", "geser", ge); prop("HP_Root", "getar", K((48, 0), (54, 1), (112, 1), (118, 0)))
-    taruh("HP_Root", (X - .20, Y + .02, .50), (-62, 0, -90), 1.35)
-    t = V((X, Y + .10, 1.38)); SN.kamera("S26", t, -84, 2, 2.35, uv=(.36, .64), tembus=False); kam((1, {}), (118, dict(h=2.25)), (n, dict(h=2.05)))
-    cahaya(t, -84, .9); lampu((X - .45, Y, .50), (X, Y, .75), 2.2, (.4, .8, 1), .15)
+    KA.load(KA.ASLI, "CHR_KepsekAsli"); KA.load(KA.ALAT, "PROP_HP"); tiktok(); TIM = .38 * .85
+    SK = 12.4; YL = Y - .0058 * -SK; ZC = .1665 * SK / 2 + .02                                      # bidang layar di y = YL, menghadap +Y
+    taruh("HP_Root", (X, Y, ZC), (0, 0, 180), SK); O("HP_Root")["nyala"] = 1.
+    r = "KEPSEK_ASLI_Root"; U = ((54, 68), (80, 94), (106, 120), (143, 156))                          # usapan pada: scroll, TikTok, menggunakan, pantat
+    dk = K(*[(1, .95)] + [q for a, b in U for q in ((a, .95), (b, .28), (b + 11, .95))][:-1]); lepas = K(*[(1, 0)] + [q for a, b in U for q in ((b, 0), (b + 5, .10), (b + 11, 0))][:-2])
+    taruh(r, (X, YL, 0), (0, 0, 180)); prop(r, "duduk", dk); L_ = .20 * 1.62
+    O(r)["duduk"] = .6; O(r).rotation_euler.x = R(9); O(r).update_tag(); bpy.context.scene.frame_set(1); segar(); dg = bpy.context.evaluated_depsgraph_get(); yb = 9
+    for o in O(r).children_recursive:
+        if o.type == "MESH" and not o.hide_render:
+            e = o.evaluated_get(dg)
+            for c in e.bound_box:
+                q = e.matrix_world @ V(c)
+                if .42 < q.z < .80 and abs(q.x - X) < .4: yb = min(yb, q.y)
+    print("QA pantat", round(yb, 3), "layar", round(YL, 3)); O(r).location.y += YL - yb - .035
+    G(r, ly=lepas, lz=[lambda t: L_ * (dk(t) - (1 - math.cos(dk(t) * math.pi / 2)))], ry=[K(*[(1, 0)] + [q for a, b in U for q in ((a, 3), ((a + b) // 2, -5), (b, 3))])])
+    ge = K(*[(1, 0)] + [q for i, (a, b) in enumerate(U) for q in ((a + 2, i), (b + 1, i + 1))]); prop("HP_Root", "geser", ge); G("HP_Root", ry=[HIT(.9, *[a + 3 for a, b in U], naik=4, turun=12)])
+    prop(r, "mouth_open", lambda t: (.2 + .5 * abs(math.sin(t * .21))) * (8 < t < 160)); prop(r, "geleng", K((1, .5), (40, .5), (56, -.55), (124, -.55), (138, .55), (n, .55))); prop(r, "angguk", HIT(.35, *[b for a, b in U], naik=6, turun=10)); prop(r, "lotot", K((52, 0), (58, .7), (134, .4), (146, 1))); prop(r, "kedip", lambda t: max(0, 1 - abs(t - 40) / 6, 1 - abs(t - 132) / 6))
+    # jejak sentuhan di layar: cincin putih muncul di titik tempel dan ikut naik
+    cn = bpy.data.meshes.new("Sentuh"); m = bahan("SentuhPutih", (1, 1, 1), .5, 2.2, .75); RR, S_ = .36, 64
+    cn.from_pydata([((RR + w * .035) * V((math.cos(math.tau * i / S_), 0, math.sin(math.tau * i / S_)))) for i in range(S_) for w in (0, 1)], [], [(2 * i, 2 * i + 1, (2 * i + 3) % (2 * S_), (2 * i + 2) % (2 * S_)) for i in range(S_)]); cn.materials.append(m)
+    c = bpy.data.objects.new("Sentuh", cn); bpy.context.scene.collection.objects.link(c); c.location = (X, YL + .012, .60)
+    G(c, lz=lambda t: L_ * (.95 - dk(t)), s=K(*[(1, .001)] + [q for a, b in U for q in ((a - 2, .001), (a + 4, 1.1), (b, 1), (b + 6, .001))]))
+    t = V((X - .02, YL + .18, 1.42)); SN.kamera("S26", t, -122, 3, 2.75, uv=(.45, .60), tembus=False); kam((1, dict(h=2.8)), (118, dict(h=2.7)), (n, dict(h=2.5)))
+    cahaya(t, -122, .85)
 
 
 def A27():
@@ -440,21 +466,33 @@ def A27():
     for o in bpy.data.objects:
         if o.name.startswith("AirMata"): G(o, lz=K((1, 2.6), (W[0] + 5, 2.6), (W[1] + 4, 0)))
     remah(B + V((-.17, -.09, 0)), 194, 9, (-.37, -.45, .55), .5, (.005, .014), bahan_bel()); remah(B + V((.17, -.09, .02)), 197, 9, (.37, -.45, .55), .5, (.005, .014), bahan_bel())
-    KA.load(KA.ALAT, "PROP_HP", "PROP_Sumpit"); KA.load(KA.MIE, "CHR_MieAyam"); H = V((.08, -.62, .742))
-    taruh("HP_Root", H, (-90, 0, 12), 1.5); prop("HP_Root", "nyala", lambda t: 1.); prop("HP_Root", "portal", K((60, 0), (100, 1), (176, 1), (190, 0))); prop("HP_Root", "getar", K((1, 0), (20, 1), (120, 1), (130, 0))); prop("HP_Root", "geser", K((1, 0), (24, 0), (34, 1), (54, 1), (64, 2)))
-    G("HP_Root", s=K((180, 1), (192, .001)))
-    sc = .40; gm = dict(upperarm_L=(.5, -.9, -.1), forearm_L=(-.25, -1, .25), hand_L=(-.2, -1, .1), upperarm_R=(-.5, -.9, -.1), forearm_R=(.25, -1, .25), hand_R=(.2, -1, .1), head=(0, -.05, 1)); gd = dict(gm, upperarm_L=(.4, -.4, -.8), upperarm_R=(-.4, -.4, -.8))
-    r = O("MIE_Root"); r.scale = (sc,) * 3; q = (H.x, H.y + .06, H.z)
-    orang("MIE", loc=q, ganti=gm); orang_("MIE", (1, (), gd), (116, (), gd), (132, (), gm), (n, (), gm), loc=q, rz=0); r.scale = (sc,) * 3; segar()
-    G("MIE_Root", lz=K((1, -.78), (114, -.78), (134, .02), (142, 0), (166, 0), (184, -.80), e="s"), s=K((1, .001), (112, .001), (126, 1.08), (134, 1), (170, 1), (186, .001)))
-    for k, f in dict(mouth_open=lambda t: .5 * abs(math.sin(t * .2)) * (120 < t < 168), smile=lambda t: 1., worry=lambda t: 0., blink=lambda t: max(0, 1 - abs(t - 150) / 5), noodle_sway=lambda t: 1., noodle_shock=HIT(1, 134, naik=8, turun=20), steam=lambda t: 1.).items(): prop("MIE_Root", k, f)
-    # bel dijepit sumpit di depan mie ayam, lalu disodorkan ke titik gigit S01
-    P0 = V((H.x - .02, H.y - .26, H.z + .30)); bl = O("BEL_Root")
-    G(bl, lx=K((1, P0.x - B.x), (150, P0.x - B.x), (176, 0)), ly=K((1, P0.y - B.y), (150, P0.y - B.y), (176, 0)), lz=K((1, P0.z - B.z - .7), (114, P0.z - B.z - .7), (134, P0.z - B.z + .02), (150, P0.z - B.z), (176, 0)), s=K((1, .001), (112, .001), (130, .62), (150, .62), (176, 1)))
-    taruh("SUMPIT_Root", (0, 0, 0), (0, 0, 0), .9); c_ = .7071            # datang dari kanan atas, menjepit tebal bel (arah Y)
-    O("SUMPIT_Root").matrix_world = Matrix.Translation(B + V((.32, -.076, .32))) @ Matrix(((0, c_, c_), (1, 0, 0), (0, c_, -c_))).to_4x4() @ Matrix.Scale(.9, 4); prop("SUMPIT_Root", "jepit", lambda t: .55); segar(); tempel("SUMPIT_Root", "BEL_Root"); G("SUMPIT_Root", s=K((168, 1), (180, .001)))
-    hj = lampu(H + V((0, -.05, .06)), H + V((0, 0, 1)), 0, (.35, 1, .45), .12); AL.lapis(hj.data, "energy", -1, K((60, 0), (100, 3.5), (170, 3.5), (186, 0)), mutlak=True)
-    kam((1, dict(t=H + V((0, 0, .10)), az=-8, el=26, h=.95, uv=(.48, .58))), (96, dict(t=H + V((0, 0, .16)), az=-8, el=20, h=.92, uv=(.48, .56))), (134, dict(t=H + V((0, 0, .36)), az=-10, el=8, h=1.25, uv=(.50, .60))), (152, dict(t=H + V((0, 0, .38)), az=-10, el=7, h=1.25, uv=(.50, .60))), (180, dict(t=B, az=-12, el=3, h=1.37, uv=(.50, .64))), (n, dict(t=B, az=-12, el=3, h=1.36, uv=(.50, .64))))
+    KA.load(KA.ALAT, "PROP_HP"); KA.load(HANTU, "CHR_HantuMie"); tiktok(); H = V((.08, -.62, .742))
+    taruh("HP_Root", H, (-90, 0, 12), 1.5); prop("HP_Root", "nyala", lambda t: 1.); prop("HP_Root", "portal", K((56, 0), (76, 1), (170, 1), (184, 0))); prop("HP_Root", "getar", K((1, 0), (20, 1), (120, 1), (130, 0))); prop("HP_Root", "geser", K((1, 0), (24, 0), (34, 1), (44, 1), (54, 2)))
+    G("HP_Root", s=K((176, 1), (188, .001)))
+    # lampu kelas mati berkedip saat hantu keluar, menyala lagi sebelum sambungan ke S01
+    gl = lambda t: K((50, 1), (56, .25), (59, .8), (64, .10), (68, .35), (72, .075), (164, .075), (170, .5), (173, .2), (180, 1))(t)  # noqa: E731
+    for o in bpy.data.objects:
+        if o.type == "LIGHT" and o.data.animation_data and o.data.animation_data.drivers.find("energy"):      # lampu kelas berdriver: bekukan nilainya dulu
+            v = o.evaluated_get(bpy.context.evaluated_depsgraph_get()).data.energy; o.data.driver_remove("energy"); o.data.energy = v
+        if o.type == "LIGHT" and not o.name.startswith("HP_"): AL.lapis(o.data, "energy", -1, lambda t, e=o.data.energy: e * gl(t), mutlak=True)
+    w = bpy.context.scene.world.node_tree
+    for q in w.nodes:
+        if q.type == "BACKGROUND": AL.lapis(w, f'nodes["{q.name}"].inputs[1].default_value', -1, lambda t, e=q.inputs[1].default_value: e * max(.16, gl(t)), mutlak=True)
+    # hantu siluman mie ayam merangkak keluar: tangan dulu, rambut mie, lalu wajahnya terangkat ke kamera
+    sc = .50; q = V((H.x, H.y + .10, H.z))
+    P1 = dict(upperarm_L=(.35, -.25, .95), forearm_L=(.10, -.35, .95), hand_L=(0, -.9, .3), upperarm_R=(-.35, -.25, .95), forearm_R=(-.10, -.35, .95), hand_R=(0, -.9, .3), head=(0, -.85, .5), neck=(0, -.6, .8), spine=(0, -.1, 1))
+    P2 = dict(P1, upperarm_L=(.75, -.6, .1), forearm_L=(.25, -.75, -.35), hand_L=(0, -1, -.2), upperarm_R=(-.75, -.6, .1), forearm_R=(-.25, -.75, -.35), hand_R=(0, -1, -.2), head=(0, -.75, .65))
+    P3 = dict(P2, upperarm_R=(-.75, -.75, .25), forearm_R=(-.05, -1, .35), hand_R=(.1, -1, .1), upperarm_L=(.8, -.6, .15), forearm_L=(.15, -.9, .45), hand_L=(-.1, -1, .2), head=(.12, -.12, 1), neck=(0, -.3, 1))
+    orang("MIE", loc=q, ganti=P1); O("MIE_Root").scale = (sc,) * 3; orang_("MIE", (1, (), P1), (92, (), P1), (108, (), P2), (122, (), P2), (138, (), P3), (n, (), P3), loc=q, rz=0); O("MIE_Root").scale = (sc,) * 3; segar()
+    G("MIE_Root", lz=K((1, -.95), (74, -.95), (90, -.58), (98, -.56), (118, -.14), (138, .0), (160, .02), (176, -.95), e="s"), s=K((1, .001), (72, .001), (76, 1), (174, 1), (180, .001)), ly=K((118, 0), (150, -.05)), ry=[lambda t: 2.2 * math.sin(t * .9) * (76 < t < 118) + 1.2 * math.sin(t * .11)])
+    prop("MIE_Root", "menganga", K((1, 0), (122, 0), (140, 1), (160, 1), (170, .3))); prop("MIE_Root", "nyala", lambda t: K((1, 0), (118, 0), (134, 1))(t) * (.8 + .2 * math.sin(t * .8))); prop("MIE_Root", "goyang", lambda t: 1.); prop("MIE_Root", "steam", lambda t: 1.); prop("MIE_Root", "noodle_sway", lambda t: 1.)
+    # bel melayang di samping hantu, lalu disodorkan ke titik gigit S01
+    P0 = V((H.x + .27, H.y - .14, H.z + .34)); bl = O("BEL_Root")
+    G(bl, lx=K((1, P0.x - B.x), (154, P0.x - B.x), (177, 0)), ly=K((1, P0.y - B.y), (154, P0.y - B.y), (177, 0)), lz=[K((1, P0.z - B.z - .5), (126, P0.z - B.z - .5), (146, P0.z - B.z), (154, P0.z - B.z), (177, 0))], s=K((1, .001), (126, .001), (142, .34), (154, .34), (177, 1)))
+    hj = lampu(H + V((0, -.10, .03)), H + V((0, .06, .6)), 0, (.30, 1, .40), .14); AL.lapis(hj.data, "energy", -1, lambda t: K((56, 0), (78, 5), (166, 5), (182, 0))(t) * (.85 + .15 * math.sin(t * 1.1)), mutlak=True)
+    bk = lampu(H + V((.5, .9, 1.0)), H + V((0, .1, .5)), 0, (.45, .65, 1), .5); AL.lapis(bk.data, "energy", -1, K((66, 0), (84, 22), (166, 22), (180, 0)), mutlak=True)
+    dp = lampu(H + V((-.5, -1.1, .7)), H + V((0, .1, .5)), 0, (.70, .85, 1), .5); AL.lapis(dp.data, "energy", -1, K((112, 0), (136, 4.5), (164, 4.5), (180, 0)), mutlak=True)
+    kam((1, dict(t=H + V((0, 0, .10)), az=-8, el=26, h=.95, uv=(.48, .58))), (70, dict(t=H + V((0, 0, .14)), az=-8, el=20, h=.95, uv=(.48, .56))), (118, dict(t=H + V((0, 0, .40)), az=-8, el=4, h=1.45, uv=(.46, .60))), (156, dict(t=H + V((0, -.02, .52)), az=-6, el=-3, h=1.20, uv=(.45, .62))), (180, dict(t=B, az=-12, el=3, h=1.37, uv=(.50, .64))), (n, dict(t=B, az=-12, el=3, h=1.36, uv=(.50, .64))))
 
 
 def _geser(f, d):

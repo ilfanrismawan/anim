@@ -1,0 +1,61 @@
+no,mulai_dtk,kata_vo,nama,file,dB_terhadap_vo,gain
+1,0.187,scroll TikTok,swipe_layar,sfx_01_swipe_layar.mp3,-11,0.32950
+2,0.987,scroll TikTok,swipe_layar,sfx_02_swipe_layar.mp3,-11,0.32950
+3,1.787,scroll TikTok,swipe_layar,sfx_03_swipe_layar.mp3,-11,0.32950
+4,3.250,kesurupan,mie_basah,sfx_04_mie_basah.mp3,-13,0.09457
+5,4.935,(jeda),josjis,sfx_05_josjis.mp3,-3,0.58937
+6,5.600,dialami,rantai_gembok,sfx_06_rantai_gembok.mp3,-13,0.38191
+7,7.210,(jeda),josjis,sfx_07_josjis.mp3,-3,0.58937
+8,9.167,jempolnya,papan_libur,sfx_08_papan_libur.mp3,-11,0.40419
+9,10.333,Garut,tetes_kuah,sfx_09_tetes_kuah.mp3,-13,0.13181
+10,11.856,tiga kali geser,swipe_layar,sfx_10_swipe_layar.mp3,-10,0.36970
+11,12.333,tiga kali geser,swipe_layar,sfx_11_swipe_layar.mp3,-10,0.36970
+12,12.809,tiga kali geser,swipe_layar,sfx_12_swipe_layar.mp3,-10,0.36970
+13,13.067,geser,portal_dengung,sfx_13_portal_dengung.mp3,-17,0.05177
+14,13.883,ceker,ceker_keluar,sfx_14_ceker_keluar.mp3,-9,0.16107
+15,14.583,keluar dari HP,jantung,sfx_15_jantung.mp3,-13,0.40419
+16,15.340,(jeda),josjis,sfx_16_josjis.mp3,-3,0.58937
+17,15.633,masuk lewat telinga,langkah_mie,sfx_17_langkah_mie.mp3,-17,0.05968
+18,16.083,masuk lewat telinga,langkah_mie,sfx_18_langkah_mie.mp3,-17,0.05968
+19,16.533,masuk lewat telinga,langkah_mie,sfx_19_langkah_mie.mp3,-17,0.05968
+20,16.983,masuk lewat telinga,langkah_mie,sfx_20_langkah_mie.mp3,-17,0.05968
+21,17.967,sandalnya,sandal_ditaruh,sfx_21_sandal_ditaruh.mp3,-9,0.40419
+22,20.967,salam,tersedot_masuk,sfx_22_tersedot_masuk.mp3,-10,0.33910
+23,22.650,keluar mie,mie_keluar,sfx_23_mie_keluar.mp3,-11,0.11905
+24,24.650,jadi kuah,tetes_kuah,sfx_24_tetes_kuah.mp3,-11,0.16593
+25,25.933,panik,langkah_ribut,sfx_25_langkah_ribut.mp3,-13,0.24147
+26,29.433,pesan satu,mangkok_denting,sfx_26_mangkok_denting.mp3,-11,0.26444
+27,31.040,(jeda),josjis,sfx_27_josjis.mp3,-3,0.58937
+28,32.100,lampu,saklar,sfx_28_saklar.mp3,-15,0.30733
+29,32.250,lampu,saklar,sfx_29_saklar.mp3,-15,0.30733
+30,32.400,lampu,saklar,sfx_30_saklar.mp3,-15,0.30733
+31,32.900,lampu,saklar,sfx_31_saklar.mp3,-15,0.30733
+32,33.167,mati,lampu_padam,sfx_32_lampu_padam.mp3,-7,0.40419
+33,33.400,latar malam,jangkrik,sfx_33_jangkrik.mp3,-27,0.02547
+34,34.117,melayang,angin,sfx_34_angin.mp3,-13,0.08604
+35,35.750,matanya merah,mata_menyala,sfx_35_mata_menyala.mp3,-16,0.40419
+36,39.450,latar malam,jangkrik,sfx_36_jangkrik.mp3,-27,0.02555
+37,39.500,Sambalnya,napas_hantu,sfx_37_napas_hantu.mp3,-15,0.06741
+38,40.967,dipisah,klik_pulpen,sfx_38_klik_pulpen.mp3,-10,0.40419
+39,43.250,garam,garam_jatuh,sfx_39_garam_jatuh.mp3,-10,0.40419
+40,44.367,kuahnya,seruput_mie,sfx_40_seruput_mie.mp3,-11,0.30222
+41,47.817,Pak Wowo,asap_kuping,sfx_41_asap_kuping.mp3,-17,0.04619
+42,49.967,Silumannya,tangan_keluar,sfx_42_tangan_keluar.mp3,-13,0.09457
+43,50.400,struk,printer_struk,sfx_43_printer_struk.mp3,-12,0.12469
+44,52.100,checkout,tombol_checkout,sfx_44_tombol_checkout.mp3,-11,0.40419
+45,52.850,checkout,tombol_checkout,sfx_45_tombol_checkout.mp3,-10,0.40419
+46,53.600,checkout,tombol_checkout,sfx_46_tombol_checkout.mp3,-9,0.40419
+47,54.350,checkout,tombol_checkout,sfx_47_tombol_checkout.mp3,-8,0.40419
+48,55.633,empat puluh mangkok,mangkok_berantai,sfx_48_mangkok_berantai.mp3,-12,0.17273
+49,57.730,(jeda),josjis,sfx_49_josjis.mp3,-3,0.58937
+50,59.283,Deyan Bonteng,badan_jatuh,sfx_50_badan_jatuh.mp3,-8,0.33695
+51,59.750,lebih susah,ngorok,sfx_51_ngorok.mp3,-14,0.13763
+52,63.983,Kata Deyan,tepuk_bahu,sfx_52_tepuk_bahu.mp3,-13,0.32191
+53,64.217,Kata Deyan,tepuk_bahu,sfx_53_tepuk_bahu.mp3,-13,0.32191
+54,64.367,uang kamu,mie_layu,sfx_54_mie_layu.mp3,-10,0.12233
+55,65.133,Besoknya,ayam_jago,sfx_55_ayam_jago.mp3,-16,0.05446
+56,65.287,silumannya,swipe_layar,sfx_56_swipe_layar.mp3,-11,0.32950
+57,66.087,silumannya,swipe_layar,sfx_57_swipe_layar.mp3,-11,0.32950
+58,66.250,kesurupan,deyan_keluar,sfx_58_deyan_keluar.mp3,-12,0.10610
+59,67.317,Deyan Bonteng,tepuk_bahu,sfx_59_tepuk_bahu.mp3,-14,0.28691
+60,67.817,Deyan Bonteng,tepuk_bahu,sfx_60_tepuk_bahu.mp3,-14,0.28691

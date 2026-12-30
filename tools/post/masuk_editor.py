@@ -25,7 +25,7 @@ from kit import Proyek, baca_ass, baca_srt, periksa, susun_baris, tulis_utuh
 
 REPO = Path(__file__).resolve().parents[2]
 KERJA = "postproduction/editor"
-ARAB = re.compile(r"[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufeff]")
+ARAB = re.compile(r"[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufeff\u3000-\u303f\u3400-\u9fff\uff00-\uffef]")   # Arab (project lama) dan Hanzi (sejak 30 Des 2026)
 SUARA = {".mp3", ".wav", ".m4a"}
 
 
@@ -106,7 +106,7 @@ def baca_teks(ho):
     kata, kartu = [], []
     for a, z, t in baca_srt(srt):
         m = ARAB.search(t)
-        if m:                                                # kartu Arab: tulisan Arab lalu cara bacanya
+        if m:                                                # kartu Arab/Mandarin: tulisan asli lalu cara bacanya
             i = max(j for j, h in enumerate(t) if ARAB.match(h)) + 1
             while i < len(t) and not t[i].isalnum() and t[i] not in "'‘’ʿʾ\"(":
                 i += 1
@@ -237,10 +237,10 @@ def masukkan(A, shot=None, vo=None, timpa=False, teks_baru=False):
         if lama:
             cad = pp / "cadangan_editor" / time.strftime("%Y%m%d-%H%M%S")
             cad.mkdir(parents=True)
-            for n in ("proyek.json", "potongan.json", "pengaturan_audio.json", "gaya_subtitle.json"):
+            for n in ("proyek.json", "potongan.json", "pengaturan_audio.json", "pengaturan_gambar.json", "gaya_subtitle.json"):
                 if (pp / n).exists():
                     shutil.copy2(pp / n, cad / n)
-            for n in ("potongan.json", "pengaturan_audio.json", "gaya_subtitle.json"):
+            for n in ("potongan.json", "pengaturan_audio.json", "pengaturan_gambar.json", "gaya_subtitle.json"):
                 (pp / n).unlink(missing_ok=True)
             catatan.append(f"Project lama dicadangkan di {cad.relative_to(A).as_posix()}")
         tulis_sfx(kerja, rows, ho)

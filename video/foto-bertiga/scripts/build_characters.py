@@ -184,7 +184,8 @@ def build_face(P, hp, col, m, girl=False):
         b.scale = (0.85, 0.5, 1.0)
         tag(b, P, "ketawa")
     tag(S(f"{P}_Mouth_Ketawa", (0, head_surface_y(0, 0.118, 0.012), 0.118), (0.055, 0.014, 0.034), m["mouthdark"], hp, col, 1), P, "ketawa")
-    tag(S(f"{P}_Teeth_Ketawa", (0, head_surface_y(0, 0.138, 0.006), 0.138), (0.040, 0.008, 0.009), m["eyewhite"], hp, col, 1), P, "ketawa")
+    if P not in ("JULE", "JULEK", "ASEP"):  # keputusan pemilik 29 Des 2026: Jule & Asep tanpa gigi
+        tag(S(f"{P}_Teeth_Ketawa", (0, head_surface_y(0, 0.138, 0.006), 0.138), (0.040, 0.008, 0.009), m["eyewhite"], hp, col, 1), P, "ketawa")
     tag(S(f"{P}_Tongue_Ketawa", (0, head_surface_y(0, 0.100, 0.008), 0.100), (0.026, 0.009, 0.012), m["tongue"], hp, col, 1), P, "ketawa")
 
     # --- marah / ngabangus: beads, brows angled down-in, wide shouting mouth

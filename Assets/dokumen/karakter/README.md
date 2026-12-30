@@ -53,7 +53,7 @@ Tanda:
 ### Maneh ✅
 | | |
 |---|---|
-| Fungsi | Wakil penonton (VO menyebut "maneh" atau "kamu"). Pelaku setiap aksi di tangga "tapi… → jadi…" |
+| Fungsi | Wakil penonton (VO menyebut "you"; nama tokohnya tetap Maneh). Pelaku setiap aksi di tangga "tapi… → jadi…" |
 | Visual | Remaja clay, hoodie, headset. Toggle: kantung mata begadang (`eyebag1/2/3`), seragam sekolah |
 | Bentuk lain | **Kepala mangkok mie ayam** (rambut mi, hoodie toska, kolor kotak-kotak). Dipakai di mie-ayam dan ban-stum ("hamil") |
 | Kepribadian | Si ikut-ikutan: parnoan tapi tetap ikut, solusinya makin absurd. Tanpa masa lalu pribadi. Lihat [kepribadian.md](kepribadian.md) |
@@ -95,7 +95,7 @@ Tanda:
 | | |
 |---|---|
 | Peran di circle | **Si tidur duluan.** Tumbang jam sembilan, bisa tidur di mana saja |
-| Ciri khas | ✅ **Aturan tetap (20 Des 2026): kalau Abel ada di video, kalimat Arab random keluar dari igauannya** (setengah tidur, lalu tidur lagi). Kalimat itu jadi punya alasan muncul tanpa terasa tempelan. Kalau Abel tidak tampil, kalimat Arab boleh diucapkan tokoh lain, tetap dengan jarak dari beat INNAMAA |
+| Ciri khas | ✅ **Aturan tetap (20 Des 2026): kalau Abel ada di video, kalimat Mandarin random absurd (sebelum 30 Des 2026: Arab) keluar dari igauannya** (setengah tidur, lalu tidur lagi). Kalimat itu jadi punya alasan muncul tanpa terasa tempelan. Kalau Abel tidak tampil, kalimat Mandarin boleh diucapkan tokoh lain, tetap dengan jarak dari beat INNAMAA |
 | Status | ✅ Anak SMA. Ngeyel, selalu penasaran, masalah mengikuti ke mana pun |
 | Jago, tapi… | ✅ Bisa apa saja saat tidur, tapi begitu bangun tidak becus dan tidak ingat apa-apa |
 | Kepribadian | ✅ Penakut heboh; selalu benar tapi tidak pernah didengar (27 Des 2026). Gehunya lebih berani daripada dia 📝. Lihat [kepribadian.md](kepribadian.md) |
@@ -120,7 +120,7 @@ Dibuat 22 Des 2026, belum dipakai di video. ✅ Dari pemilik channel: nama, **ma
 | Ciri visual (1) | 📝 Dompet dirantai dan digembok, selalu dipegang. Tanda pengenal tambahan: dua irisan bonteng di dahi (`masker`), sisa lalap warung yang dia pakai ulang jadi masker |
 | Kepribadian | 📝 Dulu paling royal, jadi kikir setelah nalangin patungan yang tidak pernah dibayar; pelit uang, royal tenaga. Lihat [kepribadian.md](kepribadian.md) |
 | Kebiasaan (1) | 📝 Menghindari patungan dengan alasan yang makin absurd: "besok ya", dompet hilang, sampai pura-pura tidur dengan bonteng di mata |
-| Kalimat khas (1) | 📝 **"Pake duit maneh heula."** Subtitle: "Pakai uang kamu dulu." |
+| Kalimat khas (1) | 📝 **"Pake duit you heula."** Subtitle: "Pakai uang kamu dulu." |
 | Batasan | Leluconnya soal kikirnya, bukan menghina badannya. Kikirnya tidak dikaitkan dengan suku atau daerah. Almamater tanpa nama atau logo kampus asli. Bonteng tidak jadi lelucon jorok |
 | Aset | `Assets/characters/deyan_bonteng/CHR_Deyan_Bonteng.blend`, QA `tools/karakter/render_deyan_qa.py`, gambar `Assets/characters/deyan_bonteng/contact.png` |
 | Kontrol `DEYAN_Root` | `blink` (default .25), `smile`, `mouth_open`, `brow_up`, `look_x/y`, `masker` (0 di dahi, 1 di mata), `hp` dan `dompet` (1 tampil, 0 sembunyi; sembunyikan dompet di pose selain Dompet) |
@@ -175,7 +175,8 @@ Want, need, dan cacat Pak Wowo, Sundel, Kunti, dan Kuyang ada di [kepribadian.md
 | **Kkajhe** | Nama petinju Indonesia, dipakai sebagai lelucon nama ("kapasitas Kkajhe", "konter pulsa listrik Thor milik Kkajhe") | `video/kalo-maneh-hamil-ban-stum/assets/kkajhe/CHR_Kkajhe_Doom.blend` | Ejaan **Kkajhe**. Orang nyata, jadi cukup tampil sebagai nama atau tulisan dan kostum generik, tanpa meniru wajah atau sosoknya |
 | **Sundel Baddie** | Hantu bergaya baddie tapi tetap seram (melati, helm bogo, senyum creepy) | ✅ **Default: v2** (streetwear, lubang tembus), `video/kalo-maneh-hamil-ban-stum/assets/sundel_baddie_v2/CHR_Sundel_Baddie.blend`. v1 (`video/ketika-maneh-jadi-mie-ayam/assets/sundel_baddie/`) hanya arsip episode mie ayam | Tidak sensual |
 | **Kunti Baddie** | Kuntilanak dengan outfit paling niat se-tongkrongan arwah. Palet monokrom mutiara, ketawa "hihihi" | `video/ketika-maneh-jadi-mie-ayam/assets/kunti_baddie/CHR_Kunti_Baddie.blend` | Palet sengaja dibedakan dari Sundel |
-| **Kuyang Introvert** 📝 | Kuyang (kepala terbang) yang tetap pakai tudung hoodie walau tanpa badan, headset, poni nutup mata kanan, mata sayu. Ususnya megang HP. Gag: hantu yang malas keluar, mending scroll | `Assets/characters/kuyang_introvert/CHR_Kuyang_Introvert.blend` (dibuat 21 Des 2026; build `tools/karakter/build_kuyang_introvert.py`, QA `tools/karakter/render_kuyang_qa.py`) | Kontrol `KUYANG_Root`: `blink` (default .4 sayu), `look_x/y`, `awkward`, `sweat`, `glow` (organ menyala). Pose `KUYANG_POSE_MainHP` (default), `KUYANG_POSE_Netral`, `KUYANG_POSE_Sembunyi`. Organ clay pastel tanpa darah. Sudah di `CHR_Seri.blend` (21 Des 2026), belum dipakai di video. Kepalanya lebih kecil dari kepala tokoh chibi lain; skala saat tampil bersama. Naskah lama dihapus 26 Des 2026, menunggu dibuat ulang; jangan ditampilkan lucu sebelum titik balik (fase 3 dari empat fase, 26 Des 2026). Badannya hanya gundukan selimut + hoodie. Hubungan dengan trio 📝: [`cerita_dan_universe.md`](../../../naskah/kuyang-introvert/cerita_dan_universe.md) |
+| **Kuyang Introvert** 📝 | Kuyang (kepala terbang) yang tetap pakai tudung hoodie walau tanpa badan, headset, poni nutup mata kanan, mata sayu. Ususnya megang HP. Gag: hantu yang malas keluar, mending scroll. **Sifat baru 30 Des 2026** ✅: tenang, gelap, jujur, tidak pernah mengaku peduli ([kepribadian.md](kepribadian.md) bagian 3) | `Assets/characters/kuyang_introvert/CHR_Kuyang_Introvert.blend` (dibuat 21 Des 2026; build `tools/karakter/build_kuyang_introvert.py`, QA `tools/karakter/render_kuyang_qa.py`) | Kontrol `KUYANG_Root`: `blink` (default .4 sayu), `look_x/y`, `awkward`, `sweat`, `glow` (organ menyala). Pose `KUYANG_POSE_MainHP` (default), `KUYANG_POSE_Netral`, `KUYANG_POSE_Sembunyi`. Organ clay pastel tanpa darah. Sudah di `CHR_Seri.blend` (21 Des 2026), belum dipakai di video. Kepalanya lebih kecil dari kepala tokoh chibi lain; skala saat tampil bersama. Naskah lama dihapus 26 Des 2026, menunggu dibuat ulang; jangan ditampilkan lucu sebelum titik balik (fase 3 dari empat fase, 26 Des 2026). Badannya hanya gundukan selimut + hoodie. Hubungan dengan trio 📝: [`cerita_dan_universe.md`](../../../naskah/kuyang-introvert/cerita_dan_universe.md) |
+| **Jurig Beringin** 📝 | Sosok akar beringin ±3,1 m bermata kosong; melongo ke korban, mau ngemukbang trio, lalu pergi sambil tersinggung ("Aduan…") | `video/tahun-baru-beringin/assets/chr_jurig/CHR_JurigBeringin.blend` (dibuat 28 Des 2026) | Kontrol `JURIG_Root`: `kobar` (api di badan), `bangkit`, `melongo`, `mukbang`, `mata`, `alis`. Belum di `CHR_Seri.blend` |
 | **Pak Guru / Guru BK** | Korban kilas, otoritas sekolah | `video/kalo-maneh-hamil-ban-stum/assets/guru_bk/CHR_GuruBK.blend` (bisa juga turunan PNS Streamer) | |
 | **Mang Ujang** | Penjaga sekolah | belum ada aset (dicatat di azab-apantat) | |
 | **Dajjal bocil** | Anak SD kartun bermata satu yang mendorong ban stum | `video/kalo-maneh-hamil-ban-stum/assets/dajjal_bocil/CHR_Dajjal_Bocil.blend` | Tanpa tulisan atau simbol agama. Wajah lucu, mata coklat biasa |
@@ -209,7 +210,7 @@ Pemicu share implisit (60–80% durasi): pakai tokoh yang perannya paling dikena
 Sudah diputuskan (20 Des 2026):
 - Maneh manusia sebagai default, Maneh mie ayam untuk episode khusus.
 - Sundel Baddie default: v2.
-- Kalimat Arab random selalu dari igauan Abel kalau Abel tampil.
+- Kalimat random selalu dari igauan Abel kalau Abel tampil (bahasa Mandarin sejak 30 Des 2026, sebelumnya Arab).
 - Jule punya dua versi di library: blonde (`CHR_jule`) dan kerudung (`CHR_jule_kerudung`, prefix `JULEK`).
 - Abel Gehu kanonik: versi 3 (kaos gehu + gehu hidup di tangan).
 - Semua tokoh kanonik disatukan ke satu library `Assets/characters/CHR_Seri.blend`, dan video baru mengambil tokoh dari sana, bukan dari folder video lama.
@@ -221,12 +222,13 @@ Sudah diputuskan (24 Des 2026):
 
 Sudah diputuskan (27 Des 2026):
 - Asep Stum bukan streamer; itu peran Deyan. Asep gegabah, penantang, teledor, dan pembawa masalah yang membuat masalah jauh lebih besar.
+- Jule dan Asep Stum **tanpa gigi** (29 Des 2026): objek `*_Teeth_Ketawa` dihapus dari library dan file sumbernya, karena giginya melayang di atas bibir saat ekspresi `ketawa`. Jangan ditambahkan lagi. Pengecualian: versi batu nisan, yang gigi rontoknya bagian dari cerita.
 - Nama asli Jule: Junaedi Lembur, sering diejek "Jujur Lieur". Di naskah tetap ditulis "Jule" saja.
 - Aset Jule untuk video baru: versi **kerudung** (`CHR_jule_kerudung`, prefix `JULEK`), bukan blonde.
 
 Masih terbuka:
 1. Kalimat khas Jule sudah dipilih: **"Sakali again."** Masih terbuka: kalimat kedua Jule untuk mitos ("Kacenah…"?) dan kalimat khas Asep Stum ("Kenaha aing deui?"?). Lihat bagian 2a.
-2. Kalimat khas Deyan Bonteng ("Pake duit maneh heula."): usulan, menunggu persetujuan. Perannya sebagai mahasiswa KKN yang super kikir sudah diputuskan 22 Des 2026.
+2. Kalimat khas Deyan Bonteng ("Pake duit you heula."): usulan, menunggu persetujuan. Perannya sebagai mahasiswa KKN yang super kikir sudah diputuskan 22 Des 2026.
 3. Kepribadian baru semua tokoh (24 Des 2026) di [kepribadian.md](kepribadian.md): want/need, luka, keyakinan keliru, garis batas, dan rahasia bertanda 📝, menunggu persetujuan.
 
 ## 6. Cara mengukur

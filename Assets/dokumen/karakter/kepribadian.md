@@ -1,6 +1,6 @@
 # Kepribadian tokoh seri
 
-Dibuat 24 Des 2026. File ini mengatur **isi kepala tokoh**: sifat, kebiasaan, luka, keinginan, pilihan, dan arc. Desain visual, aset, dan casting tetap di [README.md](README.md). Versi bible sebelumnya: [arsip/README_2026-12-22.md](arsip/README_2026-12-22.md). **Sifat trio diubah 27 Des 2026**; versi sebelumnya: [arsip/kepribadian_2026-12-26.md](arsip/kepribadian_2026-12-26.md).
+Dibuat 24 Des 2026. File ini mengatur **isi kepala tokoh**: sifat, kebiasaan, luka, keinginan, pilihan, dan arc. Desain visual, aset, dan casting tetap di [README.md](README.md). Versi bible sebelumnya: [arsip/README_2026-12-22.md](arsip/README_2026-12-22.md). **Sifat trio diubah 27 Des 2026**; versi sebelumnya: [arsip/kepribadian_2026-12-26.md](arsip/kepribadian_2026-12-26.md). **Sifat Kuy diubah 30 Des 2026**; versi sebelumnya: [arsip/kepribadian_2026-12-30.md](arsip/kepribadian_2026-12-30.md).
 
 Tanda:
 - 🎬 terlihat di video atau rekaman VO
@@ -111,7 +111,7 @@ Aturan pakai:
 - **Satu tokoh jadi fokus per video.** Cacat dua lainnya cukup muncul sekilas atau tidak sama sekali.
 - **Tokohnya tidak sadar.** Asep yakin bautnya "emang lebihan ti pabrik".
 - **Keahliannya tidak boleh membereskan cerita begitu saja.** Setiap pertolongan harus menimbulkan harga baru.
-- **Abel:** keahliannya hanya urusan sehari-hari. **Jangan mirip Zenitsu** (*Demon Slayer*): Abel sudah berkaus kuning dan penakut, jadi dia tidak pernah bertarung atau menyelamatkan orang saat tidur. Kalau pingsan karena takut, dia **cuma mengigau Arab**; keahliannya tidak muncul. Igauan Arabnya tetap random dan tidak menjadi petunjuk.
+- **Abel:** keahliannya hanya urusan sehari-hari. **Jangan mirip Zenitsu** (*Demon Slayer*): Abel sudah berkaus kuning dan penakut, jadi dia tidak pernah bertarung atau menyelamatkan orang saat tidur. Kalau pingsan karena takut, dia **cuma mengigau Mandarin**; keahliannya tidak muncul. Igauan Mandarinnya tetap random dan tidak menjadi petunjuk.
 - **Jule:** peringatan yang benar dia bantah, hoax buatannya sendiri dia percaya. Saat percaya pun dia menantang, bukan kabur.
 
 Contoh kalau disatukan (terkunci di sekolah malam-malam): Jule mengarang ada hantu supaya satpam membukakan pintu → satpamnya kabur dan Jule ikut percaya → Asep membetulkan kuncinya, sisa satu baut → baut itu milik pintu gudang yang menahan sesuatu → Abel sudah di luar, jalan sambil tidur lewat gerbang yang tidak pernah dikunci.
@@ -213,19 +213,19 @@ Latar alaminya: kelas, kantin, kerja kelompok, pulang sekolah, menginap, mabar. 
 | Takut | Hampir semuanya. Paling takut: ditinggal sendirian |
 | Garis batas | Gehu tidak boleh dimakan, dan pintunya tidak dikunci untuk teman |
 | Rahasia | Dia curiga melakukan sesuatu saat tidur (bangun-bangun tangannya kena oli), tapi malas mencari tahu |
-| Saat terdesak | ✅ Menjerit, memeluk kaki teman, lalu pingsan dan mengigau Arab. Kalau tidurnya yang terancam (HP 1% 🎬), dia nekat dengan cara paling ngaco |
+| Saat terdesak | ✅ Menjerit, memeluk kaki teman, lalu pingsan dan mengigau Mandarin. Kalau tidurnya yang terancam (HP 1% 🎬), dia nekat dengan cara paling ngaco |
 | Pilihan khas | Kabur sendiri, atau tetap menarik temannya sambil menangis |
 | Arc default | Tetap. Arc penuh: naik |
 
 **Kebiasaan:**
 - Tidur di tempat dan posisi mana pun, tapi gehu selalu tegak.
-- Mengigau kalimat Arab random, lalu tidur lagi (aturan tetap ✅). Kalimatnya **tetap random**; jangan dijadikan petunjuk atau ramalan.
+- Mengigau kalimat Mandarin random absurd (sebelum 30 Des 2026: Arab), lalu tidur lagi (aturan tetap ✅). Kalimatnya **tetap random**; jangan dijadikan petunjuk atau ramalan.
 - Menjerit tepat sebelum hal buruk terjadi, dan selalu terlambat sedetik ("Tong dijawab. TONG DI—").
 - Tetap tumbang jam sembilan kalau keadaannya aman; tidurnya memang dari dulu begitu.
 
 **Gehu = keberanian Abel.** Abel menjerit, gehunya yang melotot ke arah hantu atau menunjuk jalan keluar. Gehunya selalu lebih berani daripada orangnya.
 
-**Beda dari versi 24 Des:** dulu Abel paling tenang dan menghindar lewat tidur. Sekarang dia paling ribut dan paling takut. Yang tetap: tidur duluan, igauan Arab, dan gehu di tangan.
+**Beda dari versi 24 Des:** dulu Abel paling tenang dan menghindar lewat tidur. Sekarang dia paling ribut dan paling takut. Yang tetap: tidur duluan, igauan (sekarang bahasa Mandarin), dan gehu di tangan.
 
 ### Deyan Bonteng: streamer kikir yang tidak laku
 
@@ -242,7 +242,7 @@ Latar alaminya: kelas, kantin, kerja kelompok, pulang sekolah, menginap, mabar. 
 | Cacat | ✅ Kikir dan memaksa. Donasi tidak pernah dianggap cukup: seribu ditanya "mana saginih wungkul?", sepuluh ribu ditanya "nu kadua iraha?" 📝 |
 | Kekuatan | Paling cepat minta maaf dan tidak gengsi 📄 (desa-anu: selamat karena minta maaf). Ingat semua hal sampai detail |
 | Kontradiksi | Pelit uang, royal tenaga: disuruh mendorong mobil mogok langsung berangkat, diminta dua ribu untuk parkir langsung pura-pura tidur |
-| Takut | Angka penonton turun dari 1 ke 0, dan kalimat "pake uang maneh dulu ya" |
+| Takut | Angka penonton turun dari 1 ke 0, dan kalimat "pake uang you dulu ya" |
 | Garis batas | Memaksa dan merengek, tapi tidak pernah menipu atau mencuri. Uang yang dia temukan pasti dia kembalikan, walau tangannya gemetar |
 | Rahasia | Dompet bergembok itu berisi catatan utang teman-temannya, bukan uang. Penonton tetapnya cuma satu, dan itu akun keduanya sendiri |
 | Saat terdesak | Alasannya bertingkat: "besok ya" → dompet hilang → pura-pura tidur dengan bonteng di mata |
@@ -256,7 +256,7 @@ Latar alaminya: kelas, kantin, kerja kelompok, pulang sekolah, menginap, mabar. 
 - Kalau orang lain yang minta patungan, sinyalnya mendadak "putus-putus".
 - Meraba gembok dompet setiap mendengar kata "patungan", "iuran", atau "urunan".
 - Memakai barang sampai fungsi ketiga (lalap jadi masker, masker jadi penutup mata).
-- "Pake duit maneh heula." 📝 adalah kalimat yang paling dia takuti dari orang lain, dan dia sendiri yang mengucapkannya.
+- "Pake duit you heula." 📝 adalah kalimat yang paling dia takuti dari orang lain, dan dia sendiri yang mengucapkannya.
 
 **Donate vs aturan tanpa CTA:** Deyan hanya menagih **tokoh lain atau penonton stream-nya di dalam cerita**. Dia tidak menatap kamera lalu meminta penonton TikTok kita donate, like, atau follow. Tampilkan overlay stream-nya (penonton: 1) supaya jelas itu bagian cerita. Pakai istilah umum, tanpa nomor rekening, QR, atau nama platform.
 
@@ -290,11 +290,26 @@ Cukup lima lapis. Jangan didalami melebihi tokoh inti.
 | **Pak Wowo** | Dituruti sekali saja tanpa harus teriak | Menunjukkan peduli tanpa marah | Pernah melihat orang melanggar pantangan dan memilih diam, lalu menyesal. "Kalau pelan, nggak ada yang dengar" | Marahnya memuncak sebelum penjelasannya selesai, jadi peringatannya malah tidak didengar | Selalu memberi peringatan lebih dulu 🎬. Tetap menagih iuran di keadaan segenting apa pun 🎬 |
 | **Sundel Baddie** | Dikagumi, bukan cuma ditakuti | Berhenti mencari pengakuan dari orang yang lari | Dandan niat, orang pertama yang melihat langsung pingsan. "Berarti kurang niat" | Tersinggung kalau penampilannya tidak dikomentari | Tidak mengejar orang yang memuji dengan jujur; yang bohong dikejar |
 | **Kunti Baddie** | Jadi yang paling dibicarakan di tongkrongan arwah | Tampil tanpa harus sempurna | Tawanya pernah fals di depan arwah lain. "Kalau nggak sempurna, mending nggak muncul" | Perfeksionis, sering telat menakuti karena belum siap | "Hihihi" yang rapi = pamer. "Hihihi" yang putus-putus = dia gugup |
-| **Kuyang Introvert (Kuy)** | Punya teman tanpa harus ketemu | Ditemani tanpa mengambil apa pun dari orang itu | Setiap kali muncul utuh, orang bubar. "Lewat chat saja, lebih aman buat semua" | Tidak pernah bilang keberatan sampai semuanya terlambat | Selalu sopan. **Makin sopan ketikannya, makin berbahaya** 📄 |
+| **Kuyang Introvert (Kuy)** ✅ | Dibiarkan tenang | Mengakui bahwa dia peduli pada trio | "Terikat sama orang itu merepotkan. Mereka cepat mati" | Tidak pernah mengaku peduli. Alasannya selalu dibuat dingin | Selalu sopan. **Makin sopan ketikannya, makin berbahaya** 📄 |
 
 **Kuy dan trio SMA** (26 Des 2026): naskah v1 dan v2 dihapus dan akan dibuat ulang pemilik channel, jadi kejadian lamanya (Kuy memakai badan Asep) bukan kanon lagi. ✅ Hubungannya berjalan dalam empat fase, dari teror sampai berteman; Kuy baru boleh tampil lucu setelah titik balik (fase 3). Lengkapnya: [cerita_dan_universe.md](../../../naskah/kuyang-introvert/cerita_dan_universe.md).
 
-**Kuy: jarang ngomong, sekalinya ngomong dark joke** ✅ (26 Des 2026)
+**Kuy: sifat baru** ✅ (30 Des 2026, menggantikan Kuy yang pemalu dan takut ditinggal)
+
+> **Tenang, gelap, dan jujur. Memang lebih suka sendiri, tapi tidak pernah benar-benar pergi.**
+
+Acuan rasa: Wednesday Addams (serial Netflix). Yang diambil ketenangan dan humor datarnya; **jangan menyalin kalimatnya, dan jangan mengambil sikap sombong, suka menghina, atau selalu menangnya.**
+
+- **Alasan introvert:** manusia terlalu berisik. Trio ini anehnya bisa dia tahan, dan dia sendiri tidak mau menjelaskan kenapa.
+- **Tenang di situasi kacau:** semua orang heboh, dia mengetik satu kalimat pendek. Makin heboh yang lain, makin terasa diamnya.
+- **Hal gelap itu biasa:** dia bingung kenapa orang takut.
+- **Pengamat teliti:** hafal posisi tidur, detak jantung, dan kebiasaan tiap orang.
+- **Peduli lewat tindakan:** tidak pernah diucapkan. Kalau ketahuan, dia memberi alasan dingin. "Kuy, you sayang kita, nya?" → "Nggak. Aku cuma sudah hafal nama kalian. Repot kalau harus ganti."
+- **Kalau keberatan atau ditolak:** diam, menatap tanpa berkedip, lalu satu kalimat datar. Dia tidak kabur dan tidak lagi mengetik "gapapa kok".
+- **Kelemahan lucu:** tidak berkutik kalau dipeluk, dipuji, atau diajak video call. Hanya di momen ini kontrol `awkward`, `sweat`, dan pose `KUYANG_POSE_Sembunyi` dipakai, dan baru boleh mulai fase 3.
+- **Tidak "disembuhkan" jadi ekstrovert.** Yang lucu situasinya, bukan orang introvertnya.
+
+**Kuy: jarang ngomong, sekalinya ngomong dark joke** ✅ (26 Des 2026, tetap berlaku)
 
 - **Sifat:** paling diam di grup. Sekalinya muncul, isinya satu kalimat gelap yang datar dan sopan. **Dia tidak merasa sedang bercanda**, dia cuma menjawab jujur. "Ngomong" di sini berarti **mengetik di chat**; aturan kanon bahwa dia tidak pernah bicara tetap berlaku.
 - **Pola:** yang lain ribut → Kuy diam lama → satu kalimat pendek → hening ±1 detik → Kuy diam lagi. Yang lain ketawa dulu, baru sadar itu mungkin bukan jokes. Tidak dijelaskan, dan Kuy tidak ikut ketawa.
@@ -333,8 +348,8 @@ Lelucon dan konflik paling mudah keluar dari dua keyakinan keliru yang bertabrak
 | **Deyan × Jule** | Jule mengajak patungan supaya orang kumpul, Deyan kabur | Satu-satunya orang yang membuat "sakali again" berhenti |
 | **Deyan × Abel** | Dua-duanya tidur saat ditagih. Satu pura-pura, satu sungguhan | Tidak ada yang bisa membedakan |
 | **Deyan × trio SMA** | Dia lebih tua dan merasa paling dewasa, tapi trio itu yang lebih laku | Masalah yang mengikuti trio jadi bahan konten buat Deyan, sampai masalahnya pindah ke dia |
-| **Kuy × Jule** 📝 | Jule tidak sengaja memasukkan Kuy ke grup karena salah ketik nomor | Sama-sama takut ditinggal. Jule mau semua kumpul, Kuy cukup semua online |
-| **Kuy × Asep** 📝 | Asep ingin "membereskan" Kuy yang tidak punya badan, tanpa diminta | Asep tidak pernah bertanya dulu, Kuy tidak pernah bilang keberatan |
+| **Kuy × Jule** 📝 | Jule tidak sengaja memasukkan Kuy ke grup karena salah ketik nomor | Jule terlalu lengket, Kuy terlalu dingin. Jule mau semua kumpul, Kuy mau tenang, tapi Kuy tidak pernah keluar dari grup |
+| **Kuy × Asep** 📝 | Asep ingin "membereskan" Kuy yang tidak punya badan, tanpa diminta | Asep tidak pernah bertanya dulu. Kuy cuma menatap dan mengetik satu kalimat datar, dan Asep mengiranya izin |
 | **Kuy × Abel** 📝 | Sama-sama meninggalkan badan tiap malam: Abel lewat tidur, Kuy betulan | Abel membiarkan Kuy duduk di sebelahnya tanpa bertanya, dan itu garis batas Kuy |
 | **Pak Wowo × Asep** | Pak Wowo memperingatkan, Asep melanggar 🎬 | Makin keras peringatannya, makin menarik buat Asep |
 | **Indung × semua** | Semua anak mendadak sopan | Status paling tinggi di dunia seri |

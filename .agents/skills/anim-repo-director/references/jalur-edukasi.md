@@ -21,9 +21,9 @@ Aturan umum di `SKILL.md` (bagian 3 dan 4) tetap berlaku. File ini menambahkan a
 Nomor merujuk ke SKILL.md.
 
 - **No. 12 Jawaban ditahan ≥70% durasi.** Nama fenomena, penjelasan inti, dan kalimat "itu bukan hantu" tidak boleh muncul sebelum 70%.
-- **No. 13 Tangga "tapi… → jadi…"** minimal 4 siklus. Mekanisme diubah jadi aksi dengan penonton sebagai pelaku ("maneh, si otak, pencet tombol darurat"). Pakai analogi benda harian.
+- **No. 13 Tangga "tapi… → jadi…"** minimal 4 siklus. Mekanisme diubah jadi aksi dengan penonton sebagai pelaku ("you, si otak, pencet tombol darurat"). Pakai analogi benda harian.
 - **No. 15 Angka dan nama sumber tidak dibacakan.** Taruh di caption / komentar tersemat.
-- **No. 18 Kadar bahasa:** kalimat mekanisme memakai bahasa Indonesia sehari-hari; Sunda untuk "maneh", reaksi, punchline.
+- **No. 18 Kadar bahasa:** kalimat mekanisme memakai bahasa Indonesia sehari-hari; "you" untuk menyapa penonton, Sunda untuk reaksi dan punchline.
 - **No. 24 Penjelasan berupa aksi**, maksimal ±6 dtk tanpa kejadian baru, tanpa daftar teori.
 - **No. 25 Tutup ±10 dtk setelah jawaban.**
 - **Gambar like tiap 6–10 dtk** (peta like 20 Des 2026): penjelasan sains dibungkus gambar absurd spesifik ("bagian gerak di otak hobinya nyontek, kek budak nyalin PR sebelum bel"). Video edukasi tanpa punchline absurd hanya dapat like di pembuka.
@@ -34,7 +34,7 @@ Nomor merujuk ke SKILL.md.
 - Tulis: "Video ini membahas ___ dan menjawab ___ (jawaban sains)."
 - **Jembatan cerita → sains:** wajib ada kalimat yang menghubungkan kejadian di cerita dengan penjelasannya (contoh: "Tapi anehnya… Kenaha bisa kitu?").
 - **Akurasi:** cek tiap kalimat penjelasan terhadap `claims.json`. Tandai klaim `qualified` yang perlu dibuka sebelum naskah dikunci.
-- Tabel posisi beat: jawaban (%), INNAMAA (%), Arab, pemicu share, penutup.
+- Tabel posisi beat: jawaban (%), INNAMAA (%), Mandarin, pemicu share, penutup.
 
 ## 5. Caption
 - Satu kalimat situasi + hashtag. Sumber ditaruh di komentar tersemat ("Sumber: Penulis Tahun, Jurnal").

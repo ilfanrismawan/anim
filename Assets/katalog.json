@@ -236,6 +236,46 @@
 "jenis": "audio"
 },
 {
+"file": "audio/josjis/SUMBER.md",
+"jenis": "dokumen"
+},
+{
+"file": "audio/josjis/josjis.wav",
+"jenis": "audio"
+},
+{
+"file": "audio/josjis/josjis_arka_asli.wav",
+"jenis": "audio"
+},
+{
+"file": "audio/josjis/josjis_arka_unduhan.mp3",
+"jenis": "audio"
+},
+{
+"file": "audio/josjis/josjis_beruntun.wav",
+"jenis": "audio"
+},
+{
+"file": "audio/josjis/josjis_cadangan.wav",
+"jenis": "audio"
+},
+{
+"file": "audio/josjis/sfx_josjis.wav",
+"jenis": "audio"
+},
+{
+"file": "audio/josjis/sfx_josjis_berat.wav",
+"jenis": "audio"
+},
+{
+"file": "audio/josjis/sfx_josjis_bulat.wav",
+"jenis": "audio"
+},
+{
+"file": "audio/josjis/vokal_penuh_tanpa_musik.wav",
+"jenis": "audio"
+},
+{
 "file": "audio/sfx_cc0/SUMBER.md",
 "jenis": "dokumen"
 },
@@ -277,6 +317,10 @@
 },
 {
 "file": "audio/sfx_cc0/jantung.mp3",
+"jenis": "audio"
+},
+{
+"file": "audio/sfx_cc0/kereta_lego.mp3",
 "jenis": "audio"
 },
 {
@@ -328,11 +372,23 @@
 "jenis": "audio"
 },
 {
+"file": "audio/sfx_cc0/piring_goyang.mp3",
+"jenis": "audio"
+},
+{
+"file": "audio/sfx_cc0/printer_struk.mp3",
+"jenis": "audio"
+},
+{
 "file": "audio/sfx_cc0/pukul.mp3",
 "jenis": "audio"
 },
 {
 "file": "audio/sfx_cc0/saklar.mp3",
+"jenis": "audio"
+},
+{
+"file": "audio/sfx_cc0/sedotan.mp3",
 "jenis": "audio"
 },
 {
@@ -761,6 +817,14 @@
 },
 {
 "file": "bgm/Akademi Tengah Malam.wav",
+"jenis": "audio"
+},
+{
+"file": "bgm/The Crooked Waltz (1) - selesai.mp3",
+"jenis": "audio"
+},
+{
+"file": "bgm/The Crooked Waltz (1) - selesai.wav",
 "jenis": "audio"
 },
 {
@@ -3125,6 +3189,10 @@
 },
 {
 "file": "dokumen/karakter/arsip/kepribadian_2026-12-27.md",
+"jenis": "dokumen"
+},
+{
+"file": "dokumen/karakter/arsip/kepribadian_2026-12-30.md",
 "jenis": "dokumen"
 },
 {
@@ -10436,6 +10504,162 @@
 "jenis": "audio"
 },
 {
+"file": "murid-les-palsu/assets/CHR_muridlespalsu.blend",
+"jenis": "model 3D"
+},
+{
+"file": "murid-les-palsu/assets/PROP_muridlespalsu.blend",
+"jenis": "model 3D"
+},
+{
+"file": "murid-les-palsu/assets/README.md",
+"jenis": "dokumen"
+},
+{
+"file": "murid-les-palsu/assets/SET_dalam_taksi.blend",
+"jenis": "model 3D"
+},
+{
+"file": "murid-les-palsu/assets/SET_jalan_malam.blend",
+"jenis": "model 3D"
+},
+{
+"file": "murid-les-palsu/assets/SET_jembatan_malam.blend",
+"jenis": "model 3D"
+},
+{
+"file": "murid-les-palsu/assets/SET_kamar_les.blend",
+"jenis": "model 3D"
+},
+{
+"file": "murid-les-palsu/assets/SET_ruang_makan.blend",
+"jenis": "model 3D"
+},
+{
+"file": "murid-les-palsu/assets/VEH_muridlespalsu.blend",
+"jenis": "model 3D"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/argo.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/buku_inggris.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/catatan_periksa.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_1.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_2.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_3_ketik.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_4.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_5.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_6.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_7_ketik.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_8.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_ibu.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_massal.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_rumah.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/chat_tinggal.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/daftar_chat.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/daftar_kepala.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/hp_mati.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/hp_telepon.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/interkom_murid.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/kalender_24.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/kalender_25.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/kalender_26.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/kalender_dasbor.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/label_bekas.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/label_map.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/profil_bunga.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/profil_kosong.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/assets/tex/ui/spion.png",
+"jenis": "gambar"
+},
+{
+"file": "murid-les-palsu/vo/vo_murid_les_palsu.mp3",
+"jenis": "audio"
+},
+{
 "file": "ngaca-peuting/assets/ASSET_neuro.blend",
 "jenis": "model 3D"
 },
@@ -11296,6 +11520,118 @@
 "jenis": "audio"
 },
 {
+"file": "siluman-mie-ayam/assets/chr_deyan/CHR_Deyan_Siluman.blend",
+"jenis": "model 3D"
+},
+{
+"file": "siluman-mie-ayam/assets/chr_hantu/CHR_HantuMie_Siluman.blend",
+"jenis": "model 3D"
+},
+{
+"file": "siluman-mie-ayam/assets/chr_teman/CHR_TemanKKN.blend",
+"jenis": "model 3D"
+},
+{
+"file": "siluman-mie-ayam/assets/props/PROP_Liburan.blend",
+"jenis": "model 3D"
+},
+{
+"file": "siluman-mie-ayam/assets/props/PROP_Siluman.blend",
+"jenis": "model 3D"
+},
+{
+"file": "siluman-mie-ayam/assets/props/textures/keranjang.png",
+"jenis": "gambar"
+},
+{
+"file": "siluman-mie-ayam/assets/props/textures/struk.png",
+"jenis": "gambar"
+},
+{
+"file": "siluman-mie-ayam/assets/props/textures/video_tiktok.png",
+"jenis": "gambar"
+},
+{
+"file": "siluman-mie-ayam/sfx/daftar.csv",
+"jenis": "dokumen"
+},
+{
+"file": "siluman-mie-ayam/sfx/garam_jatuh.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/kereta_mainan.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/klik_pulpen.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/langkah_ribut.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/mangkok_berantai.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/mangkok_denting.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/mie_basah.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/mie_layu.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/napas_hantu.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/printer_struk.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/rantai_gembok.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/sandal_ditaruh.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/seruput_mie.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/swipe_layar.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/tetes_kuah.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/sfx/tombol_checkout.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/vo/vo.mp3",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/vo/vo_bulat.wav",
+"jenis": "audio"
+},
+{
+"file": "siluman-mie-ayam/vo/vo_bulat_jernih.wav",
+"jenis": "audio"
+},
+{
 "file": "sticker-langganan/karakter_lineup.png",
 "jenis": "gambar"
 },
@@ -11696,6 +12032,74 @@
 "jenis": "gambar"
 },
 {
+"file": "tahun-baru-beringin/assets/chr_abel/CHR_Abel_TahunBaru.blend",
+"jenis": "model 3D"
+},
+{
+"file": "tahun-baru-beringin/assets/chr_jurig/CHR_JurigBeringin.blend",
+"jenis": "model 3D"
+},
+{
+"file": "tahun-baru-beringin/assets/fx/FX_KembangApi.blend",
+"jenis": "model 3D"
+},
+{
+"file": "tahun-baru-beringin/assets/props/PROP_AkarCengkeram.blend",
+"jenis": "model 3D"
+},
+{
+"file": "tahun-baru-beringin/assets/props/PROP_NisanTrio.blend",
+"jenis": "model 3D"
+},
+{
+"file": "tahun-baru-beringin/assets/props/PROP_TahunBaru.blend",
+"jenis": "model 3D"
+},
+{
+"file": "tahun-baru-beringin/assets/sets/SET_Beringin.blend",
+"jenis": "model 3D"
+},
+{
+"file": "tahun-baru-beringin/assets/textures/hp_0000.png",
+"jenis": "gambar"
+},
+{
+"file": "tahun-baru-beringin/assets/textures/hp_2359.png",
+"jenis": "gambar"
+},
+{
+"file": "tahun-baru-beringin/assets/textures/label_kembangapi.png",
+"jenis": "gambar"
+},
+{
+"file": "tahun-baru-beringin/assets/textures/label_korek.png",
+"jenis": "gambar"
+},
+{
+"file": "tahun-baru-beringin/assets/textures/papan_larangan.png",
+"jenis": "gambar"
+},
+{
+"file": "tahun-baru-beringin/assets/textures/spanduk.png",
+"jenis": "gambar"
+},
+{
+"file": "tahun-baru-beringin/vo/vo_baris23_popolongoan.mp3",
+"jenis": "audio"
+},
+{
+"file": "tahun-baru-beringin/vo/vo_tahun_baru_asli.mp3",
+"jenis": "audio"
+},
+{
+"file": "tahun-baru-beringin/vo/voice over.mp3",
+"jenis": "audio"
+},
+{
+"file": "tahun-baru-beringin/vo/voice_over_sebelum_eq.mp3",
+"jenis": "audio"
+},
+{
 "file": "tidur-duluan/assets/SET_tidur.blend",
 "jenis": "model 3D"
 },
@@ -11916,6 +12320,10 @@
 "jenis": "model 3D"
 },
 {
+"file": "trio-nyemil-bel-sekolah/assets/chr_hantu_mie/CHR_HantuMie.blend",
+"jenis": "model 3D"
+},
+{
 "file": "trio-nyemil-bel-sekolah/assets/chr_kepsek_asli/CHR_KepsekAsli.blend",
 "jenis": "model 3D"
 },
@@ -11944,12 +12352,40 @@
 "jenis": "gambar"
 },
 {
+"file": "trio-nyemil-bel-sekolah/assets/props/textures/video_tiktok.png",
+"jenis": "gambar"
+},
+{
 "file": "trio-nyemil-bel-sekolah/assets/sets/SET_RuangKepsek.blend",
 "jenis": "model 3D"
 },
 {
 "file": "trio-nyemil-bel-sekolah/vo/vo.mp3",
 "jenis": "audio"
+},
+{
+"file": "trio-nyemil-bel-sekolah/vo/vo_bekok.mp3",
+"jenis": "audio"
+},
+{
+"file": "trio-nyemil-bel-sekolah/vo/vo_bekok_rapat.mp3",
+"jenis": "audio"
+},
+{
+"file": "trio-nyemil-bel-sekolah/vo/contoh-suara/contoh_1_utama_18dtk.wav",
+"jenis": "audio"
+},
+{
+"file": "trio-nyemil-bel-sekolah/vo/contoh-suara/contoh_2_mengalir_11dtk.wav",
+"jenis": "audio"
+},
+{
+"file": "trio-nyemil-bel-sekolah/vo/contoh-suara/contoh_3_penutup_8dtk.wav",
+"jenis": "audio"
+},
+{
+"file": "trio-nyemil-bel-sekolah/vo/contoh-suara/teks.txt",
+"jenis": "dokumen"
 },
 {
 "file": "tukang-ledeng/assets/CHR_tukangledeng.blend",

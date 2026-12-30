@@ -127,7 +127,7 @@ Aturan:
   `focus_object` wajib dikunci ke subjek.
 
 **Tinggi & sudut kamera bercerita:**
-- **Eye level** (setinggi mata tokoh): netral, relatable. Default untuk POV orang kedua "maneh".
+- **Eye level** (setinggi mata tokoh): netral, relatable. Default untuk POV orang kedua "you".
 - **Low angle** (kamera di bawah, menengadah): kuat/mengancam → hantu, tokoh yang mendominasi.
 - **High angle** (dari atas, menunduk): lemah/terancam/kecil → korban, tokoh di kasur jam 3 pagi.
 - **Overhead / top-down:** pola, meja, kasur, orang tidur; bagus untuk transisi.
@@ -223,7 +223,7 @@ Yang paling menarik mata, berurutan: **wajah/mata → paling terang → kontras 
 - Tokoh relatable di MCU sepertiga, objek/mekanisme di titik sepertiga yang berlawanan.
 - Macro: objek kunci di titik sepertiga atas, latar gelap bersih.
 
-**POV orang kedua ("maneh"):** kamera setinggi mata (±1,1 m duduk, ±1,55 m berdiri), lensa 24–28mm,
+**POV orang kedua ("you"):** kamera setinggi mata (±1,1 m duduk, ±1,55 m berdiri), lensa 24–28mm,
 tangan/HP di foreground sepertiga bawah (di atas pita subtitle), sedikit handheld.
 
 ---

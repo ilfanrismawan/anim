@@ -1,0 +1,416 @@
+[
+ {
+  "shot": "S01",
+  "start": 0.0,
+  "end": 1.48,
+  "frame_start": 1,
+  "frame_end": 89,
+  "vo": "Ini kasus nyata,",
+  "subtitle": "Ini kasus nyata,"
+ },
+ {
+  "shot": "S02",
+  "start": 1.48,
+  "end": 3.02,
+  "frame_start": 90,
+  "frame_end": 181,
+  "vo": "di Busan, Korea,",
+  "subtitle": "di Busan, Korea,"
+ },
+ {
+  "shot": "S03",
+  "start": 3.02,
+  "end": 5.199,
+  "frame_start": 182,
+  "frame_end": 312,
+  "vo": "tahun 2023.",
+  "subtitle": "tahun 2023."
+ },
+ {
+  "shot": "S04",
+  "start": 5.199,
+  "end": 8.559,
+  "frame_start": 313,
+  "frame_end": 514,
+  "vo": "You teh sopir taksi, lagi narik tengah malem.",
+  "subtitle": "Kamu sopir taksi, lagi narik tengah malam."
+ },
+ {
+  "shot": "S05",
+  "start": 8.559,
+  "end": 11.659,
+  "frame_start": 515,
+  "frame_end": 700,
+  "vo": "si Dia minta dianterkin ke pingir sungai.",
+  "subtitle": "Dia minta diantar ke pinggir sungai."
+ },
+ {
+  "shot": "S06",
+  "start": 11.659,
+  "end": 13.946,
+  "frame_start": 701,
+  "frame_end": 837,
+  "vo": "Koper penumpang you bocor.",
+  "subtitle": "Koper penumpangmu bocor."
+ },
+ {
+  "shot": "S07",
+  "start": 13.946,
+  "end": 15.964,
+  "frame_start": 838,
+  "frame_end": 958,
+  "vo": "Tangan you jadi basah.",
+  "subtitle": "Tanganmu jadi basah."
+ },
+ {
+  "shot": "S08",
+  "start": 15.964,
+  "end": 17.424,
+  "frame_start": 959,
+  "frame_end": 1045,
+  "vo": "You kira teh cai.",
+  "subtitle": "Kamu kira air."
+ },
+ {
+  "shot": "S09",
+  "start": 17.424,
+  "end": 20.803,
+  "frame_start": 1046,
+  "frame_end": 1248,
+  "vo": "Tapi pas kena lampu, warnanyah beureum.",
+  "subtitle": "Tapi pas kena lampu, warnanya merah."
+ },
+ {
+  "shot": "S10",
+  "start": 20.803,
+  "end": 24.243,
+  "frame_start": 1249,
+  "frame_end": 1455,
+  "vo": "Padahal yang punya koper cuma awewe, nyorangan.",
+  "subtitle": "Padahal yang punya koper cuma cewek, sendirian."
+ },
+ {
+  "shot": "S11",
+  "start": 24.243,
+  "end": 26.083,
+  "frame_start": 1456,
+  "frame_end": 1565,
+  "vo": "Kadeuleunyah sih mau liburan.",
+  "subtitle": "Kelihatannya sih mau liburan."
+ },
+ {
+  "shot": "S12",
+  "start": 26.083,
+  "end": 28.593,
+  "frame_start": 1566,
+  "frame_end": 1716,
+  "vo": "Tapi turunnyah di semak-semak.",
+  "subtitle": "Tapi turunnya di semak-semak."
+ },
+ {
+  "shot": "S13",
+  "start": 28.593,
+  "end": 30.693,
+  "frame_start": 1717,
+  "frame_end": 1842,
+  "vo": "Jadi you telepon pulici.",
+  "subtitle": "Jadi kamu telepon polisi."
+ },
+ {
+  "shot": "S14",
+  "start": 30.693,
+  "end": 33.54,
+  "frame_start": 1843,
+  "frame_end": 2012,
+  "vo": "Keisukkan harinyah, dia ketangkep.",
+  "subtitle": "Besok harinya, dia tertangkap."
+ },
+ {
+  "shot": "S15",
+  "start": 33.54,
+  "end": 35.61,
+  "frame_start": 2013,
+  "frame_end": 2137,
+  "vo": "Bīngxiāng zài tōukàn wǒ de zuòyè!",
+  "subtitle": "冰箱在偷看我的作业"
+ },
+ {
+  "shot": "S16",
+  "start": 35.61,
+  "end": 36.89,
+  "frame_start": 2138,
+  "frame_end": 2213,
+  "vo": "Tapi si dia bilang:",
+  "subtitle": "Tapi dia bilang:"
+ },
+ {
+  "shot": "S17",
+  "start": 36.89,
+  "end": 39.61,
+  "frame_start": 2214,
+  "frame_end": 2377,
+  "vo": "\"Bukan aing. Aing cuma memindahkeun.\"",
+  "subtitle": "\"Bukan aku. Aku cuma memindahkan.\""
+ },
+ {
+  "shot": "S18",
+  "start": 39.61,
+  "end": 41.84,
+  "frame_start": 2378,
+  "frame_end": 2510,
+  "vo": "Padahal korbannyah guru les.",
+  "subtitle": "Padahal korbannya guru les."
+ },
+ {
+  "shot": "S19",
+  "start": 41.84,
+  "end": 43.39,
+  "frame_start": 2511,
+  "frame_end": 2603,
+  "vo": "Jeung dua hari sebelumnyah,",
+  "subtitle": "Dan dua hari sebelumnya,"
+ },
+ {
+  "shot": "S20",
+  "start": 43.39,
+  "end": 45.85,
+  "frame_start": 2604,
+  "frame_end": 2751,
+  "vo": "guru ini dapat chat dari seorang indung.",
+  "subtitle": "guru ini dapat chat dari seorang ibu."
+ },
+ {
+  "shot": "S21",
+  "start": 45.85,
+  "end": 48.85,
+  "frame_start": 2752,
+  "frame_end": 2931,
+  "vo": "Anaknya kelas tilu SMP, butuh les Inggris.",
+  "subtitle": "Anaknya kelas tiga SMP, butuh les Inggris."
+ },
+ {
+  "shot": "S22",
+  "start": 48.85,
+  "end": 51.01,
+  "frame_start": 2932,
+  "frame_end": 3061,
+  "vo": "Gurunyah menolak, kejauhan.",
+  "subtitle": "Gurunya menolak, kejauhan."
+ },
+ {
+  "shot": "S23",
+  "start": 51.01,
+  "end": 55.34,
+  "frame_start": 3062,
+  "frame_end": 3320,
+  "vo": "Tapi si indung-indung ini tuh memohon: coba sekali again aja dulu.",
+  "subtitle": "Tapi si ibu ini memohon: coba sekali lagi aja dulu."
+ },
+ {
+  "shot": "S24",
+  "start": 55.34,
+  "end": 57.44,
+  "frame_start": 3321,
+  "frame_end": 3446,
+  "vo": "Jadi weh gurunyah ngaheu'euhkeun.",
+  "subtitle": "Jadi gurunya mengiyakan."
+ },
+ {
+  "shot": "S25",
+  "start": 57.44,
+  "end": 58.93,
+  "frame_start": 3447,
+  "frame_end": 3536,
+  "vo": "Terus muridnyah dateng,",
+  "subtitle": "Terus muridnya datang,"
+ },
+ {
+  "shot": "S26",
+  "start": 58.93,
+  "end": 60.96,
+  "frame_start": 3537,
+  "frame_end": 3658,
+  "vo": "sorangan, pake saragam.",
+  "subtitle": "sendirian, pakai seragam."
+ },
+ {
+  "shot": "S27",
+  "start": 60.96,
+  "end": 64.45,
+  "frame_start": 3659,
+  "frame_end": 3867,
+  "vo": "Tapi pas diselidiki, yang dichat bukan cuma guru ini.",
+  "subtitle": "Tapi pas diselidiki, yang dichat bukan cuma guru ini."
+ },
+ {
+  "shot": "S28",
+  "start": 64.45,
+  "end": 66.0,
+  "frame_start": 3868,
+  "frame_end": 3960,
+  "vo": "INNAMAA SYUDUDUU!!",
+  "subtitle": "INNAMAA SYUDUDUU!!"
+ },
+ {
+  "shot": "S29",
+  "start": 66.0,
+  "end": 67.9,
+  "frame_start": 3961,
+  "frame_end": 4074,
+  "vo": "Ada lima puluh empat guru.",
+  "subtitle": "Ada lima puluh empat guru."
+ },
+ {
+  "shot": "S30",
+  "start": 67.9,
+  "end": 70.29,
+  "frame_start": 4075,
+  "frame_end": 4217,
+  "vo": "Terus ditanyaan: \"Tinggal sorangan?",
+  "subtitle": "Terus ditanyain: \"Tinggal sendirian?"
+ },
+ {
+  "shot": "S31",
+  "start": 70.29,
+  "end": 71.78,
+  "frame_start": 4218,
+  "frame_end": 4307,
+  "vo": "Lesnya bisa di rumah you?\"",
+  "subtitle": "Lesnya bisa di rumah kamu?\""
+ },
+ {
+  "shot": "S32",
+  "start": 71.78,
+  "end": 75.73,
+  "frame_start": 4308,
+  "frame_end": 4544,
+  "vo": "Padahal chatnya biasa banget. Kayak indung you lagi nyari guru les.",
+  "subtitle": "Padahal chatnya biasa banget. Kayak ibu kamu lagi nyari guru les."
+ },
+ {
+  "shot": "S33",
+  "start": 75.73,
+  "end": 77.73,
+  "frame_start": 4545,
+  "frame_end": 4664,
+  "vo": "Jadi, siapa indung ini?",
+  "subtitle": "Jadi, siapa ibu ini?"
+ },
+ {
+  "shot": "S34",
+  "start": 77.73,
+  "end": 79.46,
+  "frame_start": 4665,
+  "frame_end": 4768,
+  "vo": "Indungnyah nggak pernah aya.",
+  "subtitle": "Ibunya nggak pernah ada."
+ },
+ {
+  "shot": "S35",
+  "start": 79.46,
+  "end": 81.01,
+  "frame_start": 4769,
+  "frame_end": 4861,
+  "vo": "Muridnyah juga nggak aya.",
+  "subtitle": "Muridnya juga nggak ada."
+ },
+ {
+  "shot": "S36",
+  "start": 81.01,
+  "end": 83.1,
+  "frame_start": 4862,
+  "frame_end": 4986,
+  "vo": "Dua-duanyah orang yang sarua.",
+  "subtitle": "Dua-duanya orang yang sama."
+ },
+ {
+  "shot": "S37",
+  "start": 83.1,
+  "end": 86.15,
+  "frame_start": 4987,
+  "frame_end": 5169,
+  "vo": "Umurnyah dua puluh tiga, seragamnyah beli urut.",
+  "subtitle": "Umurnya dua puluh tiga, seragamnya beli bekas."
+ },
+ {
+  "shot": "S38",
+  "start": 86.15,
+  "end": 88.78,
+  "frame_start": 5170,
+  "frame_end": 5327,
+  "vo": "Dan you téh pernah mengangkat kopernyah.",
+  "subtitle": "Dan kamu pernah mengangkat kopernya."
+ },
+ {
+  "shot": "S39",
+  "start": 88.78,
+  "end": 90.71,
+  "frame_start": 5328,
+  "frame_end": 5443,
+  "vo": "Namanya Jung Yoo-jung.",
+  "subtitle": "Namanya Jung Yoo-jung."
+ },
+ {
+  "shot": "S40",
+  "start": 90.71,
+  "end": 93.92,
+  "frame_start": 5444,
+  "frame_end": 5635,
+  "vo": "Sama gurunya nggak wauh, nggak aya masalah naon-naon.",
+  "subtitle": "Sama gurunya nggak kenal, nggak ada masalah apa-apa."
+ },
+ {
+  "shot": "S41",
+  "start": 93.92,
+  "end": 96.32,
+  "frame_start": 5636,
+  "frame_end": 5779,
+  "vo": "Pas ditanya kenaha, dia mengaku:",
+  "subtitle": "Pas ditanya kenapa, dia mengaku:"
+ },
+ {
+  "shot": "S42",
+  "start": 96.32,
+  "end": 98.23,
+  "frame_start": 5780,
+  "frame_end": 5894,
+  "vo": "pengen nyoba weh penasaran.",
+  "subtitle": "pengen nyoba aja, penasaran."
+ },
+ {
+  "shot": "S43",
+  "start": 98.23,
+  "end": 100.22,
+  "frame_start": 5895,
+  "frame_end": 6013,
+  "vo": "Dia dihukum seumur hirup.",
+  "subtitle": "Dia dihukum seumur hidup."
+ },
+ {
+  "shot": "S44",
+  "start": 100.22,
+  "end": 102.23,
+  "frame_start": 6014,
+  "frame_end": 6134,
+  "vo": "Semuanyah udah direncanain,",
+  "subtitle": "Semuanya sudah direncanakan,"
+ },
+ {
+  "shot": "S45",
+  "start": 102.23,
+  "end": 105.01,
+  "frame_start": 6135,
+  "frame_end": 6301,
+  "vo": "tapi kenyahoannyah gara-gara koper bocor.",
+  "subtitle": "tapi ketahuannya gara-gara koper bocor."
+ },
+ {
+  "shot": "S46",
+  "start": 105.01,
+  "end": 106.254,
+  "frame_start": 6302,
+  "frame_end": 6375,
+  "vo": "KEPROK JOSJIS!!",
+  "subtitle": "TEPUK TANGAN JOSJIS!!"
+ }
+]

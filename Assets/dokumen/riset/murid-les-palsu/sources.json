@@ -1,0 +1,74 @@
+{
+  "sources": [
+    {
+      "id": "s01",
+      "url": "https://m.seoul.co.kr/news/2023/06/21/20230621500146",
+      "publisher": "Seoul Shinmun, 21 Jun 2023 (dakwaan)",
+      "read": "dibaca",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s02",
+      "url": "https://m.seoul.co.kr/news/2023/06/21/20230621500162",
+      "publisher": "Seoul Shinmun, 21 Jun 2023 (motif)",
+      "read": "dibaca",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s03",
+      "url": "https://www.segye.com/newsView/20230630515518",
+      "publisher": "Segye Ilbo, isi surat dakwaan",
+      "read": "dibaca",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s04",
+      "url": "https://m.seoul.co.kr/news/2023/06/07/20230607500005",
+      "publisher": "Seoul Shinmun, 7 Jun 2023 (sopir taksi, mengutip JTBC)",
+      "read": "dibaca",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s05",
+      "url": "https://www.huffingtonpost.kr/news/articleView.html?idxno=209963",
+      "publisher": "HuffPost Korea (CCTV)",
+      "read": "dibaca",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s06",
+      "url": "https://www.newsis.com/view/NISX20240613_0002771057",
+      "publisher": "Newsis, 13 Jun 2024 (Mahkamah Agung)",
+      "read": "dibaca",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s07",
+      "url": "https://en.wikipedia.org/wiki/Jung_Yoo-jung",
+      "publisher": "Wikipedia",
+      "read": "dibaca",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s08",
+      "url": "https://view.asiae.co.kr/en/article/2023052917503225977",
+      "publisher": "Asia Business Daily, 29 Mei 2023",
+      "read": "dibaca",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s09",
+      "url": "https://www.koreaherald.com/view.php?ud=20230530000450",
+      "publisher": "Korea Herald, 30 Mei 2023",
+      "read": "dipakai di riset 28 Des, tidak dibuka ulang",
+      "accessed": "2026-12-30"
+    },
+    {
+      "id": "s10",
+      "url": "https://www.ytn.co.kr/_ln/0103_202502061743464667",
+      "publisher": "YTN",
+      "read": "cuplikan hasil pencarian saja; pasangan URL dan isi belum dicek",
+      "accessed": "2026-12-30"
+    }
+  ]
+}

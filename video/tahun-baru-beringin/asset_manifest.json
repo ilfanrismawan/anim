@@ -1,0 +1,40 @@
+{
+ "updated": "2026-12-28",
+ "assets": [
+  {
+   "file": "assets/chr_abel/CHR_Abel_TahunBaru.blend",
+   "bytes": 1190781,
+   "sha256": "40fa9862fbc0a1217e6cc898181542915ad7d57371abed8541fab6f490d1000a"
+  },
+  {
+   "file": "assets/chr_jurig/CHR_JurigBeringin.blend",
+   "bytes": 1927937,
+   "sha256": "44c61336e005037c8797994a42f0155b47eaf5d1196a09b34925e933134d1c14"
+  },
+  {
+   "file": "assets/fx/FX_KembangApi.blend",
+   "bytes": 356431,
+   "sha256": "5603e330737d46ecf4660eea490bd93dba875998e8f023500cd8660507a3dcb9"
+  },
+  {
+   "file": "assets/props/PROP_AkarCengkeram.blend",
+   "bytes": 176187,
+   "sha256": "e75739d2d742a50afe90b1051f001092f45f110527400d5e9973876dea03b15d"
+  },
+  {
+   "file": "assets/props/PROP_NisanTrio.blend",
+   "bytes": 248854,
+   "sha256": "d1fc17506c748fd346683c4c8fa96e20026e65f66f2498040f95a4c19c2b169c"
+  },
+  {
+   "file": "assets/props/PROP_TahunBaru.blend",
+   "bytes": 850602,
+   "sha256": "e9bcbb78b6589adecb7fc0c3827ae4587d7f34efd8da862e6300ed2cb560e2ca"
+  },
+  {
+   "file": "assets/sets/SET_Beringin.blend",
+   "bytes": 2888877,
+   "sha256": "eb6cb265587a3342e6527555b383b4c0d4588ebf3a4f35dfa73e39a429e3f922"
+  }
+ ]
+}

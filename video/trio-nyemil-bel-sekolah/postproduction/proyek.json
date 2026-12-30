@@ -1,0 +1,395 @@
+{
+ "nama": "editor",
+ "vo": "vo_bekok_rapat.mp3",
+ "dur": 2.3333333333333335,
+ "masuk": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S01.mp4",
+ "keluar": "renders/trio-nyemil-bel-sekolah_FINAL.mp4",
+ "kerja": "postproduction/editor",
+ "shot": [
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S02.mp4",
+   "dur": 2.216666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S03.mp4",
+   "dur": 3.933333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S04.mp4",
+   "dur": 2.1666666666666665
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S05.mp4",
+   "dur": 3.75
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S06.mp4",
+   "dur": 3.75
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S07.mp4",
+   "dur": 3.1
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S08.mp4",
+   "dur": 3.8
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S09.mp4",
+   "dur": 3.6
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S10.mp4",
+   "dur": 1.7666666666666666
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S11.mp4",
+   "dur": 1.8333333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S12.mp4",
+   "dur": 1.4666666666666666
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S13.mp4",
+   "dur": 1.9333333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S14.mp4",
+   "dur": 2.3
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S15.mp4",
+   "dur": 2.65
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S16.mp4",
+   "dur": 1.3666666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S17.mp4",
+   "dur": 2.183333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S18.mp4",
+   "dur": 1.6333333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S19.mp4",
+   "dur": 3.1166666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S20.mp4",
+   "dur": 3.05
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S21.mp4",
+   "dur": 1.55
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S22.mp4",
+   "dur": 3.4166666666666665
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S23.mp4",
+   "dur": 3.533333333333333
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S24.mp4",
+   "dur": 3.5
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S25.mp4",
+   "dur": 2.1
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S26.mp4",
+   "dur": 2.816666666666667
+  },
+  {
+   "file": "D:\\Anim\\video\\trio-nyemil-bel-sekolah\\renders\\final\\S27.mp4",
+   "dur": 3.4166666666666665
+  }
+ ],
+ "teks": {
+  "baris": [
+   [
+    "@0.000 Jangan @0.440 pernah",
+    0.88
+   ],
+   [
+    "@0.880 kamu @1.182 makan",
+    1.56
+   ],
+   [
+    "@1.560 bel @1.764 sekolah,",
+    2.24
+   ],
+   [
+    "@2.440 meskipun @2.943 pengen",
+    3.32
+   ],
+   [
+    "@3.320 cepat-cepat @3.945 pulang.",
+    4.32
+   ],
+   [
+    "@4.550 Jule,",
+    5.12
+   ],
+   [
+    "@5.440 Asep @5.720 Stum,",
+    6.0
+   ],
+   [
+    "@6.360 sama @6.673 Abel @6.987 Gehu",
+    7.3
+   ],
+   [
+    "@7.300 menghabiskan @7.944 bel @8.105 sekolah",
+    8.48
+   ],
+   [
+    "@8.480 hingga @8.895 tersisa",
+    9.38
+   ],
+   [
+    "@9.380 bautnya @9.998 doang.",
+    10.44
+   ],
+   [
+    "@10.800 Besoknya,",
+    11.64
+   ],
+   [
+    "@12.020 di @12.129 kepala @12.454 mereka",
+    12.78
+   ],
+   [
+    "@12.780 tumbuh @13.247 kepala @13.715 sekolah.",
+    14.26
+   ],
+   [
+    "@14.500 Selain @15.060 itu",
+    15.34
+   ],
+   [
+    "@15.620 tiap @15.920 Jule @16.220 nyerocos,",
+    16.82
+   ],
+   [
+    "@17.020 bunyinya @17.550 bel @17.749 masuk.",
+    18.08
+   ],
+   [
+    "@18.200 Tiap @18.573 Asep @18.947 Stum",
+    19.32
+   ],
+   [
+    "@19.320 ketawa-ketawa,",
+    20.14
+   ],
+   [
+    "@20.140 bel @20.395 istirahat.",
+    21.16
+   ],
+   [
+    "@21.400 Tapi @21.820 tiap",
+    22.24
+   ],
+   [
+    "@22.240 Abel @22.554 Gehu @22.869 kentut,",
+    23.34
+   ],
+   [
+    "@23.620 bunyinya @24.213 bel @24.435 pulang.",
+    24.88
+   ],
+   [
+    "@25.200 Masalahnya,",
+    25.98
+   ],
+   [
+    "@26.380 Abel @26.780 Gehu @27.180 belum",
+    27.68
+   ],
+   [
+    "@27.680 sarapan @28.091 power @28.385 bank,",
+    28.62
+   ],
+   [
+    "@28.650 kentutnya @29.308 jadi",
+    29.6
+   ],
+   [
+    "@29.600 mengeras.",
+    30.36
+   ],
+   [
+    "@30.480 Perutnya",
+    31.32
+   ],
+   [
+    "@31.320 makin @31.628 membesar,",
+    32.12
+   ],
+   [
+    "@32.360 sekelas @32.750 berebut",
+    33.14
+   ],
+   [
+    "@33.140 oksigen @33.607 untuk",
+    33.94
+   ],
+   [
+    "@33.940 menghirup @34.492 kentut",
+    34.86
+   ],
+   [
+    "@34.860 Abel @35.180 Gehu.",
+    35.5
+   ],
+   [
+    "@35.780 INNAMAA @36.629 SYUDUDUU!!",
+    37.6
+   ],
+   [
+    "@38.100 Asep @38.460 Stum @38.820 pun @39.090 iba",
+    39.36
+   ],
+   [
+    "@39.360 melihat @39.731 teman-temannya.",
+    40.42
+   ],
+   [
+    "@40.840 Jule @41.147 nyerocos,",
+    41.76
+   ],
+   [
+    "@42.100 \"Heh, @42.385 kalian @42.955 ini",
+    43.24
+   ],
+   [
+    "@43.240 apa-apaan\".",
+    43.98
+   ],
+   [
+    "@44.280 Tiga @44.582 bel @44.809 bunyi @45.187 bareng.",
+    45.64
+   ],
+   [
+    "@45.920 Satu @46.170 sekolah @46.608 masuk,",
+    46.92
+   ],
+   [
+    "@47.340 jajan,",
+    47.78
+   ],
+   [
+    "@48.040 sama @48.288 pulang.",
+    48.66
+   ],
+   [
+    "@49.040 Kepala @49.331 sekolah @49.671 mau @49.817 mengeluarkan",
+    50.4
+   ],
+   [
+    "@50.400 ketiga @50.842 anak @51.137 bandel @51.579 itu,",
+    51.8
+   ],
+   [
+    "@52.160 tapi @52.447 di @52.591 data @52.878 sekolah,",
+    53.38
+   ],
+   [
+    "@53.600 mereka @53.977 anak @54.229 yang",
+    54.48
+   ],
+   [
+    "@54.480 paling @54.889 berprestasi",
+    55.64
+   ],
+   [
+    "@55.640 dalam @56.053 hal @56.301 adu @56.549 ayam,",
+    56.88
+   ],
+   [
+    "@56.950 jadinya @57.520 kepala @58.009 sekolah",
+    58.58
+   ],
+   [
+    "@58.580 susah @58.880 buat @59.120 mengeluarkan @59.840 mereka.",
+    60.2
+   ],
+   [
+    "@64.060 Pelajaran @64.489 yang @64.679 bisa @64.870 kita",
+    65.06
+   ],
+   [
+    "@65.060 petik @65.402 hari @65.675 ini,",
+    65.88
+   ],
+   [
+    "@66.220 janganlah @66.718 kamu",
+    66.94
+   ],
+   [
+    "@66.940 scroll @67.370 TikTok",
+    67.8
+   ],
+   [
+    "@67.800 menggunakan @68.486 pantat",
+    68.86
+   ],
+   [
+    "@68.860 karena @69.349 bisa @69.674 jadi",
+    70.0
+   ],
+   [
+    "@70.000 di @70.187 situ @70.560 ada",
+    70.84
+   ],
+   [
+    "@70.840 siluman @71.420 mie @71.669 ayam.",
+    72.0
+   ]
+  ],
+  "kartu": [
+   [
+    60.64,
+    61.542,
+    "اَلْمِمْحَاةُ",
+    ""
+   ],
+   [
+    61.542,
+    61.8,
+    "لَا",
+    ""
+   ],
+   [
+    61.8,
+    62.238,
+    "تُحِبُّ",
+    ""
+   ],
+   [
+    62.238,
+    62.677,
+    "يَوْمَ",
+    ""
+   ],
+   [
+    62.677,
+    63.7,
+    "الِاثْنَيْنِ",
+    ""
+   ]
+  ],
+  "hook": [],
+  "y": null
+ },
+ "sidik": {
+  "teks": "7e73f7aa43eff1fe735b46d4ac008b24ae59d7b0"
+ }
+}

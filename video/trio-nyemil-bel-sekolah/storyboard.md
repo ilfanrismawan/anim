@@ -340,21 +340,21 @@ Jule memakai versi **kerudung** (`JULEK`). Abel selalu memegang gehu di tangan k
 ### S26 · 66,05–68,86 dtk · frame 3964–4132 · Kelas
 > janganlah kamu scroll tiktok menggunakan bo'ol
 
-- **Kejadian:** Kepala sekolah duduk dan tanpa sadar mendudukkan HP-nya. Ia bergoyang kiri-kanan, dan di layar proyektor videonya ikut berganti. Ia menunduk pelan, curiga.
-- **Info baru:** HP-nya digulir sambil diduduki ★
-- **Aset & kontrol:** `CHR_KepsekAsli duduk` 1, geser ±x; `PROP_HP` di kursi; `PROP_Proyektor`; `HP_Root` dan `LAYAR_Root` `geser` sama
-- **Kamera:** MLS, samping, setinggi kursi, 35mm, gerak dolly-in. wajah kepala sekolah di (0.36; 0.64), thirds; HP di kursi jadi titik kedua.
-- **Kedalaman:** depan: tepi meja guru. Ruang kosong: kanan: papan tulis.
-- **Cahaya:** siang, cahaya layar dari kursi. **SFX:** swipe tiap goyangan. **Transisi:** eyeline ke kursi.
-- **QC Komposisi:** tokoh dewasa berpakaian lengkap, kamera setinggi wajah, tanpa close-up badan.
+- **Kejadian:** Kepala sekolah membelakangi HP raksasa bertampilan aplikasi video pendek. Pantatnya mengusap layar dari bawah ke atas, dan video berganti tiap usapan, tepat di kata scroll, TikTok, menggunakan, dan pantat. Di usapan terakhir ia melotot.
+- **Info baru:** Video digulir pakai pantat ★
+- **Aset & kontrol:** `CHR_KepsekAsli duduk` .95→.28; `PROP_HP` diperbesar 12,4×, gambar `video_tiktok.png`, `geser` 0→4; cincin sentuh
+- **Kamera:** MLS, samping 3/4, setinggi pinggang, 35mm, gerak dolly-in. wajah kepala sekolah di (0.45; 0.60), thirds; HP raksasa jadi titik kedua.
+- **Kedalaman:** depan: lantai kelas. Ruang kosong: kanan: layar HP.
+- **Cahaya:** siang, cahaya layar HP. **SFX:** swipe tiap usapan. **Transisi:** arah usapan ke atas.
+- **QC Komposisi:** tokoh berpakaian lengkap, komedi gerak, tanpa close-up badan.
 
 ### S27 · 68,86–72,28 dtk · frame 4133–4337 · Kelas
 > karena bisa jadi disitu ada siluman mie ayam.
 
-- **Kejadian:** Di "siluman", tokoh mie ayam muncul dari layar HP di atas meja sambil menyodorkan bel sekolah baru memakai sumpit. Tiga mulut trio masuk dari tepi frame dan menggigitnya. Frame terakhir = frame 1.
-- **Info baru:** Siluman mie ayam membawa bel baru ★ (loop)
-- **Aset & kontrol:** `CHR_MieAyam` diperkecil, naik dari `HP portal` 1; bel dijepit `PROP_Sumpit`; `BEL gigit` 0→1; tiga `KEPSEKMINI` disembunyikan di potongan loop
+- **Kejadian:** HP di meja berubah hijau dan lampu kelas mati berkedip. Hantu siluman mie ayam merangkak keluar dari layar: cakar dulu, rambut mie, lalu wajah mangkok bermata merah menyala dengan mulut menganga. Ia membawa bel sekolah baru. Lampu menyala lagi, hantunya hilang, dan tiga mulut trio menggigit bel itu. Frame terakhir = frame 1.
+- **Info baru:** Hantu siluman mie ayam membawa bel baru ★ (loop)
+- **Aset & kontrol:** `CHR_HantuMie` skala .5, `menganga`, `nyala`, `goyang`; `HP portal` 1; `BEL gigit` 0→1; tiga `KEPSEKMINI` disembunyikan di potongan loop
 - **Kamera:** CU, sama dengan S01, 50mm, gerak dolly-in. siluman mie ayam, lalu bel di (0.50; 0.64), segitiga, sama dengan S01.
 - **Kedalaman:** depan: tepi meja kelas gelap. Ruang kosong: tipis di atas kepala.
-- **Cahaya:** hijau HP lalu siang hangat. **SFX:** mie kenyal, mangkuk, gigitan kaleng. **Transisi:** loop ke S01.
-- **QC Komposisi:** mie ayam sudah keluar frame sebelum frame terakhir; posisi kepala sama dengan S01.
+- **Cahaya:** gelap, hijau HP, lalu siang hangat. **SFX:** dengung lampu, mie basah, napas hantu, gigitan kaleng. **Transisi:** loop ke S01.
+- **QC Komposisi:** tanpa jumpscare: hantu naik bertahap; ia sudah keluar frame sebelum frame terakhir; posisi kepala sama dengan S01.

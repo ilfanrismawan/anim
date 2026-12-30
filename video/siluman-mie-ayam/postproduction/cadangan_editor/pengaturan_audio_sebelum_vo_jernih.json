@@ -1,0 +1,255 @@
+{
+  "musik": 206.0,
+  "sfx": 100.0,
+  "musik_file": "D:\\Anim\\video\\siluman-mie-ayam\\postproduction\\audio_tambahan\\The Macabre Waltz (1).mp3",
+  "ubah": {
+    "12.333|swipe_layar": {
+      "db": 0
+    },
+    "11.856|swipe_layar": {
+      "db": 0
+    },
+    "12.809|swipe_layar": {
+      "db": 0
+    },
+    "25.933|langkah_ribut": {
+      "db": 0
+    },
+    "64.217|tepuk_bahu": {
+      "db": 0
+    },
+    "63.983|tepuk_bahu": {
+      "db": 0
+    },
+    "64.367|mie_layu": {
+      "db": 0
+    },
+    "65.133|ayam_jago": {
+      "db": 0
+    },
+    "66.250|deyan_keluar": {
+      "db": 0
+    },
+    "66.087|swipe_layar": {
+      "db": 0
+    },
+    "67.317|tepuk_bahu": {
+      "db": 0
+    },
+    "67.817|tepuk_bahu": {
+      "db": 0
+    },
+    "0.987|swipe_layar": {
+      "db": 0
+    },
+    "0.187|swipe_layar": {
+      "db": 0
+    },
+    "1.787|swipe_layar": {
+      "db": 0
+    },
+    "31.040|josjis": {
+      "db": 0
+    },
+    "57.730|josjis": {
+      "db": 0
+    },
+    "4.935|josjis": {
+      "db": 0
+    },
+    "7.210|josjis": {
+      "db": 0
+    },
+    "15.633|langkah_mie": {
+      "db": 0
+    },
+    "13.883|ceker_keluar": {
+      "db": 0
+    },
+    "39.450|jangkrik": {
+      "db": 0
+    },
+    "32.900|saklar": {
+      "db": 0
+    },
+    "16.083|langkah_mie": {
+      "db": 0
+    },
+    "16.533|langkah_mie": {
+      "db": 0
+    },
+    "29.433|mangkok_denting": {
+      "db": 0
+    },
+    "24.650|tetes_kuah": {
+      "db": 0
+    },
+    "39.500|napas_hantu": {
+      "db": 0
+    },
+    "32.250|saklar": {
+      "db": 0
+    },
+    "3.250|mie_basah": {
+      "db": 0
+    },
+    "17.967|sandal_ditaruh": {
+      "db": 0
+    },
+    "20.967|tersedot_masuk": {
+      "db": 0
+    },
+    "32.400|saklar": {
+      "db": 0
+    },
+    "59.283|badan_jatuh": {
+      "db": 0
+    },
+    "33.400|jangkrik": {
+      "db": 0
+    },
+    "43.250|garam_jatuh": {
+      "db": 0
+    },
+    "47.817|asap_kuping": {
+      "db": 0
+    },
+    "33.167|lampu_padam": {
+      "db": 0
+    },
+    "65.287|swipe_layar": {
+      "db": 0
+    },
+    "49.967|tangan_keluar": {
+      "db": 0
+    },
+    "55.633|mangkok_berantai": {
+      "db": 0
+    },
+    "34.117|angin": {
+      "db": 0
+    },
+    "40.967|klik_pulpen": {
+      "db": 0
+    },
+    "13.067|portal_dengung": {
+      "db": 0
+    },
+    "5.600|rantai_gembok": {
+      "db": 0
+    },
+    "22.650|mie_keluar": {
+      "db": 0
+    },
+    "32.100|saklar": {
+      "db": 0
+    },
+    "54.350|tombol_checkout": {
+      "db": 0
+    },
+    "10.333|tetes_kuah": {
+      "db": 0
+    },
+    "52.100|tombol_checkout": {
+      "db": 0
+    },
+    "59.750|ngorok": {
+      "db": 0
+    },
+    "9.167|papan_libur": {
+      "db": 0
+    },
+    "50.400|printer_struk": {
+      "db": 0
+    },
+    "52.850|tombol_checkout": {
+      "db": 0
+    },
+    "35.750|mata_menyala": {
+      "db": 0
+    },
+    "53.600|tombol_checkout": {
+      "db": 0
+    },
+    "44.367|seruput_mie": {
+      "db": 0
+    },
+    "16.983|langkah_mie": {
+      "db": 0
+    },
+    "14.583|jantung": {
+      "db": 0
+    }
+  },
+  "tambah": [],
+  "bisu": [],
+  "solo": [],
+  "lapis": {
+    "0.187|swipe_layar": 2,
+    "0.987|swipe_layar": 2,
+    "1.787|swipe_layar": 2,
+    "3.250|mie_basah": 2,
+    "4.915|josjis": 2,
+    "5.600|rantai_gembok": 3,
+    "7.190|josjis": 2,
+    "9.167|papan_libur": 2,
+    "10.333|tetes_kuah": 2,
+    "11.856|swipe_layar": 2,
+    "12.333|swipe_layar": 2,
+    "12.809|swipe_layar": 2,
+    "13.067|portal_dengung": 3,
+    "13.883|ceker_keluar": 2,
+    "14.583|jantung": 4,
+    "15.320|josjis": 5,
+    "15.633|langkah_mie": 3,
+    "16.083|langkah_mie": 2,
+    "16.533|langkah_mie": 2,
+    "16.983|langkah_mie": 2,
+    "17.967|sandal_ditaruh": 2,
+    "20.967|tersedot_masuk": 2,
+    "22.650|mie_keluar": 2,
+    "24.650|tetes_kuah": 2,
+    "25.933|langkah_ribut": 2,
+    "29.433|mangkok_denting": 2,
+    "31.020|josjis": 2,
+    "32.100|saklar": 2,
+    "32.250|saklar": 3,
+    "32.400|saklar": 2,
+    "32.900|saklar": 2,
+    "33.167|lampu_padam": 3,
+    "33.400|jangkrik": 2,
+    "34.117|angin": 3,
+    "35.750|mata_menyala": 4,
+    "39.450|jangkrik": 2,
+    "39.500|napas_hantu": 3,
+    "40.967|klik_pulpen": 4,
+    "43.250|garam_jatuh": 3,
+    "44.367|seruput_mie": 3,
+    "47.817|asap_kuping": 3,
+    "49.967|tangan_keluar": 3,
+    "50.400|printer_struk": 4,
+    "52.100|tombol_checkout": 3,
+    "52.850|tombol_checkout": 3,
+    "53.600|tombol_checkout": 3,
+    "54.350|tombol_checkout": 3,
+    "55.633|mangkok_berantai": 3,
+    "57.710|josjis": 3,
+    "59.283|badan_jatuh": 2,
+    "59.750|ngorok": 3,
+    "63.983|tepuk_bahu": 2,
+    "64.217|tepuk_bahu": 3,
+    "64.367|mie_layu": 2,
+    "65.133|ayam_jago": 3,
+    "65.287|swipe_layar": 4,
+    "66.087|swipe_layar": 2,
+    "66.250|deyan_keluar": 3,
+    "67.317|tepuk_bahu": 2,
+    "67.817|tepuk_bahu": 2,
+    "4.935|josjis": 2,
+    "7.210|josjis": 2,
+    "15.340|josjis": 5,
+    "31.040|josjis": 2,
+    "57.730|josjis": 3
+  },
+  "vo": 300.0
+}

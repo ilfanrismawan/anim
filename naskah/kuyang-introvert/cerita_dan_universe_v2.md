@@ -4,32 +4,35 @@
 
 Dibuat 25 Des 2026. Semua isi di sini usulan 📝, menunggu persetujuan pemilik channel, kecuali sifat trio yang sudah diputuskan di [`kepribadian.md`](../../Assets/dokumen/karakter/kepribadian.md).
 
+> **Disesuaikan 30 Des 2026** dengan sifat baru Kuy ✅ ([`kepribadian.md`](../../Assets/dokumen/karakter/kepribadian.md) bagian 3).
+
 ## Inti
 
-> **Kuy takut orang pergi kalau dia muncul. Lalu dia ketemu tiga orang yang nggak mau pulang.**
+> **Kuy cuma mau tenang. Lalu dia ketemu tiga orang yang nggak mau pulang.**
 
-Semua orang yang pernah melihat Kuy langsung bubar. Trio tidak, karena masalah memang selalu mengikuti mereka; kuyang di meja warung cuma satu lagi. Untuk pertama kalinya Kuy diterima. Masalah barunya: orang yang menerimanya mengajak nongkrong **tiap hari**.
+Semua orang yang pernah melihat Kuy langsung bubar, dan itu cocok buat dia. Trio tidak bubar, karena masalah memang selalu mengikuti mereka; kuyang di meja warung cuma satu lagi. Masalah barunya: mereka mengajak nongkrong **tiap hari**.
 
-Itulah sumber kesinambungan sekaligus gesekannya. Trio memberi yang Kuy mau (teman), dengan cara yang paling dia takuti (ketemu).
+Itulah sumber kesinambungan sekaligus gesekannya. Trio merusak satu-satunya hal yang Kuy mau (tenang), dan Kuy tetap datang, dengan alasan dingin yang makin lama makin tidak masuk akal.
 
 ## Siapa Kuy
 
 | | |
 |---|---|
 | Peran di circle | **Si silent reader.** Tiap grup pasti punya satu yang selalu baca, nggak pernah muncul |
-| Want | Punya teman tanpa harus ketemu |
-| Need | Ditemani tanpa mengambil apa pun dari orang itu |
-| Keyakinan keliru | "Lewat chat saja, lebih aman buat semua" |
-| Cacat | Tidak pernah bilang keberatan. Dia mengetik "gapapa kok", lalu kabur |
+| Want | Dibiarkan tenang |
+| Need | Mengakui bahwa dia peduli pada trio |
+| Keyakinan keliru | "Terikat sama orang itu merepotkan. Mereka cepat mati" |
+| Cacat | Tidak pernah mengaku peduli. Alasannya selalu dibuat dingin |
+| Kelemahan lucu | Tidak berkutik kalau dipeluk, dipuji, atau diajak video call |
 | Kebiasaan | Mengetik walau orangnya duduk di sebelah. "Sedang mengetik…" sepuluh menit, yang terkirim cuma "oke" |
 | Kalimat khas | **"Aku pulang ya."** (diketik, tidak pernah diucapkan) |
 
-**Kepala dan badannya beda sifat.** Kepalanya introvert, badannya ekstrovert. Badannya melakukan semua yang Kuy mau tapi tidak berani: menyapa, merangkul, betah. Penonton jadi melihat want-nya tanpa VO harus menjelaskan.
+**Kepala dan badannya beda sifat.** Kepalanya introvert, badannya ekstrovert. Badannya melakukan semua yang tidak mau Kuy akui: menyapa, merangkul, betah. Penonton jadi melihat pedulinya tanpa VO harus menjelaskan.
 
 Aturan dunianya:
 1. Kepala bisa pergi malam hari; badannya tinggal, dan bisa jalan sendiri kalau bosan.
 2. Kepala tidak pernah bersuara, hanya mengetik. Badan tidak bisa mengetik, hanya pakai isyarat tangan.
-3. Keduanya tetap satu orang. Kalau badannya malu-maluin, kepalanya yang malu.
+3. Keduanya tetap satu orang. Kalau badannya malu-maluin, kepalanya menatap datar dan pura-pura tidak kenal.
 
 ## Cerita: bagaimana Kuy masuk
 
@@ -39,16 +42,16 @@ Aturan dunianya:
 
 **3. Setor muka.** Jule tidak tahan ada yang belum pernah ketemu. "Minimal setor muka!" Kuy menurut, secara harfiah. Ini kejadian di naskah v2.
 
-**4. Setelahnya.** Tidak ada yang lari. Kuy pulang dengan lega dan panik sekaligus: sekarang dia punya teman, dan temannya tahu alamat warung.
+**4. Setelahnya.** Tidak ada yang lari. Kuy pulang tanpa komentar. Besoknya dia datang lagi, dengan alasan charger-nya ketinggalan.
 
 ## Hubungan dengan trio
 
 | | Yang menyambungkan | Yang menggesek | Gambar khasnya |
 |---|---|---|---|
-| **Jule** | Sama-sama takut ditinggal. Jule menahan orang supaya tidak pergi, Kuy menjauh duluan supaya tidak ditinggal | Jule mau semua **kumpul**, Kuy cukup semua **online**. Tiap "sakali again" memperpanjang siksaan Kuy | Jule memegang tali hoodie Kuy seperti balon |
-| **Asep** | Asep satu-satunya yang mau "membereskan" masalah Kuy, tanpa diminta | Asep tidak pernah bertanya dulu, Kuy cuma mengetik "gapapa kok". Hasilnya selalu lebih parah | Asep memasangkan kepala Kuy ke barang yang salah, dan sisa satu baut |
+| **Jule** | Jule terlalu lengket, Kuy terlalu dingin, tapi Kuy tidak pernah benar-benar pergi | Jule mau semua **kumpul**, Kuy mau **tenang**. Tiap "sakali again" memperpanjang siksaan Kuy | Jule memegang tali hoodie Kuy seperti balon |
+| **Asep** | Asep satu-satunya yang mau "membereskan" masalah Kuy, tanpa diminta | Asep tidak pernah bertanya dulu, dan mengira tatapan datar Kuy itu izin. Hasilnya selalu lebih parah | Asep memasangkan kepala Kuy ke barang yang salah, dan sisa satu baut |
 | **Abel** | Dua-duanya meninggalkan badan tiap malam: Abel lewat tidur, Kuy betulan. Abel tidak pernah bertanya | Paling sedikit gesekan, dan itu masalahnya: Kuy cuma mau duduk dekat Abel, sehingga Jule cemburu. Abel juga suka tidur di tempat badan Kuy seharusnya berada | Dua orang bersebelahan, diam, sama-sama nyaman |
-| **Badan Kuy** | Cocok dengan Jule dan Asep: betah nongkrong, suka kamera | Ikut membantu Asep "beres-beres", dan membuat Kuy malu | Mengacungkan telunjuk: sakali again |
+| **Badan Kuy** | Cocok dengan Jule dan Asep: betah nongkrong, suka kamera | Ikut membantu Asep "beres-beres", dan membongkar bahwa Kuy sebenarnya betah | Mengacungkan telunjuk: sakali again |
 
 **Siapa menang?** Jule selalu berhasil memanggil Kuy datang, tapi tidak pernah utuh. Asep yang paling niat menolong Kuy, dan paling dia hindari. Abel satu-satunya yang membuat Kuy lupa pamit.
 
@@ -69,10 +72,10 @@ Masing-masing berdiri sendiri, belum diuji.
 | Premis | Gesekan |
 |---|---|
 | Badan Kuy ikut sekolah, kepalanya tetap rebahan | Badannya jadi populer, lalu terpilih ketua kelas |
-| Stream Deyan dapat penonton kedua, dan orangnya ada di atas genteng | Deyan mengejar donasinya, Kuy mengejar jarak |
-| Jule mengarang hoax soal kuyang di grup yang ada kuyangnya | Kuy terlalu sopan untuk mengoreksi, lalu Jule percaya karangannya sendiri |
+| Stream Deyan dapat penonton kedua, dan orangnya ada di atas genteng | Deyan mengejar donasinya, Kuy mengejar tenang |
+| Jule mengarang hoax soal kuyang di grup yang ada kuyangnya | Kuy cuma mengoreksi satu detail kecil yang terlalu presisi, lalu Jule percaya karangannya sendiri |
 | Abel ketiduran di kasur Kuy, badan Kuy tidak kebagian tempat | Badannya keluyuran semalaman |
-| **Arc penuh:** Jule yang tidak muncul di grup, dan Kuy yang datang utuh menjemput | Pilihan Kuy: aman di kamar atau teman. Simpan sampai polanya dikenal penonton |
+| **Arc penuh:** Jule yang tidak muncul di grup, dan Kuy yang datang utuh menjemput | Pilihan Kuy: tetap tenang di kamar, atau mengaku peduli. Simpan sampai polanya dikenal penonton |
 
 ## Pagar
 - Yang lucu adalah situasinya, bukan orang introvertnya. Kuy tidak "disembuhkan" jadi ekstrovert.
