@@ -60,7 +60,7 @@ function segarkan() {
     else if (e.value !== (v ?? "")) e.value = v ?? "";
     hitung(e);
   });
-  nav(); if (halaman() === "mulai") kemajuan(); if (halaman() === "rubrik") skor();
+  const h = halaman(); nav(); if (h === "mulai" || h === "kursus") kemajuan(); if (h === "buku") daftarBab(); if (h === "rubrik") skor();
   const m = /^minggu-(\d+)$/.exec(halaman()); if (m) koreksiTampil(+m[1]);
 }
 
@@ -85,6 +85,10 @@ const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform 
 let tawaran = null;
 if (pwa) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
+  // Versi baru siap tak lama setelah dibuka: muat ulang sekali, asal belum ada yang diketik
+  const lama = !!navigator.serviceWorker.controller; let ketik = false;
+  addEventListener("input", () => { ketik = true; }, { once: true });
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (lama && !ketik && performance.now() < 15000) location.reload(); }, { once: true });
   addEventListener("beforeinstallprompt", e => { e.preventDefault(); tawaran = e; pasangTampil(); });
   addEventListener("appinstalled", () => { tawaran = null; pasangTampil(); });
   if (terpasang()) navigator.storage?.persist?.().catch(() => {});
@@ -120,45 +124,55 @@ async function pulihkan(file) {
 
 /* ---------- Kerangka ---------- */
 const lulus = n => !!ambil("w" + n, "lulus");
-const halaman = () => { const h = location.hash.slice(1); return h === "rubrik" || h === "catatan" || (/^minggu-([1-9]|1[0-2])$/).test(h) ? h : "mulai"; };
+const RUTE = /^(rubrik|catatan|buku|kursus|minggu-([1-9]|1[0-2])|bab-\d+(-\d+)?)$/;
+const halaman = () => { const h = location.hash.slice(1), b = /^bab-(\d+)/.exec(h); return RUTE.test(h) && (!b || BUKU[b[1] - 1]) ? h : "mulai"; };
+const IKON = { mulai: "M4 11l8-7 8 7v9h-5v-6H9v6H4z", buku: "M12 6c-2-1.6-5-2-8-2v14c3 0 6 .4 8 2 2-1.6 5-2 8-2V4c-3 0-6 .4-8 2zm0 0v14", kursus: "M5 6l1.5 1.5L9 5M5 13l1.5 1.5L9 12M13 6h7M13 13h7M5 19h15", catatan: "M5 19l1-4L16 5l3 3L9 18zM14 7l3 3" };
 function nav() {
-  const h = halaman();
-  $("#nav").innerHTML = MINGGU.map(m => `<a href="#minggu-${m.n}" class="${lulus(m.n) ? "ok" : ""}" ${h === "minggu-" + m.n ? 'aria-current="page"' : ""} aria-label="Minggu ${m.n}: ${m.j}${lulus(m.n) ? ", lulus" : ""}">${m.n}</a>`).join("")
-    + [["rubrik", "Rubrik"], ["catatan", "Tulisan saya"]].map(([a, b]) => `<a href="#${a}" ${h === a ? 'aria-current="page"' : ""}>${b}</a>`).join("");
+  const h = halaman(), di = h.startsWith("bab-") ? "buku" : h.startsWith("minggu-") || h === "rubrik" ? "kursus" : h;
+  $("#nav").innerHTML = [["mulai", "Beranda"], ["buku", "Buku"], ["kursus", "Latihan"], ["catatan", "Tulisan"]].map(([a, t]) => `<a href="#${a}" ${di === a ? 'aria-current="page"' : ""}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${IKON[a]}"/></svg>${t}</a>`).join("");
 }
 function buka(gulir) {
-  const h = halaman(); nav();
-  if (h === "mulai") beranda(); else if (h === "rubrik") rubrik(); else if (h === "catatan") catatan(); else minggu(MINGGU[h.slice(7) - 1]);
+  const h = halaman(); nav(); $("#aa").open = false;
+  document.body.className = h.startsWith("bab-") ? "bab" : h.startsWith("minggu-") ? "tulis" : "";
+  const J = $("#judul"); J.href = h.startsWith("bab-") ? "#buku" : "#mulai"; J.textContent = h.startsWith("bab-") ? "← Daftar isi" : "Kursus cerita";
+  if (h === "mulai") beranda(); else if (h === "rubrik") rubrik(); else if (h === "catatan") catatan(); else if (h === "buku") buku(); else if (h === "kursus") kursus();
+  else if (h.startsWith("bab-")) { const [, n, i] = h.split("-"); segarkan(); return bab(+n, i); }
+  else minggu(MINGGU[h.slice(7) - 1]);
   segarkan();
   if (gulir) scrollTo(0, 0);
-  const a = $("#nav [aria-current]"), n = $("#nav"); if (a) n.scrollLeft = a.offsetLeft - n.offsetLeft - n.clientWidth / 2 + 22;
 }
 
 /* ---------- Beranda dan cerita ---------- */
 const GAMBAR = `<svg viewBox="0 0 720 330" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<defs><linearGradient id="lt" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#3a1430"/><stop offset="1" stop-color="#5c2140"/></linearGradient><linearGradient id="pg" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#f58fa3"/><stop offset="1" stop-color="#ffd3c4"/></linearGradient></defs>
+<defs><linearGradient id="lt" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#1f2d33"/><stop offset="1" stop-color="#34494c"/></linearGradient><linearGradient id="pg" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#9fbfbc"/><stop offset="1" stop-color="#efe3c8"/></linearGradient></defs>
 <rect width="720" height="330" fill="url(#lt)"/>
-<path d="M0 0H720L450 70H270Z" fill="#240b1c"/><path d="M0 330H720L450 262H270Z" fill="#7a3350"/>
-<path d="M0 0L270 70V262L0 330Z" fill="#4a1a37"/><path d="M720 0L450 70V262L720 330Z" fill="#3b132c"/>
-<path d="M50 70L120 84V170L50 176ZM160 92L214 103V163L160 168Z" fill="#8a4a6b"/><path d="M84 76V174M50 122L120 126M186 97V166M160 130L214 133" stroke="#4a1a37" stroke-width="5"/>
-<path d="M600 60L672 42V300L600 282Z" fill="#54203c"/><path d="M510 84L556 72V272L510 262Z" fill="#54203c"/>
-<rect x="306" y="98" width="108" height="164" fill="#1a0714"/><rect x="314" y="106" width="92" height="156" fill="#8d2f45"/><rect x="314" y="106" width="46" height="156" fill="#a63c53"/>
-<rect x="334" y="122" width="52" height="40" fill="#1a0714"/><circle cx="394" cy="194" r="5" fill="#ffd3c4"/>
-<g class="celah"><path d="M306 258H414L470 330H250Z" fill="#ff5d73" opacity=".55"/><rect x="334" y="122" width="52" height="40" fill="#ff8c9a"/><path d="M348 162V146q0-10 12-10t12 10v16Z" fill="#1a0714"/></g>
+<path d="M0 0H720L450 70H270Z" fill="#141d20"/><path d="M0 330H720L450 262H270Z" fill="#4d6260"/>
+<path d="M0 0L270 70V262L0 330Z" fill="#28393d"/><path d="M720 0L450 70V262L720 330Z" fill="#213034"/>
+<path d="M50 70L120 84V170L50 176ZM160 92L214 103V163L160 168Z" fill="#6f8a8b"/><path d="M84 76V174M50 122L120 126M186 97V166M160 130L214 133" stroke="#28393d" stroke-width="5"/>
+<path d="M600 60L672 42V300L600 282Z" fill="#2f4347"/><path d="M510 84L556 72V272L510 262Z" fill="#2f4347"/>
+<rect x="306" y="98" width="108" height="164" fill="#0f1719"/><rect x="314" y="106" width="92" height="156" fill="#80573d"/><rect x="314" y="106" width="46" height="156" fill="#936748"/>
+<rect x="334" y="122" width="52" height="40" fill="#0f1719"/><circle cx="394" cy="194" r="5" fill="#efe3c8"/>
+<g class="celah"><path d="M306 258H414L470 330H250Z" fill="#d9a05f" opacity=".55"/><rect x="334" y="122" width="52" height="40" fill="#ecc48d"/><path d="M348 162V146q0-10 12-10t12 10v16Z" fill="#0f1719"/></g>
 <path class="sorot" d="M478 196L300 84V276Z" fill="#fff3d6" opacity=".7"/>
-<g class="pagi"><rect width="720" height="330" fill="url(#pg)"/><path d="M0 0L150 0V330H0Z" fill="#e2768d"/><circle cx="360" cy="120" r="46" fill="#fff3d6"/><path d="M180 330V214l60-26 60 26v116ZM330 330V236h180v94Z" fill="#b54a66"/><path d="M350 256h30v30h-30zm50 0h30v30h-30zm50 0h30v30h-30z" fill="#ffd3c4"/></g>
-<path d="M516 330q0-96 62-104q-34-12-34-52q0-46 46-46t46 46q0 40-32 52q70 10 70 104Z" fill="#14060f"/>
-<path d="M558 246L492 222L486 196L508 190L518 208L586 226Z" fill="#14060f"/><path d="M636 160q-8-40-48-38q-38 2-46 38q50-22 94 0Z" fill="#2b0f20"/>
-<rect x="472" y="164" width="28" height="46" rx="4" transform="rotate(-8 486 187)" fill="#0c0309"/><rect x="475" y="168" width="22" height="38" rx="2" transform="rotate(-8 486 187)" fill="#ffd3e0"/>
+<g class="pagi"><rect width="720" height="330" fill="url(#pg)"/><path d="M0 0L150 0V330H0Z" fill="#8aaca8"/><circle cx="360" cy="120" r="46" fill="#fff3d6"/><path d="M180 330V214l60-26 60 26v116ZM330 330V236h180v94Z" fill="#5c807b"/><path d="M350 256h30v30h-30zm50 0h30v30h-30zm50 0h30v30h-30z" fill="#efe3c8"/></g>
+<path d="M516 330q0-96 62-104q-34-12-34-52q0-46 46-46t46 46q0 40-32 52q70 10 70 104Z" fill="#0b1113"/>
+<path d="M558 246L492 222L486 196L508 190L518 208L586 226Z" fill="#0b1113"/><path d="M636 160q-8-40-48-38q-38 2-46 38q50-22 94 0Z" fill="#1c2a2d"/>
+<rect x="472" y="164" width="28" height="46" rx="4" transform="rotate(-8 486 187)" fill="#070b0c"/><rect x="475" y="168" width="22" height="38" rx="2" transform="rotate(-8 486 187)" fill="#dbe8e4"/>
 </svg>`;
 let simpul = "a";
 function beranda() {
-  app.innerHTML = `<div class="hero"><div><h1>Belajar membuat tokoh yang memilih, lalu membayar</h1>
-<p>Dua belas minggu, kira-kira tiga jam per minggu. Mainkan dulu cerita ini, lalu bongkar cara membuatnya.</p>
-<div class="bar" role="img" id="bar"><b></b></div><p id="maju"></p><a class="b u" id="lanjut"></a><div id="pasang"></div></div>
-<div class="game" id="game"></div></div>
-<section id="bongkar"></section>
-<section><h2>Peta kursus</h2><div class="peta" id="peta" style="margin-top:18px"></div></section>
+  app.innerHTML = `<h1>Belajar membuat tokoh yang memilih, lalu membayar</h1>
+<div class="lanjut"><div><p class="kecil" id="ketbuku"></p><h2 id="judulbab"></h2><p id="cuplik"></p><div class="bar" role="img" id="barbuku"><b></b></div><a class="b u" id="lanjutbuku"></a></div>
+<div><p class="kecil" id="maju"></p><h2 id="judulminggu"></h2><div class="bar" role="img" id="bar"><b></b></div><a class="b" id="lanjut"></a></div></div><div id="pasang" style="margin-top:18px"></div>
+<section><h2>Mainkan satu cerita</h2><p style="margin-top:8px">Pilihkan jalan untuk Deyan, lalu lihat cara membuatnya dibongkar.</p><div class="game" id="game"></div></section>
+<section id="bongkar"></section>`;
+  main(); kemajuan(); pasangTampil();
+}
+const sudah = n => !!ambil("umum", "baca" + n);
+const menit = b => Math.max(1, Math.round(kata(b.b) / 180));
+function kursus() {
+  app.innerHTML = `<h1>Latihan 12 minggu</h1><p style="margin-top:12px">Kira-kira tiga jam per minggu. Baca babnya dulu, lalu kerjakan latihannya.</p><p class="kecil" id="maju" style="margin-top:18px"></p><div class="bar" role="img" id="bar" style="max-width:420px;margin-top:8px"><b></b></div>
+<div class="daftar" id="peta"></div><p style="margin-top:28px"><a class="b" href="#rubrik">Nilai draf dengan rubrik</a></p>
 <section class="dua"><div><h2>Titik awal Anda</h2><dl>
 <div><dt>Sudah kuat: menanam lalu memanen</dt><dd>Koper bocor di murid-les-palsu membuka cerita dan akhirnya membongkar pelakunya.</dd></div>
 <div><dt>Sudah kuat: gambar spesifik</dt><dd>HP ngambek yang minta risoles matcha isi Vario 160 cc.</dd></div>
@@ -171,14 +185,21 @@ function beranda() {
 <div><dt>Pisahkan latihan dan video channel</dt><dd>Mie ayam tembus 1,08 juta lewat premis yang langsung dipahami. Cerita yang lebih dalam belum tentu menaikkan views.</dd></div>
 <div><dt>Anggap semuanya latihan</dt><dd>Kejadian baru di sini bukan kanon tokoh seri.</dd></div></dl>
 <p class="kecil" style="margin-top:14px">Ada spoiler Attack on Titan, One Piece, Naruto, Avatar, Breaking Bad, Parasite, dan Finding Nemo. Studi kasusnya ditulis dari pengetahuan umum; cek adegan aslinya saat membedah.</p></div></section>`;
-  main(); kemajuan(); pasangTampil();
+  kemajuan();
 }
 function kemajuan() {
   const n = MINGGU.filter(m => lulus(m.n)).length, b = MINGGU.find(m => !lulus(m.n));
   $("#bar").ariaLabel = n + " dari 12 minggu lulus"; $("#bar b").style.width = n / 12 * 100 + "%";
-  $("#maju").textContent = n ? n + " dari 12 minggu lulus." : "Belum ada minggu yang lulus. Mulai dari yang pertama.";
-  $("#lanjut").href = b ? "#minggu-" + b.n : "#rubrik"; $("#lanjut").textContent = b ? `Buka minggu ${b.n}: ${b.j}` : "Nilai cerita Anda";
-  $("#peta").innerHTML = FASE.map(([f, a]) => `<div><h3>${f}</h3><ul>${a.map(x => `<li class="${lulus(x) ? "ok" : ""}"><a href="#minggu-${x}"><i>${x}</i><span>${MINGGU[x - 1].j}</span></a></li>`).join("")}</ul></div>`).join("");
+  $("#maju").textContent = `Latihan: ${n} dari 12 minggu lulus`;
+  if ($("#peta")) $("#peta").innerHTML = FASE.map(([f, a]) => `<div><h2>${f}</h2><ol>${a.map(x => `<li class="${lulus(x) ? "ok" : ""}"><a href="#minggu-${x}"><i>${x}</i><span class="t">${MINGGU[x - 1].j}</span><span class="k">${lulus(x) ? "Lulus" : ""}</span></a></li>`).join("")}</ol></div>`).join("");
+  if (!$("#lanjutbuku")) return;
+  $("#lanjut").href = b ? "#minggu-" + b.n : "#rubrik"; $("#judulminggu").textContent = b ? `Minggu ${b.n}: ${b.j}` : "Semua minggu lulus"; $("#lanjut").textContent = b ? "Buka latihan" : "Nilai cerita Anda";
+  const r = BUKU.filter((_, i) => sudah(i + 1)).length, akhir = +ambil("umum", "bab") || 0;
+  let x = akhir && !sudah(akhir) ? akhir : BUKU.findIndex((_, i) => i + 1 > akhir && !sudah(i + 1)) + 1 || BUKU.findIndex((_, i) => !sudah(i + 1)) + 1 || 1;
+  const B = BUKU[x - 1], tengah = +ambil("umum", "p" + x) > 0;
+  $("#ketbuku").textContent = `Buku: ${r} dari ${BUKU.length} bab selesai dibaca`; $("#judulbab").textContent = `${x}. ${B.j}`;
+  $("#cuplik").innerHTML = rapi(B.b.trim().split("\n\n")[0]); $("#barbuku").ariaLabel = `${r} dari ${BUKU.length} bab selesai`; $("#barbuku b").style.width = r / BUKU.length * 100 + "%";
+  $("#lanjutbuku").href = "#bab-" + x; $("#lanjutbuku").textContent = tengah ? "Lanjut membaca" : `Mulai bab ${x}`;
 }
 function main(fokus) {
   const c = CERITA[simpul], g = $("#game");
@@ -190,6 +211,100 @@ function main(fokus) {
 <p style="margin-top:18px"><b>Kelemahannya:</b> pembelinya muncul tanpa aturan yang cukup jelas, dan Deyan mungkin dimaafkan terlalu mudah. Coba perbaiki dua hal itu sebagai latihan tambahan.</p>`;
   }
   if (fokus) g.querySelector("[data-ke]").focus({ preventScroll: true });
+}
+
+/* ---------- Tampilan: huruf dan warna, pilihan per perangkat ---------- */
+const UKURAN = [.9, 1, 1.18];
+let ukuran = 1, tema = "";
+try { const u = localStorage.getItem(KUNCI + "-huruf"); if (u !== null && UKURAN[+u]) ukuran = +u; tema = localStorage.getItem(KUNCI + "-tema") || ""; } catch {}
+const gelap = matchMedia("(prefers-color-scheme: dark)");
+function tampilan() {
+  const r = document.documentElement; r.style.setProperty("--z", UKURAN[ukuran]);
+  if (tema) r.dataset.tema = tema; else delete r.dataset.tema;
+  document.querySelector('[name="theme-color"]').content = (tema ? tema === "gelap" : gelap.matches) ? "#181e1c" : "#e9eee9";
+  document.querySelectorAll('[name="huruf"]').forEach(e => { e.checked = +e.value === ukuran; });
+  document.querySelectorAll('[name="tema"]').forEach(e => { e.checked = e.value === tema; });
+}
+gelap.addEventListener("change", tampilan);
+$("#aa").addEventListener("change", e => {
+  // Jaga posisi baca saat ukuran huruf berubah
+  const p = [...app.querySelectorAll(".baca>*")].find(x => x.getBoundingClientRect().bottom > 80), y = p?.getBoundingClientRect().top;
+  if (e.target.name === "huruf") ukuran = +e.target.value; else tema = e.target.value;
+  tampilan(); if (p && y < 80) scrollBy(0, p.getBoundingClientRect().top - y);
+  try { localStorage.setItem(KUNCI + "-huruf", ukuran); localStorage.setItem(KUNCI + "-tema", tema); } catch {}
+});
+document.addEventListener("click", e => { if (!e.target.closest("#aa")) $("#aa").open = false; });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#aa").open) { $("#aa").open = false; $("#aa summary").focus(); } });
+tampilan();
+
+/* ---------- Buku ---------- */
+const rapi = t => esc(t.replace(/"([^"]*)"/g, "“$1”")).replace(/\*\*(.+?)\*\*/gs, "<b>$1</b>").replace(/\*(.+?)\*/gs, "<em>$1</em>");
+const potong = b => b.b.trim().split(/\n\n/);
+function blokHtml(p, i, tuju) {
+  const a = `data-i="${i}"${tuju ? ' class="tuju"' : ""}`;
+  if (p.startsWith("## ")) return `<h2 ${a}>${rapi(p.slice(3))}</h2>`;
+  if (p.startsWith("- ")) return `<ul ${a}>${p.split("\n").map(l => `<li>${rapi(l.slice(2))}</li>`).join("")}</ul>`;
+  if (p.startsWith(">")) return `<blockquote ${a}>${p.split(/\n>\s*\n/).map(l => `<p>${rapi(l.replace(/^>\s?/gm, ""))}</p>`).join("")}</blockquote>`;
+  return `<p ${a}>${rapi(p)}</p>`;
+}
+function buku() {
+  const jam = BUKU.reduce((n, b) => n + kata(b.b), 0);
+  app.innerHTML = `<h1>Buku: cerita dan karakter</h1><p style="margin-top:12px">${BUKU.length} bab, sekitar ${(Math.round(jam / 100) * 100).toLocaleString("id")} kata. Baca berurutan, atau mulai dari bab yang paling membuat Anda penasaran.</p>
+<div class="cari f"><label for="cari">Cari di seluruh buku</label><input type="search" id="cari" placeholder="Misalnya Reiner, twist, subteks" autocomplete="off"></div><div id="temu" class="daftar" aria-live="polite" hidden></div><div class="daftar" id="bab"></div>
+<p class="kecil" style="margin-top:28px">Ada spoiler Attack on Titan, One Piece, Naruto, dan beberapa film. Bedah karyanya ditulis dari pengetahuan umum dan berisi tafsir; cek adegan aslinya saat membedah. Kejadian baru tentang tokoh seri hanya contoh, bukan kanon.</p>`;
+  daftarBab();
+}
+function daftarBab() {
+  const g = [...new Set(BUKU.map(b => b.g))];
+  $("#bab").innerHTML = g.map(x => `<div><h2>${x}</h2><ol>${BUKU.map((b, i) => b.g !== x ? "" : `<li class="${sudah(i + 1) ? "ok" : ""}"><a href="#bab-${i + 1}"><i>${i + 1}</i><span class="t">${b.j}</span><span class="k">${sudah(i + 1) ? "Selesai" : +ambil("umum", "p" + (i + 1)) > 0 ? "Sedang dibaca" : menit(b) + " menit"}</span></a></li>`).join("")}</ol></div>`).join("");
+}
+function cari(q) {
+  q = q.trim().toLowerCase(); const t = $("#temu"); t.hidden = $("#bab").hidden = false;
+  if (q.length < 3) { t.hidden = true; return; }
+  $("#bab").hidden = true;
+  const a = [];
+  BUKU.forEach((b, i) => {
+    const P = potong(b); let n = 0;
+    if (b.j.toLowerCase().includes(q)) { a.push([i, 0, P[0].slice(0, 150)]); n++; }
+    P.forEach((p, x) => { const s = p.replace(/\*|^(## |> ?|- )/gm, ""), k = s.toLowerCase().indexOf(q); if (k >= 0 && n < 3) { a.push([i, x, (k > 60 ? "…" : "") + s.slice(Math.max(0, k - 60), k + 120) + (s.length > k + 120 ? "…" : "")]); n++; } });
+  });
+  const tebal = s => { const k = s.toLowerCase().indexOf(q); return k < 0 ? esc(s) : esc(s.slice(0, k)) + "<mark>" + esc(s.slice(k, k + q.length)) + "</mark>" + esc(s.slice(k + q.length)); };
+  t.innerHTML = `<section style="margin:0"><p class="kecil">${a.length ? `${a.length} bagian ditemukan` : "Tidak ditemukan. Coba kata lain yang lebih pendek."}</p><ol>${a.map(([i, x, s]) => `<li><a href="#bab-${i + 1}-${x}"><span class="t">${i + 1}. ${BUKU[i].j}</span><p>${tebal(s)}</p></a></li>`).join("")}</ol></section>`;
+}
+let babKini = 0, tunda = 0;
+function bab(n, tuju) {
+  const B = BUKU[n - 1], P = potong(B), L = BUKU[n], sub = P.map((p, i) => [p, i]).filter(([p]) => p.startsWith("## "));
+  app.innerHTML = `<article class="buka"><p class="kecil">Bab ${n} dari ${BUKU.length}, ${B.g.toLowerCase()}</p><h1>${B.j}</h1><p class="kecil">Sekitar ${menit(B)} menit membaca</p>
+<details class="isi"><summary>Isi bab ini</summary><ul>${sub.map(([p, i]) => `<li><a href="#bab-${n}-${i}">${rapi(p.slice(3))}</a></li>`).join("")}</ul></details>
+<div class="baca">${P.map((p, i) => blokHtml(p, i, tuju != null && i === +tuju && !p.startsWith("## "))).join("")}</div>
+<div class="akhir">${L ? `<p class="kecil">Berikutnya</p><h2>${n + 1}. ${L.j}</h2><button class="b u" data-selesai="${n}">Selesai, lanjut ke bab ${n + 1}</button>` : `<h2>Anda sampai di bab terakhir</h2><button class="b u" data-selesai="${n}">Tandai selesai</button>`}
+<div class="row"><a class="b" href="#minggu-${B.m}">Latihan minggu ${B.m}</a>${n > 1 ? `<a class="b" href="#bab-${n - 1}">Bab ${n - 1}</a>` : ""}</div></div></article>`;
+  babKini = 0; scrollTo(0, 0);
+  const i = tuju != null ? +tuju : sudah(n) ? 0 : +ambil("umum", "p" + n) || 0;
+  const ke = () => { if (i) app.querySelector(`.baca [data-i="${i}"]`)?.scrollIntoView(); };
+  ke(); document.fonts?.ready.then(() => { if (halaman() === "bab-" + n + (tuju != null ? "-" + tuju : "") && !tersentuh) ke(); });
+  tersentuh = false; babKini = n; if (+ambil("umum", "bab") !== n) simpan("umum", "bab", n);
+  majuBaca();
+}
+let tersentuh = false;
+for (const k of ["wheel", "touchstart", "keydown"]) addEventListener(k, () => { tersentuh = true; }, { passive: true });
+function majuBaca() {
+  const e = $(".baca"); if (!e || !babKini) return;
+  const r = e.getBoundingClientRect(); $("#maju-baca").style.transform = `scaleX(${Math.min(1, Math.max(0, (innerHeight - r.top) / r.height))})`;
+}
+addEventListener("scroll", () => {
+  if (!babKini || !halaman().startsWith("bab-")) return;
+  majuBaca(); clearTimeout(tunda);
+  tunda = setTimeout(() => {
+    const n = babKini, p = [...app.querySelectorAll(".buka .baca>*")].find(x => x.getBoundingClientRect().bottom > 90); if (!p || sudah(n)) return;
+    const i = +p.dataset.i; if (i !== (+ambil("umum", "p" + n) || 0)) simpan("umum", "p" + n, i);
+  }, 1200);
+}, { passive: true });
+
+const paragraf = t => t.split(/\n\n/).map(p => p.startsWith("- ") ? `<ul>${p.split("\n").map(l => `<li>${l.slice(2)}</li>`).join("")}</ul>` : `<p>${p}</p>`).join("");
+function bacaan(n) {
+  return `<section><h2>Baca dulu di buku</h2><div class="daftar" style="margin-top:14px"><ol>${BUKU.map((b, i) => b.m !== n ? "" : `<li class="${sudah(i + 1) ? "ok" : ""}"><a href="#bab-${i + 1}"><i>${i + 1}</i><span class="t">${b.j}</span><span class="k">${sudah(i + 1) ? "Selesai" : menit(b) + " menit"}</span></a></li>`).join("")}</ol></div></section>
+<section><h2>Catatan minggu ini</h2><div class="baca">${BACAAN[n].map(([j, t]) => `<h3>${j}</h3>${paragraf(t)}`).join("")}</div></section>`;
 }
 
 /* ---------- Halaman minggu ---------- */
@@ -210,7 +325,8 @@ function minggu(m) {
   app.innerHTML = `<p>Minggu ${m.n}, ${FASE.find(f => f[1].includes(m.n))[0].toLowerCase()}</p><h1>${m.j}</h1><p class="inti">${m.inti}</p>
 ${m.banding ? kotak(m.banding) : ""}${m.daftar ? kotak(m.daftar) : ""}
 ${m.porsi ? `<div class="porsi" aria-hidden="true">${m.porsi.map(p => `<b style="width:${p[0]}%">${p[0]}%</b>`).join("")}</div>` + kotak(m.porsi.map(p => [`${p[1]}, ${p[0]}%`, p[2]])) : ""}
-${m.kasus.length ? `<section><h2>Studi kasus</h2>${kotak(m.kasus)}</section>` : ""}
+${bacaan(m.n)}
+${m.kasus.length ? `<section><h2>Ringkasan studi kasus</h2>${kotak(m.kasus)}</section>` : ""}
 <section><h2>Uji pemahaman</h2><div id="uji"></div></section>
 <section><h2>Latihan</h2><div class="lat">${m.n > 2 ? `<div class="f"><label for="umum-tokoh">Tokoh pilihan Anda</label><input type="text" ${kolom("umum", "tokoh")} placeholder="Misalnya Asep"></div>` : ""}${m.latihan.map(l => latihan(d, l)).join("")}
 <div class="f"><label for="${d}-catat">Yang berhasil dan yang gagal</label><textarea rows="3" ${kolom(d, "catat")}></textarea></div></div></section>
@@ -323,14 +439,16 @@ ${ada.map(m => `<section><h2><a href="#minggu-${m.n}">Minggu ${m.n}: ${m.j}</a><
 
 /* ---------- Kejadian ---------- */
 app.addEventListener("input", e => {
+  if (e.target.id === "cari") return cari(e.target.value);
   const f = e.target.dataset.f; if (!f) return;
   const [d, k] = f.split(":"); simpan(d, k, e.target.type === "checkbox" ? e.target.checked : e.target.value);
-  hitung(e.target); if (k === "lulus") nav(); if (/^r\d$/.test(k)) skor();
+  hitung(e.target);  if (/^r\d$/.test(k)) skor();
 });
 app.addEventListener("click", async e => {
   const b = e.target.closest("button"); if (!b) return;
   const m = MINGGU[(/^minggu-(\d+)$/.exec(halaman()) || [])[1] - 1];
-  if (b.dataset.ke) { simpul = b.dataset.ke; main(true); }
+  if (b.dataset.selesai) { const n = +b.dataset.selesai; clearTimeout(tunda); simpan("umum", "baca" + n, true); location.hash = BUKU[n] ? "bab-" + (n + 1) : "buku"; }
+  else if (b.dataset.ke) { simpul = b.dataset.ke; main(true); }
   else if (b.dataset.j) { jawab[m.n][b.dataset.j] = b.dataset.v; const s = `[data-j="${b.dataset.j}"][data-v="${b.dataset.v}"]`; uji(m); $(s)?.focus({ preventScroll: true }); }
   else if (b.id === "kor") koreksi(m);
   else if (b.id === "salin") tulisan(m).length ? salin(perintah(m), "Sudah disalin. Tempel di percakapan Claude.") : pesan("Belum ada tulisan untuk disalin. Isi minimal satu latihan dulu.");
@@ -340,7 +458,8 @@ app.addEventListener("click", async e => {
   else if (b.id === "pilih") $("#berkas").click();
   else if (b.id === "pasangkan" && tawaran) { const t = tawaran; tawaran = null; await t.prompt(); pasangTampil(); }
 });
-app.addEventListener("change", e => { if (e.target.id === "berkas" && e.target.files[0]) pulihkan(e.target.files[0]); });
+app.addEventListener("change", e => {
+  if (e.target.id === "berkas" && e.target.files[0]) pulihkan(e.target.files[0]); });
 addEventListener("hashchange", () => buka(true));
 
 function mulai(d) {
