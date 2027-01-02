@@ -1,7 +1,7 @@
 // Mode offline. Tampilkan salinan tersimpan dulu, lalu perbarui di belakang layar.
 // Naikkan VERSI kalau daftar BERKAS berubah.
-const VERSI = "kursus-cerita-3";
-const BERKAS = ["./", "materi.js", "bacaan.js", "buku-1.js", "buku-2.js", "buku-3.js", "buku-4.js", "app.js", "manifest.webmanifest", "ikon-192.png", "ikon-512.png", "ikon-apple.png"];
+const VERSI = "kursus-cerita-4";
+const BERKAS = ["./", "materi.js", "bacaan.js", "buku-1.js", "buku-2.js", "buku-3.js", "buku-4.js", "buku-5.js", "app.js", "manifest.webmanifest", "ikon-192.png", "ikon-512.png", "ikon-apple.png"];
 const FONT = ["fonts.googleapis.com", "fonts.gstatic.com"];
 
 self.addEventListener("install", e => {

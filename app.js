@@ -249,14 +249,14 @@ function blokHtml(p, i, tuju) {
 }
 function buku() {
   const jam = BUKU.reduce((n, b) => n + kata(b.b), 0);
-  app.innerHTML = `<h1>Buku: cerita dan karakter</h1><p style="margin-top:12px">${BUKU.length} bab, sekitar ${(Math.round(jam / 100) * 100).toLocaleString("id")} kata. Baca berurutan, atau mulai dari bab yang paling membuat Anda penasaran.</p>
+  app.innerHTML = `<h1>Buku: cerita dan karakter</h1><p style="margin-top:12px">${BUKU.filter(b => !b.r).length} bab dan rangkuman ${BUKU.filter(b => b.r).length} buku, sekitar ${(Math.round(jam / 100) * 100).toLocaleString("id")} kata. Baca berurutan, atau mulai dari bab yang paling membuat Anda penasaran.</p>
 <div class="cari f"><label for="cari">Cari di seluruh buku</label><input type="search" id="cari" placeholder="Misalnya Reiner, twist, subteks" autocomplete="off"></div><div id="temu" class="daftar" aria-live="polite" hidden></div><div class="daftar" id="bab"></div>
-<p class="kecil" style="margin-top:28px">Ada spoiler Attack on Titan, One Piece, Naruto, dan beberapa film. Bedah karyanya ditulis dari pengetahuan umum dan berisi tafsir; cek adegan aslinya saat membedah. Kejadian baru tentang tokoh seri hanya contoh, bukan kanon.</p>`;
+<p class="kecil" style="margin-top:28px">Ada spoiler Attack on Titan, One Piece, Naruto, dan beberapa film. Bedah karyanya ditulis dari pengetahuan umum dan berisi tafsir; cek adegan aslinya saat membedah. Rangkuman buku ditulis dengan kata sendiri dan tidak menggantikan buku aslinya. Kejadian baru tentang tokoh seri hanya contoh, bukan kanon.</p>`;
   daftarBab();
 }
 function daftarBab() {
   const g = [...new Set(BUKU.map(b => b.g))];
-  $("#bab").innerHTML = g.map(x => `<div><h2>${x}</h2><ol>${BUKU.map((b, i) => b.g !== x ? "" : `<li class="${sudah(i + 1) ? "ok" : ""}"><a href="#bab-${i + 1}"><i>${i + 1}</i><span class="t">${b.j}</span><span class="k">${sudah(i + 1) ? "Selesai" : +ambil("umum", "p" + (i + 1)) > 0 ? "Sedang dibaca" : menit(b) + " menit"}</span></a></li>`).join("")}</ol></div>`).join("");
+  $("#bab").innerHTML = g.map(x => `<div><h2>${x}</h2><ol>${BUKU.map((b, i) => b.g !== x ? "" : `<li class="${sudah(i + 1) ? "ok" : ""}"><a href="#bab-${i + 1}"><i>${i + 1}</i><span class="t">${b.j}${b.r ? `<small>${b.r}</small>` : ""}</span><span class="k">${sudah(i + 1) ? "Selesai" : +ambil("umum", "p" + (i + 1)) > 0 ? "Sedang dibaca" : menit(b) + " menit"}</span></a></li>`).join("")}</ol></div>`).join("");
 }
 function cari(q) {
   q = q.trim().toLowerCase(); const t = $("#temu"); t.hidden = $("#bab").hidden = false;
@@ -274,7 +274,7 @@ function cari(q) {
 let babKini = 0, tunda = 0;
 function bab(n, tuju) {
   const B = BUKU[n - 1], P = potong(B), L = BUKU[n], sub = P.map((p, i) => [p, i]).filter(([p]) => p.startsWith("## "));
-  app.innerHTML = `<article class="buka"><p class="kecil">Bab ${n} dari ${BUKU.length}, ${B.g.toLowerCase()}</p><h1>${B.j}</h1><p class="kecil">Sekitar ${menit(B)} menit membaca</p>
+  app.innerHTML = `<article class="buka"><p class="kecil">Bab ${n} dari ${BUKU.length}, ${B.g.toLowerCase()}</p><h1>${B.j}</h1><p class="kecil">${B.r ? `${B.r}. ` : ""}Sekitar ${menit(B)} menit membaca</p>
 <details class="isi"><summary>Isi bab ini</summary><ul>${sub.map(([p, i]) => `<li><a href="#bab-${n}-${i}">${rapi(p.slice(3))}</a></li>`).join("")}</ul></details>
 <div class="baca">${P.map((p, i) => blokHtml(p, i, tuju != null && i === +tuju && !p.startsWith("## "))).join("")}</div>
 <div class="akhir">${L ? `<p class="kecil">Berikutnya</p><h2>${n + 1}. ${L.j}</h2><button class="b u" data-selesai="${n}">Selesai, lanjut ke bab ${n + 1}</button>` : `<h2>Anda sampai di bab terakhir</h2><button class="b u" data-selesai="${n}">Tandai selesai</button>`}
@@ -283,7 +283,7 @@ function bab(n, tuju) {
   const i = tuju != null ? +tuju : sudah(n) ? 0 : +ambil("umum", "p" + n) || 0;
   const ke = () => { if (i) app.querySelector(`.baca [data-i="${i}"]`)?.scrollIntoView(); };
   ke(); document.fonts?.ready.then(() => { if (halaman() === "bab-" + n + (tuju != null ? "-" + tuju : "") && !tersentuh) ke(); });
-  tersentuh = false; babKini = n; if (+ambil("umum", "bab") !== n) simpan("umum", "bab", n);
+  tersentuh = false; babKini = n;
   majuBaca();
 }
 let tersentuh = false;
@@ -297,13 +297,15 @@ addEventListener("scroll", () => {
   majuBaca(); clearTimeout(tunda);
   tunda = setTimeout(() => {
     const n = babKini, p = [...app.querySelectorAll(".buka .baca>*")].find(x => x.getBoundingClientRect().bottom > 90); if (!p || sudah(n)) return;
-    const i = +p.dataset.i; if (i !== (+ambil("umum", "p" + n) || 0)) simpan("umum", "p" + n, i);
+    const i = +p.dataset.i; if (i !== (+ambil("umum", "p" + n) || 0)) { simpan("umum", "p" + n, i); if (+ambil("umum", "bab") !== n) simpan("umum", "bab", n); }
   }, 1200);
 }, { passive: true });
 
 const paragraf = t => t.split(/\n\n/).map(p => p.startsWith("- ") ? `<ul>${p.split("\n").map(l => `<li>${l.slice(2)}</li>`).join("")}</ul>` : `<p>${p}</p>`).join("");
 function bacaan(n) {
-  return `<section><h2>Baca dulu di buku</h2><div class="daftar" style="margin-top:14px"><ol>${BUKU.map((b, i) => b.m !== n ? "" : `<li class="${sudah(i + 1) ? "ok" : ""}"><a href="#bab-${i + 1}"><i>${i + 1}</i><span class="t">${b.j}</span><span class="k">${sudah(i + 1) ? "Selesai" : menit(b) + " menit"}</span></a></li>`).join("")}</ol></div></section>
+  const daftar = r => BUKU.map((b, i) => b.m !== n || !!b.r !== r ? "" : `<li class="${sudah(i + 1) ? "ok" : ""}"><a href="#bab-${i + 1}"><i>${i + 1}</i><span class="t">${b.j}${b.r ? `<small>${b.r}</small>` : ""}</span><span class="k">${sudah(i + 1) ? "Selesai" : menit(b) + " menit"}</span></a></li>`).join("");
+  const bagian = (j, h) => h ? `<section><h2>${j}</h2><div class="daftar" style="display:block;margin-top:14px"><ol>${h}</ol></div></section>` : "";
+  return `${bagian("Baca dulu di buku", daftar(false))}${bagian("Rangkuman buku terkait", daftar(true))}
 <section><h2>Catatan minggu ini</h2><div class="baca">${BACAAN[n].map(([j, t]) => `<h3>${j}</h3>${paragraf(t)}`).join("")}</div></section>`;
 }
 
