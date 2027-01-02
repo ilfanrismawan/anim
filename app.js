@@ -169,16 +169,17 @@ function beranda() {
   main(); kemajuan(); pasangTampil();
 }
 const sudah = n => !!ambil("umum", "baca" + n);
-const menit = b => Math.max(1, Math.round(kata(b.b) / 180));
+const kataBab = b => kata(b.b) + kata(CONTOH[BUKU.indexOf(b) + 1]);
+const menit = b => Math.max(1, Math.round(kataBab(b) / 180));
 function kursus() {
   app.innerHTML = `<h1>Latihan 12 minggu</h1><p style="margin-top:12px">Kira-kira tiga jam per minggu. Baca babnya dulu, lalu kerjakan latihannya.</p><p class="kecil" id="maju" style="margin-top:18px"></p><div class="bar" role="img" id="bar" style="max-width:420px;margin-top:8px"><b></b></div>
 <div class="daftar" id="peta"></div><p style="margin-top:28px"><a class="b" href="#rubrik">Nilai draf dengan rubrik</a></p>
-<section class="dua"><div><h2>Titik awal Anda</h2><dl>
+<section class="dua"><div><h2>Titik awalmu</h2><dl>
 <div><dt>Sudah kuat: menanam lalu memanen</dt><dd>Koper bocor di murid-les-palsu membuka cerita dan akhirnya membongkar pelakunya.</dd></div>
 <div><dt>Sudah kuat: gambar spesifik</dt><dd>HP ngambek yang minta risoles matcha isi Vario 160 cc.</dd></div>
-<div><dt>Perlu dilatih: pilihan mahal</dt><dd>Di live-uji-nyali, Asep ditakuti dan kabur, tetapi tidak pernah harus melepas sesuatu.</dd></div>
+<div><dt>Perlu dilatih: pilihan mahal</dt><dd>Di live-uji-nyali, Asep ditakuti dan kabur, tapi tidak pernah harus melepas sesuatu.</dd></div>
 <div><dt>Perlu dilatih: akibat yang menempel</dt><dd>Di akhir cerita itu, keadaan kembali biasa.</dd></div></dl>
-<p class="kecil" style="margin-top:14px">Dugaan dari empat naskah final, bukan penilaian seluruh kemampuan Anda.</p></div>
+<p class="kecil" style="margin-top:14px">Dugaan dari empat naskah final, bukan penilaian seluruh kemampuanmu.</p></div>
 <div><h2>Aturan main</h2><dl>
 <div><dt>Tulis dulu, baru minta koreksi</dt><dd>Koreksi di sini hanya menunjukkan masalah dan bertanya balik.</dd></div>
 <div><dt>Pakai satu tokoh dari minggu 3 sampai 12</dt><dd>Saran: Asep, karena ia paling banyak bertindak.</dd></div>
@@ -193,7 +194,7 @@ function kemajuan() {
   $("#maju").textContent = `Latihan: ${n} dari 12 minggu lulus`;
   if ($("#peta")) $("#peta").innerHTML = FASE.map(([f, a]) => `<div><h2>${f}</h2><ol>${a.map(x => `<li class="${lulus(x) ? "ok" : ""}"><a href="#minggu-${x}"><i>${x}</i><span class="t">${MINGGU[x - 1].j}</span><span class="k">${lulus(x) ? "Lulus" : ""}</span></a></li>`).join("")}</ol></div>`).join("");
   if (!$("#lanjutbuku")) return;
-  $("#lanjut").href = b ? "#minggu-" + b.n : "#rubrik"; $("#judulminggu").textContent = b ? `Minggu ${b.n}: ${b.j}` : "Semua minggu lulus"; $("#lanjut").textContent = b ? "Buka latihan" : "Nilai cerita Anda";
+  $("#lanjut").href = b ? "#minggu-" + b.n : "#rubrik"; $("#judulminggu").textContent = b ? `Minggu ${b.n}: ${b.j}` : "Semua minggu lulus"; $("#lanjut").textContent = b ? "Buka latihan" : "Nilai ceritamu";
   const r = BUKU.filter((_, i) => sudah(i + 1)).length, akhir = +ambil("umum", "bab") || 0;
   let x = akhir && !sudah(akhir) ? akhir : BUKU.findIndex((_, i) => i + 1 > akhir && !sudah(i + 1)) + 1 || BUKU.findIndex((_, i) => !sudah(i + 1)) + 1 || 1;
   const B = BUKU[x - 1], tengah = +ambil("umum", "p" + x) > 0;
@@ -240,6 +241,9 @@ tampilan();
 /* ---------- Buku ---------- */
 const rapi = t => esc(t.replace(/"([^"]*)"/g, "“$1”")).replace(/\*\*(.+?)\*\*/gs, "<b>$1</b>").replace(/\*(.+?)\*/gs, "<em>$1</em>");
 const potong = b => b.b.trim().split(/\n\n/);
+// Contoh per poin, urut sesuai judul poinnya. Posisi baca memakai nomor paragraf terakhir poin itu.
+const contoh = id => CONTOH[id].split(/^@.*\n/m).slice(1).map(s => s.trim().split("\n"));
+const contohHtml = (c, i) => `<aside class="contoh"${i == null ? "" : ` data-i="${i}"`}><b>Contoh</b>${c.map(x => `<p>${rapi(x)}</p>`).join("")}</aside>`;
 function blokHtml(p, i, tuju) {
   const a = `data-i="${i}"${tuju ? ' class="tuju"' : ""}`;
   if (p.startsWith("## ")) return `<h2 ${a}>${rapi(p.slice(3))}</h2>`;
@@ -248,8 +252,8 @@ function blokHtml(p, i, tuju) {
   return `<p ${a}>${rapi(p)}</p>`;
 }
 function buku() {
-  const jam = BUKU.reduce((n, b) => n + kata(b.b), 0);
-  app.innerHTML = `<h1>Buku: cerita dan karakter</h1><p style="margin-top:12px">${BUKU.filter(b => !b.r).length} bab dan rangkuman ${BUKU.filter(b => b.r).length} buku, sekitar ${(Math.round(jam / 100) * 100).toLocaleString("id")} kata. Baca berurutan, atau mulai dari bab yang paling membuat Anda penasaran.</p>
+  const jam = BUKU.reduce((n, b) => n + kataBab(b), 0);
+  app.innerHTML = `<h1>Buku: cerita dan karakter</h1><p style="margin-top:12px">${BUKU.filter(b => !b.r).length} bab dan rangkuman ${BUKU.filter(b => b.r).length} buku, sekitar ${(Math.round(jam / 100) * 100).toLocaleString("id")} kata. Baca berurutan, atau mulai dari bab yang paling membuat kamu penasaran.</p>
 <div class="cari f"><label for="cari">Cari di seluruh buku</label><input type="search" id="cari" placeholder="Misalnya Reiner, twist, subteks" autocomplete="off"></div><div id="temu" class="daftar" aria-live="polite" hidden></div><div class="daftar" id="bab"></div>
 <p class="kecil" style="margin-top:28px">Ada spoiler Attack on Titan, One Piece, Naruto, dan beberapa film. Bedah karyanya ditulis dari pengetahuan umum dan berisi tafsir; cek adegan aslinya saat membedah. Rangkuman buku ditulis dengan kata sendiri dan tidak menggantikan buku aslinya. Kejadian baru tentang tokoh seri hanya contoh, bukan kanon.</p>`;
   daftarBab();
@@ -266,18 +270,19 @@ function cari(q) {
   BUKU.forEach((b, i) => {
     const P = potong(b); let n = 0;
     if (b.j.toLowerCase().includes(q)) { a.push([i, 0, P[0].slice(0, 150)]); n++; }
-    P.forEach((p, x) => { const s = p.replace(/\*|^(## |> ?|- )/gm, ""), k = s.toLowerCase().indexOf(q); if (k >= 0 && n < 3) { a.push([i, x, (k > 60 ? "…" : "") + s.slice(Math.max(0, k - 60), k + 120) + (s.length > k + 120 ? "…" : "")]); n++; } });
+    const H = P.flatMap((p, x) => p.startsWith("## ") ? [x] : []), semua = P.map((p, x) => [p, x]).concat(contoh(i + 1).flatMap((c, x) => c.map(p => [p, H[x]])));
+    semua.forEach(([p, x]) => { const s = p.replace(/\*|^(## |> ?|- )/gm, ""), k = s.toLowerCase().indexOf(q); if (k >= 0 && n < 3) { a.push([i, x, (k > 60 ? "…" : "") + s.slice(Math.max(0, k - 60), k + 120) + (s.length > k + 120 ? "…" : "")]); n++; } });
   });
   const tebal = s => { const k = s.toLowerCase().indexOf(q); return k < 0 ? esc(s) : esc(s.slice(0, k)) + "<mark>" + esc(s.slice(k, k + q.length)) + "</mark>" + esc(s.slice(k + q.length)); };
   t.innerHTML = `<section style="margin:0"><p class="kecil">${a.length ? `${a.length} bagian ditemukan` : "Tidak ditemukan. Coba kata lain yang lebih pendek."}</p><ol>${a.map(([i, x, s]) => `<li><a href="#bab-${i + 1}-${x}"><span class="t">${i + 1}. ${BUKU[i].j}</span><p>${tebal(s)}</p></a></li>`).join("")}</ol></section>`;
 }
 let babKini = 0, tunda = 0;
 function bab(n, tuju) {
-  const B = BUKU[n - 1], P = potong(B), L = BUKU[n], sub = P.map((p, i) => [p, i]).filter(([p]) => p.startsWith("## "));
+  const B = BUKU[n - 1], P = potong(B), L = BUKU[n], sub = P.map((p, i) => [p, i]).filter(([p]) => p.startsWith("## ")), C = contoh(n); let poin = -1;
   app.innerHTML = `<article class="buka"><p class="kecil">Bab ${n} dari ${BUKU.length}, ${B.g.toLowerCase()}</p><h1>${B.j}</h1><p class="kecil">${B.r ? `${B.r}. ` : ""}Sekitar ${menit(B)} menit membaca</p>
 <details class="isi"><summary>Isi bab ini</summary><ul>${sub.map(([p, i]) => `<li><a href="#bab-${n}-${i}">${rapi(p.slice(3))}</a></li>`).join("")}</ul></details>
-<div class="baca">${P.map((p, i) => blokHtml(p, i, tuju != null && i === +tuju && !p.startsWith("## "))).join("")}</div>
-<div class="akhir">${L ? `<p class="kecil">Berikutnya</p><h2>${n + 1}. ${L.j}</h2><button class="b u" data-selesai="${n}">Selesai, lanjut ke bab ${n + 1}</button>` : `<h2>Anda sampai di bab terakhir</h2><button class="b u" data-selesai="${n}">Tandai selesai</button>`}
+<div class="baca">${P.map((p, i) => { if (p.startsWith("## ")) poin++; return blokHtml(p, i, tuju != null && i === +tuju && !p.startsWith("## ")) + (poin >= 0 && (i === P.length - 1 || P[i + 1].startsWith("## ")) ? contohHtml(C[poin], i) : ""); }).join("")}</div>
+<div class="akhir">${L ? `<p class="kecil">Berikutnya</p><h2>${n + 1}. ${L.j}</h2><button class="b u" data-selesai="${n}">Selesai, lanjut ke bab ${n + 1}</button>` : `<h2>Kamu sampai di bab terakhir</h2><button class="b u" data-selesai="${n}">Tandai selesai</button>`}
 <div class="row"><a class="b" href="#minggu-${B.m}">Latihan minggu ${B.m}</a>${n > 1 ? `<a class="b" href="#bab-${n - 1}">Bab ${n - 1}</a>` : ""}</div></div></article>`;
   babKini = 0; scrollTo(0, 0);
   const i = tuju != null ? +tuju : sudah(n) ? 0 : +ambil("umum", "p" + n) || 0;
@@ -306,7 +311,7 @@ function bacaan(n) {
   const daftar = r => BUKU.map((b, i) => b.m !== n || !!b.r !== r ? "" : `<li class="${sudah(i + 1) ? "ok" : ""}"><a href="#bab-${i + 1}"><i>${i + 1}</i><span class="t">${b.j}${b.r ? `<small>${b.r}</small>` : ""}</span><span class="k">${sudah(i + 1) ? "Selesai" : menit(b) + " menit"}</span></a></li>`).join("");
   const bagian = (j, h) => h ? `<section><h2>${j}</h2><div class="daftar" style="display:block;margin-top:14px"><ol>${h}</ol></div></section>` : "";
   return `${bagian("Baca dulu di buku", daftar(false))}${bagian("Rangkuman buku terkait", daftar(true))}
-<section><h2>Catatan minggu ini</h2><div class="baca">${BACAAN[n].map(([j, t]) => `<h3>${j}</h3>${paragraf(t)}`).join("")}</div></section>`;
+<section><h2>Catatan minggu ini</h2><div class="baca">${BACAAN[n].map(([j, t], i) => `<h3>${j}</h3>${paragraf(t)}${contohHtml(contoh("m" + n)[i])}`).join("")}</div></section>`;
 }
 
 /* ---------- Halaman minggu ---------- */
@@ -314,7 +319,7 @@ const kolom = (d, k, i) => `id="${d}-${k}${i ?? ""}" data-f="${d}:${k}${i ?? ""}
 function latihan(d, l) {
   const id = `${d}-${l.k}`, ket = `<p class="kecil" id="${id}-k">${l.d}</p>`;
   if (l.tipe === "baris") return `<div class="f"><label for="${id}">${l.l}</label>${ket}<input type="text" ${kolom(d, l.k)} aria-describedby="${id}-k"></div>`;
-  if (l.tipe === "rantai") return `<div class="f"><span class="lb">${l.l}</span>${ket}<div class="rt">${Array.from({ length: l.n }, (_, i) => `<div>${i ? `<select ${kolom(d, "s", i + 1)} aria-label="Sambungan ${i + 1}"><option value="">Pilih…</option><option>karena itu</option><option>tetapi</option></select>` : `<span class="lb" style="align-self:center">Awalnya</span>`}<input type="text" ${kolom(d, l.k, i + 1)} aria-label="Kejadian ${i + 1}" placeholder="Kejadian ${i + 1}"></div>`).join("")}</div></div>`;
+  if (l.tipe === "rantai") return `<div class="f"><span class="lb">${l.l}</span>${ket}<div class="rt">${Array.from({ length: l.n }, (_, i) => `<div>${i ? `<select ${kolom(d, "s", i + 1)} aria-label="Sambungan ${i + 1}"><option value="">Pilih…</option><option>karena itu</option><option>tapi</option></select>` : `<span class="lb" style="align-self:center">Awalnya</span>`}<input type="text" ${kolom(d, l.k, i + 1)} aria-label="Kejadian ${i + 1}" placeholder="Kejadian ${i + 1}"></div>`).join("")}</div></div>`;
   if (l.tipe === "atau") return `<div class="f"><span class="lb">${l.l}</span>${ket}<div class="rt at">${Array.from({ length: l.n }, (_, i) => `<div><input type="text" ${kolom(d, "a", i + 1)} aria-label="Pilihan ${i + 1}, sisi pertama" placeholder="Pilihan ${i + 1}"><b>atau</b><input type="text" ${kolom(d, "b", i + 1)} aria-label="Pilihan ${i + 1}, sisi kedua"></div>`).join("")}</div></div>`;
   return `<div class="f"><label for="${id}">${l.l}</label>${ket}<textarea rows="${l.r}" ${kolom(d, l.k)} aria-describedby="${id}-k" ${l.t ? `data-t="${l.t}"` : ""}></textarea><span class="kecil" data-h="${id}"></span></div>`;
 }
@@ -330,7 +335,7 @@ ${m.porsi ? `<div class="porsi" aria-hidden="true">${m.porsi.map(p => `<b style=
 ${bacaan(m.n)}
 ${m.kasus.length ? `<section><h2>Ringkasan studi kasus</h2>${kotak(m.kasus)}</section>` : ""}
 <section><h2>Uji pemahaman</h2><div id="uji"></div></section>
-<section><h2>Latihan</h2><div class="lat">${m.n > 2 ? `<div class="f"><label for="umum-tokoh">Tokoh pilihan Anda</label><input type="text" ${kolom("umum", "tokoh")} placeholder="Misalnya Asep"></div>` : ""}${m.latihan.map(l => latihan(d, l)).join("")}
+<section><h2>Latihan</h2><div class="lat">${m.n > 2 ? `<div class="f"><label for="umum-tokoh">Tokoh pilihanmu</label><input type="text" ${kolom("umum", "tokoh")} placeholder="Misalnya Asep"></div>` : ""}${m.latihan.map(l => latihan(d, l)).join("")}
 <div class="f"><label for="${d}-catat">Yang berhasil dan yang gagal</label><textarea rows="3" ${kolom(d, "catat")}></textarea></div></div></section>
 <section><h2>Koreksi</h2><div class="kotak"><p>Claude membaca tulisan minggu ini, menunjukkan masalah terbesarnya, lalu bertanya balik. Ceritanya tidak akan ditulis ulang.</p><div class="row">${claudeAda ? `<button class="b u" id="kor">Minta koreksi</button><button class="b" id="salin">Salin untuk Claude</button>` : `<button class="b u" id="salin">Salin untuk Claude</button><a class="b" href="https://claude.ai/new" target="_blank" rel="noopener">Buka Claude</a>`}</div><div id="hasil" class="kor" aria-live="polite"></div></div>
 <div class="kotak"><h3>Syarat lulus</h3><label class="cek"><input type="checkbox" ${kolom(d, "lulus")}><span>${m.lulus}</span></label>${m.n === 12 ? `<p><a href="#rubrik">Buka rubrik nilai</a></p>` : ""}</div>
@@ -343,11 +348,11 @@ function uji(m) {
   let h = "";
   if (m.sambung) {
     const q = m.sambung;
-    h += `<div class="kotak"><h3>${q.q}</h3><p>${q.awal}</p>${q.a.map(([b, t], i) => `<div class="opsi"><div class="row">${["lalu", "karena itu", "tetapi"].map(x => `<button class="b ${J[i] === x ? (x === b ? "ya" : "no") : ""}" style="width:auto" data-j="${i}" data-v="${x}">${x}</button>`).join("")}</div><p>${t}</p>${J[i] ? `<p class="why" role="status">${J[i] === b ? "Tepat." : J[i] === "lalu" ? "“Lalu” hanya menunjukkan urutan waktu. Cari sebab atau halangannya." : b === "tetapi" ? "Kejadian ini menghalangi rencana sebelumnya, jadi “tetapi”." : "Kejadian ini akibat langsung dari sebelumnya, jadi “karena itu”."}</p>` : ""}</div>`).join("")}</div>`;
+    h += `<div class="kotak"><h3>${q.q}</h3><p>${q.awal}</p>${q.a.map(([b, t], i) => `<div class="opsi"><div class="row">${["lalu", "karena itu", "tapi"].map(x => `<button class="b ${J[i] === x ? (x === b ? "ya" : "no") : ""}" style="width:auto" data-j="${i}" data-v="${x}">${x}</button>`).join("")}</div><p>${t}</p>${J[i] ? `<p class="why" role="status">${J[i] === b ? "Tepat." : J[i] === "lalu" ? "“Lalu” hanya menunjukkan urutan waktu. Cari sebab atau halangannya." : b === "tapi" ? "Kejadian ini menghalangi rencana sebelumnya, jadi “tapi”." : "Kejadian ini akibat langsung dari sebelumnya, jadi “karena itu”."}</p>` : ""}</div>`).join("")}</div>`;
   }
   if (m.tangga) {
     const q = m.tangga, i = +(J.i ?? 0);
-    h += `<div class="kotak"><h3>${q.q}</h3><div class="row">${q.a.map((a, x) => `<button class="b ${x === i ? "u" : ""}" aria-pressed="${x === i}" data-j="i" data-v="${x}">${a[0]}</button>`).join("")}</div><p class="inti" style="margin:0">${q.a[i][1]}</p><div class="row"><button class="b" data-j="stop" data-v="${i}">Saya berhenti di sini</button></div>${J.stop != null ? `<p class="why" role="status"><b>Anda berhenti di “${q.a[J.stop][0]}”.</b> ${q.w}</p>` : ""}</div>`;
+    h += `<div class="kotak"><h3>${q.q}</h3><div class="row">${q.a.map((a, x) => `<button class="b ${x === i ? "u" : ""}" aria-pressed="${x === i}" data-j="i" data-v="${x}">${a[0]}</button>`).join("")}</div><p class="inti" style="margin:0">${q.a[i][1]}</p><div class="row"><button class="b" data-j="stop" data-v="${i}">Aku berhenti di sini</button></div>${J.stop != null ? `<p class="why" role="status"><b>Kamu berhenti di “${q.a[J.stop][0]}”.</b> ${q.w}</p>` : ""}</div>`;
   }
   h += (m.uji || []).map((q, i) => `<div class="kotak"><h3>${q.q}</h3><div class="opsi">${q.o.map((o, x) => `<button class="b ${J["q" + i] == x ? (o[1] ? "ya" : "no") : ""}" data-j="q${i}" data-v="${x}">${o[0]}</button>`).join("")}</div>${J["q" + i] != null ? `<p class="why" role="status"><b>${q.o[J["q" + i]][1] ? "Tepat." : "Belum."}</b> ${q.o[J["q" + i]][2]}</p>` : ""}</div>`).join("");
   $("#uji").innerHTML = h;
@@ -368,7 +373,7 @@ function tulisan(m) {
 const polos = s => s.replace(/<[^>]+>/g, "");
 function perintah(m, json) {
   const tokoh = ambil("umum", "tokoh"), w3 = m.n > 3 ? tulisan(MINGGU[2]).filter(([l]) => l.tipe === "baris") : [];
-  return `Kamu guru menulis cerita yang jujur, hangat, dan teliti. Koreksi latihan minggu ${m.n} dari kursus cerita dan karakter. Pakai bahasa Indonesia yang sederhana dan sapa penulisnya "Anda".
+  return `Kamu guru menulis cerita yang jujur, hangat, dan teliti. Koreksi latihan minggu ${m.n} dari kursus cerita dan karakter. Pakai bahasa Indonesia yang sederhana dan sapa penulisnya "Kamu".
 
 Aturan:
 - Jangan menulis ulang ceritanya dan jangan memberi contoh kalimat pengganti. Penulisnya yang harus menemukan solusinya.
@@ -390,7 +395,7 @@ function koreksiTampil(n) {
   const k = ambil("w" + n, "koreksi"), h = $("#hasil"); if (!h || h.dataset.sibuk) return;
   if (!k) { h.innerHTML = ""; return; }
   const s = { lulus: "Sudah memenuhi syarat", hampir: "Hampir lulus", belum: "Belum lulus" }[k.status] || "Hasil koreksi";
-  h.innerHTML = `<h3>${s}</h3><p class="kecil">Koreksi ${esc(k.tgl)}. Ini pendapat AI; keputusan lulus tetap di tangan Anda.</p><p><b>Yang kuat.</b> ${esc(k.kuat)}</p><p><b>Masalah terbesar.</b> ${esc(k.masalah)}</p>${k.kutipan ? `<p class="why">“${esc(k.kutipan)}”</p>` : ""}<p><b>Pikirkan ini:</b></p><ol>${[].concat(k.pertanyaan || []).map(p => `<li>${esc(p)}</li>`).join("")}</ol><p><b>Langkah berikutnya.</b> ${esc(k.langkah)}</p>`;
+  h.innerHTML = `<h3>${s}</h3><p class="kecil">Koreksi ${esc(k.tgl)}. Ini pendapat AI; keputusan lulus tetap di tanganmu.</p><p><b>Yang kuat.</b> ${esc(k.kuat)}</p><p><b>Masalah terbesar.</b> ${esc(k.masalah)}</p>${k.kutipan ? `<p class="why">“${esc(k.kutipan)}”</p>` : ""}<p><b>Pikirkan ini:</b></p><ol>${[].concat(k.pertanyaan || []).map(p => `<li>${esc(p)}</li>`).join("")}</ol><p><b>Langkah berikutnya.</b> ${esc(k.langkah)}</p>`;
 }
 const pesan = t => { const h = $("#hasil"); if (h) h.innerHTML = `<p class="why">${esc(t)}</p>`; };
 async function salin(t, ok) {
@@ -399,7 +404,7 @@ async function salin(t, ok) {
 async function koreksi(m) {
   if (!tulisan(m).length) return pesan("Belum ada tulisan untuk dikoreksi. Isi minimal satu latihan dulu.");
   if (!sample) return pesan("Koreksi langsung belum tersedia di tampilan ini. Pakai “Salin untuk Claude”, lalu tempel di percakapan.");
-  const b = $("#kor"), h = $("#hasil"); b.disabled = true; h.dataset.sibuk = 1; pesan("Claude sedang membaca tulisan Anda…");
+  const b = $("#kor"), h = $("#hasil"); b.disabled = true; h.dataset.sibuk = 1; pesan("Claude sedang membaca tulisanmu…");
   let salah = "";
   try {
     const r = await sample.json(perintah(m, true), { cache: false });
@@ -407,7 +412,7 @@ async function koreksi(m) {
     const s = x => String(x ?? "");
     simpan("w" + m.n, "koreksi", { status: s(r.status), kuat: s(r.kuat), kutipan: s(r.kutipan), masalah: s(r.masalah), pertanyaan: [].concat(r.pertanyaan || []).map(s).slice(0, 4), langkah: s(r.langkah), tgl: new Date().toLocaleDateString("id", { day: "numeric", month: "long", year: "numeric" }) });
   } catch (e) {
-    salah = e?.code === "rate_limited" ? "Batas pemakaian tercapai. Tunggu sebentar, lalu coba lagi." : e?.code === "not_granted" ? "Izin memakai Claude belum diberikan. Anda tetap bisa memakai “Salin untuk Claude”." : "Koreksinya gagal. Tulisan Anda tetap tersimpan; coba lagi.";
+    salah = e?.code === "rate_limited" ? "Batas pemakaian tercapai. Tunggu sebentar, lalu coba lagi." : e?.code === "not_granted" ? "Izin memakai Claude belum diberikan. Kamu tetap bisa memakai “Salin untuk Claude”." : "Koreksinya gagal. Tulisanmu tetap tersimpan; coba lagi.";
   }
   b.disabled = false; delete h.dataset.sibuk;
   if (!h.isConnected) return;
@@ -416,7 +421,7 @@ async function koreksi(m) {
 
 /* ---------- Rubrik dan tulisan ---------- */
 function rubrik() {
-  app.innerHTML = `<div class="dua" style="align-items:end"><div><h1>Rubrik nilai</h1><p style="margin-top:14px">Nilai draf Anda sendiri. Pilih 0 kalau belum ada, 1 kalau ada tetapi lemah, 2 kalau jelas dan bekerja.</p></div><div aria-live="polite"><div class="skor" id="skor"></div><p id="saran"></p></div></div>
+  app.innerHTML = `<div class="dua" style="align-items:end"><div><h1>Rubrik nilai</h1><p style="margin-top:14px">Nilai draf kamu sendiri. Pilih 0 kalau belum ada, 1 kalau ada tapi lemah, 2 kalau jelas dan bekerja.</p></div><div aria-live="polite"><div class="skor" id="skor"></div><p id="saran"></p></div></div>
 <div class="rub">${RUBRIK.map(([t], i) => `<fieldset><legend>${t}</legend><div class="seg">${[0, 1, 2].map(v => `<label><input type="radio" name="r${i}" id="r${i}-${v}" value="${v}" data-f="umum:r${i}">${v}</label>`).join("")}</div></fieldset>`).join("")}</div>
 <p class="kecil" style="margin-top:16px">Alat bantu revisi, bukan ramalan views.</p>`;
 }
@@ -435,8 +440,8 @@ function catatan() {
   const ada = MINGGU.filter(m => tulisan(m).length);
   app.innerHTML = `<h1>Tulisan saya</h1>${ada.length ? `<div class="row" style="margin-top:20px"><button class="b u" id="unduh">Unduh Markdown</button><button class="b" id="salinsemua">Salin semua</button></div>
 ${ada.map(m => `<section><h2><a href="#minggu-${m.n}">Minggu ${m.n}: ${m.j}</a></h2><div class="kotak">${tulisan(m).map(([l, v]) => `<div><h3>${l.l}</h3><p style="white-space:pre-wrap;overflow-wrap:anywhere;margin-top:6px">${esc(v)}</p></div>`).join("")}</div></section>`).join("")}`
-    : `<p style="margin:16px 0">Semua latihan yang Anda isi akan terkumpul di sini, dan bisa diunduh sebagai satu file.</p><a class="b u" href="#minggu-1">Mulai menulis di minggu 1</a>`}
-<section><h2>Cadangan dan pindah perangkat</h2><div class="kotak"><p>${claudeAda ? "Tulisan di halaman ini tersimpan di akun Claude Anda. Pakai cadangan untuk memindahkannya ke aplikasi di HP." : "Tulisan di aplikasi ini hanya tersimpan di perangkat ini. Unduh cadangan secara berkala, atau untuk pindah ke perangkat lain."}</p><div class="row"><button class="b" id="cadang">Unduh cadangan</button><button class="b" id="pilih">Pulihkan dari cadangan</button><input type="file" id="berkas" accept=".json,application/json" hidden></div><div id="hasil" role="status"></div></div></section>`;
+    : `<p style="margin:16px 0">Semua latihan yang kamu isi akan terkumpul di sini, dan bisa diunduh sebagai satu file.</p><a class="b u" href="#minggu-1">Mulai menulis di minggu 1</a>`}
+<section><h2>Cadangan dan pindah perangkat</h2><div class="kotak"><p>${claudeAda ? "Tulisan di halaman ini tersimpan di akun Claude kamu. Pakai cadangan untuk memindahkannya ke aplikasi di HP." : "Tulisan di aplikasi ini hanya tersimpan di perangkat ini. Unduh cadangan secara berkala, atau untuk pindah ke perangkat lain."}</p><div class="row"><button class="b" id="cadang">Unduh cadangan</button><button class="b" id="pilih">Pulihkan dari cadangan</button><input type="file" id="berkas" accept=".json,application/json" hidden></div><div id="hasil" role="status"></div></div></section>`;
 }
 
 /* ---------- Kejadian ---------- */
