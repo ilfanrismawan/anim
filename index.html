@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kursus cerita dan karakter</title>
+<meta name="claude:search" content="Kursus interaktif 12 minggu berbahasa Indonesia tentang menulis cerita dan perkembangan karakter. Berisi cerita bercabang yang bisa dimainkan, studi kasus film dan manga, kuis, latihan menulis yang tersimpan otomatis, koreksi dari Claude, dan rubrik nilai. Tampilannya seperti majalah manga berkertas merah muda. Nama lain: kelas menulis, writing course, buku latihan cerita.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7b6c2" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#351222" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kursus Cerita">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="ikon-apple.png">
+<link rel="stylesheet" crossorigin href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+1p:wght@400;500;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7b6c2,#351222);--ink:light-dark(#22101a,#ffdfe5);--panel:light-dark(#fff,#4a1c31);--line:light-dark(#22101a,#f7b6c2);--hot:light-dark(#c9102f,#ff8095);--onhot:light-dark(#fff,#351222);--soft:light-dark(#fbd9df,#40172a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "M PLUS 1p",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Dela Gothic One","M PLUS 1p",sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(23px,3vw,32px)}h3{font-size:18px;line-height:1.3}
+p{margin:0;max-width:68ch}
+a{color:inherit}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.w{max-width:1240px;margin:auto;padding-left:max(16px,4vw,env(safe-area-inset-left,0px));padding-right:max(16px,4vw,env(safe-area-inset-right,0px))}
+header{padding-top:env(safe-area-inset-top,0px);position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--line)}
+header .w{display:flex;align-items:center;gap:16px;height:62px}
+header>.w>a{font-family:"Dela Gothic One",sans-serif;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;padding:6px 3px;scrollbar-width:none}
+nav a{flex:none;min-width:44px;height:44px;display:grid;place-items:center;padding-inline:10px;text-decoration:none;font-weight:800;border-radius:6px}
+nav a:hover{background:var(--soft)}
+nav a.ok{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:4px;text-decoration-color:var(--hot)}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+main{padding-top:clamp(24px,3.5vw,48px);padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+section{margin-top:clamp(36px,5vw,64px)}
+.b{min-height:44px;padding:9px 18px;border:3px solid var(--line);background:var(--panel);font-weight:800;border-radius:6px;cursor:pointer;text-decoration:none;display:inline-block;text-align:left}
+.b:hover{background:var(--soft)}
+.b.u{background:var(--hot);border-color:var(--hot);color:var(--onhot)}.b.u:hover{filter:brightness(1.08)}
+.b:disabled{opacity:.6;cursor:wait}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.kecil{font-size:14px}
+.hero{display:grid;gap:clamp(20px,3vw,40px);align-items:center}
+.hero>div:first-child{display:grid;gap:18px;justify-items:start}
+@media(min-width:900px){.hero{grid-template-columns:5fr 7fr}}
+/* panggung cerita */
+.game{border:4px solid var(--line);background:var(--panel);border-radius:6px;overflow:hidden}
+.stage{position:relative;height:clamp(210px,30vw,330px);background:#2a0d20;color:#fff;overflow:hidden}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.hud{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:8px;font-weight:800;font-size:14px}
+.hud span{background:#22101aee;padding:3px 10px;border-radius:4px}.hud .live{background:#c9102f}.hud span:last-child{margin-left:auto}
+.don{position:absolute;left:12px;bottom:12px;max-width:min(78%,360px);background:#fff;color:#22101a;padding:8px 12px;border-radius:6px;font-weight:500;font-size:14px;line-height:1.4}
+.sorot,.pagi{opacity:0;transition:opacity .4s}.celah{opacity:.15;transition:opacity .4s}
+.g-pintu .celah{opacity:1}.g-senter .sorot{opacity:1}.g-mati .celah{opacity:0}.g-pagi .pagi{opacity:1}
+.say{padding:18px clamp(16px,2.4vw,26px) 22px;display:grid;gap:12px}
+.say p:first-child{font-size:17px}
+.say .s{font-weight:800}
+.say .row .b{flex:1 1 210px}
+/* peta */
+.peta{display:grid;gap:0;border:3px solid var(--line);background:var(--panel);border-radius:6px;overflow:hidden}
+.peta>div{display:grid;gap:10px;padding:18px clamp(16px,2vw,24px);border-top:3px solid var(--line)}.peta>div:first-child{border:0}
+.peta ul{list-style:none;margin:0;padding:0;display:grid;gap:4px 20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.peta li a{display:flex;gap:12px;align-items:center;min-height:44px;text-decoration:none;font-weight:500}.peta li a:hover span{text-decoration:underline}
+.peta i{flex:none;font-style:normal;width:32px;height:32px;display:grid;place-items:center;border:2px solid var(--line);border-radius:50%;font-weight:800;font-size:14px}
+.peta .ok i{background:var(--hot);border-color:var(--hot);color:var(--onhot)}
+@media(min-width:800px){.peta>div{grid-template-columns:170px 1fr;align-items:start}.peta h3{padding-top:10px}}
+.bar{height:16px;border:3px solid var(--line);border-radius:9px;overflow:hidden;background:var(--panel);width:100%;max-width:420px}.bar b{display:block;height:100%;background:var(--hot)}
+.dua{display:grid;gap:clamp(20px,3vw,40px)}@media(min-width:800px){.dua{grid-template-columns:1fr 1fr}}
+dl{margin:14px 0 0;display:grid;gap:12px}dt{font-weight:800}dd{margin:0}
+/* minggu */
+.inti{font-size:clamp(19px,2.1vw,24px);line-height:1.5;max-width:46ch;margin-top:16px}
+.kasus{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));margin-top:18px}
+.kasus article,.kotak{background:var(--panel);border:3px solid var(--line);border-radius:6px;padding:20px;display:grid;gap:10px;align-content:start}
+.kasus article p:last-child{font-weight:800;margin-top:4px}
+.kotak{gap:16px;margin-top:18px}
+.opsi{display:grid;gap:8px}
+.opsi button{width:100%;font-weight:500}
+.opsi .ya{background:var(--hot);color:var(--onhot);border-color:var(--hot)}.opsi .no{text-decoration:line-through}
+.why{background:var(--soft);padding:12px 14px;border-radius:6px}
+.porsi{display:flex;margin-top:18px;border:3px solid var(--line);height:56px;border-radius:6px;overflow:hidden}.porsi b{display:grid;place-items:center;border-left:3px solid var(--line);background:var(--panel);font-size:14px}.porsi b:first-child{border:0}.porsi b:nth-child(4){background:var(--hot);color:var(--onhot)}
+.f{display:grid;gap:6px}
+.f label,.lb{font-weight:800}
+textarea,input[type=text],select{width:100%;background:var(--panel);border:2px solid var(--line);border-radius:6px;padding:11px 13px;font-size:16px;line-height:1.6}
+::placeholder{color:inherit;opacity:.65}
+textarea{resize:vertical;display:block}select{min-height:48px}
+.lat{display:grid;gap:26px;margin-top:20px;max-width:860px}
+.rt{display:grid;gap:8px}.rt>div{display:grid;gap:8px;grid-template-columns:136px 1fr}.rt.at>div{grid-template-columns:1fr auto 1fr;align-items:center}
+@media(max-width:560px){.rt>div{grid-template-columns:1fr}.rt.at>div{grid-template-columns:1fr;border-bottom:2px solid var(--line);padding-bottom:12px}}
+.cek{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-weight:500}.cek input{width:26px;height:26px;flex:none;accent-color:var(--hot);margin:0}
+.kor{display:grid;gap:12px}.kor ol{margin:0;padding-left:22px;display:grid;gap:6px}
+.rub{display:grid;margin-top:20px;border-top:3px solid var(--line)}
+.rub fieldset{border:0;border-bottom:2px solid var(--line);margin:0;padding:12px 0;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+.rub legend{float:left;flex:1 1 260px;padding:0;font-weight:500}
+.seg{display:flex;border:2px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel)}
+.seg label{position:relative;min-width:64px;height:44px;display:grid;place-items:center;cursor:pointer;padding-inline:10px;border-left:2px solid var(--line)}.seg label:first-child{border:0}
+.seg input{position:absolute;opacity:0}.seg label:has(:checked){background:var(--ink);color:var(--bg);font-weight:800}.seg label:has(:focus-visible){outline:3px solid var(--hot);outline-offset:-3px}
+.skor{font:400 64px/1 "Dela Gothic One",sans-serif}
+#st{white-space:nowrap}
+@media(max-width:640px){#st{display:none}header>.w>a span{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="#mulai">Kursus<span> cerita</span></a><nav id="nav" aria-label="Minggu"></nav><span id="st" class="kecil" role="status"></span></div></header>
+<main class="w" id="app"></main>
+<script src="materi.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
